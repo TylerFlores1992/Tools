@@ -7,6 +7,7 @@ import { SAMPLE } from "./sample.ts";
 import { LOOK_FILES } from "./first-look/index.ts";
 import first01 from "./first-look/wave-01.json" with { type: "json" };
 import first02 from "./first-look/wave-02.json" with { type: "json" };
+import fixup43 from "../../../../../studio/campground-maps/specs/fixup-43.json" with { type: "json" };
 import fixup41 from "../../../../../studio/campground-maps/specs/fixup-41.json" with { type: "json" };
 
 const sampleIds = new Set(SAMPLE.entries.map((e) => e.id));
@@ -83,8 +84,8 @@ test("wave 2 (owner, 2026-10-08): every map that needs a decision has one; usabl
   for (const id of ["233461", "233655"]) assert.equal(w2.get(id), "approved", id);
 });
 
-test("a reopened map the owner decided again carries that call, by the owner, on its date (2026-12-08: Christopher Creek, Spruces approved)", () => {
-  assert.deepEqual(DECIDED_LATER.map((d) => d.id).sort(), ["231896", "232103"]);
+test("a reopened map the owner decided again carries that call, by the owner, on its date (2026-12-08: Christopher Creek, Spruces, Pine Valley, Berry Bend, Potwisha, Campbell Creek approved)", () => {
+  assert.deepEqual(DECIDED_LATER.map((d) => d.id).sort(), ["10299335", "231896", "232103", "232244", "233425", "249979"]);
   for (const later of DECIDED_LATER) {
     const r = RECORDED[later.id];
     assert.ok(r, later.id);
@@ -158,4 +159,14 @@ test("every listing approved as areas is shown as areas", () => {
     const map = JSON.parse(readFileSync(join(import.meta.dirname, `../../../../../public/private/camphawk/maps/ridb-${id}.json`), "utf8"));
     assert.equal(map.split?.kind, "areas", id);
   }
+});
+
+test("fix-up 43 (owner, in chat, 2026-12-08): group A approved by the owner; group C and Fish Lake stay hidden", () => {
+  assert.equal(fixup43.approved.length, 29);
+  for (const id of fixup43.approved) {
+    assert.equal(RECORDED[id]?.decision, "approved", id);
+    assert.equal(RECORDED[id].by, "Owner", id);
+    assert.equal(RECORDED[id].on, "2026-12-08", id);
+  }
+  for (const id of [...fixup43.keptHidden, ...fixup43.heldForCloserLook]) assert.equal(RECORDED[id]?.decision, "hidden", id);
 });

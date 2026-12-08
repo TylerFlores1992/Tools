@@ -117,10 +117,10 @@
   },
   {
    "id": "232244",
-   "decision": "hidden",
+   "decision": "approved",
    "by": "Owner",
-   "on": "2026-10-08",
-   "note": "Kept hidden as areas (owner, 2026-10-08): an area still lacks roads or is flagged."
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-08 by Owner (Kept hidden as areas (owner, 2026-10-08): an area still lacks roads or is flagged.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group B)."
   },
   {
    "id": "232268",

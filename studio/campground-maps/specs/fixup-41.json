@@ -927,11 +927,7 @@
    "why": "most reserved"
   }
  ],
- "reopened": [
-  "233425",
-  "249979",
-  "10299335"
- ],
+ "reopened": [],
  "decided": [
   {
    "id": "231896",
@@ -940,6 +936,26 @@
   },
   {
    "id": "232103",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "233425",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "249979",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "10299335",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "232244",
    "decision": "approved",
    "on": "2026-12-08"
   }

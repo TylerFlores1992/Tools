@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "about": "Fix-up 43 (2026-12-08): 686 hidden maps re-checked in six parallel batches (results in fixup-43-b1..b6.json). The owner's calls in chat, 2026-12-08: approve group A; keep group C hidden (re-called on a looser reading of the bar with no new data or trace); Fish Lake held for a closer look over the lidar.",
+ "approved": [
+  "231954",
+  "232137",
+  "232805",
+  "232811",
+  "232814",
+  "232878",
+  "234210",
+  "234455",
+  "234761",
+  "231925",
+  "232046",
+  "232335",
+  "233126",
+  "233387",
+  "233936",
+  "273848",
+  "232585",
+  "232571",
+  "232824",
+  "232826",
+  "234009",
+  "267075",
+  "10187111",
+  "119290",
+  "251568",
+  "255121",
+  "231910",
+  "10047969",
+  "233153"
+ ],
+ "keptHidden": [
+  "234739",
+  "234535",
+  "251008",
+  "233102",
+  "10145521",
+  "234549"
+ ],
+ "heldForCloserLook": [
+  "119190"
+ ]
+}

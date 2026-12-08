@@ -68,10 +68,10 @@
   },
   {
    "id": "233153",
-   "decision": "hidden",
-   "by": "Claude (final check, owner's delegation)",
-   "on": "2026-10-09",
-   "note": "Held after the fix-after campaign (oregon-01): first look hold."
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-09 by Claude (final check, owner's delegation) (Held after the fix-after campaign (oregon-01): first look hold.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group A)."
   },
   {
    "id": "233154",
@@ -299,10 +299,10 @@
   },
   {
    "id": "232335",
-   "decision": "hidden",
-   "by": "Claude (final check, owner's delegation)",
-   "on": "2026-10-09",
-   "note": "Held after the fix-after campaign (canopy-06): first look hold."
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-09 by Claude (final check, owner's delegation) (Held after the fix-after campaign (canopy-06): first look hold.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group A)."
   },
   {
    "id": "232361",

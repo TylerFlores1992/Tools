@@ -89,17 +89,17 @@
   },
   {
    "id": "231910",
-   "decision": "hidden",
-   "by": "Claude (final check, owner's delegation)",
-   "on": "2026-10-08",
-   "note": "Final check overrode the first look (usable): held, re-read against its own notes: a drawn road doesn't follow the visible one, sites are misplaced, or about a third or more of the sites have no drawn road."
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-08 by Claude (final check, owner's delegation) (Final check overrode the first look (usable): held, re-read against its own notes: a drawn road doesn't follow the visible one, sites are misplaced, or about a third or more of the sites have no drawn road.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group A)."
   },
   {
    "id": "231925",
-   "decision": "hidden",
-   "by": "Claude (final check, owner's delegation)",
-   "on": "2026-10-09",
-   "note": "Held after the fix-after campaign (fix-05): first look hold."
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-09 by Claude (final check, owner's delegation) (Held after the fix-after campaign (fix-05): first look hold.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group A)."
   },
   {
    "id": "232014",
@@ -145,10 +145,10 @@
   },
   {
    "id": "232137",
-   "decision": "hidden",
-   "by": "Claude (final check, owner's delegation)",
-   "on": "2026-10-09",
-   "note": "Held after the fix-after campaign (fix-05): first look hold."
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-09 by Claude (final check, owner's delegation) (Held after the fix-after campaign (fix-05): first look hold.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group A)."
   },
   {
    "id": "232143",
@@ -229,17 +229,17 @@
   },
   {
    "id": "232824",
-   "decision": "hidden",
-   "by": "Claude (final check, owner's delegation)",
-   "on": "2026-10-09",
-   "note": "Held after the fix-after campaign (fix-05): first look hold."
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-09 by Claude (final check, owner's delegation) (Held after the fix-after campaign (fix-05): first look hold.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group A)."
   },
   {
    "id": "232826",
-   "decision": "hidden",
-   "by": "Claude (final check, owner's delegation)",
-   "on": "2026-10-09",
-   "note": "Held after the fix-after campaign (fix-05): first look hold."
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-09 by Claude (final check, owner's delegation) (Held after the fix-after campaign (fix-05): first look hold.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group A)."
   },
   {
    "id": "232829",
@@ -628,10 +628,10 @@
   },
   {
    "id": "267075",
-   "decision": "hidden",
-   "by": "Claude (final check, owner's delegation)",
-   "on": "2026-10-09",
-   "note": "Held after the fix-after campaign (fix-05): first look hold."
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-09 by Claude (final check, owner's delegation) (Held after the fix-after campaign (fix-05): first look hold.); fixed in fix-up 43 (traced or re-checked over the lidar/photo, final check passed); approved in chat 2026-12-08 (group A)."
   },
   {
    "id": "272230",
