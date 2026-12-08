@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "batch": "usd-il",
+ "by": "usd-2 worker (state parks FL, IL)",
+ "on": "2026-12-08",
+ "looks": {
+  "usd-il-illinois-beach": {
+   "call": "good",
+   "note": "Every lane of the 100s-300s drawn and each site on its pad beside it."
+  },
+  "usd-il-apple-river-canyon": {
+   "call": "good",
+   "note": "Both Canyon Ridge loops drawn and the sites on their pads; group camps GC1-GC6 in the clearing to the south east."
+  },
+  "usd-il-argyle-lake": {
+   "call": "usable",
+   "note": "Twisted Oak (now named loop-first) and the 025-084 loop sit on their lanes; Loop E is a row along a grassy field edge with no lane drawn (E09-E24); the D sites (walk-in tent, D01-D30) are spread through forest along a trail; Big Oak sits on its lane. Split into four areas."
+  },
+  "usd-il-beaver-dam": {
+   "call": "good",
+   "note": "Sites sit on the pads along the drawn loops; the group camps BDGC/QNGC by the road to the east."
+  },
+  "usd-il-chain-o-lakes": {
+   "call": "usable",
+   "note": "Every loop drawn (TIGER roads, which follow the visible lanes here) and the sites on their pads; 12 Mud Lake East units have no point (the portal gives none)."
+  },
+  "usd-il-clinton-lake": {
+   "call": "good",
+   "note": "Loops A to K drawn and the sites on the pads along them."
+  },
+  "usd-il-dixon-springs": {
+   "call": "unsure",
+   "note": "Sites 006-017 sit beside the drawn loops under canopy; the walk-in tent sites 1-T to 8-T are spread through forest with no lane (walk-ins)."
+  },
+  "usd-il-eagle-creek": {
+   "call": "usable",
+   "note": "The main campground (004-148) sits on its lanes; the DT and WT walk-in tent sites are spread along the shore with only a trail drawn; the three group camps sit in forest by one road end."
+  },
+  "usd-il-eldon-hazlet": {
+   "call": "good",
+   "note": "The Illini loops and spurs drawn; the sites sit on the pads along them."
+  },
+  "usd-il-ferne-clyffe": {
+   "call": "good",
+   "note": "The North Loop drawn and the sites on the pads inside and round it under canopy."
+  },
+  "usd-il-fort-kaskaskia": {
+   "call": "usable",
+   "note": "Sites 001-036 sit round the drawn loop; the walk-in sites (101w-801w) west of the road sit in forest with no lane (walk-ins)."
+  },
+  "usd-il-fort-massac": {
+   "call": "good",
+   "note": "Both areas' lanes drawn and the sites on their pads; group camps AGC/YGC apart in the trees."
+  },
+  "usd-il-fox-ridge": {
+   "call": "good",
+   "note": "Front and back loops drawn and the sites on the pads along them; YGC and the cabins (Bob, Blue, Tent) apart by the road."
+  },
+  "usd-il-giant-city": {
+   "call": "usable",
+   "note": "Family campground (001-085, T-01-T-14) sits on its pads, but only the entrance road is drawn: its loop lanes under canopy are missing; Equestrian E-01-E-25 sits on its lane; GC and RCC1-4 sit in forest with no lane. Split into four areas."
+  },
+  "usd-il-hamilton-county": {
+   "call": "good",
+   "note": "The loop drawn, the sites on its pads; primitive T01-T10 in the forest west of the road (walk-ins); cabins C01-C05 by the shore."
+  },
+  "usd-il-illini": {
+   "call": "good",
+   "note": "Both camps' lanes drawn and the sites on the pads along them."
+  },
+  "usd-il-jim-edgar-panther-creek-prairie-lake": {
+   "call": "good",
+   "note": "Prairie Lake's loops drawn (TIGER, on the visible lanes) and the sites on their pads; cabins by the shore; primitive sites and the two group camps apart to the south."
+  },
+  "usd-il-jim-edgar-panther-creek-questing-hills": {
+   "call": "good",
+   "note": "Every site at the end of its pull-through spur off the drawn loop."
+  },
+  "usd-il-johnson-sauk-trail": {
+   "call": "good",
+   "note": "Both loops drawn and the sites on the pads along them."
+  },
+  "usd-il-jubilee-college": {
+   "call": "usable",
+   "note": "A and B loops sit on their lanes (now named loop-first); C sites sit along the north loop; 27 of C's 46 units have no point."
+  },
+  "usd-il-kankakee-river-potawatomi": {
+   "call": "unsure",
+   "note": "Four loops (Oak, Hawthorn, Osage, Hickory) under full canopy with no source's roads; the sites form the loops' rings, but no lane is visible in the photo."
+  },
+  "usd-il-kankakee-river-chippewa": {
+   "call": "good",
+   "note": "Both loops drawn and the sites on the pads round them."
+  },
+  "usd-il-kankakee-river-equestrian": {
+   "call": "hold",
+   "note": "Eight sites spread 600 m across fields and woods with no lane; no source has roads; can't tell from the photo which pad is a camp."
+  },
+  "usd-il-kankakee-river-davis-creek": {
+   "call": "unsure",
+   "note": "Youth group sites in open meadow; the drawn TIGER line crosses the meadow where no road shows; the park road west of YC02-YC07 is not drawn."
+  },
+  "usd-il-kickapoo": {
+   "call": "good",
+   "note": "Every loop drawn and the sites on their pads."
+  },
+  "usd-il-lake-le-aqua-na": {
+   "call": "good",
+   "note": "Hickory Hill and Pine Ridge sit on their drawn lanes (loop-first names where the two sell the same number)."
+  },
+  "usd-il-lake-murphysboro": {
+   "call": "good",
+   "note": "Big Oak, Shady Rest and Water Lily sit on the lake-shore lanes drawn (loop-first names)."
+  },
+  "usd-il-lincoln-trail": {
+   "call": "good",
+   "note": "Lakeside and Plainview lanes drawn and the sites on their pads."
+  },
+  "usd-il-lowden": {
+   "call": "good",
+   "note": "The loops drawn and the sites on their pads."
+  },
+  "usd-il-marshall": {
+   "call": "usable",
+   "note": "Sites sit on the clearings west of the drawn road under trees; the campground lane they sit along is not drawn."
+  },
+  "usd-il-mississippi-palisades": {
+   "call": "usable",
+   "note": "South and middle camps on their drawn lanes; the long north lane past 177-219 drawn and the sites along it; A, B, C sit alone in forest (walk-ins)."
+  },
+  "usd-il-pere-marquette": {
+   "call": "good",
+   "note": "Zoomed: the Class A loops drawn and each site on its pad; the five youth group sites on the clearings by their lane."
+  },
+  "usd-il-starved-rock": {
+   "call": "usable",
+   "note": "Sites sit on the pads (zoomed, 10 m grid), but the TIGER roads are crude: they cross the west campground's lawn and miss its spurs, which the photo shows plainly. The east loop is under full canopy; the lidar relief doesn't show its lane. Trace the west lanes (replace) once the east is checked over the point clouds."
+  }
+ }
+}

@@ -1,0 +1,747 @@
+{
+ "batch": "usd-fl",
+ "built": "2026-12-08",
+ "state": "FL",
+ "portal": "UseDirect booking portal: the state's own unit positions (owner, 2026-12-08: state data allowed, credited)",
+ "spec": "studio/campground-maps/specs/usd-2.json",
+ "summary": {
+  "ready": 36,
+  "review": 26
+ },
+ "count": 62,
+ "entries": [
+  {
+   "id": "usd-fl-alafia-river",
+   "name": "Alafia River State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 29,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-anastasia",
+   "name": "Anastasia State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 120,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-bahia-honda",
+   "name": "Bahia Honda State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 71,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": true
+  },
+  {
+   "id": "usd-fl-big-lagoon",
+   "name": "Big Lagoon State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 67,
+   "unplaced": 8,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-blackwater-river",
+   "name": "Blackwater River State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 27,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-blue-spring",
+   "name": "Blue Spring State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 53,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-collier-seminole",
+   "name": "Collier-Seminole State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 94,
+   "unplaced": 7,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-colt-creek",
+   "name": "Colt Creek State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 28,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-curry-hammock",
+   "name": "Curry Hammock State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 25,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-st-george-island",
+   "name": "Dr. Julian G. Bruce St. George Island State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 54,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": false
+  },
+  {
+   "id": "usd-fl-falling-waters",
+   "name": "Falling Waters State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 21,
+   "unplaced": 1,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-fanning-springs",
+   "name": "Fanning Springs State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 4,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-faver-dykes",
+   "name": "Faver-Dykes State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 27,
+   "unplaced": 2,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-florida-caverns",
+   "name": "Florida Caverns State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 33,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-fort-clinch",
+   "name": "Fort Clinch State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 64,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-fl-rocky-bayou",
+   "name": "Fred Gannon Rocky Bayou State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 38,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-gamble-rogers",
+   "name": "Gamble Rogers Memorial State Recreation Area at Flagler Beach",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 60,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-grayton-beach",
+   "name": "Grayton Beach State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 80,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-fl-henderson-beach",
+   "name": "Henderson Beach State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 54,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-highlands-hammock",
+   "name": "Highlands Hammock State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 83,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-hillsborough-river",
+   "name": "Hillsborough River State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 95,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-john-pennekamp-coral-reef",
+   "name": "John Pennekamp Coral Reef State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 42,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-jonathan-dickinson",
+   "name": "Jonathan Dickinson State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 128,
+   "unplaced": 1,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-fl-kissimmee-prairie",
+   "name": "Kissimmee Prairie Preserve State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 35,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-koreshan",
+   "name": "Koreshan State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 51,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-lafayette-blue-springs",
+   "name": "Lafayette Blue Springs State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 4,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": false
+  },
+  {
+   "id": "usd-fl-lake-griffin",
+   "name": "Lake Griffin State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 33,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-lake-kissimmee",
+   "name": "Lake Kissimmee State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 54,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-lake-louisa",
+   "name": "Lake Louisa State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 71,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-lake-manatee",
+   "name": "Lake Manatee State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 54,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-little-manatee-river",
+   "name": "Little Manatee River State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 36,
+   "unplaced": 5,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-little-talbot-island",
+   "name": "Little Talbot Island State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 19,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-long-key",
+   "name": "Long Key State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 3,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-manatee-springs",
+   "name": "Manatee Springs State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 64,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-gold-head-branch",
+   "name": "Mike Roess Gold Head Branch State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 79,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-myakka-river",
+   "name": "Myakka River State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 91,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-fl-ochlockonee-river",
+   "name": "Ochlockonee River State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 27,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-o-leno",
+   "name": "O'Leno State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 55,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-fl-oleta-river",
+   "name": "Oleta River State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 12,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-oscar-scherer",
+   "name": "Oscar Scherer State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 92,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-paynes-prairie",
+   "name": "Paynes Prairie Preserve State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 45,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-rainbow-springs",
+   "name": "Rainbow Springs State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 46,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-rodman",
+   "name": "Rodman Campground",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 65,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-ross-prairie",
+   "name": "Ross Prairie Trailhead and Campground",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 14,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-gilchrist-blue-springs",
+   "name": "Ruth B. Kirby Gilchrist Blue Springs State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 36,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-santos",
+   "name": "Santos Trailhead and Campground",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 24,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-sebastian-inlet",
+   "name": "Sebastian Inlet State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 53,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-shangri-la",
+   "name": "Shangri-La Trailhead and Campground",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 24,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-silver-springs",
+   "name": "Silver Springs State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 62,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": false
+  },
+  {
+   "id": "usd-fl-st-andrews",
+   "name": "St. Andrews State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 138,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-st-joseph-peninsula",
+   "name": "T.H. Stone Memorial St. Joseph Peninsula State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 50,
+   "unplaced": 1,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-stephen-foster",
+   "name": "Stephen Foster Folk Culture Center State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 43,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-suwannee-river",
+   "name": "Suwannee River State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 23,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-three-rivers",
+   "name": "Three Rivers State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 29,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-tomoka",
+   "name": "Tomoka State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 88,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-topsail-hill",
+   "name": "Topsail Hill Preserve State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 182,
+   "unplaced": 14,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-torreya",
+   "name": "Torreya State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 29,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-wekiwa-springs",
+   "name": "Wekiwa Springs State Park",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "ready",
+   "sites": 51,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-swrwt-woods-ferry",
+   "name": "Woods Ferry River Camp (Suwannee River Wilderness Trail)",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 8,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-fl-swrwt-holton-creek",
+   "name": "Holton Creek River Camp (Suwannee River Wilderness Trail)",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 8,
+   "unplaced": 0,
+   "roads": "none",
+   "split": false
+  },
+  {
+   "id": "usd-fl-swrwt-dowling-park",
+   "name": "Dowling Park River Camp (Suwannee River Wilderness Trail)",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 8,
+   "unplaced": 0,
+   "roads": "none",
+   "split": false
+  },
+  {
+   "id": "usd-fl-swrwt-peacock-slough",
+   "name": "Peacock Slough River Camp (Suwannee River Wilderness Trail)",
+   "agency": "Florida State Parks",
+   "state": "FL",
+   "verdict": "review",
+   "sites": 8,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": false
+  }
+ ],
+ "notBuilt": [
+  {
+   "state": "FL",
+   "place": 10,
+   "park": "Caladesi Island State Park",
+   "why": "boat slips only (Dock A read: 15 boat units; Dock C not read)",
+   "facilities": [
+    25,
+    219
+   ]
+  },
+  {
+   "state": "FL",
+   "place": 12,
+   "park": "Cayo Costa State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "FL",
+   "place": 22,
+   "park": "Fort Cooper State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "FL",
+   "place": 29,
+   "park": "Hontoon Island State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "FL",
+   "place": 166,
+   "park": "Suwannee River Wilderness Trail: Adams Tract",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    216
+   ]
+  },
+  {
+   "state": "FL",
+   "place": 170,
+   "park": "William J. Rish Recreation Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    221
+   ]
+  }
+ ]
+}

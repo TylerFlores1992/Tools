@@ -3,11 +3,13 @@
 // sites is named "<loop> <number>" ("BTWC 001"); a number sold once keeps its plain name. Pure, tested
 // (scripts/campground-maps-usd-names.test.mts).
 
-/** A portal facility's name as a loop label: "Loop BTWC" → "BTWC", "Fox Den - No Alcohol" → "Fox Den". */
+/** A portal facility's name as a loop label: "Loop BTWC" → "BTWC", "Fox Den - No Alcohol" → "Fox Den",
+ * "Twisted Oak Campground" → "Twisted Oak". */
 export function loopLabel(name) {
   return String(name ?? "")
     .replace(/\s+-\s+no alcohol\s*$/i, "")
     .replace(/^(loop|area)\s+/i, "")
+    .replace(/\s+campground$/i, "")
     .replace(/\s+/g, " ")
     .trim();
 }

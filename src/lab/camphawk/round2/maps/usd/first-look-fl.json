@@ -1,0 +1,256 @@
+{
+ "version": 1,
+ "batch": "usd-fl",
+ "by": "usd-2 worker (state parks FL, IL)",
+ "on": "2026-12-08",
+ "looks": {
+  "usd-fl-alafia-river": {
+   "call": "good",
+   "note": "Both loops drawn and every site on its pad beside them; the horse loop's sites on the west loop."
+  },
+  "usd-fl-anastasia": {
+   "call": "usable",
+   "note": "Pilot call holds (good sites); the lidar relief round 025-035 shows dune ridges, not a lane, so the missing lane there was not traced."
+  },
+  "usd-fl-bahia-honda": {
+   "call": "usable",
+   "note": "Pilot call holds: sites on the pads (54 of 71 within 6.4 m of OSM's pitches), TIGER roads poor; the 001/002/005/006 clash is now named loop-first (BAYC cabins vs BTWC). Three areas."
+  },
+  "usd-fl-big-lagoon": {
+   "call": "usable",
+   "note": "Sites sit along the two drawn lanes on their pads; 8 units have no point."
+  },
+  "usd-fl-blackwater-river": {
+   "call": "good",
+   "note": "Both loops drawn and the sites on the pads round them under pines."
+  },
+  "usd-fl-blue-spring": {
+   "call": "good",
+   "note": "The campground loop drawn and the sites on the pads along both sides; cabins BL1-BL6 apart at the south."
+  },
+  "usd-fl-collier-seminole": {
+   "call": "usable",
+   "note": "Loop B sits on its drawn lanes; Loop A (tent, 001-019) sits east on a lane the photo shows but no source draws; 7 units have no point."
+  },
+  "usd-fl-colt-creek": {
+   "call": "usable",
+   "note": "Sites sit on the RV pads the photo shows, but the drawn loop is a simplification: the spurs and outer lane the pads sit on are not drawn. Lanes plainly visible: trace."
+  },
+  "usd-fl-curry-hammock": {
+   "call": "good",
+   "note": "The loop drawn and every site on its pad off it, by the beach."
+  },
+  "usd-fl-st-george-island": {
+   "call": "good",
+   "note": "Both loops drawn (TIGER, on the visible lanes) and the sites on the pads along them."
+  },
+  "usd-fl-falling-waters": {
+   "call": "usable",
+   "note": "Traced (replace) over NAIP: OpenStreetMap's one line across the campground matched no lane; the paved entrance and the sandy loop past 002-024 are traced and were checked over the photo after the rebuild (within about 3 m). Sandy tracks east of 024 left out; 1 unit has no point."
+  },
+  "usd-fl-fanning-springs": {
+   "call": "good",
+   "note": "Four cabins: 1-4 on or beside their roofs along the drawn lane."
+  },
+  "usd-fl-faver-dykes": {
+   "call": "good",
+   "note": "Both lanes of the loop drawn and the sites on the pads along them; 2 units have no point."
+  },
+  "usd-fl-florida-caverns": {
+   "call": "good",
+   "note": "The loop drawn and the sites on the RV pads round it; horse and tent sites 033-037 apart by the stable."
+  },
+  "usd-fl-fort-clinch": {
+   "call": "good",
+   "note": "Zoomed: beach loop sites on the pads round the drawn loop; river loop sites along the drawn lanes under live oaks; A-F (tent) by the road."
+  },
+  "usd-fl-rocky-bayou": {
+   "call": "good",
+   "note": "Both lanes drawn and the sites on the pads along them under the pines."
+  },
+  "usd-fl-gamble-rogers": {
+   "call": "good",
+   "note": "Beachside (004-034) and Riverside (036-068) sites on their pads along the drawn lanes."
+  },
+  "usd-fl-grayton-beach": {
+   "call": "good",
+   "note": "Zoomed: campground sites on the pads along both loops; the cabins (1A-15B, two units a cabin) on their roofs by the drawn lanes. Split into two areas."
+  },
+  "usd-fl-henderson-beach": {
+   "call": "usable",
+   "note": "Traced over NAIP and checked after the rebuild (within about 3 m): the entrance, the west loop (001-015), the loop past 016-030 and the east loops past 047-060. Still missing: the web of lanes past 031-046 (overlapping loops under canopy; not traced)."
+  },
+  "usd-fl-highlands-hammock": {
+   "call": "good",
+   "note": "Every lane drawn and the sites on the pads along them."
+  },
+  "usd-fl-hillsborough-river": {
+   "call": "good",
+   "note": "All three loops drawn and the sites on the pads along them under canopy, matching the clearings."
+  },
+  "usd-fl-john-pennekamp-coral-reef": {
+   "call": "good",
+   "note": "Every site on its RV pad off the drawn lanes."
+  },
+  "usd-fl-jonathan-dickinson": {
+   "call": "good",
+   "note": "Zoomed: Pine Grove's loops and River Camp's lanes drawn and each site on its pad; cabins by their roofs."
+  },
+  "usd-fl-kissimmee-prairie": {
+   "call": "good",
+   "note": "The family loop sites along the drawn lane, the equestrian sites along theirs; the astronomy pads (PAD A-E) on their pad north of the road."
+  },
+  "usd-fl-koreshan": {
+   "call": "good",
+   "note": "Every lane drawn and each site on its pad."
+  },
+  "usd-fl-lafayette-blue-springs": {
+   "call": "usable",
+   "note": "Four cabins on their roofs; the TIGER line runs through the trees past them, not along the cabins' drive the photo shows."
+  },
+  "usd-fl-lake-griffin": {
+   "call": "usable",
+   "note": "Inner sites sit along the drawn loops; the west row (004-016) and 001-005 sit on pads beside a lane the photo shows but no source draws."
+  },
+  "usd-fl-lake-kissimmee": {
+   "call": "good",
+   "note": "Both loops drawn and the sites on the pads round them."
+  },
+  "usd-fl-lake-louisa": {
+   "call": "good",
+   "note": "Cabins C01-C17 along the drawn lane by the lake; the campground loops drawn and the sites on their pads."
+  },
+  "usd-fl-lake-manatee": {
+   "call": "good",
+   "note": "Both loops drawn and every site on its pad."
+  },
+  "usd-fl-little-manatee-river": {
+   "call": "usable",
+   "note": "The main loop drawn and the sites on its pads; 031-034 (tent and horse) by the east lane; 5 units have no point."
+  },
+  "usd-fl-little-talbot-island": {
+   "call": "unsure",
+   "note": "Sites sit in a row through the hammock under canopy along a lane the photo barely shows; the drawn roads cross it without following it."
+  },
+  "usd-fl-long-key": {
+   "call": "good",
+   "note": "Three tent sites T-A to T-C on the pads beside the drawn beach road."
+  },
+  "usd-fl-manatee-springs": {
+   "call": "good",
+   "note": "Hickory, Magnolia 1 and 2 drawn and the sites on the pads along them under canopy."
+  },
+  "usd-fl-gold-head-branch": {
+   "call": "good",
+   "note": "Both north loops and the south loop drawn and the sites round them; cabins 101-116 along the lake road."
+  },
+  "usd-fl-myakka-river": {
+   "call": "good",
+   "note": "Zoomed: Big Flats, Old Prairie and Palmetto Ridge sites on the pads along their drawn lanes; cabins CA 001-005 apart in the trees."
+  },
+  "usd-fl-ochlockonee-river": {
+   "call": "usable",
+   "note": "Sites sit on pads among the pines; the drawn loop covers the west lane, but the inner spurs past 010-017 and 018-020 aren't drawn."
+  },
+  "usd-fl-o-leno": {
+   "call": "good",
+   "note": "Zoomed: both loops drawn and the sites along them under canopy, matching the clearings that show."
+  },
+  "usd-fl-oleta-river": {
+   "call": "good",
+   "note": "Cabins 002-012 on their roofs round the clearing beside the drawn lanes; 001 by the bathhouse."
+  },
+  "usd-fl-oscar-scherer": {
+   "call": "good",
+   "note": "The campground lane drawn along the creek and every site on its pad beside it."
+  },
+  "usd-fl-paynes-prairie": {
+   "call": "usable",
+   "note": "Sites inside and north of the drawn loop sit on pads; the south and west rows (019-033) sit on lanes the photo shows but no source draws."
+  },
+  "usd-fl-rainbow-springs": {
+   "call": "good",
+   "note": "All three loops drawn and the sites on the pads round them."
+  },
+  "usd-fl-rodman": {
+   "call": "usable",
+   "note": "Two clusters about 1 km apart (river and south); sites sit on their pads; the south cluster's lanes are not drawn (one road edge only). Should show as two areas."
+  },
+  "usd-fl-ross-prairie": {
+   "call": "usable",
+   "note": "Sites sit on the horse-trailer pull-throughs, but OSM's lanes are a tangle that only loosely follows them."
+  },
+  "usd-fl-gilchrist-blue-springs": {
+   "call": "hold",
+   "note": "Sites spread through forest in rows the photo shows as pads along lanes, but no source draws the campground's lanes (one stub only); trace over lidar."
+  },
+  "usd-fl-santos": {
+   "call": "good",
+   "note": "The loop and lanes drawn and the sites on the pads round them."
+  },
+  "usd-fl-sebastian-inlet": {
+   "call": "good",
+   "note": "Every lane drawn and each site on its pad beside it."
+  },
+  "usd-fl-shangri-la": {
+   "call": "good",
+   "note": "The horse camp's loop and cross lane drawn and the sites on the pull-ins along them."
+  },
+  "usd-fl-silver-springs": {
+   "call": "hold",
+   "note": "Sites sit on the pads of four loops the photo shows plainly, but only the park road (TIGER) is drawn: no campground lane; trace the loops. Cabins C01-C10 by their roofs."
+  },
+  "usd-fl-st-andrews": {
+   "call": "good",
+   "note": "Both campgrounds' lanes drawn along the bayou and the sites on their pads; dense, zoom on the review page."
+  },
+  "usd-fl-st-joseph-peninsula": {
+   "call": "good",
+   "note": "Cabins along the north bay road by their roofs; the campground loop drawn at the south and the sites on the pads round it; 1 unit has no point."
+  },
+  "usd-fl-stephen-foster": {
+   "call": "good",
+   "note": "Three loops drawn and the sites on the pads along them; cabins C1-C4 south by the river road."
+  },
+  "usd-fl-suwannee-river": {
+   "call": "usable",
+   "note": "Sites 004-030 sit on the camp clearings along the lane; only the east lane (TIGER-like OSM line) is drawn, the inner loop past 004-017 under canopy is missing; cabins C1-C5 on their roofs."
+  },
+  "usd-fl-three-rivers": {
+   "call": "good",
+   "note": "Every site on the RV pads around the drawn loop and its inner lane by the lake."
+  },
+  "usd-fl-tomoka": {
+   "call": "good",
+   "note": "Sites sit on the pads either side of the drawn campground lane all the way down the peninsula."
+  },
+  "usd-fl-topsail-hill": {
+   "call": "usable",
+   "note": "The RV rows (100s and 001-091) sit on the pads along the drawn lanes; the cabins and bungalows (1000s) sit on their roofs; 14 units have no point. Dense: zoom on the review page."
+  },
+  "usd-fl-torreya": {
+   "call": "good",
+   "note": "Sites on the pads round the drawn loop; yurts Y01/Y02 by their roofs."
+  },
+  "usd-fl-wekiwa-springs": {
+   "call": "good",
+   "note": "Both loops drawn; the sites sit on the pads along them under open pine."
+  },
+  "usd-fl-swrwt-woods-ferry": {
+   "call": "unsure",
+   "note": "River camp under full canopy; 1PT-4PT sit by small roofs, 6-9 near the bank; one road end drawn at the south; no lane visible past the sites."
+  },
+  "usd-fl-swrwt-holton-creek": {
+   "call": "unsure",
+   "note": "River camp under full canopy by the Suwannee; no pad visible under the trees; no roads drawn (walk-in camp)."
+  },
+  "usd-fl-swrwt-dowling-park": {
+   "call": "unsure",
+   "note": "River camp under full canopy: tent pads 1PT-4PT sit by the screened shelters' roofs the photo shows; 6-9 in forest; no roads drawn (footpath camp, reached by trail or river)."
+  },
+  "usd-fl-swrwt-peacock-slough": {
+   "call": "unsure",
+   "note": "River camp under full canopy; 1PT-4PT near the shelter clearing, 6-9 along the river bank; the drawn TIGER line cuts through forest and matches no visible lane."
+  }
+ }
+}

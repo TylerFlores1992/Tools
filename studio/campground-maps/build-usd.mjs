@@ -55,7 +55,8 @@ export async function buildUsdMap(cg, night) {
     for (const u of list) {
       if (NOT_DRAWN.test(u.name) || skip?.test(u.name)) { notDrawn.push(u.name); continue; }
       all.push(u);
-      loops.set(u.id, loopLabel(f.loop));
+      // A facility named after the park itself (its group camps, often) is labelled by the unit's type.
+      loops.set(u.id, loopLabel(f.loop).toLowerCase() === cg.name.toLowerCase() ? u.type : loopLabel(f.loop));
     }
   }
   const { placed, stackedOn, onRef } = placedUnits(all, refs);

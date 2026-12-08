@@ -23,6 +23,7 @@ test("loop labels drop the portal's 'Loop'/'AREA' prefix and the no-alcohol note
   assert.equal(loopLabel("AREA CURRY HAMMOCK SP              "), "CURRY HAMMOCK SP");
   assert.equal(loopLabel("Fox Den - No Alcohol"), "Fox Den");
   assert.equal(loopLabel("Arch Rock"), "Arch Rock");
+  assert.equal(loopLabel("Twisted Oak Campground"), "Twisted Oak");
 });
 
 // The built maps (usd-2, FL and IL): no map shows one name on two sites from different loops.
