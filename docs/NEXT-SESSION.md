@@ -37,6 +37,12 @@
 - Yields: park maps alone ~3 of 12 (schematic maps, canopy); agreement 37% then 18%; agency websites found maps for
   29/583 (USACE/BLM hosts 403). Not reached: 29 text-layer + 249 picture-only park maps; Winfield west point (~60 min),
   Lucerne (review-page tool), San Onofre Bluffs (~2 h, unsure), Eagle Rock/White Cloud/Buckeye Flat/Parksville traces.
+- Round 48 approvals recorded (18 + Giant City kept). **Round 49 (merged) waits on the owner:** 26 proposed usable
+  (r49-text 232870 232872 234535; r49-hand South Fork 231833 + Giant City road re-centred; r49-pic-b 13 rebuilt ids in
+  its manifest-entries file; r49-pic-a 9 ids in its file). Open questions: Gleasons Landing 233769 walk-ins; Linn County's
+  maps (Olallie 232403, Riverside 233258); unattributed Rec.gov-linked maps; Auke Village 251356 (an API-wave rebuild
+  drops its FS roads: check any API-wave rebuild before keeping it). Not reached: ~86 picture maps, trace candidates in
+  specs r49-*.json (`nextCandidates`); rebuild-aside.mjs now reads OSM via the API for AK/HI waves (untested).
 
 ## Money: pay stubs read reliably and tick the right work days (2026-11-17, #152, #153, #154)
 Three owner reports in one day, all on Income. Details in `docs/MONEY.md#income`.
