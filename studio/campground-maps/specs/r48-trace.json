@@ -51,6 +51,19 @@
     "after": 2
    },
    "minutes": 30
+  },
+  "232749": {
+   "name": "WINFIELD",
+   "was": "hold",
+   "call": "hold",
+   "traced": "3 roads on the east point over the 2025 lidar relief (GA_HurricaneHelene_3_D25, 2.02 ground points per m2; 634 MB from rockyweb in 17 minutes)",
+   "check": "Rebuilt and overlaid on the relief: each road on its graded bed (beds 8-12 m wide), within about 3 m at 10 m grids.",
+   "note": "Started: the relief shows the road beds on both points plainly (the intensity was mottle), so the east point's campground road, its hairpin loop past 001-005 and the road north-east toward 008-033 are drawn. Not finished: the west point (051-080), the road between the points, the island ring by 037-040 and the lanes to the rest; 69 of 79 sites are still more than 40 m from a road. A further session over the same cached relief (5 m grids, about 60 minutes) can finish it.",
+   "farOver40m": {
+    "before": 79,
+    "after": 69
+   },
+   "minutes": 25
   }
  }
 }
