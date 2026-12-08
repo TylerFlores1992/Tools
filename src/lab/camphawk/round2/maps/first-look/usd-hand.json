@@ -23,6 +23,10 @@
   "usd-az-picacho-peak": {
    "call": "unsure",
    "note": "57 of 77 placed. Each pin is at the end of a pad on the photo, numbered by its order around the ring against a schematic inset. The order was clear on A and on most of C. On B and C's north end, a person should confirm several (B18, B19, C14, C16) against the inset before review."
+  },
+  "usd-az-homolovi": {
+   "call": "good",
+   "note": "All 49 sites sit at the ends of their spurs on the photo. OpenStreetMap's loops follow the asphalt."
   }
  }
 }
