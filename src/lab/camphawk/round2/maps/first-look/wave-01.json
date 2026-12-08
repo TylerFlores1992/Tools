@@ -338,7 +338,7 @@
   },
   "232593": {
    "call": "hold",
-   "note": "None of the campground's roads were drawn. The west peninsula's lanes (001 to 075) show plainly and are now traced from the photo. The east peninsula (076 to 142) is under full canopy with no lane showing, so its sites still sit far from any road: it stays on hold."
+   "note": "Lidar round (2026-12-08): the east peninsula (076 to 142) shows plainly in the 2021 lidar intensity (2.8 ground points per m²) as a dense web of lanes and loops, none drawn. Too dense to read off a grid reliably; a candidate for the review page's tracing tool over the lidar. Still held."
   },
   "232612": {
    "call": "good",

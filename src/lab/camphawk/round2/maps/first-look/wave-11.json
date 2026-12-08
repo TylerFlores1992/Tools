@@ -369,8 +369,8 @@
    "note": "Traced: Friend Park Road kept on the visible gravel, the spur to the lot moved onto the middle of the dirt road (it ran 5 m south of it), and the dirt lanes from the lot north past 7 toward 8 and 9 and south-east toward 4 added, with 1, 2, 3, 10 and 11 by the road and lot. 5 and 6 still sit in the pines south of the lot with no lane showing to them."
   },
   "10299335": {
-   "call": "hold",
-   "note": "Unchanged. Zoomed on a 5 m grid under the canopy, 1 sits in the clearing at the end of the drawn road, but between there and 2 to 6 only a gap east of the clearing and the clearing by 5 show, with full canopy between, so the lane south couldn't be placed and nothing was traced."
+   "call": "usable",
+   "note": "Lidar round (2026-12-08): the dirt lane from the end of the drawn road past sites 1 to 6 traced over the 2021 lidar intensity, where it shows as a plain pale band under the canopy (the survey is sparse, 1.6 ground points per m², but the lane is unbroken). Checked over the intensity after the rebuild. Each site sits within about 10 m of the lane; the short ways in aren't drawn."
   },
   "10299342": {
    "call": "good",

@@ -242,7 +242,7 @@
   },
   "234287": {
    "call": "hold",
-   "note": "No campground road is drawn, only the highway and a track beside it. Zoomed at 5 m, the sites sit around two open clearings north of the highway, and the lanes to the north sites (13 to 19) don't show under the trees, so nothing was traced."
+   "note": "Lidar round (2026-12-08): over the 2023 lidar (4.0 ground points per m²) the campground shows only as faint, broken rings in a dirt clearing north of the highway, with no lane that can be placed to 3 m. Not traced; still no campground road drawn."
   },
   "234557": {
    "call": "hold",

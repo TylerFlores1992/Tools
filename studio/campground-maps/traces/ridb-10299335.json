@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "map": "ridb-10299335",
+ "traced": "2026-12-08",
+ "by": "Fix-up 41 lidar round (Claude, 2026-12-08)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -105.8362661,
+     42.455513
+    ],
+    [
+     -105.8361409,
+     42.45545
+    ],
+    [
+     -105.8360011,
+     42.455387
+    ],
+    [
+     -105.8358613,
+     42.455324
+    ],
+    [
+     -105.8357628,
+     42.455243
+    ],
+    [
+     -105.8357093,
+     42.4551503
+    ],
+    [
+     -105.8356862,
+     42.4550675
+    ],
+    [
+     -105.8356935,
+     42.454964
+    ],
+    [
+     -105.8357215,
+     42.4548605
+    ],
+    [
+     -105.8357494,
+     42.454757
+    ],
+    [
+     -105.8357701,
+     42.4546535
+    ],
+    [
+     -105.8357774,
+     42.45455
+    ],
+    [
+     -105.8357774,
+     42.4544465
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Traced over the 2021 lidar intensity, where the dirt lane from the end of the drawn road past sites 1 to 6 shows as a plain pale band under the canopy (the survey is sparse, 1.6 ground points per m², but this lane is unbroken). Not traced: the short ways from the lane to each site, and the lane's continuation south of 6."
+}
