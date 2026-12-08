@@ -1,7 +1,0 @@
-{
- "version": 1,
- "about": "Split calls from tracing round 45, worker a (2026-12-08): state-park (UseDirect) listings whose sites sit in clusters too far apart for one readable map. Same shape as splits.json.",
- "listings": [
-  {"id": "usd-fl-rodman", "split": true, "by": "First look (Claude), checked against the aerial photo", "on": "2026-12-08", "note": "Two clusters about 1 km apart (the river sites and the south loop), so each is drawn too small on one map."}
- ]
-}

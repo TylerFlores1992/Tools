@@ -49,7 +49,7 @@
    "was": "usable",
    "call": "unsure",
    "traced": false,
-   "note": "Split call added (studio/campground-maps/splits/r45-a.json): now two areas, sites 1-39 and 40-68, about 1 km apart. Sites 1-39's lanes are still not drawn (median 89 m from a road in that area); not traced this round."
+   "note": "Split call added (the campground's split in specs/usd-2.json, read by build-usd.mjs): now two areas, sites 1-39 and 40-68, about 1 km apart. Sites 1-39's lanes are still not drawn (median 89 m from a road in that area); not traced this round."
   },
   {
    "id": "usd-il-lincolns-new-salem",

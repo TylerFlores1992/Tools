@@ -1210,6 +1210,12 @@
     "unplaced": 0,
     "roads": "osm",
     "loopNamed": 0
+   },
+   "split": {
+    "split": true,
+    "by": "First look (Claude), checked against the aerial photo",
+    "on": "2026-12-08",
+    "note": "Two clusters about 1 km apart (the river sites and the south loop), so each is drawn too small on one map."
    }
   },
   {
