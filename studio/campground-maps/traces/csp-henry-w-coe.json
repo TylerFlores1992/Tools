@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "map": "csp-henry-w-coe",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -121.5448092,
+     37.1857806
+    ],
+    [
+     -121.5447529,
+     37.1858212
+    ],
+    [
+     -121.5447078,
+     37.1858618
+    ],
+    [
+     -121.544674,
+     37.1859248
+    ],
+    [
+     -121.544629,
+     37.186015
+    ],
+    [
+     -121.5446065,
+     37.186051
+    ],
+    [
+     -121.5445839,
+     37.1860961
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -121.5448092,
+     37.1857806
+    ],
+    [
+     -121.5447754,
+     37.1857266
+    ],
+    [
+     -121.5447416,
+     37.1856455
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Added the gravel lane north-east from the lot past CR13 and the lot's lane down to CR11-CR12, traced over the NAIP photo and the 2020 USGS 3DEP lidar intensity (17 ground points per m2), where both show plainly. Left out: the gravel lane where it runs on north under the trees."
+}
