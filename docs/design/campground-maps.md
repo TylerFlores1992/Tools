@@ -1577,3 +1577,11 @@ page tried with its answer, and the maps worked: `studio/campground-maps/specs/r
   Yegua Creek's replace trace makes the credits say "Roads: CampHawk, traced from aerial photos", though its middle and
   east lanes keep OpenStreetMap's lines (OpenStreetMap stays credited). The trace format can't credit a map used only
   as a check (`sitesFrom` needs moved sites): a gap for the owner or the next session.
+- **Part 2 (branch `maps/r48-agree-2`; `specs/r48-agree-2.json`, first looks `first-look/r48-agree-2.json`):**
+  11 more looked at, 2 proposed usable on agreement (Fiddle Creek 234542, Roaring River 232847), 9 held
+  (lanes the agency map has that aren't drawn, or RIDB points 40 to 150 m from the map's numbers). A retrace of
+  Roaring River onto the agency map's ring was tried and undone: the photo shows the gravel where the loop
+  was already drawn. Credit fixes: North Park, Porcupine Flat, Plowman Creek and Chippewa Loop now name the
+  agency map (`agreesWith`); Yegua Creek's replace trace marks the roads it kept from OpenStreetMap
+  (`kept: "osm"` on a road, trace.mjs; `keptSources` in build.mjs), so its roads credit names both.
+  Not reached: 29 text-layer maps and the 249 picture-only park maps.

@@ -113,5 +113,46 @@
   "232676": "Plowman Creek: agreement trace (the Corps' Plowman Creek park map); no road changed; rebuilt aside.",
   "232150": "Chippewa Loop: agreement trace (the Forest Service's Chippewa Loop map, 3/2022); no road changed; rebuilt aside.",
   "232752": "Yegua Creek: the replace trace's roads that match OpenStreetMap's pre-r48-search lines (5 within 1 m; the east loop at a 0.4 m median, 7 m at most) are marked kept: osm (new trace field, tested and mutation-checked), so the roads credit reads 'CampHawk, traced from aerial photos, and OpenStreetMap'; the retraced west ring and park road stay CampHawk's. Rebuilt aside. Its credits don't name the Corps' map (no agreesWith), as before."
+ },
+ "notReached": {
+  "textLayer": [
+   "10039887",
+   "10040022",
+   "10041495",
+   "231980",
+   "232567",
+   "232613",
+   "232677",
+   "232699",
+   "232715",
+   "232747",
+   "232749",
+   "232774",
+   "232842",
+   "232843",
+   "232870",
+   "232872",
+   "233210",
+   "233420",
+   "233444",
+   "233703",
+   "233769",
+   "234156",
+   "234535",
+   "234537",
+   "234541",
+   "234549",
+   "234643",
+   "234674",
+   "251434"
+  ],
+  "traceCandidatesNotDone": {
+   "251471": "Eagle Rock: still held (part 1). The Forest Service's map is near to scale (4.4 m) and the 2024 lidar intensity shows the lanes faintly; a hand trace of its web wasn't attempted this round (lane extraction off the page failed: the lanes are white with outlines).",
+   "232321": "White Cloud: not reached.",
+   "249982": "Buckeye Flat: not reached (no point-cloud intensity fetched).",
+   "251438": "Parksville Lake: not reached.",
+   "10377584": "Steamboat Falls: the map is near to scale (2.9 m) and agrees with the photo's gravel north of the drawn loop: a retrace candidate."
+  },
+  "pictureOnly": "249 picture-only park maps not started (stopped for usage)."
  }
 }
