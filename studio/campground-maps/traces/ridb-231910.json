@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "map": "ridb-231910",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -110.6374927,
+     40.5371521
+    ],
+    [
+     -110.6374337,
+     40.5372151
+    ],
+    [
+     -110.6373746,
+     40.5372871
+    ],
+    [
+     -110.6373274,
+     40.5373412
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -110.6372566,
+     40.5365127
+    ],
+    [
+     -110.6371975,
+     40.5364497
+    ],
+    [
+     -110.6371267,
+     40.5363866
+    ],
+    [
+     -110.6370559,
+     40.5363236
+    ],
+    [
+     -110.6370086,
+     40.5362786
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Traced from the NAIP photo on a 5 m grid: the paved spur north-east to 004 and the paved spur south-east to 002, both plain in gaps in the pines. Left out: any lane to 010 (only a dirt clearing shows south of it, not a lane), and anything to 013, 015 and 017 inside the loop, where the photo shows only forest floor and the lidar relief no lane."
+}
