@@ -1,0 +1,15 @@
+{"pic":"dl/big-2.png","crop":[3050,250,4000,1600],"naip":"n-lodu.png","half":480,
+ "pts":[[3280.5,812.4,118,-33],[3125,799.7,223,-37],[3280.5,324,123,318],[3612,1318.6,-126,-417]],
+ "out":"lodu",
+ "key":"az-lost-dutchman","state":"AZ","name":"Lost Dutchman State Park","place":13,
+ "facilities":[{"id":64,"loop":"Main Campground"},{"id":66,"loop":"Sites 105-134"},{"id":67,"loop":"Sites 75-104"}],
+ "placed":"2026-12-08","by":"CampHawk (Claude session, usd-hand)",
+ "sources":[
+  {"name":"Arizona State Parks' Lost Dutchman State Park map (park map PDF, page 2 campground inset)","url":"https://arizona-content.usedirect.com/storage/20241107094817lodu_park-map.pdf","read":"2026-12-08","use":"which pad is which number"},
+  {"name":"Arizona State Parks booking site (azstateparks.com), unit list","url":"https://azrdr.usedirect.com/azrdr/rdr/search/grid","read":"2026-12-08","use":"which units exist, their type"}],
+ "pdf":{"page":2,"dpi":300},
+ "frameCentre":[-111.48073,33.45492],
+ "fitNote":"Affine fit of the map's grey roads onto the photo's pavement (chamfer, 4 rough control points to start): 63% of the map's road pixels within 2 m of pavement; the 105-134 loop sits about 5 m off, corrected by a local shift per site.",
+ "moves":{"42":[-23,-121],"117":[64.5,318.7],"115":[33.7,314.2]},
+ "leave":{}
+}

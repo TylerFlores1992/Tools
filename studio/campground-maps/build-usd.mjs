@@ -11,9 +11,14 @@
 //       "facilities": [{ "id": 4, "loop": "Loop AWNG" }, …], "skip": "optional regex of unit names not drawn" }] }
 //
 // Source: the state's own data (the owner, 2026-12-08: state and federal agencies' data and maps
-// may be used; credited by name on the map). Arizona (pixel positions on a picture: georef.mjs) and
-// Virginia (no unit list from here) are not built by this script.
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+// may be used; credited by name on the map).
+//
+// Arizona and Virginia (route "hand", specs/usd-hand.json): the portal gives no positions (AZ 0.0) or
+// no unit list from here (VA, 403), so each site is placed by hand over the NAIP photo where the
+// state's own campground map says unambiguously which pad is which number (the owner, 2026-12-08),
+// in a committed per-campground file, hand/<key>.json (format and tools: hand/README.md). A unit the
+// file doesn't place stays unplaced; a placed number no unit carries stops the build.
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { buildRidbMap } from "./build.mjs";
 import { PORTALS, placedUnits, places, units } from "./usd.mjs";
@@ -40,7 +45,32 @@ export function usdCredits(credits, portalName, site) {
   return credits.replace(/^Drawn by CampHawk\. Sites: Recreation\.gov \(RIDB, CC BY 4\.0\)/, `Drawn by CampHawk. Sites: ${portalName} (${site})`);
 }
 
+/**
+ * Lay a hand-placed sites file onto the units by number: a unit it places gets that point, every
+ * other unit none (0.0, unplaced). A number the file places that no unit carries is an error: a
+ * placement that silently fails to apply is a map that silently keeps its gap. Pure, tested.
+ */
+export function handUnits(list, hand) {
+  const codes = new Set(list.map((u) => u.code));
+  const unknown = hand.sites.filter((s) => !codes.has(s.code)).map((s) => s.code);
+  if (unknown.length) throw new Error(`${hand.key}: placed numbers no unit carries: ${unknown.join(", ")}`);
+  const at = new Map(hand.sites.map((s) => [s.code, s.at]));
+  return list.map((u) => ({ ...u, at: at.get(u.code) ?? [0, 0] }));
+}
+
+/** The credits line for a hand-placed map: the state's map named for the numbers, positions approximate. Pure, tested. */
+export function handCredits(credits, portalName, site, hand) {
+  const maps = hand.sources.filter((s) => /map/i.test(s.name)).map((s) => s.name.replace(/\s*\(.*\)$/, ""));
+  return credits.replace(/^Drawn by CampHawk\. Sites: Recreation\.gov \(RIDB, CC BY 4\.0\)[^.]*\./,
+    `Drawn by CampHawk. Sites: ${portalName} (${site}); numbers from ${maps.join(" and ") || "the state's campground map"}, placed by hand by CampHawk over USDA aerial photos (approximate).`);
+}
+
+const HAND = join(import.meta.dirname, "hand");
+
 export async function buildUsdMap(cg, night) {
+  const handFile = join(HAND, `${cg.key}.json`);
+  if (cg.route === "hand" && !existsSync(handFile)) throw new Error(`no hand-placed sites file ${handFile}`);
+  const hand = cg.route === "hand" ? JSON.parse(readFileSync(handFile, "utf8")) : null;
   const p = PORTALS[cg.state];
   const skip = cg.skip ? new RegExp(cg.skip, "i") : null;
   const all = [], loops = new Map(), notDrawn = [];
@@ -48,7 +78,11 @@ export async function buildUsdMap(cg, night) {
   // The park's own point only: a facility's point is sometimes its first unit's (Starved Rock East = #059).
   const refs = place ? [[place.Longitude, place.Latitude]] : [];
   for (const f of cg.facilities) {
-    const { units: list } = await units(cg.state, f.id, night);
+    // Virginia's unit list doesn't answer from here: its hand file lists the units from the state's own map.
+    const { units: got } = hand?.units
+      ? { units: hand.units.filter((u) => u.facility === f.id).map((u) => ({ id: `${f.id}:${u.code}`, name: u.name ?? `Campsite #${u.code}`, code: u.code, type: u.type ?? "Campsite", ada: false, at: [0, 0], px: [0, 0] })) }
+      : await units(cg.state, f.id, night);
+    const list = hand ? handUnits(got, { ...hand, sites: hand.sites.filter((s) => (s.facility ?? f.id) === f.id) }) : got;
 
     if (!list.length) throw new Error(`${cg.state} facility ${f.id} has no units`);
     for (const u of list) {
@@ -74,10 +108,16 @@ export async function buildUsdMap(cg, night) {
   const loopOf = new Map(list.map((u) => [u.code, loops.get(u.id)]));
   map.kind = "usedirect";
   map.agency = p.name;
-  map.source = { ridbExport: "", portal: `${p.name} booking site (${p.site}), unit list read ${new Date().toISOString().slice(0, 10)}`, built: map.source.built };
-  map.credits = usdCredits(map.credits, p.name, p.site);
+  map.source = {
+    ridbExport: "", portal: `${p.name} booking site (${p.site}), unit list read ${new Date().toISOString().slice(0, 10)}`, built: map.source.built,
+    ...(hand ? { hand: { file: `studio/campground-maps/hand/${cg.key}.json`, placed: hand.placed, by: hand.by, sources: hand.sources.map((s) => ({ name: s.name, url: s.url, read: s.read })) } } : {}),
+  };
+  map.credits = hand ? handCredits(map.credits, p.name, p.site, hand) : usdCredits(map.credits, p.name, p.site);
   map.sites = map.sites.map((s) => ({ ...s, loop: loopOf.get(s.name) }));
-  map.review = { notDrawnUnits: notDrawn, stackedUnits: stackedOn, onParkPoint: onRef, repeatedNumbers: repeated };
+  map.review = {
+    notDrawnUnits: notDrawn, stackedUnits: stackedOn, onParkPoint: onRef, repeatedNumbers: repeated,
+    ...(hand ? { hand: { placed: placed.length, of: list.length, left: hand.left ?? [] } } : {}),
+  };
   return { map, qa };
 }
 
@@ -86,7 +126,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const spec = JSON.parse(readFileSync(specFile, "utf8"));
   const OUT = join(import.meta.dirname, "../../public/private/camphawk/maps");
   mkdirSync(OUT, { recursive: true });
-  for (const cg of spec.campgrounds.filter((c) => c.route === "portal" && (!keys.length || keys.includes(c.key)))) {
+  for (const cg of spec.campgrounds.filter((c) => (c.route === "portal" || c.route === "hand") && (!keys.length || keys.includes(c.key)))) {
     const t0 = Date.now();
     try {
       const { map, qa } = await buildUsdMap(cg, spec.night);

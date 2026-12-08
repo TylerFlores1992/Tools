@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "about": "usd-hand: Arizona and Virginia state-park campgrounds whose sites are placed by hand over the NAIP photo from the state's own campground map (owner approved, 2026-12-08). Order fixed before any result: Arizona most-booked first (Lost Dutchman, Catalina, Dead Horse Ranch, Patagonia Lake, Kartchner Caverns, then the rest), then Virginia (First Landing first). A map with under ~70% of its sites placed stays held. route hand = build-usd.mjs reads hand/<key>.json. Facility ids are the portal's own.",
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "az-lost-dutchman",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Lost Dutchman State Park",
+   "place": 13,
+   "facilities": [{ "id": 64, "loop": "Main Campground" }, { "id": 66, "loop": "Sites 105-134" }, { "id": 67, "loop": "Sites 75-104" }]
+  }
+ ]
+}
