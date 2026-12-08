@@ -16,7 +16,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { buildRidbMap } from "./build.mjs";
-import { PORTALS, placedUnits, units } from "./usd.mjs";
+import { PORTALS, placedUnits, places, units } from "./usd.mjs";
 
 /** Units that are not campsites a camper books for the night, or that sit away from the roads. */
 const NOT_DRAWN = /shelter|pavilion|day.?use|parking|hike.?in|boat.?in|backpack|wedding|hunt|stall|banquet|meeting|amphithea/i;
@@ -44,8 +44,12 @@ export async function buildUsdMap(cg, night) {
   const p = PORTALS[cg.state];
   const skip = cg.skip ? new RegExp(cg.skip, "i") : null;
   const all = [], loops = new Map(), notDrawn = [];
+  const place = (await places(cg.state)).find((x) => x.PlaceId === cg.place);
+  // The park's own point only: a facility's point is sometimes its first unit's (Starved Rock East = #059).
+  const refs = place ? [[place.Longitude, place.Latitude]] : [];
   for (const f of cg.facilities) {
     const { units: list } = await units(cg.state, f.id, night);
+
     if (!list.length) throw new Error(`${cg.state} facility ${f.id} has no units`);
     for (const u of list) {
       if (NOT_DRAWN.test(u.name) || skip?.test(u.name)) { notDrawn.push(u.name); continue; }
@@ -53,7 +57,7 @@ export async function buildUsdMap(cg, night) {
       loops.set(u.id, f.loop);
     }
   }
-  const { placed, stackedOn } = placedUnits(all);
+  const { placed, stackedOn, onRef } = placedUnits(all, refs);
   const placedIds = new Set(placed.map((u) => u.id));
   const id = `usd-${cg.key}`;
   const list = all.map((u) => ({ ...u, at: placedIds.has(u.id) ? u.at : null }));
@@ -73,7 +77,7 @@ export async function buildUsdMap(cg, night) {
   map.source = { ridbExport: "", portal: `${p.name} booking site (${p.site}), unit list read ${new Date().toISOString().slice(0, 10)}`, built: map.source.built };
   map.credits = usdCredits(map.credits, p.name, p.site);
   map.sites = map.sites.map((s) => ({ ...s, loop: loopOf.get(s.name) }));
-  map.review = { notDrawnUnits: notDrawn, stackedUnits: stackedOn, repeatedNumbers: repeated };
+  map.review = { notDrawnUnits: notDrawn, stackedUnits: stackedOn, onParkPoint: onRef, repeatedNumbers: repeated };
   return { map, qa };
 }
 

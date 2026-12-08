@@ -1184,3 +1184,73 @@ Checked so far over USGS 3DEP point clouds (`GROUND=intensity`, then relief): 16
   Wheeler Gorge; Seawall's D sites are walk-ins (footpaths aren't drawn).
 - **Not reached:** two downloads failed at USGS (Baileys Point 233420, John F Kennedy 232613;
   retry), and the rest weren't downloaded yet: 233420, 232613, 234004, 233467, 232821, 250032, 232271, 232669, 232802, 232513, 233830, 233911, 233910, 232088, 119140, 232528.
+
+## The other auto-cart states' state parks: usd-1 pilot (2026-12-08)
+FL, AZ, IL, MO, NV, VA and WY book on UseDirect portals, the same API family as
+ReserveCalifornia. Pilot: two campgrounds a state, picked before any result from the brief's
+examples (no CampHawk database read). Spec and per-campground results:
+`studio/campground-maps/specs/usd-1.json`. Tools: `usd.mjs` (the portals' read-only facility and
+unit lists, cached), `build-usd.mjs` (a portal's units into `buildRidbMap`, so roads by fit,
+traces and the automatic check are the Recreation.gov ones; output
+`public/private/camphawk/maps/usd-<key>.json`), `georef.mjs` (picture → ground fit with
+residuals and held-out errors). Tested in `scripts/campground-maps-usd.test.mts`; the
+stacked-point and park-point guards were mutation-tested (a guard that survived its mutant was
+redundant and removed).
+
+**Sources, per state (read 2026-12-08; owner's rule of 2026-12-08: state data allowed, credited):**
+
+| State | Portal (unit list) | Per-unit coordinates | Best source |
+|---|---|---|---|
+| FL | `floridardr.usedirect.com/Floridardr/rdr` (reserve.floridastateparks.org) | yes | the portal's own unit coordinates |
+| IL | `il-rdr.recreation-management.tylerapp.com/IllinoisRDR/rdr` (recreation.exploremoreil.com) | yes | the portal |
+| MO | `msprdr.usedirect.com/MSPRDR/rdr` (icampmo1.usedirect.com) | yes (and pixel positions) | the portal |
+| NV | `nevadardr.usedirect.com/nevadardr/rdr` (reservenevada.com) | yes | the portal |
+| WY | `wyordr.usedirect.com/wyomingrdr/rdr` (reserve.wyoming.gov) | yes | the portal |
+| AZ | `azrdr.usedirect.com/azrdr/rdr` (azstateparks.com) | no: 0.0, like RC; pixel positions on `arizona-content.usedirect.com/images/Arizona/Facilities/<id>.jpg` | the picture, but measured too loose (below) |
+| VA | `prod-va-rdr.recreation-management.tylerapp.com/virginiardr/rdr` (reservevaparks.com) | unknown: `/search/grid` answered 403 to the session container (the facility list answered); not worked around | none from here |
+
+- **Coverage:** beyond the pilots, 3 random campground facilities a state (seed 7): every one in
+  FL, IL, MO, NV and WY carried its own unit coordinates; AZ none.
+- **Open GIS:** ArcGIS Online searches found no state campsite layer for AZ or VA (only park
+  outlines). Not searched further for the five states whose portal already places every unit.
+- **Terms:** the portals' terms pages are app-rendered and weren't read; the owner's verbal
+  approval covers state sites (section above). Credits name the state and its booking site
+  ("Sites: Missouri State Parks (icampmo1.usedirect.com)").
+- **OSM pitch coverage** is thin: of the 10 built maps, Bahia Honda (56), Starved Rock (133) and
+  Valley of Fire (23) have numbered pitches; the others none. Overpass didn't answer from the
+  container, so AZ and VA weren't counted.
+
+**Measured position error (independent of the portal: OSM pitches with the same number):**
+Bahia Honda 54 matches, median 2.9 m, p90 6.4 m; Starved Rock 118, median 9.8 m, p90 26.9 m;
+Valley of Fire 23, median 8.4 m (its p90 is a numbering clash, below). Elsewhere: distance to the
+picked roads, median 8-16 m (sites sit on spurs beside the lanes), and the first look.
+
+**First look over NAIP (10 built, 2 a state for FL/IL/MO/NV/WY):** good: Johnson's Shut-Ins,
+Bennett Spring, Washoe Lake; good sites but work left: Anastasia (one lane under canopy missing
+in OSM), Starved Rock (no lanes in OSM; TIGER's are crude: trace), Bahia Honda (TIGER roads;
+repeated numbers), Valley of Fire (repeated numbers); plausible, not zoomed: Pere Marquette,
+Sinks Canyon, Curt Gowdy (8 areas). No map put a site visibly in the wrong place.
+- **Repeated numbers:** Valley of Fire's two campgrounds both sell 01-29, Bahia Honda's loops
+  repeat 001, 002, 005, 006. The maps carry each site's `loop`, but a camper's "find site 12"
+  needs a loop-aware name: a design call before these go to review.
+- **A stamped point:** one Valley of Fire 01 carries the park's own point exactly; the build
+  leaves a unit on the park's point unplaced. (A facility's point can be its first unit's:
+  Starved Rock East's is site 059's, so only the park point counts.)
+
+**Arizona, the picture route (Lost Dutchman Main, facility 64):** units' picture position =
+2 × pixel + 40 (read off five loop circles). Six control points (road junctions, the shower
+building, a lot) against NAIP, affine fit: residuals 7-23 m, **held-out median 35.5 m (max 57.3),
+an independent check point 55 m.** The picture is schematic (like RC's at Elk Prairie), so a
+fitted picture can't place sites; Catalina wasn't attempted. What could: each number from the
+picture snapped by hand to the pad the photo shows (the federal-map method above), roughly 30-60
+minutes a campground and labelled approximate. Owner's call.
+
+**Minutes per campground (this session):** a portal-route build takes seconds (cached grids,
+OSM from the API); a whole-frame first look 3-5 minutes, a zoomed one 10; tracing missing lanes
+15-30 more where OSM has none. AZ by hand: 30-60.
+
+**Scale (estimate, from the portals' facility lists of 2026-12-08):** web-bookable parks / facilities:
+FL 140 / 173, IL 70 / 283, MO 47 / 165, NV 25 / 85, WY 11 / 103 (portal route: ~290 parks,
+facilities include shelters and day use), AZ 20 / 62 (by hand), VA 39 / 196 (blocked). At ~10
+minutes a park plus tracing where OSM has no lanes (3 of 10 pilots), the five portal states are
+roughly 60-80 hours of first looks and traces; the builds themselves are minutes. Not scaled up.

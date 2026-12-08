@@ -1,0 +1,88 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { placedUnits } from "../studio/campground-maps/usd.mjs";
+import { ridbRowsOf, usdCredits } from "../studio/campground-maps/build-usd.mjs";
+import { fitReport, fitTransform } from "../studio/campground-maps/georef.mjs";
+
+// Unit shapes as usd.mjs reads them from a UseDirect portal's grid (Missouri, Arizona, 2026-12-08).
+const u = (id: number, code: string, at: [number, number]) => ({ id, code, name: `Campsite #${code}`, type: "Campsite", ada: false, at, px: [0, 0] });
+
+test("units with their own coordinates are placed", () => {
+  const r = placedUnits([u(1, "1", [-90.86, 37.561]), u(2, "2", [-90.861, 37.5612])]);
+  assert.deepEqual(r.placed.map((x) => x.code), ["1", "2"]);
+  assert.equal(r.stackedOn, 0);
+});
+
+test("Arizona's 0.0 coordinates place nothing", () => {
+  assert.equal(placedUnits([u(1, "1", [0, 0]), u(2, "2", [0, 0])]).placed.length, 0);
+});
+
+test("a spot several units share is no unit's own position", () => {
+  const r = placedUnits([u(1, "1", [-90.86, 37.561]), u(2, "2", [-90.86, 37.561]), u(3, "3", [-90.861, 37.5612]), u(4, "4", [-90.862, 37.5614])]);
+  assert.deepEqual(r.placed.map((x) => x.code), ["3", "4"]);
+  assert.equal(r.stackedOn, 2);
+});
+
+test("every unit on the park's one point places nothing", () => {
+  assert.equal(placedUnits([u(1, "1", [-114.55, 36.41]), u(2, "2", [-114.55, 36.41]), u(3, "3", [-114.55, 36.41])]).placed.length, 0);
+});
+
+test("a unit on the park's own point is a stamped default, left unplaced", () => {
+  const park: [number, number] = [-114.5520867, 36.41851542];
+  const r = placedUnits([u(1, "01", park), u(2, "02", [-114.553, 36.419]), u(3, "03", [-114.5531, 36.4192])], [park]);
+  assert.deepEqual(r.placed.map((x) => x.code), ["02", "03"]);
+  assert.deepEqual(r.onRef, ["01"]);
+});
+
+test("a single unit with its own point is placed", () => {
+  assert.equal(placedUnits([u(1, "C1", [-90.86, 37.561])], [[-90.8, 37.5]]).placed.length, 1);
+});
+
+test("portal units become RIDB-shaped rows; an unplaced unit has no point", () => {
+  const rows = ridbRowsOf("usd-x", [{ ...u(7, "007", [-90.86, 37.561]), ada: true }, { ...u(8, "008", [0, 0]), at: null }]);
+  assert.equal(rows[0].CampsiteName, "007");
+  assert.equal(rows[0].CampsiteAccessible, "true");
+  assert.equal(rows[0].CampsiteLatitude, "37.561");
+  assert.equal(rows[0].TypeOfUse, "Overnight");
+  assert.equal(rows[1].CampsiteLatitude, "0");
+});
+
+test("the credits name the state's booking site for the sites, not Recreation.gov", () => {
+  const c = usdCredits("Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0). Roads: OpenStreetMap.", "Missouri State Parks", "icampmo1.usedirect.com");
+  assert.equal(c, "Drawn by CampHawk. Sites: Missouri State Parks (icampmo1.usedirect.com). Roads: OpenStreetMap.");
+  assert.doesNotMatch(c, /Recreation\.gov/);
+});
+
+// A known transform: 0.5 m a pixel, rotated 10 degrees, shifted.
+const th = (10 * Math.PI) / 180;
+const truth = ([x, y]: number[]) => [0.5 * (Math.cos(th) * x - Math.sin(th) * y) + 30, 0.5 * (Math.sin(th) * x + Math.cos(th) * y) - 40];
+const cps = [[0, 0], [600, 20], [580, 500], [30, 470], [300, 250]].map((px, i) => ({ name: `p${i}`, px, m: truth(px) }));
+
+test("an affine fit recovers a known transform exactly", () => {
+  const f = fitTransform(cps, "affine");
+  for (const px of [[100, 100], [450, 380]]) {
+    const [a, b] = f(px), [c, d] = truth(px);
+    assert.ok(Math.hypot(a - c, b - d) < 1e-6);
+  }
+});
+
+test("a projective fit recovers it too", () => {
+  const [a, b] = fitTransform(cps, "projective")([222, 333]), [c, d] = truth([222, 333]);
+  assert.ok(Math.hypot(a - c, b - d) < 1e-4);
+});
+
+test("a misplaced control point shows in its residual, held-out error and the checks", () => {
+  const bad = cps.map((p, i) => (i === 4 ? { ...p, m: [p.m[0] + 20, p.m[1]] } : p));
+  const r = fitReport(bad, [{ name: "check", px: [500, 100], m: truth([500, 100]) }], "affine");
+  const held = Object.fromEntries(r.heldOut.map((x) => [x.name, x.m]));
+  assert.ok(held.p4 > 15, `held-out error at the bad point: ${held.p4}`);
+  assert.ok(r.residuals.some((x) => x.m > 3));
+  const clean = fitReport(cps, [{ name: "check", px: [500, 100], m: truth([500, 100]) }], "affine");
+  assert.equal(clean.maxHeldOutM, 0);
+  assert.equal(clean.medianCheckM, 0);
+});
+
+test("too few control points is an error, not a guess", () => {
+  assert.throws(() => fitTransform(cps.slice(0, 2), "affine"));
+  assert.throws(() => fitTransform(cps.slice(0, 3), "projective"));
+});

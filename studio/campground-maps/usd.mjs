@@ -56,16 +56,18 @@ export async function units(st, facilityId, night) {
 }
 
 /**
- * Whether a facility's unit coordinates are real per-unit positions: at least two units, and not
- * all on one spot (Arizona's are all 0.0; a portal could also stamp the park's point on every unit).
+ * The units whose coordinates are their own position. Left unplaced: 0.0 (Arizona's), a spot
+ * several units share, and a unit sitting on the park's or the facility's own point (`refs`,
+ * [lon, lat]) within about a metre: a default the portal stamped, not a measured site (Valley of
+ * Fire's Atlatl Rock #01 carries the park's point exactly, 2026-12-08).
  * Pure, tested (scripts/campground-maps-usd.test.mts).
  */
-export function placedUnits(list) {
+export function placedUnits(list, refs = []) {
+  const key = (u) => `${u.at[0].toFixed(6)},${u.at[1].toFixed(6)}`;
   const ok = list.filter((u) => u.at[0] && u.at[1]);
-  const spots = new Set(ok.map((u) => `${u.at[0].toFixed(6)},${u.at[1].toFixed(6)}`));
   const stacked = new Map();
-  for (const u of ok) { const k = `${u.at[0].toFixed(6)},${u.at[1].toFixed(6)}`; stacked.set(k, (stacked.get(k) ?? 0) + 1); }
-  // A spot more than one unit shares is no unit's own position: those units are left unplaced.
-  const own = ok.filter((u) => stacked.get(`${u.at[0].toFixed(6)},${u.at[1].toFixed(6)}`) === 1);
-  return { placed: spots.size >= 2 ? own : [], stackedOn: [...stacked.values()].filter((n) => n > 1).reduce((a, n) => a + n, 0) };
+  for (const u of ok) stacked.set(key(u), (stacked.get(key(u)) ?? 0) + 1);
+  const onRef = (u) => refs.some((r) => r && Math.abs(r[0] - u.at[0]) < 1e-5 && Math.abs(r[1] - u.at[1]) < 1e-5);
+  const own = ok.filter((u) => stacked.get(key(u)) === 1 && !onRef(u));
+  return { placed: own, stackedOn: [...stacked.values()].filter((n) => n > 1).reduce((a, n) => a + n, 0), onRef: ok.filter((u) => stacked.get(key(u)) === 1 && onRef(u)).map((u) => u.code) };
 }
