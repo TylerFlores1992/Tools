@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "wave": "r50-trace",
+ "by": "Claude (r50-trace)",
+ "on": "2026-12-08",
+ "looks": {
+  "232677": {
+   "call": "usable",
+   "note": "Traced from the 2018 lidar ground intensity (paved lanes plain under the canopy): the ring, the inner lane to the group shelter circle and the park road, all within about 3 m. Sites sit along them in the Corps of Engineers' map's order; pads and pull-throughs aren't drawn (approximate). OpenStreetMap's three numbered pitches disagree with RIDB by 25-90 m; RIDB agrees with the Corps' map."
+  }
+ }
+}

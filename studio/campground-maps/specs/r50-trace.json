@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "by": "Claude (r50-trace)",
+ "on": "2026-12-08",
+ "ridbExport": "2026-12-07",
+ "about": "Round 50b: tracing candidates (owner approved \"keep going\", 2026-12-08; branch maps/r50-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r50-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r50-trace.json (not wired into first-look/index.ts).",
+ "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them, and over the NAIP photo where it doesn't. A rough centreline read off 10 m grids was snapped every 4 m to the centre of the lane's band (dark paved band on the intensity, or a crowned bed between ditches on the relief) by a scratch helper, then each lane was checked over the layer at 4 to 6 px per m and any kink fixed by hand. The agency's campground map gave the layout only. Every trace was rebuilt (rebuild-aside.mjs) and checked again over the layer with aerial-grid.mjs.",
+ "counts": {
+  "looked": 1,
+  "usable": 1,
+  "notReached": 0
+ },
+ "sources": [
+  {
+   "name": "U.S. Army Corps of Engineers (Nashville District), Poole Knobs campground map (Recreation.gov Print Facility Map)",
+   "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71362_POOK.pdf",
+   "read": "2026-12-08",
+   "use": "layout (the ring, the inner lane to the group shelter circle, site order)"
+  },
+  {
+   "name": "USGS 3D Elevation Program lidar point cloud, TN_Middle_B2_2018 (EPT bucket)",
+   "url": "s3://usgs-lidar-public/USGS_LPC_TN_Middle_B2_2018_LAS_2019",
+   "read": "2026-12-08",
+   "use": "ground intensity for Poole Knobs' lanes (public domain)"
+  }
+ ],
+ "results": {
+  "232677": {
+   "name": "POOLE KNOBS",
+   "was": "hold",
+   "call": "usable",
+   "rebuilt": true,
+   "traced": "6 roads over the 2018 lidar ground intensity: the park road from the entrance junction west to the ring's foot by 64 (and the junction to the entrance road), the ring (west side past 46-62, the top past 36-44, the north-east and east sides past 1-34), the inner lane past 67-87, and the group shelter circle.",
+   "check": "Rebuilt and overlaid on the intensity: every lane on its dark paved band within about 2-3 m (4-6 px per m zooms on the corners and the junction).",
+   "reason": "Roads now follow the lanes the lidar shows and agree with the Corps of Engineers' map: the same ring and inner lane, every site along the lane the map puts it on, in the same order. Distance to the drawn roads: median 19 m, 9 in 10 within 34 m (was everything off a road). Approximate: the pads and pull-through islands aren't drawn, and the even sites 02-10 sit 30-45 m east of the east lane (the Corps' map has them on spurs there). OpenStreetMap's three numbered pitches (48, 50, 53) sit 25-90 m south of RIDB's; RIDB's order is the Corps map's, so they weren't used.",
+   "look": "Traced from the 2018 lidar ground intensity (paved lanes plain under the canopy): the ring, the inner lane to the group shelter circle and the park road, all within about 3 m. Sites sit along them in the Corps of Engineers' map's order; pads and pull-throughs aren't drawn (approximate). OpenStreetMap's three numbered pitches disagree with RIDB by 25-90 m; RIDB agrees with the Corps' map.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71362_POOK.pdf",
+   "mapRead": "2026-12-08",
+   "farFromRoads": {
+    "medianM": 18.5,
+    "p90M": 34
+   }
+  }
+ },
+ "notReached": {},
+ "oddities": [
+  "The repo's LIDAR=1 relief for Oregon (DOGAMI) treats the DTM's elevations as metres; DOGAMI's mosaic answers in feet (Santiam Flats: mean 1575 at about 480 m), so the relief's contrast is about 3.3 times too strong and saturates. Scaling by 0.3048 gives a normal relief. Not fixed here (shared code; lidar.ts)."
+ ]
+}
