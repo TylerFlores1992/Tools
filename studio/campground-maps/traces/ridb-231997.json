@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-231997",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Deer Lake Campground map (Chippewa National Forest)",
+ "note": "No road traced. Agrees with the Forest Service's map: South Deer Lake's diagonal lane (024S, 023S, 022S, then 021S to 015S) and the lower lane (010S to 001S, odd and even on the sides the map gives), and North Deer Lake's shore lane (001N to 009N, 015N) are the map's lanes, each site in the map's order on the side it gives. Canopy; the 2012 lidar is too sparse to confirm, and nothing contradicts. Credited, approximate. Checked side by side with the map (picture only, no text layer), 2026-12-08."
+}
