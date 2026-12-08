@@ -55,3 +55,19 @@ test("state parks (owner, in chat, 2026-12-08): every good or usable map approve
   assert.equal(csp.length + usd.length, 273);
   assert.ok(!usd.includes("usd-az-picacho-peak"));
 });
+
+import cspDecisions03 from "./csp/decisions-03.json" with { type: "json" };
+import usdDecisions02 from "./usd/decisions-02.json" with { type: "json" };
+
+/** A map's final call: the later file wins, as for Recreation.gov's decisions. */
+const finalCalls = (...files: { decisions: { id: string; decision: string }[] }[]) =>
+  Object.fromEntries(files.flatMap((f) => f.decisions).map((d) => [d.id, d.decision]));
+
+test("round 45 (owner, in chat, 2026-12-08): 15 approved, improved maps kept, Rodman withdrawn", () => {
+  const all = [...cspDecisions03.decisions, ...usdDecisions02.decisions];
+  for (const d of all) assert.deepEqual([d.by, d.on], ["Owner", "2026-12-08"], d.id);
+  const calls = finalCalls(decisions, cspDecisions02, cspDecisions03, usdDecisions, usdDecisions02);
+  for (const id of ["csp-mcconnell", "csp-lake-oroville-lime-saddle", "usd-az-kartchner-caverns", "usd-fl-silver-springs", "usd-il-rock-cut", "usd-mo-trail-of-tears"]) assert.equal(calls[id], "approved", id);
+  assert.equal(all.filter((d) => d.decision === "approved").length, 25);
+  assert.equal(calls["usd-fl-rodman"], "hidden");
+});

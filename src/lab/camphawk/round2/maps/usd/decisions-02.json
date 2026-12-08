@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "source": "The owner, in chat, 2026-12-08, on round 45: approve 13 newly usable or good maps; keep the approval on 8 improved maps; withdraw Rodman. A later file wins.",
+ "decisions": [
+  {
+   "id": "usd-az-kartchner-caverns",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-fl-silver-springs",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-mo-battle-of-athens",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-mo-trail-of-tears",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-mo-st-joe-equestrian-campground-2",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-lincolns-new-salem",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-moraine-view",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-nauvoo",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-rock-cut",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-stephen-a-forbes-equst",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-washington-county",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-wayne-fitzgerrell",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-weinberg-king",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: now usable or good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-starved-rock",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "usd-fl-henderson-beach",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "usd-fl-colt-creek",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "usd-fl-collier-seminole",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "usd-wy-glendo-bennett-hill",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "usd-nv-rye-patch",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "usd-nv-south-fork",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "usd-wy-glendo-reno-cove",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "usd-fl-rodman",
+   "decision": "hidden",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45 split it into two areas and sites 1-39 have no lanes drawn (now unsure): the owner withdrew the approval in chat, 2026-12-08."
+  }
+ ]
+}
