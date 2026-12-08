@@ -34,7 +34,6 @@
  ],
  "keptHidden": [
   "234739",
-  "234535",
   "251008",
   "233102",
   "10145521",
@@ -43,5 +42,12 @@
  "heldForCloserLook": [],
  "closerLookThenApproved": [
   "119190"
+ ],
+ "approvedLater": [
+  {
+   "id": "234535",
+   "by": "round 49a (agency-map agreement)",
+   "on": "2026-12-08"
+  }
  ]
 }

@@ -169,4 +169,9 @@ test("fix-up 43 (owner, in chat, 2026-12-08): group A approved by the owner; gro
     assert.equal(RECORDED[id].on, "2026-12-08", id);
   }
   for (const id of [...fixup43.keptHidden, ...fixup43.heldForCloserLook]) assert.equal(RECORDED[id]?.decision, "hidden", id);
+  // Kept hidden then, approved by the owner in a later round: approved now, and no longer in keptHidden.
+  for (const { id } of (fixup43 as { approvedLater?: { id: string }[] }).approvedLater ?? []) {
+    assert.equal(RECORDED[id]?.decision, "approved", id);
+    assert.ok(!fixup43.keptHidden.includes(id), id);
+  }
 });

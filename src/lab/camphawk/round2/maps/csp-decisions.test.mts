@@ -106,3 +106,12 @@ test("round 48 (owner, in chat, 2026-12-08): 18 maps approved on agency-map agre
   assert.equal(finalCalls(usdDecisions, usdDecisions02, usdDecisions03, usdDecisions04, usdDecisions05)["usd-il-giant-city"], "approved");
   assert.deepEqual(usdDecisions05.decisions.map((d) => [d.id, d.by, d.on]), [["usd-il-giant-city", "Owner", "2026-12-08"]]);
 });
+
+import usdDecisions06 from "./usd/decisions-06.json" with { type: "json" };
+
+test("round 49 (owner, in chat, 2026-12-08): 29 maps approved (agreement, picture maps, Linn County's maps, Gleasons Landing, South Fork); Giant City kept", () => {
+  const ids = "232870 232872 234535 233769 231833 232102 232800 232850 232910 232264 233340 232008 233535 231997 251538 266142 234729 251713 266138 266140 267078 10048253 10047913 10377487 10377492 234620 234148 232403 233258".split(" ");
+  assert.equal(ids.length, 29);
+  for (const id of ids) assert.deepEqual([RIDB_RECORDED[id]?.decision, RIDB_RECORDED[id]?.by, RIDB_RECORDED[id]?.on], ["approved", "Owner", "2026-12-08"], id);
+  assert.equal(finalCalls(usdDecisions, usdDecisions02, usdDecisions03, usdDecisions04, usdDecisions05, usdDecisions06)["usd-il-giant-city"], "approved");
+});
