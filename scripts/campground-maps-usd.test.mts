@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { placedUnits } from "../studio/campground-maps/usd.mjs";
-import { handCredits, handUnits, ridbRowsOf, usdCredits } from "../studio/campground-maps/build-usd.mjs";
+import { handCredits, handUnits, ridbRowsOf, skippedUnit, usdCredits } from "../studio/campground-maps/build-usd.mjs";
 import { loopAwareNames as loopNames } from "../studio/campground-maps/usd-names.mjs";
 import { clusterAreas, loopName, mergeWhileFits } from "../studio/campground-maps/usd-plan.mjs";
 /** The names in order, for units given as { code, loop }. */
@@ -63,6 +63,21 @@ test("the credits name the state's booking site for the sites, not Recreation.go
 
 // Hand-placed sites (Arizona, Virginia: hand/<key>.json), laid onto the units by number.
 const hand = (sites: { code: string; at: number[] }[]) => ({ key: "az-x", sites, sources: [{ name: "Arizona State Parks' X State Park map (PDF)" }, { name: "Arizona State Parks booking site, unit list" }] });
+
+test("skipUnits drops a number in one facility only; another facility selling it keeps it", () => {
+  const cg = { skipUnits: { "60": ["20", "21"] } };
+  assert.equal(skippedUnit(cg, 60, u(1, "20", [0, 0])), true);
+  assert.equal(skippedUnit(cg, 60, u(2, "21", [0, 0])), true);
+  assert.equal(skippedUnit(cg, 60, u(3, "22", [0, 0])), false);
+  assert.equal(skippedUnit(cg, 61, u(4, "20", [0, 0])), false);
+});
+
+test("skip still drops by unit name in every facility", () => {
+  const cg = { skip: "#9$" };
+  assert.equal(skippedUnit(cg, 60, u(1, "9", [0, 0])), true);
+  assert.equal(skippedUnit(cg, 61, u(2, "9", [0, 0])), true);
+  assert.equal(skippedUnit({}, 61, u(3, "9", [0, 0])), false);
+});
 
 test("a hand-placed number gives its unit that point; the rest stay unplaced", () => {
   const r = handUnits([u(1, "01", [0, 0]), u(2, "02", [0, 0])], hand([{ code: "01", at: [-111.48, 33.45] }]));

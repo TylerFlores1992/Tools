@@ -1218,6 +1218,12 @@
      "loop": "Group Camping Areas"
     }
    ],
+   "skipUnits": {
+    "60": [
+     "20",
+     "21"
+    ]
+   },
    "units": 74,
    "spanM": 1125,
    "result": {

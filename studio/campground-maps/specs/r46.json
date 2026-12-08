@@ -1,0 +1,14 @@
+{
+ "round": 46,
+ "date": "2026-12-08",
+ "approved": "owner, 2026-12-08: Valley of Fire fix and First Landing",
+ "valleyOfFire": {
+  "id": "usd-nv-valley-of-fire",
+  "owner": "Drop them (Atlatl Rock 20 and 21: no pad or path shows)",
+  "change": "build-usd.mjs: per-facility skipUnits (specs/usd-3.json nv-valley-of-fire: { \"60\": [\"20\", \"21\"] }), tested and mutation-tested (a skip that ignores the facility id drops Arch Rock 20 too: the test fails). A number skipped this way is still sold on the portal, so it still counts when naming: Arch Rock 20 and 21 keep their loop name.",
+  "rebuilt": "from the cached portal data, no new portal reads",
+  "before": { "units": 74, "notDrawn": 0, "unplaced": 1 },
+  "after": { "units": 72, "notDrawn": 2, "unplaced": 1, "qa": "review (1 site has no point: Atlatl Rock 01 on the park's own point, as before)" },
+  "checked": "Atlatl Rock 20 and 21 gone (listed in review.notDrawnUnits as 'Atlatl Rock: Tent Only No Utilities #20/#21'); Arch Rock 20 and 21 remain at the same points and names; Atlatl Rock 22 kept (on the footpath); every other site, the roads and the POIs byte-identical to the previous build; frame unchanged."
+ }
+}
