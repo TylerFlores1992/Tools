@@ -31,7 +31,7 @@ const boxM = (pts) => {
 
 /** A facility's name as a loop name: no "(sites 1-50)", no trailing "Campground". Pure, tested. */
 export function loopName(name) {
-  const s = name.replace(/\s*\((sites?|loops?)[^)]*\)/i, "").replace(/\s+campground$/i, "").replace(/\s+/g, " ").trim();
+  const s = name.replace(/\s*\((sites?|loops?)[^)]*\)/i, "").replace(/^.*\bcampground\s*-\s*/i, "").replace(/\s+campground$/i, "").replace(/\s+/g, " ").trim();
   return s || name.trim();
 }
 

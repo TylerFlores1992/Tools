@@ -105,6 +105,7 @@ test("a facility name becomes a loop name without its site range or 'Campground'
   assert.equal(loopName("Hermitage Campground (Loops 100 and 300)"), "Hermitage");
   assert.equal(loopName("Atlatl Rock Campground"), "Atlatl Rock");
   assert.equal(loopName("Campground"), "Campground");
+  assert.equal(loopName("Horsethief Gultch Campground- Lower Loop"), "Lower Loop");
 });
 
 // Two areas 1 km apart and one 4 km off: the near pair is one group, and merging stops at the box limit.

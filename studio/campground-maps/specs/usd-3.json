@@ -629,474 +629,6 @@
    "spanM": 2200
   },
   {
-   "key": "nv-beaver-dam",
-   "state": "NV",
-   "route": "portal",
-   "name": "Beaver Dam State Park",
-   "place": 1,
-   "facilities": [
-    {
-     "id": 19,
-     "loop": "Campground A"
-    },
-    {
-     "id": 20,
-     "loop": "Campground B"
-    },
-    {
-     "id": 21,
-     "loop": "OHV Accessible Sites"
-    }
-   ],
-   "units": 33,
-   "spanM": 2158
-  },
-  {
-   "key": "nv-berlin-ichthyosaur",
-   "state": "NV",
-   "route": "portal",
-   "name": "Berlin-Ichthyosaur State Park",
-   "place": 2,
-   "facilities": [
-    {
-     "id": 24,
-     "loop": "Loop 1"
-    }
-   ],
-   "units": 14,
-   "spanM": 200
-  },
-  {
-   "key": "nv-big-bend-of-the-colorado",
-   "state": "NV",
-   "route": "portal",
-   "name": "Big Bend of the Colorado State Recreation Area",
-   "place": 3,
-   "facilities": [
-    {
-     "id": 3,
-     "loop": "Loop 1"
-    },
-    {
-     "id": 82,
-     "loop": "Primitive Camping"
-    }
-   ],
-   "units": 31,
-   "spanM": 413
-  },
-  {
-   "key": "nv-cathedral-gorge",
-   "state": "NV",
-   "route": "portal",
-   "name": "Cathedral Gorge State Park",
-   "place": 4,
-   "facilities": [
-    {
-     "id": 26,
-     "loop": "Group Use Area"
-    },
-    {
-     "id": 27,
-     "loop": "Loop 1"
-    },
-    {
-     "id": 28,
-     "loop": "Tent Only Sites"
-    }
-   ],
-   "units": 27,
-   "spanM": 292
-  },
-  {
-   "key": "nv-cave-lake",
-   "state": "NV",
-   "route": "portal",
-   "name": "Cave Lake State Park",
-   "place": 5,
-   "facilities": [
-    {
-     "id": 29,
-     "loop": "Elk Flat"
-    },
-    {
-     "id": 30,
-     "loop": "Group Use Areas"
-    },
-    {
-     "id": 31,
-     "loop": "Lake View"
-    }
-   ],
-   "units": 36,
-   "spanM": 2277
-  },
-  {
-   "key": "nv-dayton",
-   "state": "NV",
-   "route": "portal",
-   "name": "Dayton State Park",
-   "place": 7,
-   "facilities": [
-    {
-     "id": 34,
-     "loop": "Loop 1"
-    }
-   ],
-   "units": 10,
-   "spanM": 137
-  },
-  {
-   "key": "nv-echo-canyon",
-   "state": "NV",
-   "route": "portal",
-   "name": "Echo Canyon State Park",
-   "place": 8,
-   "facilities": [
-    {
-     "id": 37,
-     "loop": "North"
-    },
-    {
-     "id": 38,
-     "loop": "RV"
-    }
-   ],
-   "units": 53,
-   "spanM": 1208
-  },
-  {
-   "key": "nv-fort-churchill-samuel-buckland",
-   "state": "NV",
-   "route": "portal",
-   "name": "Fort Churchill State Historic Park: Samuel Buckland",
-   "place": 10,
-   "facilities": [
-    {
-     "id": 7,
-     "loop": "Samuel Buckland"
-    }
-   ],
-   "units": 20,
-   "spanM": 239
-  },
-  {
-   "key": "nv-fort-churchill-scout-camp",
-   "state": "NV",
-   "route": "portal",
-   "name": "Fort Churchill State Historic Park: Scout Camp",
-   "place": 10,
-   "facilities": [
-    {
-     "id": 80,
-     "loop": "Scout Camp"
-    }
-   ],
-   "units": 1,
-   "spanM": 0
-  },
-  {
-   "key": "nv-kershaw-ryan",
-   "state": "NV",
-   "route": "portal",
-   "name": "Kershaw Ryan State Park",
-   "place": 12,
-   "facilities": [
-    {
-     "id": 40,
-     "loop": "Loop 1"
-    },
-    {
-     "id": 41,
-     "loop": "Primitive Camping"
-    }
-   ],
-   "units": 19,
-   "spanM": 157
-  },
-  {
-   "key": "nv-lahontan-developed-7",
-   "state": "NV",
-   "route": "portal",
-   "name": "Lahontan State Recreation Area: Developed 7, Equestrian Group Use Areas",
-   "place": 13,
-   "facilities": [
-    {
-     "id": 42,
-     "loop": "Developed 7"
-    },
-    {
-     "id": 45,
-     "loop": "Equestrian Group Use Areas"
-    }
-   ],
-   "units": 22,
-   "spanM": 420
-  },
-  {
-   "key": "nv-lahontan-river-camp",
-   "state": "NV",
-   "route": "portal",
-   "name": "Lahontan State Recreation Area: River Camp",
-   "place": 13,
-   "facilities": [
-    {
-     "id": 46,
-     "loop": "River Camp"
-    }
-   ],
-   "units": 8,
-   "spanM": 122
-  },
-  {
-   "key": "nv-lahontan-9th-street",
-   "state": "NV",
-   "route": "portal",
-   "name": "Lahontan State Recreation Area: 9th Street",
-   "place": 13,
-   "facilities": [
-    {
-     "id": 43,
-     "loop": "9th Street"
-    }
-   ],
-   "units": 5,
-   "spanM": 193
-  },
-  {
-   "key": "nv-rye-patch",
-   "state": "NV",
-   "route": "portal",
-   "name": "Rye Patch State Recreation Area",
-   "place": 16,
-   "facilities": [
-    {
-     "id": 73,
-     "loop": "Lower"
-    },
-    {
-     "id": 74,
-     "loop": "Upper"
-    },
-    {
-     "id": 75,
-     "loop": "River Bend Group Use Area"
-    },
-    {
-     "id": 76,
-     "loop": "East River Group Use Area"
-    }
-   ],
-   "units": 63,
-   "spanM": 865
-  },
-  {
-   "key": "nv-south-fork",
-   "state": "NV",
-   "route": "portal",
-   "name": "South Fork State Recreation Area",
-   "place": 18,
-   "facilities": [
-    {
-     "id": 8,
-     "loop": "East"
-    },
-    {
-     "id": 9,
-     "loop": "Southwest Shores"
-    },
-    {
-     "id": 10,
-     "loop": "Southwest Shores- Coyote Cove"
-    },
-    {
-     "id": 11,
-     "loop": "Southwest Shores- Jet Ski Beach"
-    },
-    {
-     "id": 12,
-     "loop": "Tomera Cove"
-    }
-   ],
-   "units": 51,
-   "spanM": 2454
-  },
-  {
-   "key": "nv-spooner-lake-campgrounds",
-   "state": "NV",
-   "route": "portal",
-   "name": "Spooner Lake State Park: Campgrounds",
-   "place": 19,
-   "facilities": [
-    {
-     "id": 50,
-     "loop": "Campgrounds"
-    }
-   ],
-   "units": 3,
-   "spanM": 1727
-  },
-  {
-   "key": "nv-spooner-lake-spooner-lake-cabins",
-   "state": "NV",
-   "route": "portal",
-   "name": "Spooner Lake State Park: Spooner Lake Cabins",
-   "place": 19,
-   "facilities": [
-    {
-     "id": 52,
-     "loop": "Spooner Lake Cabins"
-    }
-   ],
-   "units": 2,
-   "spanM": 1352
-  },
-  {
-   "key": "nv-spring-valley",
-   "state": "NV",
-   "route": "portal",
-   "name": "Spring Valley State Park",
-   "place": 21,
-   "facilities": [
-    {
-     "id": 55,
-     "loop": "Group Use Areas"
-    },
-    {
-     "id": 56,
-     "loop": "Horsethief Gultch Campground- Lower Loop"
-    },
-    {
-     "id": 58,
-     "loop": "Horsethief Gultch Campground- Upper Loop"
-    },
-    {
-     "id": 59,
-     "loop": "Ranch Camp"
-    }
-   ],
-   "units": 48,
-   "spanM": 2398
-  },
-  {
-   "key": "nv-valley-of-fire",
-   "state": "NV",
-   "route": "portal",
-   "name": "Valley of Fire State Park",
-   "place": 22,
-   "facilities": [
-    {
-     "id": 60,
-     "loop": "Atlatl Rock"
-    },
-    {
-     "id": 61,
-     "loop": "Arch Rock"
-    },
-    {
-     "id": 62,
-     "loop": "Group Camping Areas"
-    }
-   ],
-   "units": 74,
-   "spanM": 1125
-  },
-  {
-   "key": "nv-walker-river-quail-run",
-   "state": "NV",
-   "route": "portal",
-   "name": "Walker River State Recreation Area: Cabins, Quail Run, River Bend",
-   "place": 24,
-   "facilities": [
-    {
-     "id": 14,
-     "loop": "Cabins"
-    },
-    {
-     "id": 16,
-     "loop": "Quail Run"
-    },
-    {
-     "id": 17,
-     "loop": "River Bend"
-    }
-   ],
-   "units": 39,
-   "spanM": 1648
-  },
-  {
-   "key": "nv-walker-river-big-horn-campground-at-the-elbow",
-   "state": "NV",
-   "route": "portal",
-   "name": "Walker River State Recreation Area: Big Horn Campground at the Elbow",
-   "place": 24,
-   "facilities": [
-    {
-     "id": 13,
-     "loop": "Big Horn Campground at the Elbow"
-    }
-   ],
-   "units": 16,
-   "spanM": 1196
-  },
-  {
-   "key": "nv-ward-charcoal-ovens",
-   "state": "NV",
-   "route": "portal",
-   "name": "Ward Charcoal Ovens State Historic Park",
-   "place": 25,
-   "facilities": [
-    {
-     "id": 65,
-     "loop": "Willow Creek"
-    }
-   ],
-   "units": 16,
-   "spanM": 160
-  },
-  {
-   "key": "nv-washoe-lake",
-   "state": "NV",
-   "route": "portal",
-   "name": "Washoe Lake State Park",
-   "place": 26,
-   "facilities": [
-    {
-     "id": 68,
-     "loop": "Loop A"
-    },
-    {
-     "id": 69,
-     "loop": "Loop B"
-    }
-   ],
-   "units": 46,
-   "spanM": 389
-  },
-  {
-   "key": "nv-wild-horse",
-   "state": "NV",
-   "route": "portal",
-   "name": "Wild Horse State Recreation Area",
-   "place": 27,
-   "facilities": [
-    {
-     "id": 70,
-     "loop": "Cabins"
-    },
-    {
-     "id": 71,
-     "loop": "Loop 1"
-    },
-    {
-     "id": 72,
-     "loop": "Loop 2"
-    }
-   ],
-   "units": 37,
-   "spanM": 368
-  },
-  {
    "key": "mo-st-joe-campground-1",
    "state": "MO",
    "route": "portal",
@@ -1984,6 +1516,474 @@
    ],
    "units": 72,
    "spanM": 358
+  },
+  {
+   "key": "nv-beaver-dam",
+   "state": "NV",
+   "route": "portal",
+   "name": "Beaver Dam State Park",
+   "place": 1,
+   "facilities": [
+    {
+     "id": 19,
+     "loop": "Campground A"
+    },
+    {
+     "id": 20,
+     "loop": "Campground B"
+    },
+    {
+     "id": 21,
+     "loop": "OHV Accessible Sites"
+    }
+   ],
+   "units": 33,
+   "spanM": 2158
+  },
+  {
+   "key": "nv-berlin-ichthyosaur",
+   "state": "NV",
+   "route": "portal",
+   "name": "Berlin-Ichthyosaur State Park",
+   "place": 2,
+   "facilities": [
+    {
+     "id": 24,
+     "loop": "Loop 1"
+    }
+   ],
+   "units": 14,
+   "spanM": 200
+  },
+  {
+   "key": "nv-big-bend-of-the-colorado",
+   "state": "NV",
+   "route": "portal",
+   "name": "Big Bend of the Colorado State Recreation Area",
+   "place": 3,
+   "facilities": [
+    {
+     "id": 3,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 82,
+     "loop": "Primitive Camping"
+    }
+   ],
+   "units": 31,
+   "spanM": 413
+  },
+  {
+   "key": "nv-cathedral-gorge",
+   "state": "NV",
+   "route": "portal",
+   "name": "Cathedral Gorge State Park",
+   "place": 4,
+   "facilities": [
+    {
+     "id": 26,
+     "loop": "Group Use Area"
+    },
+    {
+     "id": 27,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 28,
+     "loop": "Tent Only Sites"
+    }
+   ],
+   "units": 27,
+   "spanM": 292
+  },
+  {
+   "key": "nv-cave-lake",
+   "state": "NV",
+   "route": "portal",
+   "name": "Cave Lake State Park",
+   "place": 5,
+   "facilities": [
+    {
+     "id": 29,
+     "loop": "Elk Flat"
+    },
+    {
+     "id": 30,
+     "loop": "Group Use Areas"
+    },
+    {
+     "id": 31,
+     "loop": "Lake View"
+    }
+   ],
+   "units": 36,
+   "spanM": 2277
+  },
+  {
+   "key": "nv-dayton",
+   "state": "NV",
+   "route": "portal",
+   "name": "Dayton State Park",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 34,
+     "loop": "Loop 1"
+    }
+   ],
+   "units": 10,
+   "spanM": 137
+  },
+  {
+   "key": "nv-echo-canyon",
+   "state": "NV",
+   "route": "portal",
+   "name": "Echo Canyon State Park",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 37,
+     "loop": "North"
+    },
+    {
+     "id": 38,
+     "loop": "RV"
+    }
+   ],
+   "units": 53,
+   "spanM": 1208
+  },
+  {
+   "key": "nv-fort-churchill-samuel-buckland",
+   "state": "NV",
+   "route": "portal",
+   "name": "Fort Churchill State Historic Park: Samuel Buckland",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 7,
+     "loop": "Samuel Buckland"
+    }
+   ],
+   "units": 20,
+   "spanM": 239
+  },
+  {
+   "key": "nv-fort-churchill-scout-camp",
+   "state": "NV",
+   "route": "portal",
+   "name": "Fort Churchill State Historic Park: Scout Camp",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 80,
+     "loop": "Scout Camp"
+    }
+   ],
+   "units": 1,
+   "spanM": 0
+  },
+  {
+   "key": "nv-kershaw-ryan",
+   "state": "NV",
+   "route": "portal",
+   "name": "Kershaw Ryan State Park",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 40,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 41,
+     "loop": "Primitive Camping"
+    }
+   ],
+   "units": 19,
+   "spanM": 157
+  },
+  {
+   "key": "nv-lahontan-developed-7",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: Developed 7, Equestrian Group Use Areas",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 42,
+     "loop": "Developed 7"
+    },
+    {
+     "id": 45,
+     "loop": "Equestrian Group Use Areas"
+    }
+   ],
+   "units": 22,
+   "spanM": 420
+  },
+  {
+   "key": "nv-lahontan-river-camp",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: River Camp",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 46,
+     "loop": "River Camp"
+    }
+   ],
+   "units": 8,
+   "spanM": 122
+  },
+  {
+   "key": "nv-lahontan-9th-street",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: 9th Street",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 43,
+     "loop": "9th Street"
+    }
+   ],
+   "units": 5,
+   "spanM": 193
+  },
+  {
+   "key": "nv-rye-patch",
+   "state": "NV",
+   "route": "portal",
+   "name": "Rye Patch State Recreation Area",
+   "place": 16,
+   "facilities": [
+    {
+     "id": 73,
+     "loop": "Lower"
+    },
+    {
+     "id": 74,
+     "loop": "Upper"
+    },
+    {
+     "id": 75,
+     "loop": "River Bend Group Use Area"
+    },
+    {
+     "id": 76,
+     "loop": "East River Group Use Area"
+    }
+   ],
+   "units": 63,
+   "spanM": 865
+  },
+  {
+   "key": "nv-south-fork",
+   "state": "NV",
+   "route": "portal",
+   "name": "South Fork State Recreation Area",
+   "place": 18,
+   "facilities": [
+    {
+     "id": 8,
+     "loop": "East"
+    },
+    {
+     "id": 9,
+     "loop": "Southwest Shores"
+    },
+    {
+     "id": 10,
+     "loop": "Southwest Shores- Coyote Cove"
+    },
+    {
+     "id": 11,
+     "loop": "Southwest Shores- Jet Ski Beach"
+    },
+    {
+     "id": 12,
+     "loop": "Tomera Cove"
+    }
+   ],
+   "units": 51,
+   "spanM": 2454
+  },
+  {
+   "key": "nv-spooner-lake-campgrounds",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spooner Lake State Park: Campgrounds",
+   "place": 19,
+   "facilities": [
+    {
+     "id": 50,
+     "loop": "Campgrounds"
+    }
+   ],
+   "units": 3,
+   "spanM": 1727
+  },
+  {
+   "key": "nv-spooner-lake-spooner-lake-cabins",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spooner Lake State Park: Spooner Lake Cabins",
+   "place": 19,
+   "facilities": [
+    {
+     "id": 52,
+     "loop": "Spooner Lake Cabins"
+    }
+   ],
+   "units": 2,
+   "spanM": 1352
+  },
+  {
+   "key": "nv-spring-valley",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spring Valley State Park",
+   "place": 21,
+   "facilities": [
+    {
+     "id": 55,
+     "loop": "Group Use Areas"
+    },
+    {
+     "id": 56,
+     "loop": "Lower Loop"
+    },
+    {
+     "id": 58,
+     "loop": "Upper Loop"
+    },
+    {
+     "id": 59,
+     "loop": "Ranch Camp"
+    }
+   ],
+   "units": 48,
+   "spanM": 2398
+  },
+  {
+   "key": "nv-valley-of-fire",
+   "state": "NV",
+   "route": "portal",
+   "name": "Valley of Fire State Park",
+   "place": 22,
+   "facilities": [
+    {
+     "id": 60,
+     "loop": "Atlatl Rock"
+    },
+    {
+     "id": 61,
+     "loop": "Arch Rock"
+    },
+    {
+     "id": 62,
+     "loop": "Group Camping Areas"
+    }
+   ],
+   "units": 74,
+   "spanM": 1125
+  },
+  {
+   "key": "nv-walker-river-quail-run",
+   "state": "NV",
+   "route": "portal",
+   "name": "Walker River State Recreation Area: Cabins, Quail Run, River Bend",
+   "place": 24,
+   "facilities": [
+    {
+     "id": 14,
+     "loop": "Cabins"
+    },
+    {
+     "id": 16,
+     "loop": "Quail Run"
+    },
+    {
+     "id": 17,
+     "loop": "River Bend"
+    }
+   ],
+   "units": 39,
+   "spanM": 1648
+  },
+  {
+   "key": "nv-walker-river-big-horn-campground-at-the-elbow",
+   "state": "NV",
+   "route": "portal",
+   "name": "Walker River State Recreation Area: Big Horn Campground at the Elbow",
+   "place": 24,
+   "facilities": [
+    {
+     "id": 13,
+     "loop": "Big Horn Campground at the Elbow"
+    }
+   ],
+   "units": 16,
+   "spanM": 1196
+  },
+  {
+   "key": "nv-ward-charcoal-ovens",
+   "state": "NV",
+   "route": "portal",
+   "name": "Ward Charcoal Ovens State Historic Park",
+   "place": 25,
+   "facilities": [
+    {
+     "id": 65,
+     "loop": "Willow Creek"
+    }
+   ],
+   "units": 16,
+   "spanM": 160
+  },
+  {
+   "key": "nv-washoe-lake",
+   "state": "NV",
+   "route": "portal",
+   "name": "Washoe Lake State Park",
+   "place": 26,
+   "facilities": [
+    {
+     "id": 68,
+     "loop": "Loop A"
+    },
+    {
+     "id": 69,
+     "loop": "Loop B"
+    }
+   ],
+   "units": 46,
+   "spanM": 389
+  },
+  {
+   "key": "nv-wild-horse",
+   "state": "NV",
+   "route": "portal",
+   "name": "Wild Horse State Recreation Area",
+   "place": 27,
+   "facilities": [
+    {
+     "id": 70,
+     "loop": "Cabins"
+    },
+    {
+     "id": 71,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 72,
+     "loop": "Loop 2"
+    }
+   ],
+   "units": 37,
+   "spanM": 368
   }
  ],
  "notBuilt": {
