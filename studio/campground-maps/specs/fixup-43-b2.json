@@ -1,0 +1,1108 @@
+{
+ "version": 1,
+ "batch": 2,
+ "ridbExport": "2026-12-07",
+ "by": "Claude (fix-up 43, batch 2)",
+ "on": "2026-12-08",
+ "maps": [
+  {
+   "id": "119190",
+   "wave": 10,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "usable",
+   "note": "Rebuilt (RIDB/OSM 2026-12-07, nothing changed), then looked at over the 2024 USGS 3DEP lidar point cloud (OR_Western_3_D23, QL1), which October's pass didn't have: its intensity shows both campground lanes as plain bands under the firs, the drawn OSM loop's west side 6 to 10 m east of the real west lane and its south-east end 7 to 9 m off the east lane. Replace trace of the two lanes, the lane west by 07, the road along the south, the east road and the north-west highway, checked over the intensity after the rebuild (within about 3 m). Every site is now within about 15 m of a traced lane. Left out: a link across the top (no band joins the lanes) and the lot road at the west edge. Checked over the NAIP photo too once it answered: only canopy with a few gravel patches along the traced lanes, nothing against them. Usable, not good: neither layer shows pads.",
+   "traced": true
+  },
+  {
+   "id": "119240",
+   "wave": 9,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) is sparse here, broken into coarse triangles under the pines: it shows the road in from the north as a smooth band but nothing that places the west ring round 02 to 06, the lane past 07 to 14, or lanes to 26 to 30, which sit 40 to 65 m from any drawn road. Not traced; 19 (Host) still has no point).",
+   "traced": false
+  },
+  {
+   "id": "122490",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lane past 01 to 07 and 17 to 21 is drawn under canopy and the sites line it. Sites 08 to 16 (nearly half) sit in clearings south of the loop's end where no lane shows through the firs and the lidar relief is too broken to follow one, so nothing was traced and by the bar the map stays held).",
+   "traced": false
+  },
+  {
+   "id": "231983",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "231984",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "232403",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief and intensity show the lanes as smooth crowned bands under the firs. Replaced the roads: the small west loop, which didn't match anything, is redrawn as the turnaround around 015 that both layers show; the north loop and the two long lanes are copied from OpenStreetMap and sit on their bands. Sites 008 to 011 still sit 15 to 20 m west of the north loop and 012 to 014 west of the lane, with no pads showing, so whether the sites are placed right is unsure).",
+   "traced": false
+  },
+  {
+   "id": "232779",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Zoomed on a 5 m grid and over the lidar relief, the south loop's west lane past Group B shows plainly, but the loop's south and east sides run under full canopy: the relief shows a lane curving east below B, while the photo shows a separate tan lane through the middle past Group C (x 5 to 35), and the two can't be joined to 3 m, so the loop wasn't replaced).",
+   "traced": false
+  },
+  {
+   "id": "232838",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) shows the campground on a fan cut by stream channels, and only a faint smooth strip along the drawn lane south from the road; the loop past 005 and 006 and any lanes to 007 to 011 or the B group don't show, and the channels look as lane-like as the lanes. The drawn roads can't be checked to 3 m; not traced).",
+   "traced": false
+  },
+  {
+   "id": "232839",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. The lanes toward the river (003 to 016, 022 to 025) show only in short pieces between the snags and their shadows, and the lidar relief here shows the brush, not the ground, so they couldn't be traced; the drawn lane still runs through the middle of the flat, 30 to 60 m east of the sites).",
+   "traced": false
+  },
+  {
+   "id": "232840",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Under full canopy: no pads show for 001 to 006 along the river or for 007 to 015 around the drawn loop, which runs through the trees where no lane shows, so no site could be moved onto a pad. The highway is drawn 10 to 15 m east of the visible pavement in the south half).",
+   "traced": false
+  },
+  {
+   "id": "232842",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Zoomed on a 5 m grid, the gravel loop shows plainly south of the drawn ring and its lane runs on southeast past 008 and 005 and south through the trees, but where that lane meets the highway can't be seen under the firs, and 012 to 022 north and west of the loop sit in brush with no lane at all, so a full replace would still leave most sites with no drawn road and wasn't made).",
+   "traced": false
+  },
+  {
+   "id": "232843",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Under the snags and their long shadows no lane shows on the photo, and the lidar relief here is canopy rather than ground, so nothing could be traced; the drawn ring still sits in the trees west of the sites, and 004 to 011 sit 20 to 60 m east of it toward the river with no road).",
+   "traced": false
+  },
+  {
+   "id": "232847",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged (the earlier trace of the lane northeast past 002 kept). Zoomed on a 5 m grid, the loop sits on the visible gravel, but west of it the gravel pads by 009 and 007 and by 008 show no lane joining them to the loop or the highway, and 005 and 006 sit in the brush under the snags; 005 to 010 (nearly half the sites) still have no drawn road).",
+   "traced": false
+  },
+  {
+   "id": "232849",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) shows the drawn loop's ditched lanes, and the drawn loop follows them within a few meters. It also shows a second, outer lane on the lake side (a ditch line past 013, 011, 010, 008, 007, 005 and 004, where the photo shows dirt tracks and pads) and dirt tracks north past 016, 017 and 019, but these show only in broken stretches and can't be traced to 3 m. Left as it was: a dozen sites still sit 20 to 50 m outside the one drawn loop with their lanes missing).",
+   "traced": false
+  },
+  {
+   "id": "232850",
+   "wave": 11,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar survey covers only a quarter of the frame and is sparse (0.54 ground points per square meter), so the layers show nothing to check the two drawn loops against; B, D and E still sit outside them. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "232851",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Still held: neither lidar layer shows a lane through Loop C (C002 to C017); the intensity is mottled under the trees and the relief's sharp lines there are creek channels, so C002 to C014 stay 40 to 150 m from the one drawn lane. The highway shows plainly where it's drawn. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "232854",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) shows the road in and the river bench, and old channels crossing the flat, but no lane band inside it: the drawn Forest Service loop can't be checked to 3 m, and no lane shows to 005 to 014 toward the river or 018 and 019 north of the loop. Not traced).",
+   "traced": false
+  },
+  {
+   "id": "232863",
+   "wave": 10,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) is sparse here, coarse triangles with a seam across the middle of the loop, and shows only a faint strip running north-south through the loop's middle, not the drawn Forest Service loop; the photo shows only dirt patches by 003, 004 and 005. The coarse loop can't be checked or replaced to 3 m; not traced). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "232870",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt (nothing changed) and looked at again over the NAIP photo on a 20 m grid: the drawn lanes follow the gravel that shows through the pines, but 001 to 008 to the west, the row 009 to 026 north of the north lane and 029 to 032 east of the east loop sit 15 to 40 m off them with no lane showing, over a third of the sites. No USGS point cloud covers it (ground.py found none). The final check's hold stands.",
+   "traced": false
+  },
+  {
+   "id": "232872",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The loop follows the gravel that shows through the firs, and 002, 003, 007 to 010, 012 and 013 sit by it. 004 to 006 and 011 sit 15 to 40 m inside it, and 001, 014 and 016 outside it, on spurs that show in gaps and aren't drawn).",
+   "traced": false
+  },
+  {
+   "id": "232873",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The road along the south and the west loop follow the visible lanes, and 024 to 033 sit by them. In the east loop, 005 and 009 sit 30 m inside it and 015 to 023 in a row west of it, by a lane that shows in gaps and isn't drawn).",
+   "traced": false
+  },
+  {
+   "id": "232894",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The stray XXX17 is now left off, so the map is one campground, and all placed sites are within 40 m of a drawn road. But the Forest Service loops are drawn under full canopy and the photo confirms them only at the boat-ramp lot and the shore road; 1, 005 to 012 and XXX02 to XXX04 sit off any lane the photo can show, so whether they are right can't be told).",
+   "traced": false
+  },
+  {
+   "id": "233153",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt (nothing changed), then looked at over the 2024 USGS 3DEP lidar point cloud (OR_Western_5_D23, QL1), which October's DOGAMI-relief pass didn't have. Its intensity shows the road as a plain band about 25 m north-east of where OpenStreetMap draws it, and the campground lane as a wide dark ribbon from a small loop by C010 south-east past C009, C007, C005, C004 and C003 to the road by C001 (a smooth strip on the relief too). Replace trace of the road (through) and the lane with its loop, checked over the intensity after the rebuild (within about 3 m of the ribbon's middle). 8 of 11 sites now sit by a traced lane; C006 and C008 (on dark patches that may be spurs) and the Group Area pin 60 m north-west stay off it, 27%, under a third. The NAIP photo, checked once it answered, shows only closed canopy there, nothing against the trace.",
+   "traced": true
+  },
+  {
+   "id": "233154",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged; the two areas (Loop C and the group area 1.1 km north-east) are the right split. Loop C's traced lanes (rollout west-d) still follow the photo. The group area holds it: its pin sits on a burned, replanted slope with no camp, lot or pad near it, so there is nothing to move it onto, and the drawn road there cuts straight across the slope above the visible curving road).",
+   "traced": false
+  },
+  {
+   "id": "233186",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (walk-in sites reached by footpaths, not lanes, so no road can be traced to them).",
+   "traced": false
+  },
+  {
+   "id": "233198",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt (nothing changed) and zoomed again over the NAIP photo on a 5 m grid: only short pieces of lane show between the pines (a gravel strip north-east toward 003, the paved stretch by 007 about 5 m west of the drawn lane), not enough to replace the two rough loops and the lane to 3 m. No USGS point cloud was tried before the run ended for this one; the October call stands: the drawn lane past 006 to 010 is off the visible one and 012 to 014 sit 50 m from any road.",
+   "traced": false
+  },
+  {
+   "id": "233215",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced: zoomed, the pads south of the west loop by 002 to 005 show as long pale gravel strips laid along the tree shadows, with no clear way in from the loop, and the Oregon lidar shows the loops and the lane north but no spurs. The lanes follow the visible gravel; 002 to 005 and 011 to 013 still sit 15 to 30 m off them, about a third of the sites).",
+   "traced": false
+  },
+  {
+   "id": "233217",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged, no split call: the family loop (001 to 010) and the group camp (GRP A to C) are only 150 m apart across the river, and three group sites can't make an area. The group sites sit round an open gravel lot on the north bank, but zoomed, no lane from the drawn road to the lot shows plainly enough to trace, and on the south bank the drawn OpenStreetMap ring runs through the pines rather than along the lanes by 001 to 010).",
+   "traced": false
+  },
+  {
+   "id": "233258",
+   "wave": 6,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The only lidar here is a river topobathy survey (0.41 ground points per square meter) that covers the river corridor and stops at the campground's edge, so the north loop, the long lane and the south loop by 009 to 012 have no ground layer to check them against. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "233259",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "233301",
+   "wave": 6,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The survey is sparse (1.26 ground points per square meter). The lidar intensity shows the highway, the entry lane and the west lane past 01 to 05 as faint light bands near where they are drawn, but the east loop (15 to 29) is only speckle, so it can't be checked; 07 to 09 still sit off the west end and 27 to 29 inside the east loop. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "233305",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "233340",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar survey covers only two strips of this frame (the creek north of 06 to 13 and a hillside south of 33), so the lanes past 14 to 38 lie outside it; where it reaches 06 to 12 the intensity is noise and the relief shows only the creek banks. The Forest Service lanes can't be checked. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "233406",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "233694",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged from the lidar pass: the sparse survey shows the highway and the entry road but none of the campground loops, so the drawn loops and sites 003 to 063 still can't be checked. The only campground map found is Linn County's, so it wasn't used. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "233788",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The loop follows the visible gravel through the pines; traced the gravel pull-outs west of the lane to 003 and 005 and the lane east to 024. Still held: most horse sites (001, 002, 004, 006, 008, 010, 012, 014, 015, 018, 020 to 023, 026) sit 20 to 50 m off the loop, where the spurs show only as pale patches between the firs that can't be followed).",
+   "traced": false
+  },
+  {
+   "id": "233820",
+   "wave": 31,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "233885",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged from the lidar pass: the sparse survey shows no lane under the coastal forest, so the A and B loops (A09, A19, A21, A23 and B01 to B10 still sit away from the drawn roads) and loops C and D can't be checked. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "233894",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "233916",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The 2011 lidar survey is too sparse here (0.15 ground points per m²): the layers are mostly empty and no lane shows to Canal Creek Group, which still sits about 100 m south of any drawn road under full canopy; one of the two sites. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "233963",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced: only the road is drawn, and 005 to 015 sit 10 to 60 m south and east of it under full canopy along the creek. The Oregon lidar relief there is a noise of canopy and brush with no lane line that can be followed, so nothing could be placed).",
+   "traced": false
+  },
+  {
+   "id": "233964",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The loop follows the visible gravel under the big trees; now traced: the spurs across the lawn (the cross by 16 and 20, the lane toward 08, the short lane by 09) and the spur to 12. Still hold: the west row along the river (15, 17, 18, 22, 25, 27 to 30) sits 20 to 40 m outside the loop by a lane that shows only in gaps under the trees, and 13 and 14 sit off the north lawn).",
+   "traced": false
+  },
+  {
+   "id": "233973",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a dispersed or split listing with sites on open sand or ground and no lanes, waiting on the dispersed design).",
+   "traced": false
+  },
+  {
+   "id": "234103",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced. Under canopy, the photo shows the lane only in pieces by 004 to 008, and the lidar relief is broken by the crowns, so the loop's west side, which runs east of the lane past 001 to 005, can't be replaced to 3 m; 009 and 010 still sit 32 to 53 m east with no lane drawn).",
+   "traced": false
+  },
+  {
+   "id": "234148",
+   "wave": 31,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234160",
+   "wave": 32,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234161",
+   "wave": 32,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234174",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Zoomed out to a 300 m box, the visible dirt road runs north-south along the frame's east edge (x 90 to 105) past the barns, and the ground between it and C01's cabin is an open dirt yard with no single lane; west of it no drive shows to H01, which sits in the meadow 30 m from the nearest building, so the Census lines weren't replaced and nothing was moved).",
+   "traced": false
+  },
+  {
+   "id": "234175",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234179",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234184",
+   "wave": 29,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234194",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a dispersed or split listing with sites on open sand or ground and no lanes, waiting on the dispersed design).",
+   "traced": false
+  },
+  {
+   "id": "234196",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a dispersed or split listing with sites on open sand or ground and no lanes, waiting on the dispersed design).",
+   "traced": false
+  },
+  {
+   "id": "234200",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a dispersed or split listing with sites on open sand or ground and no lanes, waiting on the dispersed design).",
+   "traced": false
+  },
+  {
+   "id": "234216",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234218",
+   "wave": 30,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234289",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Zoomed on a 5 m grid, the loop's east leg runs within about 5 m of the grey lane that shows between the pine shadows, but the north side, where the trailers park, can't be placed to 3 m through the striped shadows, so it wasn't retraced. Group Sites A and B still sit 70 to 100 m outside the loop on either side among the pines, on nothing visible, and the photo shows one camp, not two pads that could be told apart).",
+   "traced": false
+  },
+  {
+   "id": "234306",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234461",
+   "wave": 27,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234502",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The 2009 survey is sparse (0.8 ground points per square meter) and full of gaps, but where the intensity has data the paved lanes show as dark bands and the drawn loops sit on them within a few meters (the two north loops, the lane past 001 to 005 and the south loop by 028 to 037). Nothing shows to the sites north and east of the north loop (003, 006 to 016) or to 029 to 032 and 038, and the south end around 039 has more dark fragments than drawn lanes, which can't be read as lanes at this density. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "234630",
+   "wave": 28,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234720",
+   "wave": 12,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) is coarse triangles under the firs and shows only the road on the east, nothing of the campground's lanes; the photo shows dirt lanes inside the drawn Forest Service loop that don't match it, but only in broken stretches. Group Sites A and B can't be placed on a lane; not traced). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "234729",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (walk-in sites reached by footpaths, not lanes, so no road can be traced to them).",
+   "traced": false
+  },
+  {
+   "id": "234731",
+   "wave": 9,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The 2009 lidar survey is sparse (0.45 ground points per m²): Aufderheide Drive and the road in from the northwest show as bands where drawn, but no band shows along NF 440 past 01 to 03 or round the small loop by 05 to 10, only the creek channels. Site 04 still sits 72 m from any road, 600 m east of the rest. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "234732",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "234760",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "250031",
+   "wave": 4,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged; the four areas follow the real clusters, so no split call. Zoomed on Middle 2 (29 to 45), the lane west of the main road shows only in pieces between the pines, and the lidar relief shows a web of parallel cuts there that can't be told from the lane, so it couldn't be traced to 3 m and 11 of its 17 sites still have no drawn road).",
+   "traced": false
+  },
+  {
+   "id": "251353",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt (nothing changed), then looked at over the 2024 USGS 3DEP lidar point cloud (OR_Western_5_D23, QL1), new since October: the intensity and relief show the highway plainly where it's drawn and a smooth terrace strip along the drawn lane past 011 to 015, but no lane band inside it or past 001 to 010 and the turnaround, only forest-floor speckle. The drawn lanes still can't be checked to 3 m; nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "251364",
+   "wave": 6,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "hold",
+   "note": "Rebuilt (nothing changed), then looked at over the 2024 USGS 3DEP lidar point cloud (OR_Western_5_D23, QL1), new since October. Its intensity confirms the entry road, the inner day-use loop and the west lane past 006 to 016 within a few metres, but shows the south-east lane running south from the junction at about x 105, 15 to 20 m west of the drawn loop's east side past 024, 023 and 022, and the south loop's lanes only in broken pieces, so a full replace couldn't be placed to 3 m. From unsure to hold: a drawn road is off the visible one. Not traced.",
+   "traced": false
+  },
+  {
+   "id": "251449",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced. Zoomed, the small loops and the road follow the gravel, but most sites (002 to 004, 006, 007, 009 to 011, 013 to 018, 020 to 023, 027 to 031) sit 15 to 40 m off them on open ground between the pines, and only short gravel strips show (one north of the 010/011 loop), not lanes that can be followed to the pads).",
+   "traced": false
+  },
+  {
+   "id": "251454",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar intensity shows the loop, its stem and the forest road as plain black asphalt bands, and the drawn lines sit on them within 3 to 4 m. Added the short spur off the top of the loop toward 006, which now has a road near it. 003, 004 and 005 still sit 40 to 70 m out in the pines east of the loop with no lane showing to them: a third of the sites).",
+   "traced": false
+  },
+  {
+   "id": "251470",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar survey (a 2023 river survey) covers only the south edge of the campground: the north half of the loop and 012 to 016 have no data, and where it does reach, the intensity is mottled and shows no band under the drawn loop past 002 to 010. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "251471",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "hold",
+   "note": "Rebuilt (nothing changed), then looked at over the 2024 USGS 3DEP lidar point cloud (OR_Western_5_D23, QL1), new since October. Its intensity shows the lane network plainly: the main lane north from the highway, an upper lane east and west along the river bench, an inner loop and lane in the west half and two lanes in the east half. The drawn Forest Service loops are off them (the west loop runs 15 m or more outside the visible inner loop; the east loop's west side up to 15 m east of the lane at x 70). A replace of what shows would still leave about a third of the sites (001, 002, 004, 010, 015, 017, 025, 026 and others) 25 m or more from any lane, so it wasn't traced. From unsure to hold.",
+   "traced": false
+  },
+  {
+   "id": "251538",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar layers don't settle it: the survey is sparse (2 ground points per m², flown 2009 to 2011). The intensity shows the loop as a soft dark band near the drawn one, but the lanes to 001 to 003, 008, 010 to 012, 014 and 016 to 021 outside it show only as faint arcs in the relief and patches in the intensity, too unclear to place within a few metres. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "251548",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) shows the highway plainly but is mottled by the forest floor inside the campground: only a faint smooth strip along the west side of the north loop by 04 to 07, and nothing that places the loops A and B or settles the lanes to 10, 12, 13 and the middle of A and B. The drawn loops can't be checked to 3 m, so it stays as it was, not traced). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "251567",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced: 006 to 018 sit across an open gravel flat under scattered pines 30 to 120 m from the road, and neither the photo nor the Oregon lidar relief shows a lane line on the flat that can be followed (the lidar shows only a few shallow grooves). Only the road along the lake is drawn; 001 to 005 sit by it).",
+   "traced": false
+  },
+  {
+   "id": "251570",
+   "wave": 10,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt (nothing changed), then looked at over the 2024 USGS 3DEP lidar point cloud (OR_Western_5_D23, QL1), new since October: the intensity shows a faint band along the drawn loop's west and south sides (within about 5 m) and the open meadow in its east half, but no lane to 005 to 008 west of the loop or to 015 inside it, and nothing places the loop's north-west side. Not traced; 010 still has no point.",
+   "traced": false
+  },
+  {
+   "id": "251577",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Traced the gravel lane north past 003, 002 and 001, which shows plainly. The Census loop still runs through the forest east of the river sites 004 to 016, which sit under full canopy with only the clearings at 008 to 012 showing; the lane they share can't be followed on the photo or the lidar, so the map stays held).",
+   "traced": false
+  },
+  {
+   "id": "251580",
+   "wave": 4,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Looked again over the photo and the lidar relief: 001 to 016 sit in dense forest west of the main road, and neither shows a lane to them clearly enough to trace, so nothing was traced. Still held for that third of the sites; the lakeshore row 036 to 054 also sits 20 to 30 m from the drawn lanes).",
+   "traced": false
+  },
+  {
+   "id": "251883",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Extended the B loop's traced gravel lane about 40 m round the bend north of B004, where it shows between the firs, keeping the three earlier traced lanes. A004 to A007 and B007 still sit off any drawn road with no lane showing (zoomed on a 5 m grid), so 5 of 14 sites still have no road and it stays held).",
+   "traced": false
+  },
+  {
+   "id": "251887",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "hold",
+   "note": "Rebuilt (nothing changed), then looked at over the 2024 USGS 3DEP lidar point cloud (OR_Western_5_D23, QL1), new since October: the intensity shows the campground lane as a band along the bench about 10 m north-west of the drawn Forest Service lane, with spurs toward 03 to 06, so the drawn lane is off the visible one. From unsure to hold. Not traced in this run; a replace trace over the intensity is a good candidate.",
+   "traced": false
+  },
+  {
+   "id": "251907",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "hold",
+   "note": "Rebuilt (nothing changed), then looked at over the 2024 USGS 3DEP lidar point cloud (OR_Western_5_D23, QL1), new since October: the intensity shows the whole lane network crisply (the B loop, the A loop and the lanes between), and the drawn loops run 10 to 20 m off it in places (the B loop's west side past B05 to B09, the A loop's east side past A05 to A10). From unsure to hold. Not traced in this run; a replace trace over the intensity is the best candidate in the batch.",
+   "traced": false
+  },
+  {
+   "id": "251940",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The photo shows the gravel ring round the lot at 09 and short stretches of dirt lane through gaps, and the lidar relief (Oregon DOGAMI) shows the paved road plainly, but inside the campground the relief is mottled with only broken light strands near the drawn lanes, not bands that place them to 3 m. The lanes to 02 to 07, which sit 20 to 40 m off the drawn ones, don't show. Not traced).",
+   "traced": false
+  },
+  {
+   "id": "251981",
+   "wave": 12,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar survey covers only the west half (008 to 023 fall outside it) and is sparse (1.27 ground points per m²). In the covered part a faint curved lane runs from by 028 southwest past 034 toward 001, where no road is drawn, while the drawn Forest Service loops cross mottled ground with no band under them; nothing is plain enough to trace. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "252035",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The photo shows dirt patches and the clearing by 004 and 005 along the drawn campground lane, but the lidar relief (Oregon DOGAMI) shows that lane only as a faint smooth strip, and nothing to 001, 003 and 006. It does show a straight raised band with ditches running south 10 to 40 m east of the drawn Forest Service road, which may be the real road or an old grade; the photo shows only canopy there, so neither line can be settled to 3 m. Not traced).",
+   "traced": false
+  },
+  {
+   "id": "255135",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar survey is sparse (0.72 ground points per square meter): the intensity is speckle with gaps under the canopy, and the relief shows only a faint smooth strip near the drawn main lane by 031 and 032, not enough to place the three loops to 3 m. 019 to 025 still sit 15 to 30 m outside the drawn loops. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "262754",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (walk-in sites reached by footpaths, not lanes, so no road can be traced to them). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "262756",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (walk-in sites reached by footpaths, not lanes, so no road can be traced to them). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "264686",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "266137",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Under full canopy no lane shows from the forest road to 01 to 05 along the river, and the lidar relief shows only the road's cut and the river bank, no lane between, so nothing was traced).",
+   "traced": false
+  },
+  {
+   "id": "266138",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced. The lidar confirms the drawn loop sits on the roadbed, but zoomed the spurs off it are only short grey patches under the pines that can't be followed to the sites, so 001, 002, 005, 007 to 009, 011 to 013, 015 and 017 still sit 15 to 50 m from any drawn road).",
+   "traced": false
+  },
+  {
+   "id": "266139",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar layers can't settle the loop: the 2011 survey is sparse (1.7 ground points per square meter), the relief inside the drawn loop is flat noise with no crowned lane, and the intensity shows only a few thin dark lines (one from 07 southwest past 05 toward 04, one north-south east of the loop) that don't form a loop or reach the pads. So the drawn loop between the sites can't be checked, and 01, 03 to 06 and 08 to 12 still sit 20 to 50 m either side of it. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "266140",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced. Zoomed, the drawn loop's east side runs 4 to 6 m east of the visible gravel, and its north side by 10 and 11 lies under full pine canopy with no lane showing, so it can't be retraced from the photo; spurs to 05 to 07, 10 and 12 don't show clearly enough to follow either).",
+   "traced": false
+  },
+  {
+   "id": "266141",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced. Zoomed and over the lidar, the west loop by 003, 017, 015, 016 and 014 shows only as short grey patches between the pine shadows that don't line up into one lane, and the way south past 013, 011, 012 and 009 is under shadow; only the lane through the middle is drawn, and 002, 004 and 007 east of it sit 15 to 20 m off with nothing drawn).",
+   "traced": false
+  },
+  {
+   "id": "266142",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar intensity confirms the two lanes and the south loop where the drawn roads run, but the survey is sparse (2.7 ground points per m², flown 2009 to 2011) and the spurs to 004, 006, 007 and 014 to 019 between the lanes show only as soft, wide patches that can't be told from bare ground; the relief shows nothing there. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "267070",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar layers don't add the missing spurs: the intensity is mottled by the forest floor and shows only the drawn loops and the boat-ramp lot as faint bands, and the relief (3.2 ground points per m²) shows the loops but no graded spurs to 001, 003 to 005, 008, 010, 013, 014, 016 and 021, which sit 15 to 40 m off them. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "267072",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged, and held. Zoomed on a 5 m grid, the loop's west side follows the gravel, but its east leg (from the entrance down to the bend north of 004) cuts diagonally through the pines where no lane shows, while separate gravel pieces show 5 to 15 m west of it; the lidar relief shows no loop at all, only a faint ring past the sites that could be a trail. Sites 001 to 011 all sit 20 to 40 m outside the loop, and the gravel spurs toward them (one plain one south toward 006) can't be joined into a road network the photo confirms).",
+   "traced": false
+  },
+  {
+   "id": "267073",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The loop follows the visible gravel, and spurs are now traced to 07, 08, 09 and 12 and the paved lane past 03. Still held on the bar: 02, 04 and 06 (3 of 10) sit 20 to 30 m from any road toward the river, where no lane shows under the pines).",
+   "traced": false
+  },
+  {
+   "id": "267076",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Only the county road is drawn; Sites 01 to 12 sit 60 to 150 m east of it among the pines and snags toward the river, and no lane or track to them shows on the photo, so nothing could be traced).",
+   "traced": false
+  },
+  {
+   "id": "267077",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Zoomed on a 5 m grid, the red dirt between the pines east of the loops shows only as separate patches by 05 and below 20, not a lane that can be followed, so nothing was traced; 02 to 07, 09, 13, 15 to 21 still sit 20 to 50 m off the drawn loops (a third or more of the sites), and one site has no point).",
+   "traced": false
+  },
+  {
+   "id": "267078",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced. Zoomed and over the lidar relief, only the gravel turnout off the highway and a bare strip north of the drawn loop by 002 show; any lane from them to 003 to 007 along the river is under the firs and doesn't show, so the drawn loop through the trees can't be replaced from the photo).",
+   "traced": false
+  },
+  {
+   "id": "267079",
+   "wave": 6,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar ground under the firs is patchy (large interpolated areas), and the intensity shows only faint lanes: one running west-northwest from the road by 005 past 008 and 010, and one along the south past 024 and 017, both carrying on west past where the drawn loop turns. They are too faint and broken to trace to 3 m, so the drawn loop's west end by 011 to 015 can't be checked, and the shore row (020, 023, 026 to 032) still sits 20 to 40 m off it. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "267080",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged, under canopy. Zoomed on a 10 m grid, the dirt lanes show only in short pieces between the crowns (west past 09 and 10, and north past 06 to 08), not enough to join them; the drawn forest road also runs about 10 m east of the dirt strip that shows past 04 and 05, so nothing was traced).",
+   "traced": false
+  },
+  {
+   "id": "267552",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (walk-in sites reached by footpaths, not lanes, so no road can be traced to them).",
+   "traced": false
+  },
+  {
+   "id": "267553",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Not traced. Under the pines the photo shows only short bare pieces of lane, and the lidar relief shows smooth lane-like bands in places but not a network that can be followed from the forest road past 001 to 018; tracing it to 3 m would be guessing, so most sites still sit 21 to 124 m from the only drawn road).",
+   "traced": false
+  },
+  {
+   "id": "267556",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The loop follows the visible gravel, and 002, 004 to 006 sit by it; traced: its west end on to the paved turnaround by 008. Still hold: 001, 003, 007 and 008 sit inside the loop on pads with no way in that shows, and 009 to 011 sit 30 to 50 m outside it under the firs, more than half the sites).",
+   "traced": false
+  },
+  {
+   "id": "267557",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Under canopy the photo shows the lanes only as faint gaps, and the lidar relief shows smooth bands that may be the loop round 005 and 006 and a lane along the terrace past 003, 004 and 008, but they can't be told from the terrace edges to 3 m, so the coarse loop wasn't replaced; 001 to 004 and 007 to 009 still sit outside it).",
+   "traced": false
+  },
+  {
+   "id": "272092",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) shows the shore road, the gravel parking area north of it and the peninsula's lake banks, but inside the peninsula only mottled ground and terrace edges, with no lane that leads to 010 to 026; the photo shows only faint dirt tracks between the trees. Nothing could be traced, and 15 of 25 sites stay more than 40 m from a drawn road). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "272093",
+   "wave": 9,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) shows the highway and the river bench, but no plain lane band on the bench: the drawn lane's north half runs near a smooth strip along the river past 03 and 05, but its south half is a straight line across the open meadow past 14 with no track under it on the photo or the relief. No pads show for 09 to 13 and 16 between the lane and the highway. The lane can't be checked to 3 m; not traced). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "273309",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The survey is sparse (1.27 ground points per m²) with large gaps under the firs: the relief shows the county road and the campground lane past 2 and 15 roughly where they're drawn, but the loop by 10 and 11 and the lane past 3 to 5 fall mostly in the gaps and the intensity is noise, so they can't be checked to 3 m. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "274721",
+   "wave": 0,
+   "by": "owner",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The campground loop is under the trees and missing; only the highway is drawn).",
+   "traced": false
+  },
+  {
+   "id": "10060948",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief shows the campground's paved lanes better than the photo (a hairpin past 005 and 006, a lane down past 007 to 010, and a lane east of the ditch toward 001 to 003), but where they join each other and the highway the layer is broken by ditches and cut banks, and the intensity is mottled, so the network can't be placed to 3 m as one connected set. Only the highway is drawn and 7 of 10 sites are more than 40 m from it. Nothing traced).",
+   "traced": false
+  },
+  {
+   "id": "10132176",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: At full-map scale the lidar relief (Oregon DOGAMI) hints at a web of narrow lanes under the firs, including an arc south of the drawn loop toward 19 to 24 and a lane between 4 and 6, and it doesn't plainly match the drawn OpenStreetMap lanes; zoomed in, those lanes dissolve into the mottled forest floor and can't be placed to 3 m. Not traced; the drawn lanes can't be confirmed and 8 of 24 sites (11, 14, 19 to 24) are more than 40 m from them). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "10165105",
+   "wave": 32,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "10165606",
+   "wave": 32,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a single unit: no building, clearing or pad shows at the pin or the Forest Service's point, so there is nothing to move it onto).",
+   "traced": false
+  },
+  {
+   "id": "10317439",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (a dispersed or split listing with sites on open sand or ground and no lanes, waiting on the dispersed design).",
+   "traced": false
+  },
+  {
+   "id": "10377487",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The photo shows the gravel turnaround by 1 and the lane east of the junction, which the drawn lanes fit, but the lidar relief (Oregon DOGAMI) is broken triangles under the firs and shows neither the road in from the north nor the lane east to 3 plainly, so they can't be checked to 3 m. 2 and 4 sit 20 to 25 m off the lane with nothing showing. Not traced). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "10377492",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: The lidar relief (Oregon DOGAMI) shows the highway and, in the south-west, a smooth band the drawn lane follows toward 1, but past 1 the bench is broken triangles under the firs and shows no lane past 3 to 6 or to 2, 4 and 7, which sit 25 to 60 m off the drawn lane. Not traced). No USGS 3DEP point cloud covers it, so there was no new lidar to look over.",
+   "traced": false
+  },
+  {
+   "id": "10377502",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. The loop by 01 to 05 is under full fir canopy on the photo, and the lidar here shows the treetops, not the ground, so no lane there can be placed and a full replace isn't possible. By 06 to 09 the visible gravel lane runs from the highway northwest to the pad by 07 with a branch north past 09, 5 to 10 m east of the drawn lane, which cuts across the trees).",
+   "traced": false
+  },
+  {
+   "id": "10377563",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. Zoomed on a 5 m grid, the loop round the meadow sits on the visible gravel and 10 to 20 sit by it, but 02 to 09 to the east (eight of twenty) sit under the firs and along the far edge of the east meadow, where only a faint track shows, too vague to trace, so they still have no drawn road).",
+   "traced": false
+  },
+  {
+   "id": "10377584",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. The photo shows the gravel only by 4 and 5 in the northeast and in pieces by 2 and 3, where it runs 10 m north of the drawn loop; the rest of the loop (past 9, 8 and 7 and down the west side by 1) is under full fir canopy, and the lidar relief there is mostly treetops, so the loop can't be placed to 3 m and wasn't replaced. Sites 1 to 3, 5, 6 and 9 still sit 20 to 40 m off the drawn road).",
+   "traced": false
+  },
+  {
+   "id": "10377600",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB and OpenStreetMap of 2026-12-07: no site, road source or verdict changed, so the October look stands (October: Unchanged. The drawn road still stops short of the campground: Sites 1 to 5 sit along a dirt lane through the firs that shows only in gaps (the pull-out by 2, the clearing by 3), and the lidar relief here is treetops, so the lane couldn't be placed and none of the sites has a drawn road).",
+   "traced": false
+  }
+ ],
+ "skipped": []
+}
