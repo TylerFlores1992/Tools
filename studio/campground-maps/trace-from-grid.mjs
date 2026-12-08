@@ -7,7 +7,8 @@
 // spec.json: { "roads": [ [[x, y], …] | { "c": [[x, y], …], "through": true, "name": "WY 70" } ],
 //              "points": [{ "type": "Restroom" | "Water", "at": [x, y] }],
 //              "sites": [{ "name": "A09", "at": [x, y] }],   (a site moved to where the photo shows it)
-//              "replace": false, "note": "what was left out and why" }
+//              "replace": false, "note": "what was left out and why",
+//              "sitesFrom": "the agency's campground map the site numbers came from (title, URL, date)" }
 // Traced over the lidar relief (aerial-grid.mjs with LIDAR=1)? Run this with LIDAR=1 too, so the
 // file credits it. Over the ground from the lidar point clouds (GROUND=intensity or relief)? Run it
 // with that GROUND too.
@@ -40,6 +41,7 @@ const out = {
   points: (t.points ?? []).map((p) => ({ type: p.type, at: deg(p.at) })),
   ...(t.sites?.length ? { sites: t.sites.map((m) => ({ name: m.name, at: deg(m.at) })) } : {}),
   ...(t.replace ? { replace: true } : {}),
+  ...(t.sitesFrom ? { sitesFrom: t.sitesFrom } : {}),
   note: t.note ?? "",
 };
 const problems = traceProblems(out, out.map, map.bbox);
