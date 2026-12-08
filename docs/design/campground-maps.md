@@ -1136,3 +1136,21 @@ over by trace-a/b, the lidar passes and the pin moves. What changed:
   numbers, so which pad is which site would be a guess. It needs a source for the numbers: the
   agency's own campground map (a federal work; the owner's call whether to read numbers from it),
   or a whole-campground map with no site pins.
+
+### Site numbers from the agencies' own maps (owner, 2026-12-08: yes)
+The owner allowed reading site numbers from an agency's own published campground map (a federal
+work), placing a site only where the map's number matches a pad the photo or lidar shows,
+crediting the map and labelling positions approximate. Checked 2026-12-08:
+- **Kelty Meadow (232880):** the facility map RIDB links ("Print Facility Map",
+  `https://cdn.recreation.gov/webphotos/facilitymaps/71668_KELT.pdf`, last modified 2019-02-19) is
+  a hand-drawn sketch of sites 1 to 9 (6 and 9 marked double), the host and two toilets along
+  Kelty Creek, north to the lower right; no author or agency is named on it. **Nothing placed:**
+  RIDB lists two overlapping sets, tent sites 2-7, 9 and 11 (no points) and standard sites 004,
+  006, 009, 010, 2-3, 7-8 and 11-12, whose points sit at a storage yard about 11 km from the
+  campground. The sketch has no 10, 11, 2-3, 7-8 or 11-12, and a trace can move a listed site but
+  not drop one, so placing the tent sites would leave a map with pins 11 km apart and numbers
+  that don't match the sketch's. It needs RIDB's listing sorted out first.
+- **Gull Lake (10039845):** no agency site map found. RIDB links none; the Inyo National Forest's
+  campground page (`https://www.fs.usda.gov/r05/inyo/recreation/gull-lake-campground`) and its maps
+  and guides (`https://www.fs.usda.gov/r05/inyo/maps-guides`: motor vehicle use maps and area
+  camping guides, no June Lake campground plan) have no plan with site numbers. Nothing placed.
