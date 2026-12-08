@@ -19,6 +19,36 @@
    "call": "usable",
    "minutes": 15,
    "note": "Was unsure only because the dirt lanes on granite sand can't be checked to 3 m over the photo or lidar. The Park Service's own campground map (Porcupine Flat, 2023) has the same lanes and loops as the drawn Park Service roads: the main lane from the entrance past 1 to 4, 29 to 34, the 35/35A/36/37 spur, 28, 38, 27 and 26; the second lane past 5 to 13, 21, 14 to 16 and the 17 to 20 loop, joined by 22 to 24; 39 to 44 with the 41 to 43 spur; the 45A/45B loop past 46 and 47; and the 48 to 55 lane with its end loop. Each site sits on the lane the map puts it on, in the same order (checked zoomed on a 10 m grid through the middle, where the main lane and the 37 spur also show as gravel on the photo). Under the agency-map rule: usable, positions approximate; credit the Park Service's map."
+  },
+  "10083845": {
+   "name": "Tamarack Flat Campground",
+   "map": "https://www.nps.gov/yose/planyourvisit/images/tamarackflatcampground_6.gif",
+   "mapKind": "NPS campground map, schematic picture, no text layer",
+   "read": "2026-12-08",
+   "action": "looked, not changed",
+   "call": "hold",
+   "minutes": 10,
+   "note": "The Park Service's map shows 1 to 3 as walk-in tent sites off any lane (agrees) but puts 4, 5 and 6 along a spur running east from the main road with 6 at its end, while RIDB's 005 and 006 sit 10 to 15 m off the main road south-east of 004; and it puts 21 to 23 on a small loop by the pay station that isn't drawn. The map is schematic (no scale; the main road's bends don't match the photo), so it can't place the spur or the loop, and the 4 to 6 order contradicts the drawn points. Still held."
+  },
+  "232448": {
+   "name": "Tuolumne Meadows Campground",
+   "map": "https://www.nps.gov/yose/planyourvisit/images/tmcamp_3-1_4.gif",
+   "mapKind": "NPS campground map, schematic picture, no text layer",
+   "read": "2026-12-08",
+   "action": "looked, not changed",
+   "call": "hold",
+   "minutes": 8,
+   "note": "The Park Service's map draws many more lanes than the map has: the B lanes past 1 to 28, the inner lanes of the C loop past 25 to 95, and the A section's lanes past 1 to 50, none of which are drawn, and the photo and lidar don't show them under the trees and on bare granite. Agreement would mean tracing about twenty lanes from a schematic picture with no scale, which can't put them to 3 m or on the right side of each site. Still held."
+  },
+  "232676": {
+   "name": "PLOWMAN CREEK",
+   "map": "https://www.swf-wc.usace.army.mil/whitney/maps/plowman26.pdf",
+   "mapKind": "USACE Fort Worth District park map (2026), text layer; the equestrian stalls are a small inset, not to scale",
+   "read": "2026-12-08",
+   "action": "looked, unchanged",
+   "call": "usable",
+   "minutes": 12,
+   "note": "Was held only for the equestrian sites P35 to P44, packed in two staggered rows about 8 m apart along the north-west edge of the gravel lot, where the photo shows a strip of pads but not each pad. The Corps' own park map draws the stalls the same way: two staggered rows by the equestrian stall symbol, 36, 38, 40 and 42 in the outer (north-west) row and 35, 37, 39, 41 and 43 in the inner row, in the same order as RIDB's points (evens west, odds east, numbers rising north-east). Its labels are too big and offset (about 20 m) to place pads, so positions stay approximate. P44 isn't on the Corps' map; RIDB puts it at the north end of the outer row, which continues the pattern. P01 to P34 already sat on the pads along the shore roads. Under the agency-map rule: usable, positions approximate; credit the Corps' map."
   }
  }
 }
