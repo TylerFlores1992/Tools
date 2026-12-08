@@ -1154,3 +1154,19 @@ crediting the map and labelling positions approximate. Checked 2026-12-08:
   campground page (`https://www.fs.usda.gov/r05/inyo/recreation/gull-lake-campground`) and its maps
   and guides (`https://www.fs.usda.gov/r05/inyo/maps-guides`: motor vehicle use maps and area
   camping guides, no June Lake campground plan) have no plan with site numbers. Nothing placed.
+
+### Fix-up 41, lidar round (2026-12-08, owner: yes)
+Selection, fixed before any result (`specs/fixup-41-lidar.json`): 33 canopy-held maps whose notes
+show no check over the lidar point clouds; 7 skipped (3 done in fix-up 41, 4 whose problem isn't lanes).
+Checked so far over USGS 3DEP point clouds (`GROUND=intensity`, then relief): 16.
+- **Traced and now usable (4), reopened for the owner:** Berry Bend (233425, the C area, 2023
+  lidar, 5.4 points/m²), Potwisha (249979, ring and middle lanes, 2022, 5.9), Campbell Creek
+  (10299335, the lane past all six sites, 2021, 1.6 but unbroken) and, earlier, Christopher Creek.
+  Each checked over the intensity after the rebuild (within about 3 m).
+- **Lanes show plainly but not traced this round (6):** Seven Points, Kendall and Canal (pull-in
+  spurs, straightforward), Cross Lake, Gunter Hill's east web and Twin Lakes (SC) (dense webs,
+  better with the review page's tracing tool over the lidar), and Wheatland Park's north herringbone.
+- **Nothing to place (6):** Manzanita, Rancheria, Dogwood (outside the survey), Hardin Ridge,
+  Wheeler Gorge; Seawall's D sites are walk-ins (footpaths aren't drawn).
+- **Not reached:** two downloads failed at USGS (Baileys Point 233420, John F Kennedy 232613;
+  retry), and the rest weren't downloaded yet: 233420, 232613, 234004, 233467, 232821, 250032, 232271, 232669, 232802, 232513, 233830, 233911, 233910, 232088, 119140, 232528.

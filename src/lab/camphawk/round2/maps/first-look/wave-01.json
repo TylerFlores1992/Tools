@@ -129,8 +129,8 @@
    "note": "The Forest Service roads follow the loops on both sides of the lake, and the sites sit beside them under the pines."
   },
   "232037": {
-   "call": "unsure",
-   "note": "The roads match the visible pavement (zoomed), and the sites on the east spurs sit on pads. Sites 071 to 080 and 081 to 088 sit 20 to 60 m from any lane, under trees, with no pads showing: walk-in sites or misplaced points can't be told apart from the photo."
+   "call": "hold",
+   "note": "Lidar round (2026-12-08): the 2024 survey covers only the north tip; 071 to 088 are outside it. Unchanged; still held."
   },
   "232874": {
    "call": "good",
@@ -173,8 +173,8 @@
    "note": "The three loops follow the visible lanes. Three lanes that show are missing: the one along the south sites (029 to 035), the short one through the middle (053 to 058), and the east row (072 to 079)."
   },
   "232056": {
-   "call": "unsure",
-   "note": "Zoomed: the road follows the pads along 135 to 151, but in the middle loops (084 to 134) the sites sit 30 to 80 m off the drawn road under full summer canopy, and the spurs to them don't show. RIDB also files this Indiana campground under Maine (left as published)."
+   "call": "hold",
+   "note": "Lidar round (2026-12-08): the 2017 lidar shows the drawn roads on their bands but no lanes to the middle loops (084 to 134). Unchanged; still held."
   },
   "232273": {
    "call": "good",
@@ -217,8 +217,8 @@
    "note": "Not one campground: dispersed river sites spread over 35 km of the Au Sable, with no roads. A site map can't show them at a readable size. Waits for the split-listing design."
   },
   "232138": {
-   "call": "unsure",
-   "note": "The lower loop and the road up the canyon follow visible lanes, and sites 002 to 033 and 054 to 071 line them. Sites 036 to 053, on the slope north of the canyon road, sit 30 to 60 m off any drawn road, and no lane to them shows through the oaks."
+   "call": "hold",
+   "note": "Lidar round (2026-12-08): over the 2018 lidar (3.6 ground points per m²) no lane shows to 036 to 053 on the slope north of the canyon road. Unchanged; still held."
   },
   "231880": {
    "call": "good",
@@ -234,7 +234,7 @@
   },
   "232815": {
    "call": "hold",
-   "note": "About a third of the sites (004 to 010, 022 to 026, 076 to 093) sit in the middle of the forest 40 to 100 m from any drawn road, and under the dense pines no lane to them shows."
+   "note": "Lidar round (2026-12-08): over the 2022 lidar (5.5 ground points per m²) the drawn loops sit on their bands, but no lane shows to 004 to 010, 022 to 026 or 076 to 093. Unchanged; still held."
   },
   "232782": {
    "call": "unsure",
@@ -374,7 +374,7 @@
   },
   "232615": {
    "call": "hold",
-   "note": "The north loop and the south loop are drawn and fit. The middle of the campground (045 to 077) has no road, and only short stretches of lane show through the canopy. 001 to 007 sit across the creek from the drawn road."
+   "note": "Lidar round (2026-12-08): the 2023 lidar (3.4 ground points per m²) shows the middle's west lane and its branches past 045 to 077 as plain bands, none drawn. A candidate for tracing; not traced in this round. Still held."
   },
   "233504": {
    "call": "usable",
@@ -386,7 +386,7 @@
   },
   "232541": {
    "call": "hold",
-   "note": "The road out to the point (084 to 110) is drawn, and so are the west loop (001 to 020) and the south loop (111 to 117). Zoomed on a 10 m grid, the lanes to 022 to 035 and through the middle (036 to 083) don't show through the canopy except in short pieces, so nothing could be traced, and those sites sit 30 to 80 m from any road."
+   "note": "Lidar round (2026-12-08): the 2020 lidar (2.5 ground points per m²) shows the branching pull-in lanes to 022 to 035 and 036 to 067 plainly, none drawn. A candidate for tracing; not traced in this round. Still held."
   },
   "233483": {
    "call": "usable",
