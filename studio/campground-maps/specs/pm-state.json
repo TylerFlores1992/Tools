@@ -45,5 +45,19 @@
   ],
   "notReached": ["usd-il-morrison-rockwood", "usd-il-prophetstown", "usd-il-ramsey-lake", "usd-il-randolph-county", "usd-il-red-hills", "usd-il-sam-parr-state-fish-wildlife-area", "usd-il-sand-ridge-state-forest", "usd-il-sangchris-lake", "usd-il-siloam-springs", "usd-il-stephen-a-forbes-oak-ridge-south-sites-1-to-52", "usd-il-walnut-point", "usd-il-weldon-springs", "usd-il-white-pines-forest", "usd-il-wolf-creek", "usd-il-dixon-springs", "usd-il-kankakee-river-potawatomi", "usd-il-kankakee-river-davis-creek"]
  },
+ "giantCity": {
+  "id": "usd-il-giant-city",
+  "approved": true,
+  "lidar": "Fetched for the family campground alone (a 600 m frame at -89.168256, 37.60428; cached as .cache/pointcloud/ridb-pm-giant-family): IL_22County_5_D25, QL1, flown 2025-02-03..05-09, 17.05 ground points/m2, 4 LAZ tiles from rockyweb (669 MB, 36 minutes at about 0.33 MB/s).",
+  "parkMap": {"name": "Illinois DNR Giant City State Park visitor map", "url": "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/parks/documents/giantcitysitemap.pdf", "read": "2026-12-08", "use": "park-wide roads and trails only: no campground plan, no site numbers"},
+  "call": "not traced; the map is unchanged (still approved as usable)",
+  "why": "Every lane of the family campground shows crisply in the 2025 intensity (the main road, the 001-010 loop, the west web of pull-throughs 011-033, the 034-047 ladder, the 048-065 loop and the 068-085 loop), and every site sits beside a lane. A first trace read off 10 m grids missed lanes by 5-15 m in places when overlaid, so it was not written. The web is dense: the review page's tracing tool over the lidar (GROUND=intensity), or a session on a 5 m grid per block (estimate 45 minutes), will do it. The lidar is cached, so no download is needed."
+ },
+ "minutes": {
+  "total": "about 3.5 hours",
+  "csp-gold-bluffs-beach": 25,
+  "lookedAtNotPlaced": "California: 10 areas at 5-45 minutes each; Illinois relooks 5 minutes each; Giant City 36 minutes of lidar download and 20 of tracing",
+  "yield": "California: 24 of the 1,504 no-point units placed (1 of 92 areas); 9 more areas looked at and left, each with its reason. Illinois: 2 unsure maps now usable on a zoomed look. No approved map changed."
+ },
  "changedApproved": []
 }
