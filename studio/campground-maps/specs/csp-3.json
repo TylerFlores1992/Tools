@@ -1487,5 +1487,918 @@
    "park": "Tolowa Dunes SP",
    "units": 6
   }
- ]
+ ],
+ "results": {
+  "built": "2026-12-08",
+  "summary": {
+   "ready": 32,
+   "review": 22,
+   "notDrawn": 8,
+   "failed": 0
+  },
+  "firstLook": {
+   "usable": 43,
+   "good": 5,
+   "hold": 13,
+   "unsure": 1
+  },
+  "rcMatch": {
+   "units": 750,
+   "matched": 725,
+   "share": 0.967,
+   "ci95Pct": [
+    95,
+    98
+   ]
+  },
+  "traced": [
+   "csp-anza-borrego-desert-tamarisk-grove",
+   "csp-brannan-island-olympic"
+  ],
+  "good": [
+   "csp-el-capitan-lower-section",
+   "csp-van-damme-little-river-spur",
+   "csp-brannan-island-sacramento-group-camping",
+   "csp-providence-mountains",
+   "csp-prairie-creek-redwoods-meadow-cabin-colony"
+  ],
+  "usable": [
+   "csp-russian-gulch",
+   "csp-salt-point-gerstle-cove",
+   "csp-d-l-bliss-lower-pine",
+   "csp-sonoma-coast-wright-s-beach",
+   "csp-anza-borrego-desert-borrego-palm-canyon-2",
+   "csp-anza-borrego-desert-tamarisk-grove",
+   "csp-chino-hills",
+   "csp-clear-lake-cole-creek",
+   "csp-salton-sea-new",
+   "csp-san-clemente-tent-west-section",
+   "csp-tahoe",
+   "csp-mcarthur-burney-falls-mem",
+   "csp-samuel-p-taylor-creekside-loop",
+   "csp-indian-grinding-rock",
+   "csp-clear-lake-lower-bay-view",
+   "csp-d-l-bliss-east-ridge",
+   "csp-mcarthur-burney-falls-memorial-lottery-campsites",
+   "csp-colonel-allensworth",
+   "csp-colusa-sacramento-river",
+   "csp-henry-w-coe",
+   "csp-sue-meg-penn-creek",
+   "csp-morro-bay-morro-lottery",
+   "csp-brannan-island-walk-in",
+   "csp-d-l-bliss-west-ridge",
+   "csp-van-damme-lower-loop",
+   "csp-westport-union-landing",
+   "csp-folsom-lake-beals-point-2",
+   "csp-cuyamaca-rancho-green-valley-horse",
+   "csp-anza-borrego-desert-vern-whitaker-horse",
+   "csp-limekiln-redwood",
+   "csp-brannan-island-olympic",
+   "csp-fremont-peak-valley-view",
+   "csp-mount-tamalpais",
+   "csp-limekiln-ocean",
+   "csp-fremont-peak-oak-point",
+   "csp-lake-perris-group",
+   "csp-clear-lake",
+   "csp-millerton-lake-valley-oak-loop",
+   "csp-angel-island",
+   "csp-refugio-group-camping",
+   "csp-silverwood-lake-group-camping",
+   "csp-morro-bay-group",
+   "csp-mcarthur-burney-falls-memorial-lottery-mini-group"
+  ],
+  "hold": [
+   "csp-d-l-bliss-beach",
+   "csp-mcconnell",
+   "csp-auburn",
+   "csp-montana-de-oro-horse-camps",
+   "csp-portola-redwoods-redwoods-group-camping",
+   "csp-lake-oroville",
+   "csp-mackerricher-cleone-group",
+   "csp-d-l-bliss-group",
+   "csp-doheny-doheny-group",
+   "csp-salt-point-warren-group",
+   "csp-russian-gulch-group-camping",
+   "csp-van-damme-group-camping",
+   "csp-brannan-island-cabin-colony"
+  ],
+  "unsure": [
+   "csp-richardson-grove-madrone-cabin"
+  ],
+  "perMap": [
+   {
+    "id": "csp-russian-gulch",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 25,
+    "units": 25,
+    "share": 1,
+    "ci95Pct": [
+     87,
+     100
+    ]
+   },
+   {
+    "id": "csp-salt-point-gerstle-cove",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 25,
+    "units": 25,
+    "share": 1,
+    "ci95Pct": [
+     87,
+     100
+    ]
+   },
+   {
+    "id": "csp-d-l-bliss-lower-pine",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 24,
+    "units": 24,
+    "share": 1,
+    "ci95Pct": [
+     86,
+     100
+    ]
+   },
+   {
+    "id": "csp-sonoma-coast-wright-s-beach",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 24,
+    "units": 24,
+    "share": 1,
+    "ci95Pct": [
+     86,
+     100
+    ]
+   },
+   {
+    "id": "csp-anza-borrego-desert-borrego-palm-canyon-2",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "tiger",
+    "matched": 23,
+    "units": 24,
+    "share": 0.958,
+    "ci95Pct": [
+     80,
+     99
+    ]
+   },
+   {
+    "id": "csp-anza-borrego-desert-tamarisk-grove",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 23,
+    "units": 23,
+    "share": 1,
+    "ci95Pct": [
+     86,
+     100
+    ]
+   },
+   {
+    "id": "csp-chino-hills",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 15,
+    "units": 23,
+    "share": 0.652,
+    "ci95Pct": [
+     45,
+     81
+    ]
+   },
+   {
+    "id": "csp-el-capitan-lower-section",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "tiger",
+    "matched": 22,
+    "units": 22,
+    "share": 1,
+    "ci95Pct": [
+     85,
+     100
+    ]
+   },
+   {
+    "id": "csp-clear-lake-cole-creek",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 22,
+    "units": 22,
+    "share": 1,
+    "ci95Pct": [
+     85,
+     100
+    ]
+   },
+   {
+    "id": "csp-salton-sea-new",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 21,
+    "units": 22,
+    "share": 0.955,
+    "ci95Pct": [
+     78,
+     99
+    ]
+   },
+   {
+    "id": "csp-san-clemente-tent-west-section",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 22,
+    "units": 22,
+    "share": 1,
+    "ci95Pct": [
+     85,
+     100
+    ]
+   },
+   {
+    "id": "csp-tahoe",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 22,
+    "units": 22,
+    "share": 1,
+    "ci95Pct": [
+     85,
+     100
+    ]
+   },
+   {
+    "id": "csp-mcarthur-burney-falls-mem",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 22,
+    "units": 22,
+    "share": 1,
+    "ci95Pct": [
+     85,
+     100
+    ]
+   },
+   {
+    "id": "csp-d-l-bliss-beach",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 21,
+    "units": 21,
+    "share": 1,
+    "ci95Pct": [
+     85,
+     100
+    ]
+   },
+   {
+    "id": "csp-samuel-p-taylor-creekside-loop",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 21,
+    "units": 21,
+    "share": 1,
+    "ci95Pct": [
+     85,
+     100
+    ]
+   },
+   {
+    "id": "csp-indian-grinding-rock",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 20,
+    "units": 20,
+    "share": 1,
+    "ci95Pct": [
+     84,
+     100
+    ]
+   },
+   {
+    "id": "csp-clear-lake-lower-bay-view",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 18,
+    "units": 18,
+    "share": 1,
+    "ci95Pct": [
+     82,
+     100
+    ]
+   },
+   {
+    "id": "csp-d-l-bliss-east-ridge",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 18,
+    "units": 18,
+    "share": 1,
+    "ci95Pct": [
+     82,
+     100
+    ]
+   },
+   {
+    "id": "csp-mcarthur-burney-falls-memorial-lottery-campsites",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 18,
+    "units": 18,
+    "share": 1,
+    "ci95Pct": [
+     82,
+     100
+    ]
+   },
+   {
+    "id": "csp-mcconnell",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 17,
+    "units": 17,
+    "share": 1,
+    "ci95Pct": [
+     82,
+     100
+    ]
+   },
+   {
+    "id": "csp-colonel-allensworth",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 14,
+    "units": 16,
+    "share": 0.875,
+    "ci95Pct": [
+     64,
+     97
+    ]
+   },
+   {
+    "id": "csp-colusa-sacramento-river",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 12,
+    "units": 15,
+    "share": 0.8,
+    "ci95Pct": [
+     55,
+     93
+    ]
+   },
+   {
+    "id": "csp-henry-w-coe",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 15,
+    "units": 15,
+    "share": 1,
+    "ci95Pct": [
+     80,
+     100
+    ]
+   },
+   {
+    "id": "csp-sue-meg-penn-creek",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 14,
+    "units": 15,
+    "share": 0.933,
+    "ci95Pct": [
+     70,
+     99
+    ]
+   },
+   {
+    "id": "csp-auburn",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 15,
+    "units": 15,
+    "share": 1,
+    "ci95Pct": [
+     80,
+     100
+    ]
+   },
+   {
+    "id": "csp-morro-bay-morro-lottery",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 15,
+    "units": 15,
+    "share": 1,
+    "ci95Pct": [
+     80,
+     100
+    ]
+   },
+   {
+    "id": "csp-brannan-island-walk-in",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 13,
+    "units": 13,
+    "share": 1,
+    "ci95Pct": [
+     77,
+     100
+    ]
+   },
+   {
+    "id": "csp-d-l-bliss-west-ridge",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 13,
+    "units": 13,
+    "share": 1,
+    "ci95Pct": [
+     77,
+     100
+    ]
+   },
+   {
+    "id": "csp-van-damme-lower-loop",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 13,
+    "units": 13,
+    "share": 1,
+    "ci95Pct": [
+     77,
+     100
+    ]
+   },
+   {
+    "id": "csp-westport-union-landing",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 13,
+    "units": 13,
+    "share": 1,
+    "ci95Pct": [
+     77,
+     100
+    ]
+   },
+   {
+    "id": "csp-folsom-lake-beals-point-2",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 13,
+    "units": 13,
+    "share": 1,
+    "ci95Pct": [
+     77,
+     100
+    ]
+   },
+   {
+    "id": "csp-cuyamaca-rancho-green-valley-horse",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 12,
+    "units": 12,
+    "share": 1,
+    "ci95Pct": [
+     76,
+     100
+    ]
+   },
+   {
+    "id": "csp-van-damme-little-river-spur",
+    "verdict": "review",
+    "look": "good",
+    "roads": "osm",
+    "matched": 12,
+    "units": 12,
+    "share": 1,
+    "ci95Pct": [
+     76,
+     100
+    ]
+   },
+   {
+    "id": "csp-anza-borrego-desert-vern-whitaker-horse",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 11,
+    "units": 11,
+    "share": 1,
+    "ci95Pct": [
+     74,
+     100
+    ]
+   },
+   {
+    "id": "csp-limekiln-redwood",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 11,
+    "units": 11,
+    "share": 1,
+    "ci95Pct": [
+     74,
+     100
+    ]
+   },
+   {
+    "id": "csp-brannan-island-olympic",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 10,
+    "units": 10,
+    "share": 1,
+    "ci95Pct": [
+     72,
+     100
+    ]
+   },
+   {
+    "id": "csp-fremont-peak-valley-view",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 10,
+    "units": 10,
+    "share": 1,
+    "ci95Pct": [
+     72,
+     100
+    ]
+   },
+   {
+    "id": "csp-mount-tamalpais",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 9,
+    "units": 9,
+    "share": 1,
+    "ci95Pct": [
+     70,
+     100
+    ]
+   },
+   {
+    "id": "csp-limekiln-ocean",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 7,
+    "units": 7,
+    "share": 1,
+    "ci95Pct": [
+     65,
+     100
+    ]
+   },
+   {
+    "id": "csp-fremont-peak-oak-point",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 7,
+    "units": 7,
+    "share": 1,
+    "ci95Pct": [
+     65,
+     100
+    ]
+   },
+   {
+    "id": "csp-brannan-island-sacramento-group-camping",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 6,
+    "units": 6,
+    "share": 1,
+    "ci95Pct": [
+     61,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-perris-group",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 6,
+    "units": 6,
+    "share": 1,
+    "ci95Pct": [
+     61,
+     100
+    ]
+   },
+   {
+    "id": "csp-montana-de-oro-horse-camps",
+    "verdict": "not-drawn",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 1,
+    "units": 6,
+    "share": 0.167,
+    "ci95Pct": [
+     3,
+     56
+    ]
+   },
+   {
+    "id": "csp-clear-lake",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 6,
+    "units": 6,
+    "share": 1,
+    "ci95Pct": [
+     61,
+     100
+    ]
+   },
+   {
+    "id": "csp-millerton-lake-valley-oak-loop",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 6,
+    "units": 6,
+    "share": 1,
+    "ci95Pct": [
+     61,
+     100
+    ]
+   },
+   {
+    "id": "csp-providence-mountains",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 5,
+    "units": 5,
+    "share": 1,
+    "ci95Pct": [
+     57,
+     100
+    ]
+   },
+   {
+    "id": "csp-portola-redwoods-redwoods-group-camping",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 4,
+    "units": 4,
+    "share": 1,
+    "ci95Pct": [
+     51,
+     100
+    ]
+   },
+   {
+    "id": "csp-richardson-grove-madrone-cabin",
+    "verdict": "review",
+    "look": "unsure",
+    "roads": "osm",
+    "matched": 4,
+    "units": 4,
+    "share": 1,
+    "ci95Pct": [
+     51,
+     100
+    ]
+   },
+   {
+    "id": "csp-prairie-creek-redwoods-meadow-cabin-colony",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "nps",
+    "matched": 4,
+    "units": 4,
+    "share": 1,
+    "ci95Pct": [
+     51,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-oroville",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "none",
+    "matched": 2,
+    "units": 4,
+    "share": 0.5,
+    "ci95Pct": [
+     15,
+     85
+    ]
+   },
+   {
+    "id": "csp-angel-island",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 3,
+    "units": 3,
+    "share": 1,
+    "ci95Pct": [
+     44,
+     100
+    ]
+   },
+   {
+    "id": "csp-refugio-group-camping",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 2,
+    "units": 3,
+    "share": 0.667,
+    "ci95Pct": [
+     21,
+     94
+    ]
+   },
+   {
+    "id": "csp-silverwood-lake-group-camping",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 3,
+    "units": 3,
+    "share": 1,
+    "ci95Pct": [
+     44,
+     100
+    ]
+   },
+   {
+    "id": "csp-mackerricher-cleone-group",
+    "verdict": "not-drawn",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 1,
+    "units": 2,
+    "share": 0.5,
+    "ci95Pct": [
+     9,
+     91
+    ]
+   },
+   {
+    "id": "csp-morro-bay-group",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 2,
+    "units": 2,
+    "share": 1,
+    "ci95Pct": [
+     34,
+     100
+    ]
+   },
+   {
+    "id": "csp-mcarthur-burney-falls-memorial-lottery-mini-group",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 2,
+    "units": 2,
+    "share": 1,
+    "ci95Pct": [
+     34,
+     100
+    ]
+   },
+   {
+    "id": "csp-d-l-bliss-group",
+    "verdict": "not-drawn",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 1,
+    "units": 1,
+    "share": 1,
+    "ci95Pct": [
+     21,
+     100
+    ]
+   },
+   {
+    "id": "csp-doheny-doheny-group",
+    "verdict": "not-drawn",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 1,
+    "units": 1,
+    "share": 1,
+    "ci95Pct": [
+     21,
+     100
+    ]
+   },
+   {
+    "id": "csp-salt-point-warren-group",
+    "verdict": "not-drawn",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 1,
+    "units": 1,
+    "share": 1,
+    "ci95Pct": [
+     21,
+     100
+    ]
+   },
+   {
+    "id": "csp-russian-gulch-group-camping",
+    "verdict": "not-drawn",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 1,
+    "units": 1,
+    "share": 1,
+    "ci95Pct": [
+     21,
+     100
+    ]
+   },
+   {
+    "id": "csp-van-damme-group-camping",
+    "verdict": "not-drawn",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 1,
+    "units": 1,
+    "share": 1,
+    "ci95Pct": [
+     21,
+     100
+    ]
+   },
+   {
+    "id": "csp-brannan-island-cabin-colony",
+    "verdict": "not-drawn",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 1,
+    "units": 1,
+    "share": 1,
+    "ci95Pct": [
+     21,
+     100
+    ]
+   }
+  ]
+ },
+ "noPointsDecision": {
+  "checked": "2026-12-08",
+  "placed": 0,
+  "leftNotDrawn": 46,
+  "units": 998,
+  "why": "RC map pictures still answer 404 (cali-content.usedirect.com, e.g. California/Facilities/BB_3_Lower_Blooms_100_138.jpg under /Images/, /images/ and the bare path, with a browser agent and RC referer). NAIP shows pads, never site numbers, so no pad can be tied to a number unambiguously: none hand-placed; every area stays \"We haven't drawn a map of X yet\"."
+ }
 }
