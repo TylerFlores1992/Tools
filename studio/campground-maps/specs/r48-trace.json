@@ -25,6 +25,19 @@
     "after": 11
    },
    "minutes": 35
+  },
+  "233814": {
+   "name": "NOTREBES BEND PARK",
+   "was": "hold",
+   "call": "hold",
+   "traced": "3 lanes over the 2024 lidar relief (AR_Eastern_7_D23, 8.6 ground points per m2, from the EPT bucket in 27 s)",
+   "check": "Rebuilt and overlaid on the relief on 5 m grids: the C loop's east lane and the C10 spur sit on the crowned band (within about 2 m); the top lane sits on a fainter band, within about 3 m.",
+   "note": "Improved: the C loop's top lane (by C16 and C15), its east lane past C13, C12 and C11, and the spur to C10 are now drawn from the 2024 relief, which shows them plainly at 5 m; sites more than 40 m from a road fell from 10 to 1 of 30. Still held: the lane's way south past C09 to C05 to the B-C road doesn't show, so C05-C09 sit 25-52 m from a road with no lane, and the Census road through the B loop runs 5-8 m west of the crowned band the relief shows.",
+   "farOver40m": {
+    "before": 10,
+    "after": 1
+   },
+   "minutes": 20
   }
  }
 }
