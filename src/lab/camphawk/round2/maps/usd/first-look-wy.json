@@ -1,0 +1,113 @@
+{
+ "version": 1,
+ "state": "WY",
+ "by": "usd-3 (state-parks worker 3)",
+ "on": "2026-12-08",
+ "how": "Every map over the NAIP photo (aerial-grid.mjs), whole frame; frames over about 1 km zoomed where the sites cluster. Calls: good, usable, unsure, hold.",
+ "looks": {
+  "usd-wy-boysen-cottonwood-bay-group-site": {
+   "call": "usable",
+   "note": "Both group pads with their shelters are where the photo shows them; no lane reaches them on the map. A trace was tried and taken back: over the photo it cut across open sand, not along a track."
+  },
+  "usd-wy-boysen-lakeside": {
+   "call": "usable",
+   "note": "Sites and the two camp shacks on open sand by the shore; the drawn lanes only roughly follow the tracks."
+  },
+  "usd-wy-boysen-sand-mesa": {
+   "call": "hold",
+   "note": "Freier Beach and Sand Mesa, one to three sites each 1.1 km apart with empty shore between: not one campground."
+  },
+  "usd-wy-boysen-sandy-hills": {
+   "call": "hold",
+   "note": "Seven primitive shoreline sites over 1.7 km, most off any drawn road: dispersed camping, not a campground map."
+  },
+  "usd-wy-boysen-tamarask": {
+   "call": "usable",
+   "note": "Tamarask sits on its drawn lanes at the south end; Brannon is in the north-west corner, a private marina between."
+  },
+  "usd-wy-boysen-tough-creek": {
+   "call": "good",
+   "note": "Sites sit on the pads and pull-offs along the drawn peninsula lanes; the beach sites 271-276 sit on open sand between lanes, as the photo shows."
+  },
+  "usd-wy-boysen-upper-wind-river": {
+   "call": "good",
+   "note": "Both camps sit on the pads along their drawn loops under the cottonwoods (whole frame, 50 m grid); the lodging is beside the lower loop."
+  },
+  "usd-wy-buffalo-bill-lake-shore": {
+   "call": "good",
+   "note": "All three lakeshore loops drawn; sites on the pads beside them."
+  },
+  "usd-wy-buffalo-bill-north-fork": {
+   "call": "usable",
+   "note": "Zoomed: the loops and pads match. Traced over NAIP the herringbone lane past 89-112 and the Stagecoach cabins loop; checked over the photo after the rebuild (on the gravel within about 5 m)."
+  },
+  "usd-wy-curt-gowdy": {
+   "call": "usable",
+   "note": "Zoomed on the north and south shores (20 m grid): sites sit on pads along the drawn roads; the T14-T17 tent sites are up the canyon on a trail, far from any road by design."
+  },
+  "usd-wy-curt-gowdy-crystal": {
+   "call": "good",
+   "note": "Crystal and Twin Lakes sites sit on the shore pads along the drawn shore road."
+  },
+  "usd-wy-glendo-bennett-hill": {
+   "call": "usable",
+   "note": "Sites sit on the gravel pads and circles, but the roads are TIGER's and cross open ground: the lanes show plainly on the photo and need tracing (a dense web; the review page's tool)."
+  },
+  "usd-wy-glendo-elkhorn": {
+   "call": "usable",
+   "note": "Sites by the shore. Traced over NAIP the shoreline track past EH06-EH10 and the spur to EH05; checked after the rebuild (within about 5 m). The tent sites' faint tracks left out."
+  },
+  "usd-wy-glendo-reno-cove": {
+   "call": "usable",
+   "note": "Reno Cove sits on its drawn lanes; Red Hills (zoomed: RH06-RH22), Soldier Rock and Custer Cove sit beside dirt tracks OpenStreetMap lacks: trace before review."
+  },
+  "usd-wy-glendo-sandy-beach-dune": {
+   "call": "good",
+   "note": "Zoomed on Sandy Beach (20 m grid): its sites sit beside the drawn beach lane under the trees; Indian Point and Broken Arrow sit on their lanes at the whole-frame view."
+  },
+  "usd-wy-glendo-two-moon": {
+   "call": "good",
+   "note": "Sites on the pads along the drawn loops; a few short spurs in the west part not drawn."
+  },
+  "usd-wy-glendo-whiskey-gulch": {
+   "call": "usable",
+   "note": "Whiskey Gulch and Sagebrush sit on their drawn lanes (zoomed on Whiskey Gulch); Mule Hill's shore sites at the north-west edge sit by a track that is not drawn."
+  },
+  "usd-wy-guernsey-fish-canyon": {
+   "call": "unsure",
+   "note": "Seven small camps round the reservoir over 2.9 km; sites beside the shore roads at this scale, not zoomed camp by camp. Davis Bay's four sites share one point."
+  },
+  "usd-wy-guernsey-long-canyon": {
+   "call": "usable",
+   "note": "Sites on the pads round the drawn lanes; the lane among L160-L170 is under trees and not drawn."
+  },
+  "usd-wy-guernsey-sandy-beach": {
+   "call": "good",
+   "note": "Four camps along the north shore; every site on the pads beside the drawn lanes."
+  },
+  "usd-wy-guernsey-skyline": {
+   "call": "good",
+   "note": "TIGER's loop is within a few metres of the gravel loop; sites on its pads."
+  },
+  "usd-wy-keyhole-cottonwood": {
+   "call": "good",
+   "note": "Zoomed on Cottonwood and Homestead (20 m grid): lanes drawn, sites on the pads; two short inner lanes in Cottonwood not drawn."
+  },
+  "usd-wy-keyhole-coulter-bay": {
+   "call": "hold",
+   "note": "The west shore sites sit on their drawn track, but CB01-CB17 sit on open grass with no pad or track on the photo, and the gravel pull-throughs by CB18-CB20 are not drawn."
+  },
+  "usd-wy-medicine-lodge": {
+   "call": "usable",
+   "note": "Three camps strung 1 km along the creek road; sites beside it, 16-21 under the cottonwoods west of the road where no lane shows."
+  },
+  "usd-wy-seminoe": {
+   "call": "usable",
+   "note": "North Red Hills sits on its drawn grid; South Red Hills and Sunshine Beach sites sit beside dirt tracks only partly drawn."
+  },
+  "usd-wy-sinks-canyon": {
+   "call": "usable",
+   "note": "Zoomed on Popo Agie (10 m grid): sites under the trees between the drawn lane and the river; Sawmill is 2.3 km up the canyon (two areas)."
+  }
+ }
+}

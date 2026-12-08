@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { placedUnits } from "../studio/campground-maps/usd.mjs";
-import { ridbRowsOf, usdCredits } from "../studio/campground-maps/build-usd.mjs";
+import { loopAwareNames, ridbRowsOf, usdCredits } from "../studio/campground-maps/build-usd.mjs";
+import { clusterAreas, loopName, mergeWhileFits } from "../studio/campground-maps/usd-plan.mjs";
 import { fitReport, fitTransform } from "../studio/campground-maps/georef.mjs";
 
 // Unit shapes as usd.mjs reads them from a UseDirect portal's grid (Missouri, Arizona, 2026-12-08).
@@ -85,4 +86,34 @@ test("a misplaced control point shows in its residual, held-out error and the ch
 test("too few control points is an error, not a guess", () => {
   assert.throws(() => fitTransform(cps.slice(0, 2), "affine"));
   assert.throws(() => fitTransform(cps.slice(0, 3), "projective"));
+});
+
+test("a number two loops sell gets its loop in front; a unique number keeps its name", () => {
+  const names = loopAwareNames([
+    { code: "05", loop: "Arch Rock" }, { code: "05", loop: "Atlatl Rock" },
+    { code: "30", loop: "Atlatl Rock" }, { code: "12", loop: "Arch Rock" },
+  ]);
+  assert.deepEqual(names, ["Arch Rock 05", "Atlatl Rock 05", "30", "12"]);
+});
+
+test("a number repeated inside one loop is not renamed (no loop to tell them apart)", () => {
+  assert.deepEqual(loopAwareNames([{ code: "7", loop: "Campground 1" }, { code: "7", loop: "Campground 1" }]), ["7", "7"]);
+});
+
+test("a facility name becomes a loop name without its site range or 'Campground'", () => {
+  assert.equal(loopName("Campground 1 (sites 1-6 and 42-77)"), "Campground 1");
+  assert.equal(loopName("Hermitage Campground (Loops 100 and 300)"), "Hermitage");
+  assert.equal(loopName("Atlatl Rock Campground"), "Atlatl Rock");
+  assert.equal(loopName("Campground"), "Campground");
+  assert.equal(loopName("Horsethief Gultch Campground- Lower Loop"), "Lower Loop");
+});
+
+// Two areas 1 km apart and one 4 km off: the near pair is one group, and merging stops at the box limit.
+const area = (id: number, lon: number) => ({ id, pts: [[lon, 43], [lon + 0.0005, 43]] });
+test("areas whose sites are near each other share a map; far ones don't", () => {
+  const groups = clusterAreas([area(1, -105), area(2, -104.988), area(3, -104.94)]);
+  assert.deepEqual(groups.map((g: { id: number }[]) => g.map((a) => a.id).sort()), [[1, 2], [3]]);
+  assert.equal(mergeWhileFits(groups, 6000, 5000).length, 1);
+  assert.equal(mergeWhileFits(groups, 4000, 5000).length, 2, "the box limit stops a merge");
+  assert.equal(mergeWhileFits(groups, 6000).length, 2, "groups 3.9 km apart stay apart");
 });

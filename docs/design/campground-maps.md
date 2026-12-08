@@ -1328,3 +1328,43 @@ FL 140 / 173, IL 70 / 283, MO 47 / 165, NV 25 / 85, WY 11 / 103 (portal route: ~
 facilities include shelters and day use), AZ 20 / 62 (by hand), VA 39 / 196 (blocked). At ~10
 minutes a park plus tracing where OSM has no lanes (3 of 10 pilots), the five portal states are
 roughly 60-80 hours of first looks and traces; the builds themselves are minutes. Not scaled up.
+
+### usd-3: Missouri, Nevada and Wyoming, every overnight campground (2026-12-08, owner: yes)
+**Sources (read 2026-12-08):** each portal's facility list (`<rdr>/fd/places`, `/fd/facilities`)
+and each facility's unit list (`<rdr>/search/grid`, night 2027-01-07, in-season or not): Missouri
+State Parks `https://msprdr.usedirect.com/MSPRDR/rdr` (icampmo1.usedirect.com), Nevada State Parks
+`https://nevadardr.usedirect.com/nevadardr/rdr` (reservenevada.com), Wyoming State Parks
+`https://wyordr.usedirect.com/wyomingrdr/rdr` (reserve.wyoming.gov). 230 grids read one at a time,
+1.5 s apart, all cached; no 403 or 429. Every map credits the state and its booking site; roads,
+water and the rest as a Recreation.gov map (OSM credited where used). Photo: NAIP.
+
+**What was built** (`usd-plan.mjs` → `specs/usd-3.json`; `build-usd.mjs`; manifests
+`public/private/camphawk/maps/waves/usd-{mo,nv,wy}.json`; first looks
+`src/lab/camphawk/round2/maps/usd/first-look-{mo,nv,wy}.json`): every web-bookable facility not
+flagged day use / wedding / rental (FacilityBehaviourType 2-4) and not named shelter, pavilion,
+picnic, ramada, parking, backcountry or dispersed; one map a park, or a map a cluster of areas
+(nearest sites within 1.5 km, the map's sites within 3 km) where a park spreads wider. Facilities
+with no unit or no unit with its own point were left out (listed in the spec's `notBuilt`).
+Loop-aware names (owner): a number two loops sell shows as "Arch Rock 05" (`number` keeps "05").
+
+| State | Maps | Units | Automatic check | First look: good / usable / unsure / hold |
+|---|---|---|---|---|
+| MO | 44 | 3,607 | 31 ready, 13 review | 29 / 10 / 3 / 2 |
+| NV | 24 | 674 | 9 ready, 15 review | 9 / 13 / 0 / 2 |
+| WY | 26 | 1,514 | 8 ready, 18 review | 9 / 13 / 1 / 3 |
+
+- **No map put a site visibly in the wrong place** except St. Francois's sites 200-338 (MO), which
+  sit on an open field with no pad or lane on the photo (likely newer than it): split onto a map of
+  their own and held, so the rest of the park's map stands.
+- **Held:** Boysen's Sandy Hills and Freier Beach/Sand Mesa (dispersed shoreline, not campgrounds),
+  Keyhole's Coulter Bay (CB01-CB17 on open grass), Spooner Lake's backcountry camps and cabins, Lake of
+  the Ozarks' outpost cabins (in woods, uncheckable), St. Francois 200s.
+- **Traced over NAIP and checked after the rebuild (3):** Buffalo Bill North Fork (herringbone
+  lane, cabin loop), Glendo Elkhorn (shore track), Dayton (campground loop). One trace (Boysen
+  Cottonwood Bay) was taken back: over the photo it crossed open sand.
+- **Still to trace (lanes show):** Glendo Reno Cove's Red Hills / Soldier Rock / Custer Cove tracks,
+  Glendo Bennett Hill (TIGER web), Rye Patch Lower, South Fork East's west row, Seminoe's south tracks.
+- **Canopy, a lidar look would settle:** Battle of Athens, St. Joe equestrian, Trail of Tears'
+  Lake Boutin, Roaring River, Graham Cave, Watkins Mill (MO).
+- **Minutes:** builds about 1 s a map (cached grids, OSM from the API); first looks 2-4 minutes a
+  map, 10 where zoomed; ~94 maps in one session.

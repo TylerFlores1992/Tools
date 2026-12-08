@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "map": "ridb-usd-wy-glendo-elkhorn",
+ "traced": "2026-12-08",
+ "by": "usd-3 (state-parks worker 3)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -105.0311948,
+     42.5589736
+    ],
+    [
+     -105.0310121,
+     42.5591176
+    ],
+    [
+     -105.030525,
+     42.5592706
+    ],
+    [
+     -105.0300379,
+     42.5593966
+    ],
+    [
+     -105.0295508,
+     42.5594866
+    ],
+    [
+     -105.0290637,
+     42.5595766
+    ],
+    [
+     -105.0285766,
+     42.5596577
+    ],
+    [
+     -105.0280895,
+     42.5597567
+    ],
+    [
+     -105.0276268,
+     42.5598557
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -105.0332771,
+     42.5589646
+    ],
+    [
+     -105.0337155,
+     42.5589466
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Traced over NAIP: the shoreline track past EH06-EH10 and the short spur to EH05. The faint tracks to EH04 and the TE tent sites were left out (too faint to place)."
+}

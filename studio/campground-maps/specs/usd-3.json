@@ -1,0 +1,3146 @@
+{
+ "version": 1,
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "wy-boysen-tough-creek",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Tough Creek, Tough Creek Lodging",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 306,
+     "loop": "Tough Creek"
+    },
+    {
+     "id": 388,
+     "loop": "Tough Creek Lodging"
+    }
+   ],
+   "units": 70,
+   "spanM": 1352,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites sit on the pads and pull-offs along the drawn peninsula lanes; the beach sites 271-276 sit on open sand between lanes, as the photo shows."
+   }
+  },
+  {
+   "key": "wy-boysen-upper-wind-river",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Lower Wind River, Upper Wind River, UWR Lodging & Wall Tents",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 301,
+     "loop": "Lower Wind River"
+    },
+    {
+     "id": 307,
+     "loop": "Upper Wind River"
+    },
+    {
+     "id": 389,
+     "loop": "UWR Lodging & Wall Tents"
+    }
+   ],
+   "units": 65,
+   "spanM": 1595,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "Both camps sit on the pads along their drawn loops under the cottonwoods (whole frame, 50 m grid); the lodging is beside the lower loop."
+   }
+  },
+  {
+   "key": "wy-boysen-tamarask",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Brannon, Tamarask, Brannon Lodging",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 296,
+     "loop": "Brannon"
+    },
+    {
+     "id": 305,
+     "loop": "Tamarask"
+    },
+    {
+     "id": 386,
+     "loop": "Brannon Lodging"
+    }
+   ],
+   "units": 32,
+   "spanM": 1437,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Tamarask sits on its drawn lanes at the south end; Brannon is in the north-west corner, a private marina between."
+   }
+  },
+  {
+   "key": "wy-boysen-lakeside",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Lakeside Lodging, Lakeside",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 300,
+     "loop": "Lakeside Lodging"
+    },
+    {
+     "id": 408,
+     "loop": "Lakeside"
+    }
+   ],
+   "units": 14,
+   "spanM": 221,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "Sites and the two camp shacks on open sand by the shore; the drawn lanes only roughly follow the tracks."
+   }
+  },
+  {
+   "key": "wy-boysen-sandy-hills",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Sandy Hills, South Muddy",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 303,
+     "loop": "Sandy Hills"
+    },
+    {
+     "id": 304,
+     "loop": "South Muddy"
+    }
+   ],
+   "units": 7,
+   "spanM": 1642,
+   "result": {
+    "qa": "review",
+    "firstLook": "hold",
+    "note": "Seven primitive shoreline sites over 1.7 km, most off any drawn road: dispersed camping, not a campground map."
+   }
+  },
+  {
+   "key": "wy-boysen-sand-mesa",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Freier Beach, Sand Mesa",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 298,
+     "loop": "Freier Beach"
+    },
+    {
+     "id": 302,
+     "loop": "Sand Mesa"
+    }
+   ],
+   "units": 4,
+   "spanM": 1075,
+   "result": {
+    "qa": "review",
+    "firstLook": "hold",
+    "note": "Freier Beach and Sand Mesa, one to three sites each 1.1 km apart with empty shore between: not one campground."
+   }
+  },
+  {
+   "key": "wy-boysen-cottonwood-bay-group-site",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Cottonwood Bay Group Site",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 297,
+     "loop": "Cottonwood Bay Group Site"
+    }
+   ],
+   "units": 2,
+   "spanM": 206,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Both group pads with their shelters are where the photo shows them; no lane reaches them on the map. A trace was tried and taken back: over the photo it cut across open sand, not along a track."
+   }
+  },
+  {
+   "key": "wy-buffalo-bill-north-fork",
+   "state": "WY",
+   "route": "portal",
+   "name": "Buffalo Bill State Park: North Fork, Stagecoach Lodging",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 310,
+     "loop": "North Fork"
+    },
+    {
+     "id": 313,
+     "loop": "Stagecoach Lodging"
+    }
+   ],
+   "units": 94,
+   "spanM": 1865,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Zoomed: the loops and pads match. Traced over NAIP the herringbone lane past 89-112 and the Stagecoach cabins loop; checked over the photo after the rebuild (on the gravel within about 5 m)."
+   }
+  },
+  {
+   "key": "wy-buffalo-bill-lake-shore",
+   "state": "WY",
+   "route": "portal",
+   "name": "Buffalo Bill State Park: Lake Shore",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 309,
+     "loop": "Lake Shore"
+    }
+   ],
+   "units": 36,
+   "spanM": 572,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "All three lakeshore loops drawn; sites on the pads beside them."
+   }
+  },
+  {
+   "key": "wy-curt-gowdy",
+   "state": "WY",
+   "route": "portal",
+   "name": "Curt Gowdy State Park: Aspen Grove, Camp Russell, Granite Point, Happy Jack, Jerre's Haven, North Causeway, Sherman Hills, Silver Crown, South Causeway, Tumbleweeds, Twin Bays, Sherman Hills Cabins",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 315,
+     "loop": "Aspen Grove"
+    },
+    {
+     "id": 316,
+     "loop": "Camp Russell"
+    },
+    {
+     "id": 319,
+     "loop": "Granite Point"
+    },
+    {
+     "id": 320,
+     "loop": "Happy Jack"
+    },
+    {
+     "id": 323,
+     "loop": "Jerre's Haven"
+    },
+    {
+     "id": 324,
+     "loop": "North Causeway"
+    },
+    {
+     "id": 325,
+     "loop": "Sherman Hills"
+    },
+    {
+     "id": 326,
+     "loop": "Silver Crown"
+    },
+    {
+     "id": 327,
+     "loop": "South Causeway"
+    },
+    {
+     "id": 328,
+     "loop": "Tumbleweeds"
+    },
+    {
+     "id": 329,
+     "loop": "Twin Bays"
+    },
+    {
+     "id": 391,
+     "loop": "Sherman Hills Cabins"
+    }
+   ],
+   "units": 130,
+   "spanM": 2205,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Zoomed on the north and south shores (20 m grid): sites sit on pads along the drawn roads; the T14-T17 tent sites are up the canyon on a trail, far from any road by design."
+   }
+  },
+  {
+   "key": "wy-curt-gowdy-crystal",
+   "state": "WY",
+   "route": "portal",
+   "name": "Curt Gowdy State Park: Crystal, Twin Lakes",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 317,
+     "loop": "Crystal"
+    },
+    {
+     "id": 401,
+     "loop": "Twin Lakes"
+    }
+   ],
+   "units": 33,
+   "spanM": 946,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Crystal and Twin Lakes sites sit on the shore pads along the drawn shore road."
+   }
+  },
+  {
+   "key": "wy-glendo-sandy-beach-dune",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Broken Arrow, Cottonwood, Indian Point, Sandy Beach Dune, Sandy Beach Willow",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 333,
+     "loop": "Broken Arrow"
+    },
+    {
+     "id": 335,
+     "loop": "Cottonwood"
+    },
+    {
+     "id": 338,
+     "loop": "Indian Point"
+    },
+    {
+     "id": 343,
+     "loop": "Sandy Beach Dune"
+    },
+    {
+     "id": 344,
+     "loop": "Sandy Beach Willow"
+    }
+   ],
+   "units": 125,
+   "spanM": 2779,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "Zoomed on Sandy Beach (20 m grid): its sites sit beside the drawn beach lane under the trees; Indian Point and Broken Arrow sit on their lanes at the whole-frame view."
+   }
+  },
+  {
+   "key": "wy-glendo-two-moon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Two Moon, Two Moon Yurts",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 347,
+     "loop": "Two Moon"
+    },
+    {
+     "id": 394,
+     "loop": "Two Moon Yurts"
+    }
+   ],
+   "units": 85,
+   "spanM": 875,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites on the pads along the drawn loops; a few short spurs in the west part not drawn."
+   }
+  },
+  {
+   "key": "wy-glendo-reno-cove",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Custer Cove, Red Hills, Reno Cove, Soldier Rock",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 336,
+     "loop": "Custer Cove"
+    },
+    {
+     "id": 340,
+     "loop": "Red Hills"
+    },
+    {
+     "id": 341,
+     "loop": "Reno Cove"
+    },
+    {
+     "id": 346,
+     "loop": "Soldier Rock"
+    }
+   ],
+   "units": 69,
+   "spanM": 2270,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Reno Cove sits on its drawn lanes; Red Hills (zoomed: RH06-RH22), Soldier Rock and Custer Cove sit beside dirt tracks OpenStreetMap lacks: trace before review."
+   }
+  },
+  {
+   "key": "wy-glendo-whiskey-gulch",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Mule Hill, Sagebrush, Whiskey Gulch",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 339,
+     "loop": "Mule Hill"
+    },
+    {
+     "id": 342,
+     "loop": "Sagebrush"
+    },
+    {
+     "id": 349,
+     "loop": "Whiskey Gulch"
+    }
+   ],
+   "units": 61,
+   "spanM": 1920,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Whiskey Gulch and Sagebrush sit on their drawn lanes (zoomed on Whiskey Gulch); Mule Hill's shore sites at the north-west edge sit by a track that is not drawn."
+   }
+  },
+  {
+   "key": "wy-glendo-bennett-hill",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Bennett Hill",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 332,
+     "loop": "Bennett Hill"
+    }
+   ],
+   "units": 41,
+   "spanM": 528,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Sites sit on the gravel pads and circles, but the roads are TIGER's and cross open ground: the lanes show plainly on the photo and need tracing (a dense web; the review page's tool)."
+   }
+  },
+  {
+   "key": "wy-glendo-elkhorn",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Elkhorn",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 337,
+     "loop": "Elkhorn"
+    }
+   ],
+   "units": 11,
+   "spanM": 577,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Sites by the shore. Traced over NAIP the shoreline track past EH06-EH10 and the spur to EH05; checked after the rebuild (within about 5 m). The tent sites' faint tracks left out."
+   }
+  },
+  {
+   "key": "wy-guernsey-sandy-beach",
+   "state": "WY",
+   "route": "portal",
+   "name": "Guernsey State Park: Cottonwood Cove, Sandy Point, Sandy Cove, Sandy Beach",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 352,
+     "loop": "Cottonwood Cove"
+    },
+    {
+     "id": 365,
+     "loop": "Sandy Point"
+    },
+    {
+     "id": 364,
+     "loop": "Sandy Cove"
+    },
+    {
+     "id": 363,
+     "loop": "Sandy Beach"
+    }
+   ],
+   "units": 113,
+   "spanM": 1168,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Four camps along the north shore; every site on the pads beside the drawn lanes."
+   }
+  },
+  {
+   "key": "wy-guernsey-fish-canyon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Guernsey State Park: Black Canyon Cove Group Sites, Black Canyon Point, Lower Spotted Tail, Red Cloud, Sitting Bull, Fish Canyon, Fish Canyon Cove, Davis Bay, Guernsey Yurt Area, Deadman Group Sites",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 350,
+     "loop": "Black Canyon Cove Group Sites"
+    },
+    {
+     "id": 351,
+     "loop": "Black Canyon Point"
+    },
+    {
+     "id": 360,
+     "loop": "Lower Spotted Tail"
+    },
+    {
+     "id": 362,
+     "loop": "Red Cloud"
+    },
+    {
+     "id": 409,
+     "loop": "Sitting Bull"
+    },
+    {
+     "id": 355,
+     "loop": "Fish Canyon"
+    },
+    {
+     "id": 356,
+     "loop": "Fish Canyon Cove"
+    },
+    {
+     "id": 353,
+     "loop": "Davis Bay"
+    },
+    {
+     "id": 358,
+     "loop": "Guernsey Yurt Area"
+    },
+    {
+     "id": 354,
+     "loop": "Deadman Group Sites"
+    }
+   ],
+   "units": 49,
+   "spanM": 2826,
+   "result": {
+    "qa": "review",
+    "firstLook": "unsure",
+    "note": "Seven small camps round the reservoir over 2.9 km; sites beside the shore roads at this scale, not zoomed camp by camp. Davis Bay's four sites share one point."
+   }
+  },
+  {
+   "key": "wy-guernsey-long-canyon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Guernsey State Park: Long Canyon",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 359,
+     "loop": "Long Canyon"
+    }
+   ],
+   "units": 27,
+   "spanM": 509,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "Sites on the pads round the drawn lanes; the lane among L160-L170 is under trees and not drawn."
+   }
+  },
+  {
+   "key": "wy-guernsey-skyline",
+   "state": "WY",
+   "route": "portal",
+   "name": "Guernsey State Park: Skyline",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 366,
+     "loop": "Skyline"
+    }
+   ],
+   "units": 12,
+   "spanM": 155,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "TIGER's loop is within a few metres of the gravel loop; sites on its pads."
+   }
+  },
+  {
+   "key": "wy-keyhole-cottonwood",
+   "state": "WY",
+   "route": "portal",
+   "name": "Keyhole State Park: Arch Rock, Tatanka, Tatanka Cabins, Pronghorn, Beach Area, Homestead, Cottonwood, Cottonwood Camp Shacks & Treehouse, Rocky Point, Pat's Point",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 368,
+     "loop": "Arch Rock"
+    },
+    {
+     "id": 376,
+     "loop": "Tatanka"
+    },
+    {
+     "id": 397,
+     "loop": "Tatanka Cabins"
+    },
+    {
+     "id": 374,
+     "loop": "Pronghorn"
+    },
+    {
+     "id": 369,
+     "loop": "Beach Area"
+    },
+    {
+     "id": 372,
+     "loop": "Homestead"
+    },
+    {
+     "id": 370,
+     "loop": "Cottonwood"
+    },
+    {
+     "id": 395,
+     "loop": "Cottonwood Camp Shacks & Treehouse"
+    },
+    {
+     "id": 375,
+     "loop": "Rocky Point"
+    },
+    {
+     "id": 373,
+     "loop": "Pat's Point"
+    }
+   ],
+   "units": 251,
+   "spanM": 2417,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "Zoomed on Cottonwood and Homestead (20 m grid): lanes drawn, sites on the pads; two short inner lanes in Cottonwood not drawn."
+   }
+  },
+  {
+   "key": "wy-keyhole-coulter-bay",
+   "state": "WY",
+   "route": "portal",
+   "name": "Keyhole State Park: Coulter Bay, Coulter Bay Camp Shacks",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 371,
+     "loop": "Coulter Bay"
+    },
+    {
+     "id": 410,
+     "loop": "Coulter Bay Camp Shacks"
+    }
+   ],
+   "units": 44,
+   "spanM": 1110,
+   "result": {
+    "qa": "review",
+    "firstLook": "hold",
+    "note": "The west shore sites sit on their drawn track, but CB01-CB17 sit on open grass with no pad or track on the photo, and the gravel pull-throughs by CB18-CB20 are not drawn."
+   }
+  },
+  {
+   "key": "wy-medicine-lodge",
+   "state": "WY",
+   "route": "portal",
+   "name": "Medicine Lodge State Archaeological Site",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 378,
+     "loop": "Lower"
+    },
+    {
+     "id": 379,
+     "loop": "Middle"
+    },
+    {
+     "id": 380,
+     "loop": "Upper"
+    }
+   ],
+   "units": 28,
+   "spanM": 922,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Three camps strung 1 km along the creek road; sites beside it, 16-21 under the cottonwoods west of the road where no lane shows."
+   }
+  },
+  {
+   "key": "wy-seminoe",
+   "state": "WY",
+   "route": "portal",
+   "name": "Seminoe State Park",
+   "place": 14,
+   "facilities": [
+    {
+     "id": 381,
+     "loop": "North Red Hills"
+    },
+    {
+     "id": 382,
+     "loop": "South Red Hills"
+    },
+    {
+     "id": 383,
+     "loop": "Sunshine Beach"
+    }
+   ],
+   "units": 82,
+   "spanM": 1625,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "North Red Hills sits on its drawn grid; South Red Hills and Sunshine Beach sites sit beside dirt tracks only partly drawn."
+   }
+  },
+  {
+   "key": "wy-sinks-canyon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Sinks Canyon State Park",
+   "place": 15,
+   "facilities": [
+    {
+     "id": 384,
+     "loop": "Popo Agie"
+    },
+    {
+     "id": 385,
+     "loop": "Sawmill"
+    },
+    {
+     "id": 398,
+     "loop": "Popo Agie Yurts"
+    }
+   ],
+   "units": 29,
+   "spanM": 2200,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Zoomed on Popo Agie (10 m grid): sites under the trees between the drawn lane and the river; Sawmill is 2.3 km up the canyon (two areas)."
+   }
+  },
+  {
+   "key": "nv-beaver-dam",
+   "state": "NV",
+   "route": "portal",
+   "name": "Beaver Dam State Park",
+   "place": 1,
+   "facilities": [
+    {
+     "id": 19,
+     "loop": "Campground A"
+    },
+    {
+     "id": 20,
+     "loop": "Campground B"
+    },
+    {
+     "id": 21,
+     "loop": "OHV Accessible Sites"
+    }
+   ],
+   "units": 33,
+   "spanM": 2158,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Zoomed on campgrounds A and B (20 m grid): sites beside the drawn lanes under the junipers; A 01 sits 250 m up the road, and the four OHV sites are 2.3 km south-east at the frame's corner."
+   }
+  },
+  {
+   "key": "nv-berlin-ichthyosaur",
+   "state": "NV",
+   "route": "portal",
+   "name": "Berlin-Ichthyosaur State Park",
+   "place": 2,
+   "facilities": [
+    {
+     "id": 24,
+     "loop": "Loop 1"
+    }
+   ],
+   "units": 14,
+   "spanM": 200,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "Sites on pads round the drawn loop; 05-07 sit on pads about 20 m east of it by a track that is not drawn."
+   }
+  },
+  {
+   "key": "nv-big-bend-of-the-colorado",
+   "state": "NV",
+   "route": "portal",
+   "name": "Big Bend of the Colorado State Recreation Area",
+   "place": 3,
+   "facilities": [
+    {
+     "id": 3,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 82,
+     "loop": "Primitive Camping"
+    }
+   ],
+   "units": 31,
+   "spanM": 413,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Loop 1's sites on the pads inside and along the drawn loops; the primitive sites 1-8 along the outer road."
+   }
+  },
+  {
+   "key": "nv-cathedral-gorge",
+   "state": "NV",
+   "route": "portal",
+   "name": "Cathedral Gorge State Park",
+   "place": 4,
+   "facilities": [
+    {
+     "id": 26,
+     "loop": "Group Use Area"
+    },
+    {
+     "id": 27,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 28,
+     "loop": "Tent Only Sites"
+    }
+   ],
+   "units": 27,
+   "spanM": 292,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Every site on its spur off the drawn loops; the tent sites and group areas by the north lanes."
+   }
+  },
+  {
+   "key": "nv-cave-lake",
+   "state": "NV",
+   "route": "portal",
+   "name": "Cave Lake State Park",
+   "place": 5,
+   "facilities": [
+    {
+     "id": 29,
+     "loop": "Elk Flat"
+    },
+    {
+     "id": 30,
+     "loop": "Group Use Areas"
+    },
+    {
+     "id": 31,
+     "loop": "Lake View"
+    }
+   ],
+   "units": 36,
+   "spanM": 2277,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "Zoomed on both camps (10 m grid): Elk Flat and Lake View sit on their drawn loops and spurs, 2 km apart (two areas)."
+   }
+  },
+  {
+   "key": "nv-dayton",
+   "state": "NV",
+   "route": "portal",
+   "name": "Dayton State Park",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 34,
+     "loop": "Loop 1"
+    }
+   ],
+   "units": 10,
+   "spanM": 137,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Sites under the trees round a gravel loop OpenStreetMap lacks: traced over NAIP and checked after the rebuild (on the gravel; the loop's north end under the trees by 01-04 left out)."
+   }
+  },
+  {
+   "key": "nv-echo-canyon",
+   "state": "NV",
+   "route": "portal",
+   "name": "Echo Canyon State Park",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 37,
+     "loop": "North"
+    },
+    {
+     "id": 38,
+     "loop": "RV"
+    }
+   ],
+   "units": 53,
+   "spanM": 1208,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "The North and RV camps, 1 km apart, each sit on their drawn loop."
+   }
+  },
+  {
+   "key": "nv-fort-churchill-samuel-buckland",
+   "state": "NV",
+   "route": "portal",
+   "name": "Fort Churchill State Historic Park: Samuel Buckland",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 7,
+     "loop": "Samuel Buckland"
+    }
+   ],
+   "units": 20,
+   "spanM": 239,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "Sites on clearings under the cottonwoods; the drawn loop runs between the rows, only roughly on the lanes that show."
+   }
+  },
+  {
+   "key": "nv-fort-churchill-scout-camp",
+   "state": "NV",
+   "route": "portal",
+   "name": "Fort Churchill State Historic Park: Scout Camp",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 80,
+     "loop": "Scout Camp"
+    }
+   ],
+   "units": 1,
+   "spanM": 0,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "One group site inside its drawn loop by the river: a single-unit map."
+   }
+  },
+  {
+   "key": "nv-kershaw-ryan",
+   "state": "NV",
+   "route": "portal",
+   "name": "Kershaw Ryan State Park",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 40,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 41,
+     "loop": "Primitive Camping"
+    }
+   ],
+   "units": 19,
+   "spanM": 157,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Loop 1 and the primitive sites sit on the pads round the drawn loop."
+   }
+  },
+  {
+   "key": "nv-lahontan-developed-7",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: Developed 7, Equestrian Group Use Areas",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 42,
+     "loop": "Developed 7"
+    },
+    {
+     "id": 45,
+     "loop": "Equestrian Group Use Areas"
+    }
+   ],
+   "units": 22,
+   "spanM": 420,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Sites on the pads round the drawn loops by the beach; three have no point; the equestrian group site is up the track north."
+   }
+  },
+  {
+   "key": "nv-lahontan-river-camp",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: River Camp",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 46,
+     "loop": "River Camp"
+    }
+   ],
+   "units": 8,
+   "spanM": 122,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "Sites on clearings in the willows by the river; the drawn loop's north arm runs through trees, the south one about 8 m off the gravel road."
+   }
+  },
+  {
+   "key": "nv-lahontan-9th-street",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: 9th Street",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 43,
+     "loop": "9th Street"
+    }
+   ],
+   "units": 5,
+   "spanM": 193,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "The five sites sit by the drawn lot and loop above the river."
+   }
+  },
+  {
+   "key": "nv-rye-patch",
+   "state": "NV",
+   "route": "portal",
+   "name": "Rye Patch State Recreation Area",
+   "place": 16,
+   "facilities": [
+    {
+     "id": 73,
+     "loop": "Lower"
+    },
+    {
+     "id": 74,
+     "loop": "Upper"
+    },
+    {
+     "id": 75,
+     "loop": "River Bend Group Use Area"
+    },
+    {
+     "id": 76,
+     "loop": "East River Group Use Area"
+    }
+   ],
+   "units": 63,
+   "spanM": 865,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Upper campground along its drawn lane; zoomed on Lower (10 m grid): sites on the pads, but its paved loops under the cottonwoods were not drawn. They show plainly: trace them with the review page's tool."
+   }
+  },
+  {
+   "key": "nv-south-fork",
+   "state": "NV",
+   "route": "portal",
+   "name": "South Fork State Recreation Area",
+   "place": 18,
+   "facilities": [
+    {
+     "id": 8,
+     "loop": "East"
+    },
+    {
+     "id": 9,
+     "loop": "Southwest Shores"
+    },
+    {
+     "id": 10,
+     "loop": "Southwest Shores- Coyote Cove"
+    },
+    {
+     "id": 11,
+     "loop": "Southwest Shores- Jet Ski Beach"
+    },
+    {
+     "id": 12,
+     "loop": "Tomera Cove"
+    }
+   ],
+   "units": 51,
+   "spanM": 2454,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Zoomed on both camps: Southwest Shores' sites sit along the drawn shore lane; East Campground's inner sites ring the drawn loop, but its west row (11-20) sits by a track that is not drawn. Two areas 2 km apart across the water."
+   }
+  },
+  {
+   "key": "nv-spooner-lake-campgrounds",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spooner Lake State Park: Campgrounds",
+   "place": 19,
+   "facilities": [
+    {
+     "id": 50,
+     "loop": "Campgrounds"
+    }
+   ],
+   "units": 3,
+   "spanM": 1727,
+   "result": {
+    "qa": "review",
+    "firstLook": "hold",
+    "note": "Two backcountry camps 1.8 km apart in the forest, reached on trails: not a campground map (one of the three has no point)."
+   }
+  },
+  {
+   "key": "nv-spooner-lake-spooner-lake-cabins",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spooner Lake State Park: Spooner Lake Cabins",
+   "place": 19,
+   "facilities": [
+    {
+     "id": 52,
+     "loop": "Spooner Lake Cabins"
+    }
+   ],
+   "units": 2,
+   "spanM": 1352,
+   "result": {
+    "qa": "review",
+    "firstLook": "hold",
+    "note": "Two backcountry cabins 1.4 km apart in the forest, no road to either: not a campground map."
+   }
+  },
+  {
+   "key": "nv-spring-valley",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spring Valley State Park",
+   "place": 21,
+   "facilities": [
+    {
+     "id": 55,
+     "loop": "Group Use Areas"
+    },
+    {
+     "id": 56,
+     "loop": "Lower Loop"
+    },
+    {
+     "id": 58,
+     "loop": "Upper Loop"
+    },
+    {
+     "id": 59,
+     "loop": "Ranch Camp"
+    }
+   ],
+   "units": 48,
+   "spanM": 2398,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Zoomed on Horsethief Gulch (20 m grid): its loops' sites sit on the pads along the drawn lanes; Ranch Camp is 2.4 km north-east at the frame's corner (two areas)."
+   }
+  },
+  {
+   "key": "nv-valley-of-fire",
+   "state": "NV",
+   "route": "portal",
+   "name": "Valley of Fire State Park",
+   "place": 22,
+   "facilities": [
+    {
+     "id": 60,
+     "loop": "Atlatl Rock"
+    },
+    {
+     "id": 61,
+     "loop": "Arch Rock"
+    },
+    {
+     "id": 62,
+     "loop": "Group Camping Areas"
+    }
+   ],
+   "units": 74,
+   "spanM": 1125,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Arch Rock and Atlatl Rock sit on their drawn loops and the group sites on their lane 1 km south-east; Atlatl Rock 20-22 (tent only) sit 100-150 m south of the loop on open ground with no pad showing: check. Names now carry the loop (Arch Rock 05)."
+   }
+  },
+  {
+   "key": "nv-walker-river-quail-run",
+   "state": "NV",
+   "route": "portal",
+   "name": "Walker River State Recreation Area: Cabins, Quail Run, River Bend",
+   "place": 24,
+   "facilities": [
+    {
+     "id": 14,
+     "loop": "Cabins"
+    },
+    {
+     "id": 16,
+     "loop": "Quail Run"
+    },
+    {
+     "id": 17,
+     "loop": "River Bend"
+    }
+   ],
+   "units": 39,
+   "spanM": 1648,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Quail Run and River Bend sit on their drawn loops; the cabins are 1.3 km south-east by the river road."
+   }
+  },
+  {
+   "key": "nv-walker-river-big-horn-campground-at-the-elbow",
+   "state": "NV",
+   "route": "portal",
+   "name": "Walker River State Recreation Area: Big Horn Campground at the Elbow",
+   "place": 24,
+   "facilities": [
+    {
+     "id": 13,
+     "loop": "Big Horn Campground at the Elbow"
+    }
+   ],
+   "units": 16,
+   "spanM": 1196,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Primitive river sites along the drawn tracks, in two groups 900 m apart."
+   }
+  },
+  {
+   "key": "nv-ward-charcoal-ovens",
+   "state": "NV",
+   "route": "portal",
+   "name": "Ward Charcoal Ovens State Historic Park",
+   "place": 25,
+   "facilities": [
+    {
+     "id": 65,
+     "loop": "Willow Creek"
+    }
+   ],
+   "units": 16,
+   "spanM": 160,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "Every site on its pad round the drawn loop under the junipers."
+   }
+  },
+  {
+   "key": "nv-washoe-lake",
+   "state": "NV",
+   "route": "portal",
+   "name": "Washoe Lake State Park",
+   "place": 26,
+   "facilities": [
+    {
+     "id": 68,
+     "loop": "Loop A"
+    },
+    {
+     "id": 69,
+     "loop": "Loop B"
+    }
+   ],
+   "units": 46,
+   "spanM": 389,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Unchanged on the rebuild; the usd-1 pilot's look stands: both loops' sites on the pads along the drawn loops."
+   }
+  },
+  {
+   "key": "nv-wild-horse",
+   "state": "NV",
+   "route": "portal",
+   "name": "Wild Horse State Recreation Area",
+   "place": 27,
+   "facilities": [
+    {
+     "id": 70,
+     "loop": "Cabins"
+    },
+    {
+     "id": 71,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 72,
+     "loop": "Loop 2"
+    }
+   ],
+   "units": 37,
+   "spanM": 368,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "TIGER's roads follow both loops within a few metres; sites on their pads; the two cabins by the lot."
+   }
+  },
+  {
+   "key": "mo-st-joe-campground-1",
+   "state": "MO",
+   "route": "portal",
+   "name": "St. Joe State Park: Campground 1",
+   "place": 1,
+   "facilities": [
+    {
+     "id": 824,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 860,
+     "loop": "Campground 1"
+    }
+   ],
+   "units": 73,
+   "spanM": 528,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Both halves of Campground 1 (1-50, 101-125) sit along their drawn loops under the canopy, where gravel shows through."
+   }
+  },
+  {
+   "key": "mo-st-joe-equestrian-campground-2",
+   "state": "MO",
+   "route": "portal",
+   "name": "St. Joe State Park: Equestrian Campground 2",
+   "place": 1,
+   "facilities": [
+    {
+     "id": 825,
+     "loop": "Equestrian Campground 2"
+    }
+   ],
+   "units": 25,
+   "spanM": 496,
+   "result": {
+    "qa": "ready",
+    "firstLook": "unsure",
+    "note": "Under full canopy: sites scattered 20-60 m either side of the drawn lane, with no pad visible. A lidar look would settle it."
+   }
+  },
+  {
+   "key": "mo-montauk",
+   "state": "MO",
+   "route": "portal",
+   "name": "Montauk State Park",
+   "place": 4,
+   "facilities": [
+    {
+     "id": 806,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 807,
+     "loop": "Loop 2"
+    },
+    {
+     "id": 808,
+     "loop": "Loop 3"
+    },
+    {
+     "id": 809,
+     "loop": "Loop 4"
+    }
+   ],
+   "units": 141,
+   "spanM": 580,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "All four loops drawn, sites on the pads beside them under the canopy."
+   }
+  },
+  {
+   "key": "mo-onondaga-cave",
+   "state": "MO",
+   "route": "portal",
+   "name": "Onondaga Cave State Park",
+   "place": 5,
+   "facilities": [
+    {
+     "id": 810,
+     "loop": "Campground"
+    }
+   ],
+   "units": 64,
+   "spanM": 860,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites along the drawn creek lane and its loops; the lane shows through the canopy where the sites are."
+   }
+  },
+  {
+   "key": "mo-arrow-rock",
+   "state": "MO",
+   "route": "portal",
+   "name": "Arrow Rock State Historic Site",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 761,
+     "loop": "Campground"
+    }
+   ],
+   "units": 47,
+   "spanM": 445,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "The north loop and the south lanes drawn; sites on the pads beside them under the trees."
+   }
+  },
+  {
+   "key": "mo-battle-of-athens",
+   "state": "MO",
+   "route": "portal",
+   "name": "Battle of Athens State Historic Site",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 762,
+     "loop": "Campground"
+    }
+   ],
+   "units": 27,
+   "spanM": 293,
+   "result": {
+    "qa": "ready",
+    "firstLook": "unsure",
+    "note": "Under full canopy: no lane or pad shows, and the drawn TIGER loop misses most sites (001-008 and 013-019 sit 20-60 m off it). A lidar look would settle it."
+   }
+  },
+  {
+   "key": "mo-bennett-spring",
+   "state": "MO",
+   "route": "portal",
+   "name": "Bennett Spring State Park",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 763,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 764,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 765,
+     "loop": "Campground 3"
+    },
+    {
+     "id": 766,
+     "loop": "Campground 4"
+    },
+    {
+     "id": 767,
+     "loop": "Campground 5"
+    },
+    {
+     "id": 845,
+     "loop": "Campground 5"
+    }
+   ],
+   "units": 184,
+   "spanM": 1178,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Unchanged on the rebuild; the usd-1 pilot's look stands: all five campgrounds along their lanes (median 11.1 m)."
+   }
+  },
+  {
+   "key": "mo-big-lake",
+   "state": "MO",
+   "route": "portal",
+   "name": "Big Lake State Park",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 865,
+     "loop": "Campground"
+    },
+    {
+     "id": 869,
+     "loop": "Big Lake Premium Camper Cabins"
+    }
+   ],
+   "units": 70,
+   "spanM": 1165,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "The campground grid drawn, sites on its pads; the camper cabins along the lake road and 059-064 on the south lane."
+   }
+  },
+  {
+   "key": "mo-crowder",
+   "state": "MO",
+   "route": "portal",
+   "name": "Crowder State Park",
+   "place": 22,
+   "facilities": [
+    {
+     "id": 768,
+     "loop": "Campground"
+    }
+   ],
+   "units": 40,
+   "spanM": 298,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites on the pads along the drawn loops; the lanes show through gaps in the canopy where they are drawn."
+   }
+  },
+  {
+   "key": "mo-cuivre-river-campground",
+   "state": "MO",
+   "route": "portal",
+   "name": "Cuivre River State Park: Campground",
+   "place": 23,
+   "facilities": [
+    {
+     "id": 769,
+     "loop": "Campground"
+    },
+    {
+     "id": 850,
+     "loop": "Campground"
+    }
+   ],
+   "units": 94,
+   "spanM": 799,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites on the pads along the drawn lanes and loops through the woods; the 069-100 rows on their grid by the entrance."
+   }
+  },
+  {
+   "key": "mo-cuivre-river-equestrian",
+   "state": "MO",
+   "route": "portal",
+   "name": "Cuivre River State Park: Equestrian",
+   "place": 23,
+   "facilities": [
+    {
+     "id": 770,
+     "loop": "Equestrian"
+    }
+   ],
+   "units": 13,
+   "spanM": 141,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "The equestrian sites sit on the gravel pads along the drawn lane."
+   }
+  },
+  {
+   "key": "mo-dr-edmund-a-babler",
+   "state": "MO",
+   "route": "portal",
+   "name": "Dr. Edmund A. Babler Memorial SP",
+   "place": 28,
+   "facilities": [
+    {
+     "id": 771,
+     "loop": "Campground"
+    },
+    {
+     "id": 851,
+     "loop": "Campground"
+    }
+   ],
+   "units": 72,
+   "spanM": 705,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Both campgrounds' sites on the pads along the drawn lanes under the canopy, where the lanes show through."
+   }
+  },
+  {
+   "key": "mo-finger-lakes",
+   "state": "MO",
+   "route": "portal",
+   "name": "Finger Lakes State Park",
+   "place": 32,
+   "facilities": [
+    {
+     "id": 772,
+     "loop": "Campground"
+    }
+   ],
+   "units": 35,
+   "spanM": 365,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites on the pads along the drawn loops and lanes."
+   }
+  },
+  {
+   "key": "mo-graham-cave",
+   "state": "MO",
+   "route": "portal",
+   "name": "Graham Cave State Park",
+   "place": 37,
+   "facilities": [
+    {
+     "id": 773,
+     "loop": "Campground"
+    },
+    {
+     "id": 852,
+     "loop": "Campground"
+    }
+   ],
+   "units": 52,
+   "spanM": 536,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "Under full canopy: the sites line the drawn lanes, which only show at the entrance; plausible, not checked against the ground."
+   }
+  },
+  {
+   "key": "mo-harry-s-truman",
+   "state": "MO",
+   "route": "portal",
+   "name": "Harry S Truman State Park",
+   "place": 41,
+   "facilities": [
+    {
+     "id": 774,
+     "loop": "Bobcat Run"
+    },
+    {
+     "id": 775,
+     "loop": "Buck Ridge"
+    },
+    {
+     "id": 776,
+     "loop": "Devil's Backbone"
+    },
+    {
+     "id": 777,
+     "loop": "Raccoon Ridge"
+    },
+    {
+     "id": 778,
+     "loop": "Thorny Ridge"
+    },
+    {
+     "id": 779,
+     "loop": "Wild Turkey Ridge"
+    }
+   ],
+   "units": 181,
+   "spanM": 1548,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Six campgrounds on wooded ridges; every site lines the drawn ridge lanes at the whole-frame view (50 m grid), not zoomed loop by loop."
+   }
+  },
+  {
+   "key": "mo-hawn",
+   "state": "MO",
+   "route": "portal",
+   "name": "Hawn State Park",
+   "place": 42,
+   "facilities": [
+    {
+     "id": 780,
+     "loop": "Campground"
+    }
+   ],
+   "units": 49,
+   "spanM": 461,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites ring the drawn loop in the woods; 046-050 are the walk-in sites past its north end."
+   }
+  },
+  {
+   "key": "mo-johnsons-shut-ins",
+   "state": "MO",
+   "route": "portal",
+   "name": "Johnson's Shut-Ins State Park",
+   "place": 47,
+   "facilities": [
+    {
+     "id": 781,
+     "loop": "Camper cabins"
+    },
+    {
+     "id": 782,
+     "loop": "Loop 1 (equestrian)"
+    },
+    {
+     "id": 783,
+     "loop": "Loop 2"
+    },
+    {
+     "id": 784,
+     "loop": "Loop 3"
+    },
+    {
+     "id": 785,
+     "loop": "Loop 4"
+    },
+    {
+     "id": 786,
+     "loop": "Loop 5 (walk-in)"
+    }
+   ],
+   "units": 83,
+   "spanM": 1566,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "As the usd-1 pilot found: loops 1-4 and the cabins sit along their drawn loops; loop 5 (501-514) is walk-in tent sites in the woods, off the roads by design."
+   }
+  },
+  {
+   "key": "mo-knob-noster",
+   "state": "MO",
+   "route": "portal",
+   "name": "Knob Noster State Park",
+   "place": 51,
+   "facilities": [
+    {
+     "id": 787,
+     "loop": "Campground"
+    }
+   ],
+   "units": 59,
+   "spanM": 483,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites on the pads along the drawn lane and its south loop."
+   }
+  },
+  {
+   "key": "mo-lake-of-the-ozarks-section-4",
+   "state": "MO",
+   "route": "portal",
+   "name": "Lake of the Ozarks State Park: Section 1, Section 2, Section 3, Section 4, Yurt Lodging",
+   "place": 52,
+   "facilities": [
+    {
+     "id": 789,
+     "loop": "Section 1"
+    },
+    {
+     "id": 790,
+     "loop": "Section 2"
+    },
+    {
+     "id": 791,
+     "loop": "Section 3"
+    },
+    {
+     "id": 792,
+     "loop": "Section 4"
+    },
+    {
+     "id": 793,
+     "loop": "Yurt Lodging"
+    },
+    {
+     "id": 853,
+     "loop": "Section 4"
+    }
+   ],
+   "units": 170,
+   "spanM": 780,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Four sections' lanes all drawn, sites on the pads along them; yurts A-F along the east lane."
+   }
+  },
+  {
+   "key": "mo-lake-of-the-ozarks-outpost-lodging",
+   "state": "MO",
+   "route": "portal",
+   "name": "Lake of the Ozarks State Park: Outpost Lodging",
+   "place": 52,
+   "facilities": [
+    {
+     "id": 788,
+     "loop": "Outpost Lodging"
+    }
+   ],
+   "units": 8,
+   "spanM": 240,
+   "result": {
+    "qa": "review",
+    "firstLook": "hold",
+    "note": "Eight outpost cabins scattered 60-120 m into the woods round a small lot; no path or cabin shows under the canopy, so the photo can't check them."
+   }
+  },
+  {
+   "key": "mo-lake-wappapello",
+   "state": "MO",
+   "route": "portal",
+   "name": "Lake Wappapello State Park",
+   "place": 53,
+   "facilities": [
+    {
+     "id": 794,
+     "loop": "Asher Creek"
+    },
+    {
+     "id": 795,
+     "loop": "Ridge"
+    },
+    {
+     "id": 854,
+     "loop": "Ridge"
+    }
+   ],
+   "units": 73,
+   "spanM": 693,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Both campgrounds' sites on the pads along the drawn lanes; Asher Creek's lanes by the lake drawn."
+   }
+  },
+  {
+   "key": "mo-lewis-and-clark",
+   "state": "MO",
+   "route": "portal",
+   "name": "Lewis and Clark State Park",
+   "place": 54,
+   "facilities": [
+    {
+     "id": 796,
+     "loop": "Campground"
+    }
+   ],
+   "units": 67,
+   "spanM": 270,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Every site on its pull-in off the drawn lanes of the grid; the pull-ins themselves aren't drawn."
+   }
+  },
+  {
+   "key": "mo-long-branch",
+   "state": "MO",
+   "route": "portal",
+   "name": "Long Branch State Park",
+   "place": 56,
+   "facilities": [
+    {
+     "id": 797,
+     "loop": "Campground"
+    },
+    {
+     "id": 855,
+     "loop": "Campground"
+    }
+   ],
+   "units": 65,
+   "spanM": 603,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Both campgrounds' sites on the pads along the drawn loops; the shore spur by 054-061 is drawn to its end."
+   }
+  },
+  {
+   "key": "mo-mark-twain",
+   "state": "MO",
+   "route": "portal",
+   "name": "Mark Twain State Park",
+   "place": 58,
+   "facilities": [
+    {
+     "id": 798,
+     "loop": "Badger"
+    },
+    {
+     "id": 799,
+     "loop": "Camper Cabin Lodging"
+    },
+    {
+     "id": 800,
+     "loop": "Coyote"
+    },
+    {
+     "id": 801,
+     "loop": "Puma"
+    }
+   ],
+   "units": 98,
+   "spanM": 653,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "The three loops are drawn and the sites line them under the canopy; the camper cabins B-E and A sit in the woods off any lane that shows."
+   }
+  },
+  {
+   "key": "mo-meramec",
+   "state": "MO",
+   "route": "portal",
+   "name": "Meramec State Park",
+   "place": 60,
+   "facilities": [
+    {
+     "id": 802,
+     "loop": "Group Tenting"
+    },
+    {
+     "id": 803,
+     "loop": "Section 1"
+    },
+    {
+     "id": 804,
+     "loop": "Section 2"
+    },
+    {
+     "id": 805,
+     "loop": "Section 3"
+    }
+   ],
+   "units": 200,
+   "spanM": 1313,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Sections 1-3 along the river on their drawn lanes at the whole-frame view (50 m grid; too dense to judge site by site without zooming); the group tent sites and the cabins A-C off to the south."
+   }
+  },
+  {
+   "key": "mo-pershing",
+   "state": "MO",
+   "route": "portal",
+   "name": "Pershing State Park",
+   "place": 70,
+   "facilities": [
+    {
+     "id": 811,
+     "loop": "Campground"
+    }
+   ],
+   "units": 38,
+   "spanM": 271,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites on the pads round the drawn loop and along the north lanes."
+   }
+  },
+  {
+   "key": "mo-pomme-de-terre",
+   "state": "MO",
+   "route": "portal",
+   "name": "Pomme de Terre State Park",
+   "place": 71,
+   "facilities": [
+    {
+     "id": 812,
+     "loop": "Hermitage"
+    },
+    {
+     "id": 813,
+     "loop": "Pittsburg"
+    },
+    {
+     "id": 844,
+     "loop": "Hermitage"
+    },
+    {
+     "id": 847,
+     "loop": "Pittsburg"
+    },
+    {
+     "id": 848,
+     "loop": "Pittsburg"
+    },
+    {
+     "id": 849,
+     "loop": "Pittsburg"
+    }
+   ],
+   "units": 235,
+   "spanM": 2057,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "Zoomed on both campgrounds (20 m grid): Hermitage's and Pittsburg's sites sit on the pads along their drawn loops; two areas 2 km apart across the lake; 4 sites have no point."
+   }
+  },
+  {
+   "key": "mo-roaring-river",
+   "state": "MO",
+   "route": "portal",
+   "name": "Roaring River State Park",
+   "place": 73,
+   "facilities": [
+    {
+     "id": 816,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 817,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 818,
+     "loop": "Campground 3"
+    },
+    {
+     "id": 856,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 857,
+     "loop": "Campground 3"
+    }
+   ],
+   "units": 169,
+   "spanM": 1680,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "TIGER roads. Zoomed on Campground 1 (10 m grid): its sites line the narrow valley lane, which TIGER draws within a few metres where it shows through the canopy; campgrounds 2 and 3 sit along their lanes by the river. A lidar look would firm up the canopy parts."
+   }
+  },
+  {
+   "key": "mo-robertsville",
+   "state": "MO",
+   "route": "portal",
+   "name": "Robertsville State Park",
+   "place": 74,
+   "facilities": [
+    {
+     "id": 819,
+     "loop": "Campground"
+    }
+   ],
+   "units": 25,
+   "spanM": 282,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Under canopy: sites line the drawn loop where gravel shows through; 003, 006 and 012 sit 20 m off it with no pad visible; two have no point."
+   }
+  },
+  {
+   "key": "mo-sam-a-baker-campground-1",
+   "state": "MO",
+   "route": "portal",
+   "name": "Sam A. Baker State Park: Campground 1",
+   "place": 79,
+   "facilities": [
+    {
+     "id": 820,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 858,
+     "loop": "Campground 1"
+    }
+   ],
+   "units": 97,
+   "spanM": 453,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites on the pads round the drawn loops under the trees (Campground 1's two halves)."
+   }
+  },
+  {
+   "key": "mo-sam-a-baker-campground-2",
+   "state": "MO",
+   "route": "portal",
+   "name": "Sam A. Baker State Park: Campground 2, Equestrian",
+   "place": 79,
+   "facilities": [
+    {
+     "id": 821,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 822,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 859,
+     "loop": "Campground 2"
+    }
+   ],
+   "units": 97,
+   "spanM": 1519,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Zoomed on Campground 2 (20 m grid): sites line the drawn lanes by the river; the equestrian camp is 900 m north with its own lane drawn only at the edges."
+   }
+  },
+  {
+   "key": "mo-st-francois",
+   "state": "MO",
+   "route": "portal",
+   "name": "St. Francois State Park",
+   "place": 83,
+   "facilities": [
+    {
+     "id": 823,
+     "loop": "Campground"
+    },
+    {
+     "id": 861,
+     "loop": "Campground"
+    }
+   ],
+   "units": 109,
+   "spanM": 447,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites 1-110 on the pads along both drawn loops by the river and up the north lane."
+   }
+  },
+  {
+   "key": "mo-st-francois-200s",
+   "state": "MO",
+   "route": "portal",
+   "name": "St. Francois State Park: sites 200-338",
+   "place": 83,
+   "facilities": [
+    {
+     "id": 1021,
+     "loop": "Campground"
+    }
+   ],
+   "units": 62,
+   "spanM": 370,
+   "result": {
+    "qa": "review",
+    "firstLook": "hold",
+    "note": "Sites 200-338 sit in an open field and the woods by it with no pad or lane on the NAIP photo: most likely newer than the photo. Needs a newer photo or the park's own map before it is shown. Split from the main map for that reason."
+   }
+  },
+  {
+   "key": "mo-stockton",
+   "state": "MO",
+   "route": "portal",
+   "name": "Stockton State Park",
+   "place": 85,
+   "facilities": [
+    {
+     "id": 826,
+     "loop": "West"
+    },
+    {
+     "id": 862,
+     "loop": "East"
+    }
+   ],
+   "units": 70,
+   "spanM": 644,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Both campgrounds' sites on the pads along the drawn loops; the walk-in sites W1-W5 are in the woods to the north by design."
+   }
+  },
+  {
+   "key": "mo-table-rock",
+   "state": "MO",
+   "route": "portal",
+   "name": "Table Rock State Park",
+   "place": 86,
+   "facilities": [
+    {
+     "id": 827,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 828,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 863,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 872,
+     "loop": "Premium Yurt Lodging"
+    }
+   ],
+   "units": 156,
+   "spanM": 588,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Both campgrounds' sites on the pads along the drawn lanes beside the marina; the platform tent sites PA1-PA6 at the south-east lane."
+   }
+  },
+  {
+   "key": "mo-thousand-hills",
+   "state": "MO",
+   "route": "portal",
+   "name": "Thousand Hills State Park",
+   "place": 89,
+   "facilities": [
+    {
+     "id": 830,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 831,
+     "loop": "Campground 2"
+    }
+   ],
+   "units": 50,
+   "spanM": 730,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites along the drawn lanes and their end loops; Campground 2 (050-058) on its loop to the south."
+   }
+  },
+  {
+   "key": "mo-trail-of-tears",
+   "state": "MO",
+   "route": "portal",
+   "name": "Trail of Tears State Park",
+   "place": 91,
+   "facilities": [
+    {
+     "id": 832,
+     "loop": "Lake Boutin"
+    },
+    {
+     "id": 833,
+     "loop": "Mississippi River"
+    }
+   ],
+   "units": 52,
+   "spanM": 2069,
+   "result": {
+    "qa": "review",
+    "firstLook": "unsure",
+    "note": "Lake Boutin's basic sites line the drawn ridge lanes under full canopy (zoomed, 20 m grid), but no pad shows; the Mississippi River camp, 2 km east, sits on its drawn loop. A lidar look would settle the canopy part."
+   }
+  },
+  {
+   "key": "mo-annie-and-abel-van-meter",
+   "state": "MO",
+   "route": "portal",
+   "name": "Annie and Abel Van Meter State Park",
+   "place": 93,
+   "facilities": [
+    {
+     "id": 834,
+     "loop": "Campground"
+    }
+   ],
+   "units": 21,
+   "spanM": 175,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "Sites on the pads round the drawn loop at the forest edge."
+   }
+  },
+  {
+   "key": "mo-wakonda",
+   "state": "MO",
+   "route": "portal",
+   "name": "Wakonda State Park",
+   "place": 94,
+   "facilities": [
+    {
+     "id": 835,
+     "loop": "Boulder Lake"
+    },
+    {
+     "id": 836,
+     "loop": "Wakonda Lake"
+    }
+   ],
+   "units": 96,
+   "spanM": 1699,
+   "result": {
+    "qa": "review",
+    "firstLook": "usable",
+    "note": "Boulder Lake's sites line the drawn shore lanes at the whole-frame view (50 m grid), dense; Wakonda Lake's 100-115 sit round their loop 1.5 km south; walk-ins W1-W4 off the road by design."
+   }
+  },
+  {
+   "key": "mo-wallace",
+   "state": "MO",
+   "route": "portal",
+   "name": "Wallace State Park",
+   "place": 95,
+   "facilities": [
+    {
+     "id": 837,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 838,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 839,
+     "loop": "Campground 3"
+    },
+    {
+     "id": 840,
+     "loop": "Campground 4"
+    }
+   ],
+   "units": 81,
+   "spanM": 551,
+   "result": {
+    "qa": "ready",
+    "firstLook": "good",
+    "note": "All four campgrounds' sites on the pads along their drawn loops."
+   }
+  },
+  {
+   "key": "mo-washington",
+   "state": "MO",
+   "route": "portal",
+   "name": "Washington State Park",
+   "place": 96,
+   "facilities": [
+    {
+     "id": 841,
+     "loop": "Campground"
+    }
+   ],
+   "units": 48,
+   "spanM": 444,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "Sites on the pads round the drawn east loop and along the west lane under the canopy."
+   }
+  },
+  {
+   "key": "mo-watkins-mill",
+   "state": "MO",
+   "route": "portal",
+   "name": "Watkins Mill SP and SHS",
+   "place": 97,
+   "facilities": [
+    {
+     "id": 842,
+     "loop": "Campground"
+    }
+   ],
+   "units": 91,
+   "spanM": 396,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "Under canopy: sites line the drawn lanes either side, where gravel shows through; the pads themselves mostly don't show."
+   }
+  },
+  {
+   "key": "mo-weston-bend",
+   "state": "MO",
+   "route": "portal",
+   "name": "Weston Bend State Park",
+   "place": 98,
+   "facilities": [
+    {
+     "id": 843,
+     "loop": "Campground"
+    }
+   ],
+   "units": 48,
+   "spanM": 427,
+   "result": {
+    "qa": "ready",
+    "firstLook": "usable",
+    "note": "Sites on the pads round the drawn loop; the west loop (039-050) sits 20-30 m outside OpenStreetMap's line under the trees."
+   }
+  },
+  {
+   "key": "mo-echo-bluff",
+   "state": "MO",
+   "route": "portal",
+   "name": "Echo Bluff State Park",
+   "place": 111,
+   "facilities": [
+    {
+     "id": 870,
+     "loop": "Timbuktu"
+    }
+   ],
+   "units": 72,
+   "spanM": 358,
+   "result": {
+    "qa": "review",
+    "firstLook": "good",
+    "note": "Every site of the main campground on its pad along the drawn lanes; the walk-in tent sites W1-W12 are in the woods to the north, off any road by design."
+   }
+  }
+ ],
+ "notBuilt": {
+  "WY": [
+   {
+    "id": 308,
+    "park": "Buffalo Bill State Park",
+    "name": "Barlett Lane Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 311,
+    "park": "Buffalo Bill State Park",
+    "name": "Sheep Mtn. Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 312,
+    "park": "Buffalo Bill State Park",
+    "name": "Shreve Lodge",
+    "why": "not overnight"
+   },
+   {
+    "id": 314,
+    "park": "Buffalo Bill State Park",
+    "name": "Trout Creek Groupsites and Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 318,
+    "park": "Curt Gowdy State Park",
+    "name": "Federal Bay Group Sites",
+    "why": "no units"
+   },
+   {
+    "id": 322,
+    "park": "Curt Gowdy State Park",
+    "name": "Hynds Lodge And Amphitheater",
+    "why": "not overnight"
+   },
+   {
+    "id": 330,
+    "park": "Curt Gowdy State Park",
+    "name": "Twin Lakes Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 404,
+    "park": "Curt Gowdy State Park",
+    "name": "Camp Jack",
+    "why": "no units"
+   },
+   {
+    "id": 331,
+    "park": "Edness K. Wilkins State Park",
+    "name": "EKW Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 403,
+    "park": "Edness K. Wilkins State Park",
+    "name": "Campshacks",
+    "why": "not overnight"
+   },
+   {
+    "id": 345,
+    "park": "Glendo State Park",
+    "name": "Shelter Point",
+    "why": "not overnight"
+   },
+   {
+    "id": 357,
+    "park": "Guernsey State Park",
+    "name": "Castle Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 361,
+    "park": "Guernsey State Park",
+    "name": "Newell Bay",
+    "why": "no units"
+   },
+   {
+    "id": 400,
+    "park": "Guernsey State Park",
+    "name": "Sandy Point Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 377,
+    "park": "Keyhole State Park",
+    "name": "Wind Creek",
+    "why": "no units"
+   },
+   {
+    "id": 411,
+    "park": "Medicine Lodge State Archaeological Site",
+    "name": "Group Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 406,
+    "park": "Hot Springs State Park",
+    "name": "Day Use Pavilions",
+    "why": "not overnight"
+   },
+   {
+    "id": 407,
+    "park": "Hot Springs State Park",
+    "name": "Day Use Shelters",
+    "why": "not overnight"
+   }
+  ],
+  "NV": [
+   {
+    "id": 23,
+    "park": "Berlin-Ichthyosaur State Park",
+    "name": "Group Use Area",
+    "why": "no unit with its own point (2 units)"
+   },
+   {
+    "id": 18,
+    "park": "Big Bend of the Colorado State Recreation Area",
+    "name": "Vehicle Parking Space Day Use Only",
+    "why": "not overnight"
+   },
+   {
+    "id": 81,
+    "park": "Big Bend of the Colorado State Recreation Area",
+    "name": "Day Use Ramadas",
+    "why": "not overnight"
+   },
+   {
+    "id": 91,
+    "park": "Big Bend of the Colorado State Recreation Area",
+    "name": "Vehicle w/Boat Trailer Parking Space Day Use Only",
+    "why": "not overnight"
+   },
+   {
+    "id": 25,
+    "park": "Cathedral Gorge State Park",
+    "name": "Wedding Sites",
+    "why": "not overnight"
+   },
+   {
+    "id": 33,
+    "park": "Dayton State Park",
+    "name": "Group Use Area",
+    "why": "no unit with its own point (1 units)"
+   },
+   {
+    "id": 36,
+    "park": "Echo Canyon State Park",
+    "name": "Group Use Area",
+    "why": "no unit with its own point (2 units)"
+   },
+   {
+    "id": 93,
+    "park": "Fort Churchill State Historic Park",
+    "name": "Group Use Areas",
+    "why": "no unit with its own point (2 units)"
+   },
+   {
+    "id": 39,
+    "park": "Kershaw Ryan State Park",
+    "name": "Group Day Use Areas",
+    "why": "not overnight"
+   },
+   {
+    "id": 44,
+    "park": "Lahontan State Recreation Area",
+    "name": "Silver Springs Group Use Areas",
+    "why": "not overnight"
+   },
+   {
+    "id": 78,
+    "park": "Lahontan State Recreation Area",
+    "name": "Dam Side Group Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 79,
+    "park": "Lahontan State Recreation Area",
+    "name": "Dispersed Campgrounds",
+    "why": "dispersed (waits on the dispersed design)"
+   },
+   {
+    "id": 47,
+    "park": "Mormon Station State Historic Park",
+    "name": "Group Pavilion",
+    "why": "not overnight"
+   },
+   {
+    "id": 48,
+    "park": "Mormon Station State Historic Park",
+    "name": "Group Stockade",
+    "why": "not overnight"
+   },
+   {
+    "id": 77,
+    "park": "Rye Patch State Recreation Area",
+    "name": "Ramada Group Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 49,
+    "park": "Sand Harbor State Park",
+    "name": "Group Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 94,
+    "park": "Sand Harbor State Park",
+    "name": "Day Use Parking Space - 7 days in advance or less",
+    "why": "not overnight"
+   },
+   {
+    "id": 95,
+    "park": "Sand Harbor State Park",
+    "name": "Day Use Parking Space - 30 days in advance or less",
+    "why": "not overnight"
+   },
+   {
+    "id": 96,
+    "park": "Sand Harbor State Park",
+    "name": "Day Use Parking Space - 90 days in advance or less",
+    "why": "not overnight"
+   },
+   {
+    "id": 97,
+    "park": "Sand Harbor State Park",
+    "name": "Day Use Parking Space - 1 day in advance or less",
+    "why": "not overnight"
+   },
+   {
+    "id": 51,
+    "park": "Spooner Lake State Park",
+    "name": "Group Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 53,
+    "park": "Spring Mountain Ranch State Park",
+    "name": "Group Day Use Areas",
+    "why": "not overnight"
+   },
+   {
+    "id": 57,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 2",
+    "why": "no units"
+   },
+   {
+    "id": 83,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 3",
+    "why": "no units"
+   },
+   {
+    "id": 84,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 4",
+    "why": "no units"
+   },
+   {
+    "id": 85,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 5",
+    "why": "no units"
+   },
+   {
+    "id": 86,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 6",
+    "why": "no units"
+   },
+   {
+    "id": 87,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 7",
+    "why": "no units"
+   },
+   {
+    "id": 88,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 8",
+    "why": "no units"
+   },
+   {
+    "id": 89,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 9",
+    "why": "no units"
+   },
+   {
+    "id": 90,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 10",
+    "why": "no units"
+   },
+   {
+    "id": 63,
+    "park": "Valley of Fire State Park",
+    "name": "Wedding Sites",
+    "why": "not overnight"
+   },
+   {
+    "id": 15,
+    "park": "Walker River State Recreation Area",
+    "name": "Group Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 67,
+    "park": "Washoe Lake State Park",
+    "name": "Group Use Areas",
+    "why": "no unit with its own point (4 units)"
+   }
+  ],
+  "MO": [
+   {
+    "id": 914,
+    "park": "St. Joe State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 902,
+    "park": "Montauk State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 904,
+    "park": "Onondaga Cave State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 874,
+    "park": "Arrow Rock State Historic Site",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 875,
+    "park": "Battle of Athens State Historic Site",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 878,
+    "park": "Bennett Spring State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 879,
+    "park": "Big Lake State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 881,
+    "park": "Bothwell Lodge State Historic Site",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 884,
+    "park": "Crowder State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 968,
+    "park": "Cuivre River State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 886,
+    "park": "Dillard Mill State Historic Site",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 888,
+    "park": "Dr. Edmund A. Babler Memorial SP",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 889,
+    "park": "Finger Lakes State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 994,
+    "park": "Finger Lakes State Park",
+    "name": "Rental",
+    "why": "not overnight"
+   },
+   {
+    "id": 890,
+    "park": "Graham Cave State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 892,
+    "park": "Harry S Truman State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 893,
+    "park": "Hawn State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 1006,
+    "park": "Hawn State Park",
+    "name": "Back Country Camping",
+    "why": "not overnight"
+   },
+   {
+    "id": 1008,
+    "park": "Johnsons Shut-Ins State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 894,
+    "park": "Knob Noster State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 1013,
+    "park": "Knob Noster State Park",
+    "name": "Backcountry Camping",
+    "why": "not overnight"
+   },
+   {
+    "id": 895,
+    "park": "Lake of the Ozarks State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 896,
+    "park": "Lake Wappapello State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 897,
+    "park": "Lewis and Clark State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 898,
+    "park": "Long Branch State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 899,
+    "park": "Mark Twain State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 901,
+    "park": "Meramec State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 905,
+    "park": "Pershing State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 906,
+    "park": "Pomme de Terre State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 1016,
+    "park": "Pomme de Terre State Park",
+    "name": "ADA Beach Chair",
+    "why": "not overnight"
+   },
+   {
+    "id": 815,
+    "park": "Prairie State Park",
+    "name": "Campground",
+    "why": "no units"
+   },
+   {
+    "id": 907,
+    "park": "Roaring River State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 908,
+    "park": "Robertsville State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 953,
+    "park": "Rock Bridge Memorial State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 911,
+    "park": "Sam A. Baker State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 913,
+    "park": "St. Francois State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 963,
+    "park": "Stockton State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 916,
+    "park": "Table Rock State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 829,
+    "park": "Taum Sauk Mountain State Park",
+    "name": "Campground",
+    "why": "no units"
+   },
+   {
+    "id": 917,
+    "park": "Trail of Tears State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 873,
+    "park": "Annie and Abel Van Meter State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 918,
+    "park": "Wakonda State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 956,
+    "park": "Wallace State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 920,
+    "park": "Washington State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 957,
+    "park": "Watkins Mill SP and SHS",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 1012,
+    "park": "Watkins Mill SP and SHS",
+    "name": "Rental",
+    "why": "not overnight"
+   },
+   {
+    "id": 958,
+    "park": "Weston Bend State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   }
+  ]
+ },
+ "about": "usd-3: every web-bookable overnight state-park campground in MO, NV and WY from the UseDirect portals' own facility and unit lists (read 2026-12-08, one request at a time, cached; no 403 or 429). One map a park, or a map a cluster of areas where a park's sites spread over 3 km (usd-plan.mjs). Pilot maps (usd-1) rebuilt under their own keys. Loop-aware names: a number two loops sell shows as '<loop> <number>', the portal's own number kept in `number`.",
+ "read": "2026-12-08",
+ "built": "2026-12-08",
+ "results": {
+  "counts": {
+   "WY": {
+    "maps": 26,
+    "units": 1514,
+    "qa": {
+     "ready": 8,
+     "review": 18
+    },
+    "firstLook": {
+     "good": 9,
+     "usable": 13,
+     "hold": 3,
+     "unsure": 1
+    },
+    "facilitiesNotBuilt": 18
+   },
+   "NV": {
+    "maps": 24,
+    "units": 674,
+    "qa": {
+     "review": 15,
+     "ready": 9
+    },
+    "firstLook": {
+     "usable": 13,
+     "good": 9,
+     "hold": 2
+    },
+    "facilitiesNotBuilt": 34
+   },
+   "MO": {
+    "maps": 44,
+    "units": 3607,
+    "qa": {
+     "ready": 31,
+     "review": 13
+    },
+    "firstLook": {
+     "good": 29,
+     "unsure": 3,
+     "usable": 10,
+     "hold": 2
+    },
+    "facilitiesNotBuilt": 47
+   }
+  },
+  "traced": [
+   "usd-wy-buffalo-bill-north-fork",
+   "usd-wy-glendo-elkhorn",
+   "usd-nv-dayton"
+  ],
+  "traceWithdrawn": [
+   "usd-wy-boysen-cottonwood-bay-group-site"
+  ],
+  "toTrace": [
+   "usd-wy-glendo-reno-cove (Red Hills, Soldier Rock, Custer Cove tracks)",
+   "usd-wy-glendo-bennett-hill (dense web; TIGER roads)",
+   "usd-nv-rye-patch (Lower's paved loops under cottonwoods)",
+   "usd-nv-south-fork (East Campground west row)",
+   "usd-wy-seminoe (South Red Hills, Sunshine Beach tracks)"
+  ],
+  "lidarCandidates": [
+   "usd-mo-battle-of-athens",
+   "usd-mo-st-joe-equestrian-campground-2",
+   "usd-mo-trail-of-tears",
+   "usd-mo-roaring-river",
+   "usd-mo-graham-cave",
+   "usd-mo-watkins-mill"
+  ]
+ }
+}
