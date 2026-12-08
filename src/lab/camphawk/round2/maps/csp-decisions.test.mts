@@ -26,3 +26,32 @@ test("trace round 44 (owner, in chat, 2026-12-08): the 11 approved by the owner;
   }
   for (const id of trace44.keptHidden) assert.equal(RECORDED[id]?.decision, "hidden", id);
 });
+
+import look02 from "./csp/first-look-02.json" with { type: "json" };
+import look03 from "./csp/first-look-03.json" with { type: "json" };
+import cspDecisions02 from "./csp/decisions-02.json" with { type: "json" };
+import csp2 from "../../../../../studio/campground-maps/specs/csp-2.json" with { type: "json" };
+import usdDecisions from "./usd/decisions-01.json" with { type: "json" };
+import lookFl from "./usd/first-look-fl.json" with { type: "json" };
+import lookIl from "./usd/first-look-il.json" with { type: "json" };
+import lookMo from "./usd/first-look-mo.json" with { type: "json" };
+import lookNv from "./usd/first-look-nv.json" with { type: "json" };
+import lookWy from "./usd/first-look-wy.json" with { type: "json" };
+import lookAz from "./first-look/usd-hand.json" with { type: "json" };
+
+const okIds = (...files: { looks: Record<string, { call: string }> }[]) =>
+  files.flatMap((f) => Object.entries(f.looks).filter(([, v]) => ["good", "usable"].includes(v.call)).map(([k]) => k)).sort();
+const ownerApproved = (d: { decisions: { id: string; decision: string; by: string; on: string }[] }) => {
+  for (const r of d.decisions) assert.deepEqual([r.decision, r.by, r.on], ["approved", "Owner", "2026-12-08"], r.id);
+  return d.decisions.map((r) => r.id).sort();
+};
+
+test("state parks (owner, in chat, 2026-12-08): every good or usable map approved, 273 in all; Picacho Peak held", () => {
+  const relooks = csp2.heldWave1.relooks as Record<string, { call: string }>;
+  const csp = [...okIds(look02, look03), ...Object.keys(relooks).filter((k) => ["good", "usable"].includes(relooks[k].call))].sort();
+  assert.deepEqual(ownerApproved(cspDecisions02), csp);
+  const usd = okIds(lookFl, lookIl, lookMo, lookNv, lookWy, lookAz);
+  assert.deepEqual(ownerApproved(usdDecisions), usd);
+  assert.equal(csp.length + usd.length, 273);
+  assert.ok(!usd.includes("usd-az-picacho-peak"));
+});
