@@ -10,6 +10,14 @@
    "name": "Lost Dutchman State Park",
    "place": 13,
    "facilities": [{ "id": 64, "loop": "Main Campground" }, { "id": 66, "loop": "Sites 105-134" }, { "id": 67, "loop": "Sites 75-104" }]
+  },
+  {
+   "key": "az-catalina",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Catalina State Park",
+   "place": 3,
+   "facilities": [{ "id": 17, "loop": "A Loop" }, { "id": 18, "loop": "B Loop" }, { "id": 19, "loop": "Ringtail Loop" }]
   }
  ]
 }

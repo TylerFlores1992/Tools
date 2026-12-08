@@ -1,0 +1,179 @@
+{
+ "pic": "dl/cbig-2.png",
+ "crop": [
+  183,
+  289,
+  1361,
+  1644
+ ],
+ "naip": "n-cata.png",
+ "half": 350,
+ "pts": [
+  [
+   246.7,
+   582.2,
+   -227.5,
+   -165
+  ],
+  [
+   1002.7,
+   378.2,
+   75,
+   -242.5
+  ],
+  [
+   1146.7,
+   786.2,
+   117.5,
+   -65
+  ],
+  [
+   470.7,
+   1042.2,
+   -135,
+   20
+  ],
+  [
+   1216.7,
+   1263.3,
+   167.5,
+   95
+  ]
+ ],
+ "out": "cata",
+ "regions": [
+  {
+   "prefix": "B",
+   "pad": 2,
+   "poly": [
+    [
+     183,
+     289
+    ],
+    [
+     1361,
+     289
+    ],
+    [
+     1361,
+     802
+    ],
+    [
+     200,
+     1182
+    ],
+    [
+     183,
+     1182
+    ]
+   ]
+  },
+  {
+   "prefix": "A",
+   "pad": 2,
+   "poly": [
+    [
+     183,
+     1182
+    ],
+    [
+     200,
+     1182
+    ],
+    [
+     1361,
+     802
+    ],
+    [
+     1361,
+     1644
+    ],
+    [
+     183,
+     1644
+    ]
+   ]
+  }
+ ],
+ "key": "az-catalina",
+ "state": "AZ",
+ "name": "Catalina State Park",
+ "place": 3,
+ "facilities": [
+  {
+   "id": 17,
+   "loop": "A Loop"
+  },
+  {
+   "id": 18,
+   "loop": "B Loop"
+  },
+  {
+   "id": 19,
+   "loop": "Ringtail Loop"
+  }
+ ],
+ "placed": "2026-12-08",
+ "by": "CampHawk (Claude session, usd-hand)",
+ "sources": [
+  {
+   "name": "Arizona State Parks' Catalina State Park map (park map PDF, page 2, Campgrounds A & B inset)",
+   "url": "https://arizona-content.usedirect.com/storage/20260807073250cata_parkmap_2026.pdf",
+   "read": "2026-12-08",
+   "use": "which pad is which number"
+  },
+  {
+   "name": "Arizona State Parks booking site (azstateparks.com), unit list",
+   "url": "https://azrdr.usedirect.com/azrdr/rdr/search/grid",
+   "read": "2026-12-08",
+   "use": "which units exist, their type"
+  }
+ ],
+ "pdf": {
+  "page": 2,
+  "dpi": 400
+ },
+ "frameCentre": [
+  -110.9245,
+  32.4255
+ ],
+ "moves": {
+  "A28": [
+   88.8,
+   80.7
+  ]
+ },
+ "leave": {
+  "01": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "02": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "03": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "04": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "05": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "06": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "07": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "08": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "09": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "10": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "11": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "12": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "13": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "14": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "15": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "16": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "17": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "18": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "19": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "20": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "21": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "22": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "23": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "24": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "25": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "26": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "27": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "28": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "29": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart",
+  "30": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+ },
+ "fitNote": "Affine fit of the inset roads onto the photo pavement (chamfer, 5 rough control points to start): 89% of the inset road pixels within 2 m of pavement. A28: the label nearest a road was a stray 28 by the entrance; moved by hand to the north side of the pull-through eye the map draws as its circle."
+}
