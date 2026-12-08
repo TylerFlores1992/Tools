@@ -1,0 +1,124 @@
+{
+ "version": 1,
+ "wave": "r49-text",
+ "by": "Claude (agency-map agreement, r49-text)",
+ "on": "2026-12-08",
+ "looks": {
+  "232870": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: the drawn west loop, north lane, cross lane (022 to 045), east and south lanes are the map's loop and cross lane, and every site keeps the map's side and order (001 to 008 west, 009 to 026 north of the north lane, 027 to 036 round the east end with 028, 031 and 035 inside, 037 to 043 inside the south lane, 046 west of the cross lane). Sites sit 20 to 40 m off the lanes on spurs the map draws as leaders and the pines hide (not drawn); the map's loop sits up to 20 m off the drawn one. Credited, approximate."
+  },
+  "232872": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: the drawn loop and the road along its north side, with 003, 002, 001 west to east on the north, 005 to 009 down the west, 010 and 011 south, 012 to 016 up the east (013 inside, 014 and 016 outside) and 004 inside, in the map's order. Spurs under the firs not drawn; the map is compressed (7 of 15 labels within 15 m). Credited, approximate."
+  },
+  "234535": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (near to scale: 15 of 16 labels within 15 m, 6.1 m median): the drawn west and east loops and the lane between them are the map's, and each site sits at the end of the short spur the map draws off its loop, in the map's order (1 to 4, 15, 16, 14 round the west loop; 5 to 7 on the connector; 8 to 13 round the east loop). Untraced spurs aren't drawn. Credited, approximate."
+  },
+  "10039887": {
+   "call": "hold",
+   "note": "The Forest Service's map has lanes that aren't drawn: a lane east from the main road with branches to 6, 7 and 8, and a lane past 1D to 3D in the west; only the through road is drawn. The map is schematic (8.5 m median) and the lidar shows only narrow tracks there, so nothing was traced."
+  },
+  "10040022": {
+   "call": "hold",
+   "note": "Boat-in only: the Forest Service's map draws a web of paths from the cove to 1 to 10 (a ring past 5 to 8 and branches), which is footpath, not road; nothing is drawn, and walk-in paths wait on the owner's design."
+  },
+  "10041495": {
+   "call": "hold",
+   "note": "Agrees with the Corps of Engineers' (schematic) map in order (3 to 10 down the west side, 13, 12, 11 on the east, 1 at the north spur), but 9 and 10 still share one point; the map puts both west of the road south of 8, where the photo shows only one free pad, so neither can be placed."
+  },
+  "231980": {
+   "call": "hold",
+   "note": "Held as a split listing (ten loops along 3.5 km of shore), not for its lanes: the park map fits RIDB's points closely (0.6 m median), so it is a good source once the split-listing design exists."
+  },
+  "232567": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map shows lanes inside every lettered area (the L, M and N herringbones among them) that aren't drawn, under full canopy; a split-listing case too."
+  },
+  "232613": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map shows the A row's lane along the river and the D loop's lane with spurs; neither is drawn. The map is close to RIDB's points along D (8.5 m median overall): a trace candidate over the lidar (USGS download failed before; retry)."
+  },
+  "232677": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map's ring round the peninsula and the inner lane past 72 to 87 aren't drawn (almost nothing is). The earlier look found the lidar relief shows both plainly: a strong trace candidate (map plus lidar), not done this round."
+  },
+  "232699": {
+   "call": "hold",
+   "note": "The park map PDF is a lake-wide map with small insets; the fit lands the insets far off, so it can't check the lanes, and the drawn south loop still cuts through the trees."
+  },
+  "232715": {
+   "call": "hold",
+   "note": "Held as a split listing (four clusters over 1.4 km of shore), not for its lanes."
+  },
+  "232747": {
+   "call": "hold",
+   "note": "The linked PDF's text-layer page is a fee table and flyer, not a campground plan (28 of 81 labels matched, from the table), so there's nothing to agree with; the canopy lanes stay unplaced."
+  },
+  "232749": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map shows the lanes and loops on both points with every site on them; only a stub of Winfield Road is drawn."
+  },
+  "232774": {
+   "call": "hold",
+   "note": "The Forest Service's map draws a spur from the road north to 1 to 3 and the lane north to 5 to 7; the spur to 1 to 3 isn't drawn, and the photo shows only bright spots between the firs, not a lane to place to 3 m. Trace candidate if lidar shows it."
+  },
+  "232842": {
+   "call": "hold",
+   "note": "The Forest Service's map is a loop between the highway and the river with 2 to 25 round it; the drawn loop sits north-west and 012 to 024 sit 36 to 120 m from the map's labels, and the first look found the gravel loop south of the drawn ring: a road the photo shows elsewhere."
+  },
+  "232843": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: the map's loop runs round the sites (10 of 11 labels within 15 m of RIDB's points), east of the drawn ring, which sits in the trees west of them. The photo and lidar show no lane under the snags to retrace from."
+  },
+  "233210": {
+   "call": "hold",
+   "note": "All four walk-in sites share one point (stacked): held whatever the map says."
+  },
+  "233420": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map shows the lanes inside the A, B, D and F areas, which aren't drawn (only the paved road down the point and the E loop are traced)."
+  },
+  "233444": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map shows the C area's side lanes on the east point; they're still drawn as rings off the lanes."
+  },
+  "233703": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map shows the C, D and E areas' lane webs among C01 to E22; they aren't drawn as the map has them and show only in pieces under the trees."
+  },
+  "233769": {
+   "call": "hold",
+   "note": "Agrees with the Forest Service's map in position (6 of 6 labels within 15 m) and the map draws no lane to the family or group sites either, but they sit 50 to 160 m from the lot through forest, reached on foot: as with South Fork, the owner's call whether walk-ins this far are offered."
+  },
+  "234156": {
+   "call": "hold",
+   "note": "Contradicts the Park Service's map: the drawn A and B loops are smooth bubbles that don't follow the map's lanes, and A15 to A18, A21, B26 and B34 sit 20 to 60 m outside the map's loops."
+  },
+  "234537": {
+   "call": "hold",
+   "note": "The Forest Service's map (near to scale) has two loops with spurs that aren't drawn (only one track through), and puts 10A and 10B on the west loop where RIDB's points sit 250 to 350 m north across the creek."
+  },
+  "234541": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: the map's lanes (east loop past 1 to 9, west loop past 12 to 18) aren't drawn, and RIDB's 01 to 09 sit roughly 60 to 110 m north of the map's 1 to 9."
+  },
+  "234549": {
+   "call": "hold",
+   "note": "The Forest Service's map's east loop past 5 to 10 (a ring with spurs) isn't drawn; RIDB's 006, 007 and 010 sit near the map's numbers, so it's a trace candidate under the oaks if the lidar shows the ring."
+  },
+  "234643": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map, like the drawn map, has no lane to the field sites, but it puts 12 north of the lot by the trail, about 70 m from RIDB's 012 in the north-east, and a drawn track north-east past 011 and 012 isn't on it."
+  },
+  "234674": {
+   "call": "hold",
+   "note": "D04 to D99 are walk-in tent sites on footpaths: held for the walk-in design, not for lanes."
+  },
+  "251434": {
+   "call": "hold",
+   "note": "Held as a split listing (H004 and H005 1.5 km down the lake), not for its lanes."
+  }
+ }
+}

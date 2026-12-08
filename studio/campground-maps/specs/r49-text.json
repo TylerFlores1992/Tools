@@ -1,0 +1,279 @@
+{
+ "version": 1,
+ "about": "Round 49a, agency-map agreement sweep (owner approved, 2026-12-08; branch maps/r49-text): the 29 text-layer park maps r48-agree-2 didn't reach, r48-search's next candidates (Cedron Creek, Doe Point, Red Bridge, Steamboat Falls, then the Fort Worth District's Rocky Point, San Augustine, Ebenezer and Rayburn) and the trace candidates White Cloud, Buckeye Flat, Parksville and Eagle Rock. A map is proposed usable only when its roads and every site agree with the agency's own campground map: same lanes and loops, each site on the lane the agency map puts it on, in the same order. Proposed calls only; the owner decides.",
+ "ridbExport": "2026-12-07",
+ "on": "2026-12-08",
+ "by": "Claude (r49-text)",
+ "credit": "A map called usable on agreement carries a trace with agreesWith, so its credits say 'Lanes and site order checked against <the agency's map> (approximate)' (build.mjs agreementCredit).",
+ "manifests": "Maps rebuilt here went through rebuild-aside.mjs: the committed waves/wave-NN.json manifests are untouched; refreshed entries are in r49-text-manifest-entries.json next to this file.",
+ "method": "Overlays from r48-agree-2 (parkmap_fit.py --grid over NAIP) looked at for the 29 text-layer maps; the earlier first-look notes were read with them.",
+ "counts": {
+  "lookedAt": 29,
+  "usable": 3,
+  "hold": 26,
+  "unsure": 0
+ },
+ "results": {
+  "232870": {
+   "name": "CLACKAMAS LAKE",
+   "was": "hold (first look usable, owner's final check held it)",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: the drawn west loop, north lane, cross lane (022 to 045), east and south lanes are the map's loop and cross lane, and every site keeps the map's side and order (001 to 008 west, 009 to 026 north of the north lane, 027 to 036 round the east end with 028, 031 and 035 inside, 037 to 043 inside the south lane, 046 west of the cross lane). Sites sit 20 to 40 m off the lanes on spurs the map draws as leaders and the pines hide (not drawn); the map's loop sits up to 20 m off the drawn one. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71656_CLA1.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232872": {
+   "name": "LITTLE CRATER LAKE",
+   "was": "hold (first look usable, owner's final check held it)",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: the drawn loop and the road along its north side, with 003, 002, 001 west to east on the north, 005 to 009 down the west, 010 and 011 south, 012 to 016 up the east (013 inside, 014 and 016 outside) and 004 inside, in the map's order. Spurs under the firs not drawn; the map is compressed (7 of 15 labels within 15 m). Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71658_LIT1.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234535": {
+   "name": "PACKSADDLE",
+   "was": "hold",
+   "call": "usable",
+   "action": "checked, agreement trace (no new road)",
+   "reason": "Agrees with the Forest Service's map (near to scale: 15 of 16 labels within 15 m, 6.1 m median): the drawn west and east loops and the lane between them are the map's, and each site sits at the end of the short spur the map draws off its loop, in the map's order (1 to 4, 15, 16, 14 round the west loop; 5 to 7 on the connector; 8 to 13 round the east loop). Untraced spurs aren't drawn. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/17/44/234535_1d52e4f9-ef81-4c47-844a-f602c122594b.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10039887": {
+   "name": "Dark Day Campground",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Forest Service's map has lanes that aren't drawn: a lane east from the main road with branches to 6, 7 and 8, and a lane past 1D to 3D in the west; only the through road is drawn. The map is schematic (8.5 m median) and the lidar shows only narrow tracks there, so nothing was traced.",
+   "map": "https://cdn.recreation.gov/public/2020/01/30/20/14/10039887_0056f175-2420-4525-93a1-b86440f72f37.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10040022": {
+   "name": "Madrone Cove Boat-in Campground",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Boat-in only: the Forest Service's map draws a web of paths from the cove to 1 to 10 (a ring past 5 to 8 and branches), which is footpath, not road; nothing is drawn, and walk-in paths wait on the owner's design.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/23/11/10040022_ee4ccd85-7d70-406b-8e51-6153fab7b0b1.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10041495": {
+   "name": "Sunset Bay",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing moved",
+   "reason": "Agrees with the Corps of Engineers' (schematic) map in order (3 to 10 down the west side, 13, 12, 11 on the east, 1 at the north spur), but 9 and 10 still share one point; the map puts both west of the road south of 8, where the photo shows only one free pad, so neither can be placed.",
+   "map": "https://cdn.recreation.gov/public/2024/10/30/18/50/10041495_ccc37594-c5a6-4cbc-adc3-ea4b36303454.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "231980": {
+   "name": "DIAMOND LAKE",
+   "was": "hold",
+   "call": "hold",
+   "action": "not judged on agreement",
+   "reason": "Held as a split listing (ten loops along 3.5 km of shore), not for its lanes: the park map fits RIDB's points closely (0.6 m median), so it is a good source once the split-listing design exists.",
+   "map": "https://cdn.recreation.gov/public/2024/05/23/18/16/231980_6aff8176-6e68-405b-8329-74dcb6797bbd.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232567": {
+   "name": "DAM SITE(GREERS FERRY)",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map shows lanes inside every lettered area (the L, M and N herringbones among them) that aren't drawn, under full canopy; a split-listing case too.",
+   "map": "https://cdn.recreation.gov/public/2021/01/13/20/55/232567_5a7d4f12-c887-4680-afa2-5dbf8221e52a.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232613": {
+   "name": "JOHN F KENNEDY",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map shows the A row's lane along the river and the D loop's lane with spurs; neither is drawn. The map is close to RIDB's points along D (8.5 m median overall): a trace candidate over the lidar (USGS download failed before; retry).",
+   "map": "https://cdn.recreation.gov/public/2021/01/14/14/01/232613_f67832d6-cf44-4de5-a26b-96a60b451819.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232677": {
+   "name": "POOLE KNOBS",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map's ring round the peninsula and the inner lane past 72 to 87 aren't drawn (almost nothing is). The earlier look found the lidar relief shows both plainly: a strong trace candidate (map plus lidar), not done this round.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71362_POOK.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232699": {
+   "name": "SANDY CREEK",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The park map PDF is a lake-wide map with small insets; the fit lands the insets far off, so it can't check the lanes, and the drawn south loop still cuts through the trees.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71407_SANC.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232715": {
+   "name": "Sweetwater Campground",
+   "was": "hold",
+   "call": "hold",
+   "action": "not judged on agreement",
+   "reason": "Held as a split listing (four clusters over 1.4 km of shore), not for its lanes.",
+   "map": "https://cdn.recreation.gov/public/2026/04/13/18/43/232715_704c6550-76f4-4d46-aae0-a716f4ce4b12.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232747": {
+   "name": "WILLOW GROVE CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The linked PDF's text-layer page is a fee table and flyer, not a campground plan (28 of 81 labels matched, from the table), so there's nothing to agree with; the canopy lanes stay unplaced.",
+   "map": "https://cdn.recreation.gov/public/2025/01/30/16/19/232747_af9bb94d-f4a4-4755-8847-999190b969a4.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232749": {
+   "name": "WINFIELD",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map shows the lanes and loops on both points with every site on them; only a stub of Winfield Road is drawn.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71506_WINF.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232774": {
+   "name": "RATTIN CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Forest Service's map draws a spur from the road north to 1 to 3 and the lane north to 5 to 7; the spur to 1 to 3 isn't drawn, and the photo shows only bright spots between the firs, not a lane to place to 3 m. Trace candidate if lidar shows it.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/Rattin-232774.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232842": {
+   "name": "LOCKABY",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The Forest Service's map is a loop between the highway and the river with 2 to 25 round it; the drawn loop sits north-west and 012 to 024 sit 36 to 120 m from the map's labels, and the first look found the gravel loop south of the drawn ring: a road the photo shows elsewhere.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71625_LOCK.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232843": {
+   "name": "ARMSTRONG",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Contradicts the Forest Service's map: the map's loop runs round the sites (10 of 11 labels within 15 m of RIDB's points), east of the drawn ring, which sits in the trees west of them. The photo and lidar show no lane under the snags to retrace from.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71626_ARMS.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233210": {
+   "name": "Council Lake Campsites",
+   "was": "hold",
+   "call": "hold",
+   "action": "not judged on agreement",
+   "reason": "All four walk-in sites share one point (stacked): held whatever the map says.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/72113_CLDC.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233420": {
+   "name": "BAILEYS POINT",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map shows the lanes inside the A, B, D and F areas, which aren't drawn (only the paved road down the point and the E loop are traced).",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73073_BAIP.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233444": {
+   "name": "BUNCOMBE CREEK",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map shows the C area's side lanes on the east point; they're still drawn as rings off the lanes.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73107_BUNC.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233703": {
+   "name": "BURNS RUN WEST",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map shows the C, D and E areas' lane webs among C01 to E22; they aren't drawn as the map has them and show only in pieces under the trees.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73533_BURW.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233769": {
+   "name": "GLEASONS LANDING",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Agrees with the Forest Service's map in position (6 of 6 labels within 15 m) and the map draws no lane to the family or group sites either, but they sit 50 to 160 m from the lot through forest, reached on foot: as with South Fork, the owner's call whether walk-ins this far are offered.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73628_GLHU.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234156": {
+   "name": "BUTTE LAKE",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Contradicts the Park Service's map: the drawn A and B loops are smooth bubbles that don't follow the map's lanes, and A15 to A18, A21, B26 and B34 sit 20 to 60 m outside the map's loops.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74186_BUTL.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234537": {
+   "name": "DIABLO",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The Forest Service's map (near to scale) has two loops with spurs that aren't drawn (only one track through), and puts 10A and 10B on the west loop where RIDB's points sit 250 to 350 m north across the creek.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/18/15/234537_d18d85da-1421-45f8-b6a2-fceaad1a423f.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234541": {
+   "name": "LOGANVILLE",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Contradicts the Forest Service's map: the map's lanes (east loop past 1 to 9, west loop past 12 to 18) aren't drawn, and RIDB's 01 to 09 sit roughly 60 to 110 m north of the map's 1 to 9.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/18/36/234541_c6098761-8b70-4f48-a8e4-5f84b95f800d.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234549": {
+   "name": "ROCKY REST",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The Forest Service's map's east loop past 5 to 10 (a ring with spurs) isn't drawn; RIDB's 006, 007 and 010 sit near the map's numbers, so it's a trace candidate under the oaks if the lidar shows the ring.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/21/57/234549_24cbc9c4-064e-4920-90ae-a1729999d8bd.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234643": {
+   "name": "TEJAS PARK",
+   "was": "hold (first look usable, owner's final check held it)",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The Corps of Engineers' map, like the drawn map, has no lane to the field sites, but it puts 12 north of the lot by the trail, about 70 m from RIDB's 012 in the north-east, and a drawn track north-east past 011 and 012 isn't on it.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/79012_TEPA.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234674": {
+   "name": "SEAWALL CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "not judged on agreement",
+   "reason": "D04 to D99 are walk-in tent sites on footpaths: held for the walk-in design, not for lanes.",
+   "map": "https://cdn.recreation.gov/public/2022/05/29/15/24/234674_cac3a494-6c81-4296-9c21-7271e7493070.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251434": {
+   "name": "LOST LAKE RESORT AND CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "not judged on agreement",
+   "reason": "Held as a split listing (H004 and H005 1.5 km down the lake), not for its lanes.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/125541_E541.pdf",
+   "mapRead": "2026-12-08"
+  }
+ }
+}

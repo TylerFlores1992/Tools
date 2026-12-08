@@ -1,8 +1,8 @@
 {
  "version": 1,
  "map": "ridb-234535",
- "traced": "2026-10-09",
- "by": "Claude (fix fix-05)",
+ "traced": "2026-12-08",
+ "by": "Claude (fix fix-05); Claude (CampHawk session)",
  "photo": "USDA NAIP via USGS The National Map (public domain)",
  "roads": [
   {
@@ -75,5 +75,6 @@
   }
  ],
  "points": [],
- "note": "Spurs traced from the photo to 004, 002, 007 and 012. Left out: lanes to 001, 003, 005, 006, 010, 011, 013, 015 and 016, where the pale open ground between the pines shows no lane that can be followed."
+ "agreesWith": "the Forest Service's Packsaddle Campground map",
+ "note": "Spurs traced from the photo to 004, 002, 007 and 012. Left out: lanes to 001, 003, 005, 006, 010, 011, 013, 015 and 016, where the pale open ground between the pines shows no lane that can be followed. No new road. Checked against the Tahoe National Forest's campground map (near to scale; 15 of 16 labels within 15 m, 6.1 m median): the drawn west and east loops and the lane between them are the map's, and each site sits at the end of the short spur the map draws off the loop, in the map's order (1 to 4, 15, 16 and 14 round the west loop, 5 to 7 on the connector, 8 to 13 round the east loop). The spurs not already traced aren't drawn."
 }
