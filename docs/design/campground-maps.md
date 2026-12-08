@@ -1651,3 +1651,26 @@ the RIDB export (`cdn.recreation.gov`).
   side and in the same order (said per map); r49 accepted 15 to 20 m.
 - **Not reached: 74** (22 single units; most multi-site ones have sites 40 to 400 m from any drawn lane, which need traces first).
   Next candidates by distance are listed in the spec.
+
+## Tracing candidates: round 50b (2026-12-08, branch `maps/r50-trace`, owner approved "keep going")
+Results per id: `studio/campground-maps/specs/r50-trace.json`; first looks `src/lab/camphawk/round2/maps/first-look/r50-trace.json`
+(not wired into `first-look/index.ts`); refreshed manifest entries `specs/r50-trace-manifest-entries.json` (rebuild-aside).
+- **Method:** lanes traced over the USGS 3DEP point-cloud ground (`pointcloud/ground.py`; intensity shows paved and gravel lanes
+  as dark bands under canopy), a rough centreline snapped every 3-4 m to the band's centre, then checked over the layer at 4-6 px
+  per m and again after the rebuild. Agency maps for layout only.
+- **Poole Knobs (232677): proposed usable.** The ring, the inner lane to the group shelter circle and the park road, from the 2018
+  intensity (TN_Middle_B2_2018, EPT), within about 3 m; agrees with the Corps of Engineers' map
+  (`http://cdn.recreation.gov/webphotos/facilitymaps/71362_POOK.pdf`, read 2026-12-08). Roads median 19 m from sites (9 in 10 within 34 m).
+- **Camp Sherman (233198): held, improved.** Replace trace from the 2011 intensity (OR_DESCHUTES_OLC_2009_2011): the lane past
+  006-010 was 7-12 m off; FR 14 kept as the Forest Service draws it. 012-014 sit 40-60 m from the only south loop the lidar shows
+  (Forest Service map `https://cdn.recreation.gov/public/2020/04/15/16/29/233198_16cc72ed-a6de-4d8c-b699-76c845aa6950.pdf`, read 2026-12-08).
+- **Santiam Flats (251616): held, improved.** Three lanes from the 2022 intensity (OR_WWildfires_1_A22), checked over the photo:
+  27 sites that had no road now sit by one (median 7 m). Held: the west end by 12-14 runs 5-7 m off the photo's gravel, and the
+  lanes leave the frame's east edge (a trace can't widen the frame). Linn County's map (operator, not counted):
+  `https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf`, read 2026-12-08.
+- **Cedron Creek (232547): held, improved.** The north gravel lane east of 36 traced off the photo (Corps map
+  `https://www.swf-wc.usace.army.mil/whitney/maps/cedron26.pdf`, read 2026-12-08); the spur to 45 is dirt among dirt.
+- **Checked, not traced:** Whispering Pines (spurs don't show on the 2013 lidar), White Cloud (branch and spurs only mottle on the
+  2022 lidar), Hume Lake (dirt roads show but not their joins), South Umpqua Falls (no point cloud). Not reached: the other 11.
+- **Found:** Oregon DOGAMI's DTM answers in feet; `lidar.ts` treats it as metres, so `LIDAR=1` relief in Oregon is ~3.3 times too
+  contrasty and saturates (scaling by 0.3048 fixes it). Not fixed here.

@@ -1,0 +1,1467 @@
+{
+ "about": "Refreshed manifest entries for the maps r50-trace rebuilt (rebuild-aside.mjs), by wave manifest file; the orchestrator replaces these entries in public/private/camphawk/maps/waves/<file>.",
+ "entries": {
+  "wave-06.json": [
+   {
+    "id": "233198",
+    "name": "CAMP SHERMAN CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Deschutes National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "6 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "14 of 14",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "284 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 10 m; 9 in 10 within 34 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "6 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 14,
+     "placed": 14,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 14,
+     "outliers": [],
+     "spanM": 284,
+     "roads": {
+      "source": "traced",
+      "medianM": 10.2,
+      "p90M": 34.3
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 6,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "usfs",
+     "roadPick": {
+      "why": "Its roads fit the sites better: 9 in 10 within 34 m, against 64 m",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 37,
+        "p90M": 63.6
+       },
+       "usfs": {
+        "medianM": 12.3,
+        "p90M": 34.3
+       },
+       "tiger": {
+        "medianM": 13.3,
+        "p90M": 36.8
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 6,
+      "points": 0,
+      "replace": true,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Replace trace over the 2011 lidar ground intensity (USGS 3DEP OR_DESCHUTES_OLC_2009_2011, 2.0 ground points per m2), where the paved lanes show as dark bands: the entry road from Forest Road 14, the lane past 006 to 010 (the Forest Service line ran 7 to 12 m east of it), the teardrop loop at the north end past 002 to 005, and the small loop round 011 at the south end, each snapped to the centre of its band every 3 m and checked at 3.5 to 5 px per m (within about 2 m). Forest Road 14 and the road to the south-west are kept as the Forest Service draws them (kept: usfs; FR 14 within about 3 m of its band). Left out: 012 to 015 south of the small loop, where the intensity and relief show only a faint track (not placed), and the pads."
+     }
+    },
+    "layers": {
+     "roads": 6,
+     "trails": 2,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -94,
+      "y": -196.8,
+      "w": 188,
+      "h": 393.6
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M67 -227L60 11L45 178L25 227"
+      },
+      {
+       "service": true,
+       "d": "M-90 227L-72 221L-35 198L-24 187L-18 171"
+      },
+      {
+       "service": true,
+       "d": "M61 3L56 7L27 3L14 -2"
+      },
+      {
+       "service": true,
+       "d": "M23 -80L14 -2L5 34L5 50"
+      },
+      {
+       "service": true,
+       "d": "M23 -80L23 -80"
+      },
+      {
+       "service": true,
+       "d": "M5 50L5 50"
+      }
+     ],
+     "water": [
+      "M-124 227L-124 192L-94 161L-68 127L-59 109L-35 45L-31 24L-32 -81L-29 -98L6 -157L17 -167L36 -170L46 -227L3 -227L-39 -165L-60 -129L-73 -113L-73 -100L-60 -75L-58 -55L-65 86L-88 115L-93 128L-124 152Z"
+     ],
+     "dots": [
+      [
+       39,
+       -86
+      ],
+      [
+       28,
+       -142
+      ],
+      [
+       2,
+       -138
+      ],
+      [
+       0,
+       -89
+      ],
+      [
+       8,
+       -59
+      ],
+      [
+       8,
+       -38
+      ],
+      [
+       6,
+       -8
+      ],
+      [
+       0,
+       25
+      ],
+      [
+       -5,
+       45
+      ],
+      [
+       -12,
+       76
+      ],
+      [
+       -39,
+       123
+      ],
+      [
+       1,
+       142
+      ],
+      [
+       19,
+       114
+      ],
+      [
+       15,
+       82
+      ]
+     ]
+    }
+   },
+   {
+    "id": "251616",
+    "name": "SANTIAM FLATS CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "",
+    "recArea": "Willamette National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "3 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "29 of 29",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "223 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 7 m; 9 in 10 within 17 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "3 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 29,
+     "placed": 29,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 29,
+     "outliers": [],
+     "spanM": 223,
+     "roads": {
+      "source": "osm",
+      "medianM": 7,
+      "p90M": 17.3
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 80.4,
+        "p90M": 100.7
+       },
+       "usfs": null,
+       "tiger": {
+        "medianM": 81.5,
+        "p90M": 102
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Traced over the 2022 lidar ground intensity (USGS 3DEP OR_WWildfires_1_A22, 1.4 ground points per m2), where the gravel lanes show as dark bands under the firs, and checked over the NAIP photo where they are open (the north lane past 2 to 4, the middle lane by 21 to 23 and past 29 to 31): the north lane from the west lot past 11 to 14 and 2 to 7, the lane down the west end by 15 to 19, and the middle lane past 21, 23, 26 and 28 to 31. Snapped every 4 m to the centre of each band and checked at 3.6 to 5 px per m (within about 3 m). Both lanes run off the frame to the east, where Linn County's map shows them joining OR 22 (a trace can't widen the frame). Left out: the lower arm of the middle loop round the trees by 20, 22 and 24, the south lane by the river with the camp host (no RIDB site on it), and the pads."
+     }
+    },
+    "layers": {
+     "roads": 4,
+     "trails": 0,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -166.4,
+      "y": -107.8,
+      "w": 332.8,
+      "h": 215.6
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M-141 -138L-48 -88L196 28"
+      },
+      {
+       "service": true,
+       "d": "M-121 -38L-96 -33L-74 -20L-64 -23L-56 -20L-41 -9L-16 -8L8 -1L25 -4L41 -1L63 9L115 24L129 32L152 34L159 39"
+      },
+      {
+       "service": true,
+       "d": "M-64 -23L-68 -10L-63 20"
+      },
+      {
+       "service": true,
+       "d": "M-63 20L-3 29L2 39L18 46L59 38L92 38L100 40L108 38L160 50"
+      }
+     ],
+     "water": [
+      "M-196 124L-166 132L-129 138L196 138L196 90L175 82L155 84L110 66L54 55L-68 63L-85 59L-106 35L-128 2L-148 -46L-162 -67L-188 -120L-196 -129ZM194 119L194 119ZM53 77L53 77Z"
+     ],
+     "dots": [
+      [
+       69,
+       4
+      ],
+      [
+       53,
+       -2
+      ],
+      [
+       39,
+       8
+      ],
+      [
+       23,
+       2
+      ],
+      [
+       7,
+       -4
+      ],
+      [
+       -11,
+       -10
+      ],
+      [
+       -79,
+       -49
+      ],
+      [
+       -92,
+       -53
+      ],
+      [
+       -111,
+       -52
+      ],
+      [
+       -111,
+       -34
+      ],
+      [
+       -103,
+       -26
+      ],
+      [
+       -93,
+       -20
+      ],
+      [
+       -83,
+       -13
+      ],
+      [
+       -77,
+       -1
+      ],
+      [
+       -62,
+       0
+      ],
+      [
+       -72,
+       12
+      ],
+      [
+       -64,
+       26
+      ],
+      [
+       -58,
+       14
+      ],
+      [
+       -49,
+       30
+      ],
+      [
+       -40,
+       18
+      ],
+      [
+       -30,
+       31
+      ],
+      [
+       -11,
+       25
+      ],
+      [
+       -12,
+       41
+      ],
+      [
+       14,
+       53
+      ],
+      [
+       20,
+       38
+      ],
+      [
+       45,
+       48
+      ],
+      [
+       72,
+       34
+      ],
+      [
+       94,
+       37
+      ],
+      [
+       111,
+       42
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-15.json": [
+   {
+    "id": "232547",
+    "name": "CEDRON CREEK",
+    "agency": "US Army Corps of Engineers",
+    "state": "TX",
+    "recArea": "Whitney Lake",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "1 road traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "58 of 58",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "802 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 19 m; 9 in 10 within 30 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "1 road",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 58,
+     "placed": 58,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 58,
+     "outliers": [],
+     "spanM": 802,
+     "roads": {
+      "source": "osm",
+      "medianM": 18.5,
+      "p90M": 30.4
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 1,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 18.7,
+        "p90M": 30.4
+       },
+       "usfs": null,
+       "tiger": {
+        "medianM": 18.1,
+        "p90M": 30.3
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-south"
+      ],
+      "asOf": "2026-12-07T01:48:04Z"
+     },
+     "traced": {
+      "roads": 1,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Added the north gravel lane from the loop by 36 and 37 east to the park road, read off the NAIP photo at a 5 m grid (it shows plainly; within about 2 m). Left out: the spur south to 45 and the loop west to 50 (bare dirt among bare dirt, no edge to 3 m) and the middle loop between 47 and 57 (r49-text: dirt among oaks)."
+     }
+    },
+    "layers": {
+     "roads": 12,
+     "trails": 0,
+     "water": 2,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -456.1,
+      "y": -435.8,
+      "w": 912.2,
+      "h": 871.6
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-20 393L-12 375L67 304L81 285L94 223L101 167L102 97L110 26L110 3L79 -102L49 -226L20 -328L7 -354L4 -418L-18 -456L-28 -466"
+      },
+      {
+       "service": true,
+       "d": "M104 71L122 72L152 68L222 100L266 107L294 99L326 78L337 74L345 76L351 81L376 110L379 118L377 129L355 144L319 163L289 165L268 184L224 214L206 218L113 225"
+      },
+      {
+       "service": true,
+       "d": "M350 466L335 394L308 310L296 288L279 268L244 230L224 214"
+      },
+      {
+       "service": true,
+       "d": "M47 -235L127 -273L177 -305L200 -328L208 -355L186 -442L194 -466"
+      },
+      {
+       "service": false,
+       "d": "M-130 -211L-146 -208L-174 -213"
+      },
+      {
+       "service": true,
+       "d": "M81 285L87 328L102 388L107 393L116 393L162 385L156 361L147 345L113 225L94 223"
+      },
+      {
+       "service": false,
+       "d": "M281 -466L403 -321L486 -231"
+      },
+      {
+       "service": false,
+       "d": "M-442 -370L-389 -389L-376 -386L-364 -378L-367 -341L-387 -315L-380 -268L-359 -231L-348 -225L-335 -228L-325 -235L-288 -305L-270 -324L-268 -335L-274 -419L-271 -439L-261 -466"
+      },
+      {
+       "service": false,
+       "d": "M-282 19L-262 -11L-252 -29L-247 -53L-223 -96"
+      },
+      {
+       "service": false,
+       "d": "M-223 -96L-231 -102L-236 -110L-234 -124L-175 -208L-173 -217L-184 -238L-231 -303L-269 -332"
+      },
+      {
+       "service": false,
+       "d": "M-162 -466L-135 -364L-117 -271L-130 -221L-132 -159L-140 -138L-145 -102L-144 -77L-151 -63L-164 -57L-180 -63L-193 -76L-223 -96"
+      },
+      {
+       "service": true,
+       "d": "M-367 -376L-340 -378L-274 -370"
+      }
+     ],
+     "water": [
+      "M486 466L486 -466L486 -398L467 -389L405 -379L385 -373L486 -253L486 -212L477 -218L352 -357L347 -357L301 -326L201 -252L200 -248L213 -225L247 -179L289 -115L290 -107L283 -96L247 -99L218 -113L184 -139L171 -157L154 -190L147 -212L146 -230L153 -277L152 -295L119 -421L117 -466L-486 -466L-486 466L-486 410L-478 417L-468 432L-460 457L-446 458L-409 454L-410 466L-298 466L-296 460L-264 450L-217 450L-218 442L-243 435L-245 414L-256 396L-288 399L-300 386L-304 377L-298 368L-287 366L-268 353L-266 333L-276 294L-276 271L-282 260L-287 240L-301 228L-318 205L-326 169L-342 147L-364 131L-390 127L-404 114L-404 94L-376 40L-377 29L-385 24L-392 14L-392 -29L-389 -43L-391 -51L-404 -62L-398 -68L-389 -68L-383 -76L-387 -126L-401 -137L-410 -133L-448 -106L-486 -104L-486 -183L-477 -187L-471 -197L-476 -204L-475 -216L-454 -234L-443 -263L-435 -270L-428 -264L-429 -253L-439 -228L-462 -213L-461 -190L-481 -162L-481 -143L-477 -128L-471 -117L-464 -115L-456 -121L-452 -138L-443 -149L-421 -153L-413 -156L-409 -162L-400 -164L-364 -157L-357 -146L-353 -117L-348 -99L-341 -91L-339 -78L-343 -61L-360 -50L-364 -38L-358 -26L-347 -17L-328 -11L-315 10L-317 27L-323 44L-334 58L-345 67L-348 74L-345 78L-335 77L-331 91L-320 105L-321 114L-297 131L-266 146L-254 147L-239 134L-222 82L-222 63L-209 28L-204 27L-194 31L-186 40L-170 41L-161 33L-155 14L-148 10L-143 13L-140 22L-140 43L-137 46L-124 39L-118 41L-130 64L-145 64L-151 57L-152 38L-156 40L-168 74L-184 144L-192 150L-193 164L-184 178L-187 205L-183 210L-155 205L-158 216L-177 232L-176 238L-164 242L-159 254L-153 256L-152 265L-156 269L-192 274L-195 280L-195 288L-186 296L-164 299L-138 319L-131 320L-122 315L-115 304L-92 304L-84 306L-79 311L-85 326L-83 333L-78 339L-79 354L-110 350L-118 355L-118 362L-98 363L-85 372L-88 396L-85 404L-83 433L-51 466Z",
+      "M486 466L486 -466L486 466L-51 466L-61 458L-83 433L-85 404L-88 396L-85 372L-98 363L-119 362L-119 355L-110 351L-79 353L-78 339L-85 326L-79 311L-84 306L-92 304L-115 303L-122 314L-131 320L-138 319L-164 299L-186 296L-195 288L-192 274L-156 269L-152 265L-153 256L-159 254L-164 242L-176 238L-177 232L-158 216L-155 205L-183 210L-187 205L-184 178L-193 164L-192 150L-184 144L-168 74L-156 40L-152 38L-151 57L-145 64L-130 64L-118 41L-124 39L-137 46L-140 43L-140 22L-143 13L-148 10L-155 14L-161 33L-170 41L-186 40L-194 31L-209 28L-222 63L-222 82L-239 134L-254 147L-266 146L-297 131L-321 115L-320 105L-331 91L-335 77L-345 78L-348 74L-345 67L-334 58L-323 44L-317 27L-315 10L-328 -11L-347 -17L-358 -26L-364 -38L-360 -50L-343 -61L-339 -78L-341 -91L-348 -99L-353 -117L-357 -146L-364 -157L-400 -164L-409 -162L-413 -156L-421 -153L-443 -149L-452 -138L-456 -121L-464 -115L-471 -117L-477 -128L-481 -143L-480 -162L-461 -190L-462 -213L-439 -228L-429 -253L-428 -264L-435 -270L-443 -263L-454 -234L-475 -216L-476 -204L-471 -197L-477 -187L-486 -183L-486 -104L-448 -106L-410 -133L-401 -137L-387 -126L-383 -76L-389 -68L-398 -68L-404 -62L-391 -51L-389 -43L-392 -29L-392 15L-385 24L-377 29L-376 40L-404 94L-404 114L-390 127L-364 131L-342 147L-326 169L-318 205L-301 228L-287 240L-282 260L-276 271L-276 294L-266 333L-268 353L-287 366L-298 368L-304 377L-300 386L-288 399L-256 396L-245 414L-244 435L-218 442L-217 450L-264 450L-296 460L-298 466L-410 466L-409 454L-460 457L-468 432L-478 417L-486 411L-486 466Z"
+     ],
+     "dots": [
+      [
+       80,
+       355
+      ],
+      [
+       84,
+       374
+      ],
+      [
+       108,
+       362
+      ],
+      [
+       107,
+       381
+      ],
+      [
+       159,
+       346
+      ],
+      [
+       129,
+       344
+      ],
+      [
+       153,
+       327
+      ],
+      [
+       117,
+       308
+      ],
+      [
+       147,
+       304
+      ],
+      [
+       112,
+       286
+      ],
+      [
+       145,
+       287
+      ],
+      [
+       110,
+       275
+      ],
+      [
+       138,
+       275
+      ],
+      [
+       157,
+       263
+      ],
+      [
+       143,
+       240
+      ],
+      [
+       284,
+       218
+      ],
+      [
+       288,
+       201
+      ],
+      [
+       303,
+       201
+      ],
+      [
+       314,
+       192
+      ],
+      [
+       333,
+       183
+      ],
+      [
+       351,
+       171
+      ],
+      [
+       373,
+       168
+      ],
+      [
+       381,
+       148
+      ],
+      [
+       390,
+       151
+      ],
+      [
+       401,
+       145
+      ],
+      [
+       393,
+       117
+      ],
+      [
+       383,
+       93
+      ],
+      [
+       363,
+       76
+      ],
+      [
+       340,
+       63
+      ],
+      [
+       316,
+       64
+      ],
+      [
+       296,
+       68
+      ],
+      [
+       264,
+       83
+      ],
+      [
+       246,
+       85
+      ],
+      [
+       217,
+       80
+      ],
+      [
+       199,
+       71
+      ],
+      [
+       -340,
+       -371
+      ],
+      [
+       -382,
+       -381
+      ],
+      [
+       -371,
+       -315
+      ],
+      [
+       -401,
+       -300
+      ],
+      [
+       -360,
+       -294
+      ],
+      [
+       -388,
+       -252
+      ],
+      [
+       -353,
+       -283
+      ],
+      [
+       -348,
+       -262
+      ],
+      [
+       -358,
+       -225
+      ],
+      [
+       -325,
+       -190
+      ],
+      [
+       -327,
+       -266
+      ],
+      [
+       -244,
+       -164
+      ],
+      [
+       -193,
+       -164
+      ],
+      [
+       -214,
+       -122
+      ],
+      [
+       -273,
+       -119
+      ],
+      [
+       -196,
+       -107
+      ],
+      [
+       -199,
+       -40
+      ],
+      [
+       -165,
+       -34
+      ],
+      [
+       -131,
+       -59
+      ],
+      [
+       -164,
+       -89
+      ],
+      [
+       -166,
+       -106
+      ],
+      [
+       -157,
+       -133
+      ],
+      [
+       65,
+       189
+      ]
+     ]
+    }
+   },
+   {
+    "id": "232677",
+    "name": "POOLE KNOBS",
+    "agency": "US Army Corps of Engineers",
+    "state": "TN",
+    "recArea": "J Percy Priest Lake",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "pitches",
+      "text": "OpenStreetMap places matching sites 96 m away"
+     },
+     {
+      "code": "traced",
+      "text": "6 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "78 of 78",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "640 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 19 m; 9 in 10 within 34 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "3 matched; median 96 m apart",
+      "limit": "Within 20 m (needs 3 matches)",
+      "result": "review"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "6 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 78,
+     "placed": 78,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 78,
+     "outliers": [],
+     "spanM": 640,
+     "roads": {
+      "source": "osm",
+      "medianM": 18.5,
+      "p90M": 34
+     },
+     "outline": null,
+     "pitches": {
+      "matched": 3,
+      "medianM": 96.2
+     },
+     "traced": {
+      "roads": 6,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The only source with roads here",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 149.9,
+        "p90M": 254.9
+       },
+       "usfs": null,
+       "tiger": null
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-south"
+      ],
+      "asOf": "2026-12-07T01:48:04Z"
+     },
+     "traced": {
+      "roads": 6,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Traced over the 2018 lidar point cloud ground intensity (USGS 3DEP TN_Middle_B2_2018, 2.4 ground points per m2), where the paved lanes show as dark bands under the leafless canopy: the park road from the entrance junction west to the foot of the ring by 64, the ring up the west side past 46 to 62, over the top past 36 to 44 and down the north-east and east sides past 1 to 34 back to the entrance road, the inner lane from the junction north-west past 67 to 87, and the group shelter circle (fitted to the ring the intensity shows, within about 2 m). Each lane was snapped every 4 m to the centre of its dark band and checked over the intensity at 4 to 5 px per m (within about 2 to 3 m). Layout as the Corps of Engineers map (http://cdn.recreation.gov/webphotos/facilitymaps/71362_POOK.pdf, read 2026-12-08). Left out: the pull-through islands and pads (too short to place), the restrooms and shower houses (not proof from the lidar), and any lane east of the even sites 02 to 10, which sit 30 to 45 m east of the east lane where the intensity shows no lane. The junction joined to the entrance road along the dark band on the intensity (within about 3 m)."
+     }
+    },
+    "layers": {
+     "roads": 12,
+     "trails": 4,
+     "water": 2,
+     "buildings": 2,
+     "pois": 1
+    },
+    "thumb": {
+     "frame": {
+      "x": -375,
+      "y": -296.8,
+      "w": 750,
+      "h": 593.6
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-47 262L-41 239"
+      },
+      {
+       "service": true,
+       "d": "M-81 327L-47 262L-54 269L-68 270L-75 274L-101 318L-101 327"
+      },
+      {
+       "service": true,
+       "d": "M335 293L317 287L276 229"
+      },
+      {
+       "service": true,
+       "d": "M-165 -106L-178 -119L-194 -104L-195 -88"
+      },
+      {
+       "service": true,
+       "d": "M-195 -88L-200 -68L-192 -55L-167 -32"
+      },
+      {
+       "service": true,
+       "d": "M-122 -64L-99 -74"
+      },
+      {
+       "service": true,
+       "d": "M231 227L229 235L195 259L179 267L147 273L91 267L-40 240"
+      },
+      {
+       "service": true,
+       "d": "M-40 240L-71 234L-116 213L-157 187L-181 165L-206 132L-203 122L-213 118L-210 108L-214 100L-223 95L-244 26L-265 -9L-272 -15L-281 -17L-286 -23L-283 -39L-300 -76L-302 -84L-299 -92L-307 -115L-307 -130L-303 -138L-307 -146L-305 -161L-297 -185L-282 -203L-236 -226L-206 -229L-167 -226L-160 -222L-136 -225L-99 -214L-77 -204L-67 -206L-62 -197L-14 -186L16 -158L53 -144L57 -135L80 -128L90 -130L151 -90L174 -70L195 -47L203 -32L215 31L222 45L232 58L257 74L272 93L300 159"
+      },
+      {
+       "service": true,
+       "d": "M300 159L292 173L251 203L231 227"
+      },
+      {
+       "service": true,
+       "d": "M231 227L171 177L154 152L140 122L129 117L127 109L128 92L120 68L112 62L70 -12L19 -28L-12 -33L-71 -15L-101 -20"
+      },
+      {
+       "service": true,
+       "d": "M-98 -36L-98 -36"
+      },
+      {
+       "service": true,
+       "d": "M231 227L260 233L276 229"
+      }
+     ],
+     "water": [
+      "M50 -327L46 -300L48 -289L77 -249L94 -220L104 -195L142 -153L147 -142L143 -135L133 -138L81 -168L23 -204L-30 -226L-73 -253L-93 -257L-166 -256L-192 -264L-236 -258L-261 -263L-275 -259L-317 -237L-342 -242L-355 -239L-363 -228L-364 -213L-359 -194L-362 -147L-359 -131L-345 -100L-333 -22L-328 -6L-310 22L-294 59L-285 103L-266 110L-258 117L-243 144L-177 225L-132 236L-129 255L-113 258L-110 261L-121 299L-119 311L-111 327L-4 327L-28 316L-49 296L-73 250L-80 220L-86 214L-138 196L-151 188L-196 146L-213 126L-229 99L-239 67L-249 51L-264 36L-288 -5L-297 -36L-307 -90L-311 -141L-309 -169L-302 -190L-286 -205L-213 -219L-198 -218L-183 -209L-159 -186L-148 -182L-141 -184L-127 -203L-120 -207L-111 -208L-102 -205L-60 -185L-12 -172L78 -121L131 -96L192 -49L234 -8L243 -6L246 -9L244 -34L240 -55L230 -74L180 -159L130 -218L120 -237L102 -303L99 -327L405 -327L405 327L405 -327Z",
+      "M130 -168L130 -168Z"
+     ],
+     "dots": [
+      [
+       273,
+       156
+      ],
+      [
+       319,
+       151
+      ],
+      [
+       273,
+       122
+      ],
+      [
+       320,
+       123
+      ],
+      [
+       278,
+       95
+      ],
+      [
+       308,
+       88
+      ],
+      [
+       276,
+       84
+      ],
+      [
+       313,
+       56
+      ],
+      [
+       266,
+       72
+      ],
+      [
+       302,
+       37
+      ],
+      [
+       250,
+       49
+      ],
+      [
+       231,
+       40
+      ],
+      [
+       259,
+       -15
+      ],
+      [
+       244,
+       -31
+      ],
+      [
+       208,
+       10
+      ],
+      [
+       230,
+       -54
+      ],
+      [
+       200,
+       1
+      ],
+      [
+       214,
+       -61
+      ],
+      [
+       189,
+       -23
+      ],
+      [
+       194,
+       -88
+      ],
+      [
+       175,
+       -47
+      ],
+      [
+       169,
+       -104
+      ],
+      [
+       155,
+       -55
+      ],
+      [
+       137,
+       -129
+      ],
+      [
+       93,
+       -150
+      ],
+      [
+       99,
+       -96
+      ],
+      [
+       32,
+       -191
+      ],
+      [
+       -19,
+       -218
+      ],
+      [
+       37,
+       -139
+      ],
+      [
+       -57,
+       -222
+      ],
+      [
+       -3,
+       -150
+      ],
+      [
+       -101,
+       -239
+      ],
+      [
+       -151,
+       -242
+      ],
+      [
+       -80,
+       -178
+      ],
+      [
+       -160,
+       -201
+      ],
+      [
+       -265,
+       -234
+      ],
+      [
+       -242,
+       -207
+      ],
+      [
+       -271,
+       -188
+      ],
+      [
+       -312,
+       -194
+      ],
+      [
+       -286,
+       -163
+      ],
+      [
+       -320,
+       -159
+      ],
+      [
+       -279,
+       -125
+      ],
+      [
+       -318,
+       -113
+      ],
+      [
+       -308,
+       -69
+      ],
+      [
+       -250,
+       -24
+      ],
+      [
+       -282,
+       -16
+      ],
+      [
+       -209,
+       100
+      ],
+      [
+       -244,
+       112
+      ],
+      [
+       -185,
+       124
+      ],
+      [
+       -206,
+       164
+      ],
+      [
+       -183,
+       187
+      ],
+      [
+       -153,
+       208
+      ],
+      [
+       -123,
+       220
+      ],
+      [
+       -75,
+       210
+      ],
+      [
+       -79,
+       242
+      ],
+      [
+       213,
+       227
+      ],
+      [
+       238,
+       200
+      ],
+      [
+       183,
+       212
+      ],
+      [
+       213,
+       184
+      ],
+      [
+       161,
+       186
+      ],
+      [
+       188,
+       164
+      ],
+      [
+       174,
+       143
+      ],
+      [
+       123,
+       146
+      ],
+      [
+       112,
+       125
+      ],
+      [
+       145,
+       103
+      ],
+      [
+       105,
+       103
+      ],
+      [
+       141,
+       85
+      ],
+      [
+       132,
+       62
+      ],
+      [
+       116,
+       49
+      ],
+      [
+       100,
+       75
+      ],
+      [
+       109,
+       27
+      ],
+      [
+       71,
+       38
+      ],
+      [
+       95,
+       3
+      ],
+      [
+       63,
+       -9
+      ],
+      [
+       29,
+       -10
+      ],
+      [
+       41,
+       23
+      ],
+      [
+       -2,
+       -12
+      ],
+      [
+       -97,
+       -17
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}
