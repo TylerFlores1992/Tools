@@ -15,6 +15,10 @@
   "232596": {
    "call": "hold",
    "note": "The Corps' map shows 26 and 27 are drive-in sites (30-amp), not walk-ins: 26 at the end of a lane west from the east road past 25, 27 on a spur off it. That lane can't be placed within 3 m on the 2025 relief, so it isn't drawn and the map stays held for 26 and 27."
+  },
+  "usd-il-giant-city": {
+   "call": "usable",
+   "note": "Improved (approved map changed): the campground road is now on the centre of its pavement from Beaver Lane to the tent area, retraced from the 2025 lidar (Census TIGER's line ran 4-9 m off, along the edge); the lanes end on it instead of crossing the pavement. Every other road is as before."
   }
  }
 }

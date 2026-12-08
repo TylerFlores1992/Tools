@@ -52,6 +52,16 @@
    "mapRead": "2026-12-08",
    "note": "26 and 27 are not walk-ins: the Corps' map draws both as drive-in sites with 30-amp hookups (RIDB: STANDARD ELECTRIC), 26 at the west end of a lane that leaves the east point's road by 34 and runs west past 25, and 27 on a short spur off that lane. That lane isn't drawn: the 2025 relief shows a broad smooth strip where it should be, but profiles across it don't agree on a bed within 3 m (its north edge and the smooth run disagree by about 7 m), so it wasn't traced. Stays held for 26 and 27 (55 and 83 m from a road).",
    "minutes": 15
+  },
+  "usd-il-giant-city": {
+   "name": "Giant City State Park (family campground)",
+   "was": "approved (usable); r48 lanes proposed as improved",
+   "call": "improved",
+   "traced": "The campground road retraced (2 roads: Beaver Lane to the 034-047 ladder as the through road, named as TIGER names it; then on past the split by 048, down the 068-085 loop's west side to the tent area) over the cached 2025 lidar intensity (IL_22County_5_D25, QL1, 17 ground points per m2). The trace now replaces the roads: the other 44 Census TIGER lines are kept exactly as drawn (kept: tiger), so the roads credit still names the Census Bureau.",
+   "how": "Followed the dark asphalt band step by step (a session helper re-centring on the darkest run across the lane every 3 m; confidence 0.8-1.0 the whole way), the north part read off profiles across the band every 10 m (its east side runs into the 034-047 lanes, where the helper strayed). Nine lane ends that met TIGER's line were moved onto the retraced road (0.5-3.4 m; one 7.3 m, at the 048 split).",
+   "check": "Rebuilt; the road sampled across its band at 4 rows and overlaid on the intensity: on the band's centre (TIGER's line ran along its west edge for most of the way and crossed it near Beaver Lane); the lanes now end on the road instead of crossing the pavement to TIGER's line.",
+   "note": "An approved map changed, so it goes back to the owner as improved. The 068-085 loop's east side (r48's lane) is unchanged; the tent area (T-01 to T-14) still has no lanes; the other areas are outside the lidar frame and unchanged.",
+   "minutes": 40
   }
  }
 }
