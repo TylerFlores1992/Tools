@@ -1,0 +1,766 @@
+{
+ "version": 1,
+ "batch": 5,
+ "ridbExport": "2026-12-07",
+ "by": "Claude (fix-up 43, batch 5)",
+ "on": "2026-12-08",
+ "about": "All 106 maps rebuilt (RIDB and OpenStreetMap of 2026-12-07); none changed in roads, road source or sites except as noted. 'maps' holds those looked at again over the photo or lidar; 'skipped' those whose October look (most over the lidar) still stands, with why no public source fixes them. No decisions recorded.",
+ "maps": [
+  {
+   "id": "231910",
+   "wave": 8,
+   "by": "delegated",
+   "was": "usable",
+   "call": "usable",
+   "traced": true,
+   "note": "Rebuilt with the RIDB export and OpenStreetMap extracts of 2026-12-07: roads, sites and road source unchanged. Over the NAIP photo on a 5 m grid the loop follows the paved lanes through the pines (within about 3 to 5 m). Traced the two paved spurs that show plainly, north-east to 004 and south-east to 002, and checked both over the photo after the rebuild (within about 3 m). Still without a drawn lane: 010 (only a dirt clearing south of it) and 013, 015 and 017 inside the loop, where the photo shows forest floor and the lidar relief no lane: 4 of 17 sites, under a third."
+  },
+  {
+   "id": "232244",
+   "wave": 2,
+   "by": "owner",
+   "was": "hold",
+   "call": "usable",
+   "traced": false,
+   "note": "Rebuilt with the RIDB export and OpenStreetMap extracts of 2026-12-07: roads, sites and road source unchanged. Shown as three areas (E and Y loops, D loop, C loop). Over the photo the D loop's lane is drawn now and follows the gravel, as do the E, Y and C loops; the October note's missing D lane no longer applies. C19 to C23 south of the C loop sit 60 to 200 m out on narrow dirt footpaths (walk-in sites), 5 of 63 sites, so under a third in every area. Owner-hidden: proposed usable, the owner decides."
+  },
+  {
+   "id": "233793",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "traced": false,
+   "note": "Rebuilt with the RIDB export and OpenStreetMap extracts of 2026-12-07: roads, sites and road source unchanged. Looked for lidar to place the spurs to 003 to 007, 013, 016 and 017: the 3DEP relief over the frame is only interpolated grid, no survey covers it, and the photo is a snowy one with no spurs; still 10 of 14 sites without a drawn lane."
+  },
+  {
+   "id": "233815",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "traced": false,
+   "note": "Rebuilt with the RIDB export and OpenStreetMap extracts of 2026-12-07: roads, sites and road source unchanged. Checked over the 3DEP lidar relief (the October look had only the photo): at the whole-frame scale the lanes and pull-in pads show and the drawn Census lines cut across them, but zoomed to a 5 m grid the bands blur into the forest floor and can't be placed to 3 m, so no replacing trace was made."
+  },
+  {
+   "id": "10047969",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "traced": false,
+   "note": "Rebuilt with the RIDB export and OpenStreetMap extracts of 2026-12-07: roads, sites and road source unchanged. Checked over the 3DEP lidar relief (the October look had only the photo): the loop shows as a plain crowned band and the drawn loop follows it, within about 3 m on the north and east and about 4 to 5 m outside it on the west side. Every site is within about 21 m of the loop (8, 10, 12 and 13 on short pull-ins the relief shows only as pads beside it), so none is without a nearby drawn road; the pull-ins are too short to trace."
+  },
+  {
+   "id": "10003401",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "traced": false,
+   "note": "Rebuilt with the RIDB export and OpenStreetMap extracts of 2026-12-07: roads, sites and road source unchanged. Over the photo again: an open gravel flat where the drawn west lane and the line through the middle don't follow the faint wheel tracks that show, and 001, 003 and 004 sit under the trees 25 to 40 m south; nothing can be traced to 3 m."
+  }
+ ],
+ "skipped": [
+  {
+   "id": "231900",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "why": "RIDB's own points are stacked, rounded or off the pads, and the photo shows no numbers to move them by; today's export is unchanged."
+  },
+  {
+   "id": "231905",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The listing is a fragment or split of a larger place whose sites can't be matched to pads; today's data is unchanged."
+  },
+  {
+   "id": "231906",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Boat-in or roadless: no road reaches the sites and none shows to trace; today's data is unchanged."
+  },
+  {
+   "id": "231907",
+   "wave": 3,
+   "by": "delegated",
+   "was": "hold",
+   "why": "RIDB's own points are stacked, rounded or off the pads, and the photo shows no numbers to move them by; today's export is unchanged."
+  },
+  {
+   "id": "231909",
+   "wave": 12,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "231935",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "231937",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "231938",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232024",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232089",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232102",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232232",
+   "wave": 12,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232397",
+   "wave": 31,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "233228",
+   "wave": 11,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "233288",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "233385",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The listing is a fragment or split of a larger place whose sites can't be matched to pads; today's data is unchanged."
+  },
+  {
+   "id": "233817",
+   "wave": 30,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The listing's unit point is far from the place (RIDB data error); today's export still has it there."
+  },
+  {
+   "id": "233892",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The lanes to the far sites are faint wheel tracks or paths on open ground that can't be followed to 3 m (October look over the photo); today's data is unchanged."
+  },
+  {
+   "id": "233995",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Boat-in or roadless: no road reaches the sites and none shows to trace; today's data is unchanged."
+  },
+  {
+   "id": "234151",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "234531",
+   "wave": 28,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234572",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234593",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "234751",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The lanes to the far sites are faint wheel tracks or paths on open ground that can't be followed to 3 m (October look over the photo); today's data is unchanged."
+  },
+  {
+   "id": "251836",
+   "wave": 30,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "253457",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "10047913",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "10048215",
+   "wave": 10,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "10048253",
+   "wave": 11,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "10169589",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "why": "RIDB's own points are stacked, rounded or off the pads, and the photo shows no numbers to move them by; today's export is unchanged."
+  },
+  {
+   "id": "10216501",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "why": "RIDB's own points are stacked, rounded or off the pads, and the photo shows no numbers to move them by; today's export is unchanged."
+  },
+  {
+   "id": "232774",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The lanes to the far sites are faint wheel tracks or paths on open ground that can't be followed to 3 m (October look over the photo); today's data is unchanged."
+  },
+  {
+   "id": "234008",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "234284",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234320",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234321",
+   "wave": 32,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234326",
+   "wave": 32,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234335",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234350",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234351",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234353",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234368",
+   "wave": 27,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it. (OpenStreetMap no longer has the track by the pin, so the map now has no road.)"
+  },
+  {
+   "id": "234377",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234378",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234379",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234383",
+   "wave": 27,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234410",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234423",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234431",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234466",
+   "wave": 31,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234474",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "234565",
+   "wave": 26,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "234669",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "10003362",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The lanes to the far sites are faint wheel tracks or paths on open ground that can't be followed to 3 m (October look over the photo); today's data is unchanged."
+  },
+  {
+   "id": "232560",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232562",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232611",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Already traced over the photo and lidar in October; the rest still doesn't show (lanes under canopy or footpaths), and today's data is unchanged."
+  },
+  {
+   "id": "232634",
+   "wave": 15,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232663",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Already traced over the photo and lidar in October; the rest still doesn't show (lanes under canopy or footpaths), and today's data is unchanged."
+  },
+  {
+   "id": "232688",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232703",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Already traced over the photo and lidar in October; the rest still doesn't show (lanes under canopy or footpaths), and today's data is unchanged."
+  },
+  {
+   "id": "232713",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "233119",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The far sites are walk-ins reached by footpaths, which aren't traced as roads; over a third stay without a drawn road and today's data is unchanged."
+  },
+  {
+   "id": "233277",
+   "wave": 17,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "233415",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "233446",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "233630",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "233814",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "251355",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Already traced over the photo and lidar in October; the rest still doesn't show (lanes under canopy or footpaths), and today's data is unchanged."
+  },
+  {
+   "id": "10050235",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "10058090",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "why": "RIDB's own points are stacked, rounded or off the pads, and the photo shows no numbers to move them by; today's export is unchanged."
+  },
+  {
+   "id": "10124956",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Boat-in or roadless: no road reaches the sites and none shows to trace; today's data is unchanged."
+  },
+  {
+   "id": "10341416",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The far sites are walk-ins reached by footpaths, which aren't traced as roads; over a third stay without a drawn road and today's data is unchanged."
+  },
+  {
+   "id": "232519",
+   "wave": 18,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232531",
+   "wave": 18,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232578",
+   "wave": 18,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232657",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232687",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232700",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232749",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "234469",
+   "wave": 17,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "240242",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "273352",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "why": "RIDB's own points are stacked, rounded or off the pads, and the photo shows no numbers to move them by; today's export is unchanged."
+  },
+  {
+   "id": "10075391",
+   "wave": 16,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "10156125",
+   "wave": 15,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "10203811",
+   "wave": 16,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232008",
+   "wave": 18,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232009",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "232331",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "233493",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Already traced over the photo and lidar in October; the rest still doesn't show (lanes under canopy or footpaths), and today's data is unchanged. (RIDB dropped site 030.)"
+  },
+  {
+   "id": "233725",
+   "wave": 18,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Boat-in or roadless: no road reaches the sites and none shows to trace; today's data is unchanged."
+  },
+  {
+   "id": "233990",
+   "wave": 37,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Single unit or one group site: the photo and lidar don't show which building or pad is it (October look over both); today's data is unchanged and no public source places it."
+  },
+  {
+   "id": "232503",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The far sites are walk-ins reached by footpaths, which aren't traced as roads; over a third stay without a drawn road and today's data is unchanged."
+  },
+  {
+   "id": "233241",
+   "wave": 16,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "233321",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  },
+  {
+   "id": "251263",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The far sites are walk-ins reached by footpaths, which aren't traced as roads; over a third stay without a drawn road and today's data is unchanged."
+  },
+  {
+   "id": "251544",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "why": "Boat-in or roadless: no road reaches the sites and none shows to trace; today's data is unchanged."
+  },
+  {
+   "id": "232423",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "why": "RIDB's own points are stacked, rounded or off the pads, and the photo shows no numbers to move them by; today's export is unchanged."
+  },
+  {
+   "id": "264293",
+   "wave": 24,
+   "by": "delegated",
+   "was": "hold",
+   "why": "The far sites are walk-ins reached by footpaths, which aren't traced as roads; over a third stay without a drawn road and today's data is unchanged."
+  },
+  {
+   "id": "233603",
+   "wave": 20,
+   "by": "delegated",
+   "was": "unsure",
+   "why": "Under canopy where the lidar (3DEP point clouds or relief, checked in October) is too sparse or blurred to place the lanes to 3 m; today's data is unchanged, so no public source can fix it yet."
+  }
+ ]
+}
