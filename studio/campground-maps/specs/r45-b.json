@@ -87,6 +87,10 @@
   {
    "id": "usd-wy-seminoe",
    "why": "OpenStreetMap's roads over South Red Hills and Sunshine Beach are 5-15 m off the tracks the photo shows, so the map needs a whole-map replace trace (three clusters, a hundred-odd tracks on sage and sand, too low in contrast to pick out by brightness). Left for the review page's tracing tool or a round of its own."
+  },
+  {
+   "id": "usd-va-first-landing",
+   "why": "Started, nothing placed (about 50 minutes), so it stays held. What's ready: the units (Virginia's site-specific list, 202 sites, read 2026-12-08: https://www.dcr.virginia.gov/state-parks/document/site-spec-fl.pdf; the portal's facility ranges A Read 103-136, B Collier 66-99/101/102, C Wingfield 137-149/151-154, D Percy 155-165, E Gosnold group 44-65, F Gosnold 32-43, G Archer 166-186/188-205, H Kendall 1-5/7-31; 150 is on the list but in no bookable range) and 189 of the campground map's numbers in its text layer (https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf, modified 2025-10-31; the rest are drawn as pictures). The campground was found on NAIP: the registration lot and camp store just north of the Shore Drive crossing, Kendall loop west of them, the rest north-east under the pines. The canopy hides the pads on the photo. The USGS 2013 survey (VA_Norfolk_2013, 1.07 ground points per m2) shows only the dune-edge lane, not the loops. The 2024 QL1 survey (VA_HamptonRoads_1_B23, covers 94% of the frame, the rest open bay) stalled twice at rockyweb.usgs.gov (tile 121950_35000, then tile 121950_35025: 0 bytes of one range). It isn't in the EPT bucket. Next: retry the 2024 tiles, then read pads site by site against the map's loop order (estimate 1-1.5 hours once the point cloud is in)."
   }
  ]
 }
