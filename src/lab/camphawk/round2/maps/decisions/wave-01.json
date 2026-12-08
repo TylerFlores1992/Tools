@@ -243,10 +243,10 @@
   },
   {
    "id": "234004",
-   "decision": "hidden",
+   "decision": "approved",
    "by": "Owner",
-   "on": "2026-10-08",
-   "note": "Passed every check, but the first look held it or couldn’t tell (group C)."
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-08 by Owner (Passed every check, but the first look held it or couldn’t tell (group C).); traced or re-checked over the lidar in trace round 44 (or fix-up 43 for Fish Lake), final check passed; approved in chat 2026-12-08."
   },
   {
    "id": "231980",

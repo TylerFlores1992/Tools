@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "about": "Trace round 44 (2026-12-08, results in trace-44-a.json and trace-44-b.json). The owner's calls in chat, 2026-12-08: approve these; Curly Jack stays hidden (part of its south lane is drawn 6-8 m off the band, against the bar).",
+ "approved": [
+  "251907",
+  "232893",
+  "234738",
+  "10077451",
+  "232915",
+  "231892",
+  "119190",
+  "233584",
+  "232702",
+  "234004",
+  "247586"
+ ],
+ "keptHidden": [
+  "234401"
+ ]
+}

@@ -85,7 +85,7 @@ test("wave 2 (owner, 2026-10-08): every map that needs a decision has one; usabl
 });
 
 test("a reopened map the owner decided again carries that call, by the owner, on its date (2026-12-08: Christopher Creek, Spruces, Pine Valley, Berry Bend, Potwisha, Campbell Creek approved)", () => {
-  assert.deepEqual(DECIDED_LATER.map((d) => d.id).sort(), ["10299335", "231896", "232103", "232244", "233425", "249979"]);
+  assert.deepEqual(DECIDED_LATER.map((d) => d.id).sort(), ["10299335", "231896", "232103", "232244", "232702", "233425", "234004", "249979"]);
   for (const later of DECIDED_LATER) {
     const r = RECORDED[later.id];
     assert.ok(r, later.id);
