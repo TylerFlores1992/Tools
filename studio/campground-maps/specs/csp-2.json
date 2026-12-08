@@ -1295,7 +1295,944 @@
    "class": "automatic"
   }
  ],
- "results": null,
+ "results": {
+  "built": "2026-12-08",
+  "summary": {
+   "ready": 47,
+   "review": 16,
+   "notDrawn": 0,
+   "failed": 0
+  },
+  "firstLook": {
+   "good": 14,
+   "usable": 36,
+   "hold": 8,
+   "unsure": 5,
+   "lookFile": "src/lab/camphawk/round2/maps/csp/first-look-02.json"
+  },
+  "rcMatch": {
+   "units": 2541,
+   "matched": 2504,
+   "share": 0.985
+  },
+  "traced": {
+   "maps": [
+    "csp-castle-crags",
+    "csp-calaveras-big-trees-north-grove",
+    "csp-donner-memorial-creek-50-107"
+   ],
+   "over": "USGS 3DEP lidar intensity (GROUND=intensity)",
+   "checked": "each over the intensity after the rebuild, within about 3-4 m"
+  },
+  "lidar": "Fetched for the 15 canopy maps called hold or unsure over NAIP. Usable surveys (4-12 ground points per m²): Castle Crags, both Calaveras, Donner Creek, Clear Lake, Malakoff (lanes show), Hendy Woods (noise under redwoods). Too sparse (under 1.5): Portola, Richardson Grove x2, Samuel P. Taylor, Grizzly Creek; Standish-Hickey 1.7-1.9 (only one lane shows).",
+  "needsOwner": {
+   "replaceTraceOverNaip": [
+    "csp-el-capitan-middle-section-anza-group",
+    "csp-lake-oroville-lime-saddle",
+    "csp-mt-san-jacinto-idyllwild"
+   ],
+   "walkInCamp": [
+    "csp-china-camp"
+   ],
+   "repeatedNumbers": [
+    "csp-bothe-napa-valley (Valley Yurts 1-7 and Ritchey Creek 1-7 in one map)"
+   ],
+   "checkOutlyingUnits": [
+    "csp-sunset-pines-hollow-and-dunes (HB1-HB6 400 m south)",
+    "csp-san-clemente-tent-east-section (group camp 01-02 230 m north)"
+   ],
+   "noLidarCanopy": [
+    "csp-hendy-woods-azalea",
+    "csp-richardson-grove-huckleberry",
+    "csp-samuel-p-taylor-orchard-hill-loop",
+    "csp-grizzly-creek-redwoods"
+   ]
+  },
+  "perMap": [
+   {
+    "id": "csp-refugio-refugio",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 57,
+    "units": 57,
+    "share": 1,
+    "ci95Pct": [
+     94,
+     100
+    ]
+   },
+   {
+    "id": "csp-el-capitan-middle-section-anza-group",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "tiger",
+    "traced": 0,
+    "matched": 56,
+    "units": 56,
+    "share": 1,
+    "ci95Pct": [
+     94,
+     100
+    ]
+   },
+   {
+    "id": "csp-caswell-memorial",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 52,
+    "units": 55,
+    "share": 0.945,
+    "ci95Pct": [
+     85,
+     98
+    ]
+   },
+   {
+    "id": "csp-castle-crags",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 11,
+    "matched": 53,
+    "units": 53,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-sunset-pines-hollow-and-dunes",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 53,
+    "units": 53,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-bolsa-chica",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 52,
+    "units": 52,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-malibu-creek",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 52,
+    "units": 52,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-salton-sea-mecca-beach",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 52,
+    "units": 52,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-emerald-bay-lower-eagle-point",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 51,
+    "units": 51,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-mcarthur-burney-falls-memorial-rim",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 51,
+    "units": 51,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-standish-hickey-hickey",
+    "verdict": "ready",
+    "look": "unsure",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 51,
+    "units": 51,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-bothe-napa-valley",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 41,
+    "units": 50,
+    "share": 0.82,
+    "ci95Pct": [
+     69,
+     90
+    ]
+   },
+   {
+    "id": "csp-cuyamaca-rancho-green-valley",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 49,
+    "units": 49,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-point-mugu-sycamore",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 49,
+    "units": 49,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-red-rock-canyon",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 49,
+    "units": 49,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-calaveras-big-trees-oak-hollow",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 48,
+    "units": 48,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-calaveras-big-trees-north-grove",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 2,
+    "matched": 47,
+    "units": 47,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-d-l-bliss-upper-pine",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 47,
+    "units": 47,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-portola-redwoods-portola",
+    "verdict": "ready",
+    "look": "unsure",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 47,
+    "units": 47,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-san-clemente-tent-east-section",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 46,
+    "units": 46,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-donner-memorial-creek-50-107",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "tiger",
+    "traced": 18,
+    "matched": 45,
+    "units": 45,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-millerton-lake-meadows-loop",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 45,
+    "units": 45,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-half-moon-bay",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 44,
+    "units": 44,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-millerton-lake-fort-miller-and-dumna-strands-loops",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 44,
+    "units": 44,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-donner-memorial-ridge",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 43,
+    "units": 43,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-hendy-woods-wildcat",
+    "verdict": "ready",
+    "look": "unsure",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 43,
+    "units": 43,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-mt-san-jacinto-stone-creek",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 43,
+    "units": 43,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-sugarloaf-ridge",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 43,
+    "units": 43,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-san-luis-reservoir",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 42,
+    "units": 42,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-perris-quail-loop-2",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 42,
+    "units": 42,
+    "share": 1,
+    "ci95Pct": [
+     92,
+     100
+    ]
+   },
+   {
+    "id": "csp-montana-de-oro-islay-creek",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 41,
+    "units": 41,
+    "share": 1,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-perris-quail-loop",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 40,
+    "units": 40,
+    "share": 1,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-van-damme-upper-loop",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 40,
+    "units": 40,
+    "share": 1,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-donner-memorial-splitrock",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 39,
+    "units": 39,
+    "share": 1,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-gaviota",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 38,
+    "units": 38,
+    "share": 1,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-mackerricher-west-pinewood",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 38,
+    "units": 38,
+    "share": 1,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-el-capitan-upper-section-portola-group",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "tiger",
+    "traced": 0,
+    "matched": 37,
+    "units": 37,
+    "share": 1,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-oroville-lime-saddle",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 37,
+    "units": 37,
+    "share": 1,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-crystal-cove-2",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "csp",
+    "traced": 0,
+    "matched": 27,
+    "units": 37,
+    "share": 0.73,
+    "ci95Pct": [
+     57,
+     85
+    ]
+   },
+   {
+    "id": "csp-folsom-lake-beals-point",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 36,
+    "units": 36,
+    "share": 1,
+    "ci95Pct": [
+     90,
+     100
+    ]
+   },
+   {
+    "id": "csp-hendy-woods-azalea",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 36,
+    "units": 36,
+    "share": 1,
+    "ci95Pct": [
+     90,
+     100
+    ]
+   },
+   {
+    "id": "csp-salt-point-woodside-upper-loop",
+    "verdict": "review",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 35,
+    "units": 35,
+    "share": 1,
+    "ci95Pct": [
+     90,
+     100
+    ]
+   },
+   {
+    "id": "csp-salt-point-woodside-lower-loop",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 34,
+    "units": 34,
+    "share": 1,
+    "ci95Pct": [
+     90,
+     100
+    ]
+   },
+   {
+    "id": "csp-sunset-south",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 34,
+    "units": 34,
+    "share": 1,
+    "ci95Pct": [
+     90,
+     100
+    ]
+   },
+   {
+    "id": "csp-point-mugu-thornhill-broome",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 34,
+    "units": 34,
+    "share": 1,
+    "ci95Pct": [
+     90,
+     100
+    ]
+   },
+   {
+    "id": "csp-clear-lake-upper-bay-view",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 32,
+    "units": 33,
+    "share": 0.97,
+    "ci95Pct": [
+     85,
+     99
+    ]
+   },
+   {
+    "id": "csp-mackerricher-east-pinewood",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 33,
+    "units": 33,
+    "share": 1,
+    "ci95Pct": [
+     90,
+     100
+    ]
+   },
+   {
+    "id": "csp-richardson-grove-madrone",
+    "verdict": "ready",
+    "look": "unsure",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 33,
+    "units": 33,
+    "share": 1,
+    "ci95Pct": [
+     90,
+     100
+    ]
+   },
+   {
+    "id": "csp-mcarthur-burney-falls-memorial-pioneer",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 32,
+    "units": 32,
+    "share": 1,
+    "ci95Pct": [
+     89,
+     100
+    ]
+   },
+   {
+    "id": "csp-sue-meg-agate",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 31,
+    "units": 32,
+    "share": 0.969,
+    "ci95Pct": [
+     84,
+     99
+    ]
+   },
+   {
+    "id": "csp-millerton-lake-rocky-point-and-mono-loops",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 32,
+    "units": 32,
+    "share": 1,
+    "ci95Pct": [
+     89,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-oroville-bidwell-canyon",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 31,
+    "units": 31,
+    "share": 1,
+    "ci95Pct": [
+     89,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-oroville-bidwell-canyon-2",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 31,
+    "units": 31,
+    "share": 1,
+    "ci95Pct": [
+     89,
+     100
+    ]
+   },
+   {
+    "id": "csp-richardson-grove-huckleberry",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 30,
+    "units": 30,
+    "share": 1,
+    "ci95Pct": [
+     89,
+     100
+    ]
+   },
+   {
+    "id": "csp-china-camp",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "csp",
+    "traced": 0,
+    "matched": 29,
+    "units": 29,
+    "share": 1,
+    "ci95Pct": [
+     88,
+     100
+    ]
+   },
+   {
+    "id": "csp-emerald-bay-upper-eagle-point",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 24,
+    "units": 29,
+    "share": 0.828,
+    "ci95Pct": [
+     65,
+     92
+    ]
+   },
+   {
+    "id": "csp-mackerricher-surfwood",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 28,
+    "units": 28,
+    "share": 1,
+    "ci95Pct": [
+     88,
+     100
+    ]
+   },
+   {
+    "id": "csp-mt-san-jacinto-idyllwild",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 28,
+    "units": 28,
+    "share": 1,
+    "ci95Pct": [
+     88,
+     100
+    ]
+   },
+   {
+    "id": "csp-samuel-p-taylor-orchard-hill-loop",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 28,
+    "units": 28,
+    "share": 1,
+    "ci95Pct": [
+     88,
+     100
+    ]
+   },
+   {
+    "id": "csp-standish-hickey-rock-creek",
+    "verdict": "ready",
+    "look": "unsure",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 28,
+    "units": 28,
+    "share": 1,
+    "ci95Pct": [
+     88,
+     100
+    ]
+   },
+   {
+    "id": "csp-malakoff-diggins",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "tiger",
+    "traced": 0,
+    "matched": 27,
+    "units": 27,
+    "share": 1,
+    "ci95Pct": [
+     88,
+     100
+    ]
+   },
+   {
+    "id": "csp-palomar-mountain",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "traced": 0,
+    "matched": 20,
+    "units": 27,
+    "share": 0.741,
+    "ci95Pct": [
+     55,
+     87
+    ]
+   },
+   {
+    "id": "csp-grizzly-creek-redwoods",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "tiger",
+    "traced": 0,
+    "matched": 24,
+    "units": 25,
+    "share": 0.96,
+    "ci95Pct": [
+     80,
+     99
+    ]
+   }
+  ]
+ },
  "heldWave1": {
   "maps": [
    "csp-silverwood-lake-old-mesa",
@@ -1307,7 +2244,45 @@
    "csp-sue-meg-abalone",
    "csp-plumas-eureka"
   ],
-  "relooks": {}
+  "relooks": {
+   "csp-silverwood-lake-old-mesa": {
+    "call": "usable",
+    "note": "Replace trace over NAIP (TIGER had the right roads in part, crude elsewhere): Old Mesa's six turning loops and the lanes joining them, New Mesa's top lane, turnaround and cross lane; TIGER kept where it sits on the photo. Checked over NAIP after the rebuild (within about 3-5 m). Short spurs not drawn."
+   },
+   "csp-sugar-pine-point": {
+    "call": "usable",
+    "note": "Over the 2022 lidar intensity (5.0 ground points per m²) every lane shows: OpenStreetMap has them all, but its middle loop (sites 76-125) ran 15-20 m south of the lane on its north arc. That loop traced (replace, the rest kept as OSM); checked after the rebuild (within about 3 m). The October call (no road under 76-175) was from the overview."
+   },
+   "csp-brannan-island-cottonwood": {
+    "call": "usable",
+    "note": "Zoomed over NAIP (10 m grid): OpenStreetMap's loop follows Willow's lane and each W site sits at the end of its pull-in spur, 10-20 m off; the spurs aren't drawn. No trace needed."
+   },
+   "csp-lake-oroville-loafer-creek": {
+    "call": "usable",
+    "note": "Replace trace over the 2022 lidar intensity (5.3 ground points per m²): the park road, the main lane, the big loop, the L104-L121 loop, the L131-L137 lane, the LC82-LC88 spurs and the horse camp's lanes. Checked after the rebuild (within about 3 m). Left out: the road east from LC68 (not visible) and short spurs. The OSM-outline check still flags 67% inside (OSM's outline, not the map)."
+   },
+   "csp-plumas-eureka": {
+    "call": "usable",
+    "note": "Two lanes traced over the 2022 lidar intensity (4.5 ground points per m²): past 18-19 and east to 38/40; checked after the rebuild (within about 3 m). OSM's south loop (10-14) runs about 8 m inside the lane the lidar shows; left as drawn. Sites 26-29 still have no State Parks point (duplicates)."
+   },
+   "csp-san-clemente-rv": {
+    "call": "hold",
+    "note": "Zoomed again over NAIP (10 m grid): the middle lanes between the RV rows can't be told apart from the pads with confidence at this resolution. Not traced; still for a person with the review page's tool."
+   },
+   "csp-del-norte-coast-redwood-mill-creek-southern-loop": {
+    "call": "hold",
+    "note": "The only lidar is 2022 at 1.3 ground points per m² (805 MB from rockyweb); the relief shows the west lane and parts of others but not the lanes past 28-44 and 55-68 clearly enough to trace. Still held."
+   },
+   "csp-sue-meg-abalone": {
+    "call": "hold",
+    "note": "Over the 2022 lidar (3.2 ground points per m²) the spruce canopy leaves the intensity noisy; the relief shows the loops OSM draws, but no clear lane past 77-85 or 39-44. Not traced; still held."
+   }
+  }
  },
- "noPoints": null
+ "noPoints": {
+  "decided": "2026-12-08",
+  "picturesHost": "cali-content.usedirect.com still answers 404 for facility pictures (checked 2026-12-08)",
+  "call": "Not drawn yet, all 92. NAIP (0.6 m) shows pads, never the numbers on them, so no pad is unambiguously a given site number; the owner's hand-placement standard (AZ/VA) is not met without a number source."
+ },
+ "wavesJsonEntry": "build-csp.mjs writes this row into src/lab/camphawk/round2/maps/csp/waves.json; it was reverted (shared file). The orchestrator adds it by rerunning indexRow on waves/csp-02.json, or: {\"wave\":2,\"built\":\"2026-12-08\",\"count\":63,\"summary\":{\"ready\":47,\"review\":16,\"notDrawn\":0,\"failed\":0}}"
 }
