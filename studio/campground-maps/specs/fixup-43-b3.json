@@ -262,7 +262,7 @@
    "state": "WA (from its coordinates, Census TIGERweb)",
    "was": "hold",
    "call": "hold",
-   "note": "Rebuilt with the RIDB export and OpenStreetMap of 2026-12-07; the map didn't change in any way that bears on the call, and no public source checked fixes what held it, so the October look stands: Under closed canopy only the two inner loops are drawn. Sites 1 to 6 on the west, 10 to 16 by the river and 20 to 24 on the east sit with no road at all, and no lane shows through the trees to check or trace.",
+   "note": "Rebuilt (no change). USGS has a 2024-25 QL1 point cloud here (WA_6County_2_A24) that could show the lanes under the canopy, but its LAZ tiles stalled twice from rockyweb.usgs.gov (no EPT copy yet), so it couldn't be checked this round; October's hold stands (1 to 6, 10 to 16 and 20 to 24 with no road). Worth retrying.",
    "traced": false
   },
   {
@@ -982,7 +982,7 @@
    "state": "NM",
    "was": "hold",
    "call": "hold",
-   "note": "Rebuilt (no change). Over the photo the north cluster (011 to 019 and GA, ten of 30 sites, a third) still sits on the terrace with no lane showing to it, so it stays held under the bar.",
+   "note": "Rebuilt (no change). Checked over the point clouds for the first time (USGS 3DEP 2016 survey, 2.33 ground points per m2): the paved lot by 011 and the lanes past 001 to 010 and 020 to 029 show plainly on the drawn lines, but no lane band crosses the terrace to the north cluster (012 to 019 and GA; with 011 ten of 30 sites, a third), so it stays held under the bar.",
    "traced": false
   },
   {
