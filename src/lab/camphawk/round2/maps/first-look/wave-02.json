@@ -334,7 +334,7 @@
   },
   "232702": {
    "call": "hold",
-   "note": "The drawn loop runs through the middle of the woods; most sites (01 to 15, 25 to 59) sit 20 to 60 m from it along lanes that show only faintly under the winter canopy."
+   "note": "Lidar round (2026-12-08): the 2022 lidar (13 ground points per m²) shows the drawn loop on the main road band, and every site at the end of a plain pull-in lane off it (01 to 15, 25 to 59), none drawn. A good candidate for tracing the spurs; not traced in this round. Still held."
   },
   "232715": {
    "call": "hold",
@@ -354,7 +354,7 @@
   },
   "233472": {
    "call": "hold",
-   "note": "No campground road is drawn at all, only the highway. The lanes between the sites show in places through the trees but not well enough to trace whole."
+   "note": "Lidar round (2026-12-08): the 2022 lidar intensity (3.7 ground points per m²) shows the whole lane grid plainly, none drawn. Too dense to read off a grid reliably; a candidate for the review page's tracing tool over the lidar. Still held."
   },
   "233496": {
    "call": "hold",
