@@ -33,10 +33,10 @@
   },
   {
    "id": "231896",
-   "decision": "hidden",
+   "decision": "approved",
    "by": "Owner",
-   "on": "2026-10-08",
-   "note": "Not usable as drawn, or the photo can’t tell (group D)."
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-08 (Not usable as drawn, or the photo can’t tell (group D).); reopened by fix-up 41, now usable over the lidar; approved in chat 2026-12-08."
   },
   {
    "id": "231990",
@@ -61,10 +61,10 @@
   },
   {
    "id": "232103",
-   "decision": "hidden",
+   "decision": "approved",
    "by": "Owner",
-   "on": "2026-10-08",
-   "note": "Passed every check, but the first look held it or couldn’t tell (group C)."
+   "on": "2026-12-08",
+   "note": "Hidden 2026-10-08 (Passed every check, but the first look held it or couldn’t tell (group C).); reopened by fix-up 41, now usable over the lidar; approved in chat 2026-12-08."
   },
   {
    "id": "232127",

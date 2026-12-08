@@ -20,6 +20,10 @@ const ofWave = (wave: number) => DECISION_FILES.find((f) => f.wave === wave)!.de
     so their recorded "hidden" no longer follows their first look. Each must be owner-hidden, still in
     the batch, and now called good or usable (tested below), so the list can't excuse anything else. */
 const REOPENED = new Set((fixup41 as { reopened?: string[] }).reopened ?? []);
+/** Reopened maps the owner has since decided again (in chat, 2026-12-08). Like REOPENED, they are set
+    aside from the 2026-10-08 review tests, and tested below as the owner's later calls. */
+const DECIDED_LATER = (fixup41 as { decided?: { id: string; decision: string; on: string }[] }).decided ?? [];
+const SET_ASIDE = new Set([...REOPENED, ...DECIDED_LATER.map((d) => d.id)]);
 const APPROVED_AS_AREAS = new Set(["255303", "232136", "233523", "233563", "233626", "232446", "232472", "232511", "232546", "233496", "233611", "233627", "233695", "234557"]);
 
 test("a delegated decision in the owner's waves only approves a map that was ready at their review and is usable now", () => {
@@ -55,10 +59,10 @@ test("wave 1 (owner, 2026-10-08): every map that needs a decision has one; usabl
   const looks = first01.looks as Record<string, { call: string }>;
   // The owner's own decisions; a map that was ready at their review and rebuilt with a trace
   // later carries a delegated decision instead (fix-after campaign, 2026-10-09).
-  const w1 = new Map(ofWave(1).filter((d) => d.by === "Owner" && !REOPENED.has(d.id)).map((d) => [d.id, d.decision]));
+  const w1 = new Map(ofWave(1).filter((d) => d.by === "Owner" && !SET_ASIDE.has(d.id)).map((d) => [d.id, d.decision]));
   const delegated = new Set(ofWave(1).filter((d) => d.by !== "Owner").map((d) => d.id));
-  const needs = manifest(1).filter((e) => !delegated.has(e.id) && !REOPENED.has(e.id) && (e.verdict !== "ready" || ["hold", "unsure"].includes(looks[e.id].call)));
-  assert.equal(needs.length, 56 - [...REOPENED].filter((id) => ofWave(1).some((d) => d.id === id)).length);
+  const needs = manifest(1).filter((e) => !delegated.has(e.id) && !SET_ASIDE.has(e.id) && (e.verdict !== "ready" || ["hold", "unsure"].includes(looks[e.id].call)));
+  assert.equal(needs.length, 56 - [...SET_ASIDE].filter((id) => ofWave(1).some((d) => d.id === id)).length);
   assert.deepEqual([...w1.keys()].sort(), needs.map((e) => e.id).sort());
   for (const e of needs) assert.equal(w1.get(e.id), ["good", "usable"].includes(looks[e.id].call) || APPROVED_AS_AREAS.has(e.id) ? "approved" : "hidden", e.id);
   assert.equal([...w1.values()].filter((d) => d === "approved").length, 31 + 4);
@@ -68,15 +72,27 @@ test("wave 2 (owner, 2026-10-08): every map that needs a decision has one; usabl
   const looks = first02.looks as Record<string, { call: string }>;
   // The owner's own decisions; a map that was ready at their review and rebuilt with a trace
   // later carries a delegated decision instead (fix-after campaign, 2026-10-09).
-  const w2 = new Map(ofWave(2).filter((d) => d.by === "Owner" && !REOPENED.has(d.id)).map((d) => [d.id, d.decision]));
+  const w2 = new Map(ofWave(2).filter((d) => d.by === "Owner" && !SET_ASIDE.has(d.id)).map((d) => [d.id, d.decision]));
   const delegated = new Set(ofWave(2).filter((d) => d.by !== "Owner").map((d) => d.id));
-  const needs = manifest(2).filter((e) => !delegated.has(e.id) && !REOPENED.has(e.id) && (e.verdict !== "ready" || ["hold", "unsure"].includes(looks[e.id].call)));
-  assert.equal(needs.length, 62 - [...REOPENED].filter((id) => ofWave(2).some((d) => d.id === id)).length);
+  const needs = manifest(2).filter((e) => !delegated.has(e.id) && !SET_ASIDE.has(e.id) && (e.verdict !== "ready" || ["hold", "unsure"].includes(looks[e.id].call)));
+  assert.equal(needs.length, 62 - [...SET_ASIDE].filter((id) => ofWave(2).some((d) => d.id === id)).length);
   assert.deepEqual([...w2.keys()].sort(), needs.map((e) => e.id).sort());
   for (const e of needs) assert.equal(w2.get(e.id), ["good", "usable"].includes(looks[e.id].call) || APPROVED_AS_AREAS.has(e.id) ? "approved" : "hidden", e.id);
   assert.equal([...w2.values()].filter((d) => d === "approved").length, 23 + 9);
   // The two maps traced from the photo (Cochiti's west loop, Tule's north lanes) are approved.
   for (const id of ["233461", "233655"]) assert.equal(w2.get(id), "approved", id);
+});
+
+test("a reopened map the owner decided again carries that call, by the owner, on its date (2026-12-08: Christopher Creek, Spruces approved)", () => {
+  assert.deepEqual(DECIDED_LATER.map((d) => d.id).sort(), ["231896", "232103"]);
+  for (const later of DECIDED_LATER) {
+    const r = RECORDED[later.id];
+    assert.ok(r, later.id);
+    assert.equal(r.decision, later.decision, later.id);
+    assert.equal(r.by, "Owner", later.id);
+    assert.equal(r.on, later.on, later.id);
+    assert.ok(!REOPENED.has(later.id), `${later.id} is both reopened and decided`);
+  }
 });
 
 test("a map fix-up 41 reopened was hidden by the owner, is in the batch, and is now called good or usable", () => {
