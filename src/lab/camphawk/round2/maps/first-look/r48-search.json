@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "wave": "r48-search",
+ "by": "Claude (agency websites, r48-search)",
+ "on": "2026-12-08",
+ "looks": {
+  "10130532": {
+   "call": "usable",
+   "note": "Was held because a third of the sites sit more than 40 m from a drawn road. The Corps' own park map (Canyon Lake, North Park) draws the same two lanes, the long loop and the south teardrop, and puts 01 to 07 on the open east shore and 11 to 14 on the south point with no lane to them, and 15 to 20 inside the loop away from either side: the map agrees with it site for site (all 19 numbers within 10 m of RIDB's points after a similarity fit, median 2.4 m). Nothing traced; the lanes it draws are the ones the photo shows. Positions approximate; credit the Corps' map."
+  },
+  "10083831": {
+   "call": "usable",
+   "note": "Was unsure only because the dirt lanes on granite sand can't be checked to 3 m over the photo or lidar. The Park Service's own campground map (Porcupine Flat, 2023) has the same lanes and loops as the drawn Park Service roads: the main lane from the entrance past 1 to 4, 29 to 34, the 35/35A/36/37 spur, 28, 38, 27 and 26; the second lane past 5 to 13, 21, 14 to 16 and the 17 to 20 loop, joined by 22 to 24; 39 to 44 with the 41 to 43 spur; the 45A/45B loop past 46 and 47; and the 48 to 55 lane with its end loop. Each site sits on the lane the map puts it on, in the same order (checked zoomed on a 10 m grid through the middle, where the main lane and the 37 spur also show as gravel on the photo). Under the agency-map rule: usable, positions approximate; credit the Park Service's map."
+  }
+ }
+}
