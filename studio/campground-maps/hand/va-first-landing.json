@@ -77,7 +77,7 @@
    "name": "USDA NAIP via USGS The National Map (public domain)",
    "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
    "read": "2026-12-08",
-   "use": "the photo under the map; sites 9 and 10 (west of the lidar) checked over it"
+   "use": "the photo under the map; sites 9 and 10 (west of the lidar) checked over it: 9 kept (a clearing at its point), 10 left out"
   }
  ],
  "method": "Owner approved (round 47a, 2026-12-08): First Landing drawn from OpenStreetMap's numbered campsite points instead of pads (under the pines the lidar doesn't show pads). A point is kept only when (1) Virginia's map agrees on its number: the map's label, carried to the ground through a fit of the map's labels onto OSM's points, lands nearest that point and within 25 m for at least 2 of 3 fits (the loop's one robust affine; a leave-one-out local affine from its 8 nearest labels in the loop; the same from any loop), and at least one of them unambiguously (the next point is 1.25x as far, or it is within 5 m); and (2) it is within 20 m of a lane: an OSM lane checked by eye over the lidar relief. Rules fixed before results. Every loop was then checked over the lidar and photo.",
@@ -1151,30 +1151,12 @@
     -684.9,
     478.8
    ],
-   "how": "OpenStreetMap's point 9; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 9 m); 13 m from a lane the NAIP photo shows (west of the lidar) (approximate)",
+   "how": "OpenStreetMap's point 9; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 9 m); 13 m from a lane the OSM draws, under canopy on the photo; west of the lidar, so checked over NAIP, which shows a sandy clearing at the point (approximate)",
    "labelPx": [
     50.3,
     373.0
    ],
    "osm": "node/12997839746"
-  },
-  {
-   "code": "10",
-   "facility": 66,
-   "at": [
-    -76.0569346,
-    36.9160928
-   ],
-   "m": [
-    -658.9,
-    510.2
-   ],
-   "how": "OpenStreetMap's point 10; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 11 m from a lane the NAIP photo shows (west of the lidar) (approximate)",
-   "labelPx": [
-    49.1,
-    423.8
-   ],
-   "osm": "node/12997839747"
   },
   {
    "code": "12",
@@ -3897,6 +3879,10 @@
   {
    "code": "8",
    "why": "Virginia's map puts 8 nearer OpenStreetMap's 7 than its 8 (numbering doesn't resolve)"
+  },
+  {
+   "code": "10",
+   "why": "west of the lidar, and the NAIP photo shows neither the lane beside it nor a pad (under canopy)"
   },
   {
    "code": "11",

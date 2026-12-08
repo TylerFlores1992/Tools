@@ -1443,3 +1443,18 @@ checked over the photo, and a wrong pad is moved by hand.
   scrub, so it needs the lidar point cloud and site-by-site reading (estimate 1.5-2 hours).
 - **Measured rate:** a map drawn to scale takes 20-30 minutes (Catalina, Kartchner, Homolovi). A
   schematic one takes 40+ minutes and often can't reach 70%. Of 9 Arizona maps tried, 4 were to scale.
+
+## First Landing from OpenStreetMap: round 47a (2026-12-08, branch `maps/r47-fl`)
+
+Owner approved ("Sure"). 153 of 201 placed (76%), first look **usable** (positions approximate); full
+results, per-loop counts and every r46-flagged site in `studio/campground-maps/specs/r47-fl.json`,
+worksheet in `studio/campground-maps/hand/work/r47-fl/`.
+- **Rule (fixed before results):** keep an OSM numbered point only when Virginia's map agrees on its
+  number (its label, carried through a fit, lands nearest that point within 25 m in 2 of 3 fits, one
+  unambiguously) and it is within 20 m of a lane the lidar relief shows. 40 numbers didn't resolve,
+  4 were too far from a lane, 3 OSM lacks, 1 (site 10) is west of the lidar with nothing on NAIP.
+- **Roads:** OSM's lanes; each checked over the lidar relief and NAIP, none missing, no trace.
+- **Sources:** OpenStreetMap contributors (ODbL), `https://api.openstreetmap.org/api/0.6/map?bbox=-76.066,36.910,-76.028,36.934`,
+  read 2026-12-08; Virginia DCR's First Landing campground map, `https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf`
+  (modified 2025-10-31), read 2026-12-08 (14 labels read by eye off the render); USGS 3DEP lidar
+  VA_HamptonRoads_1_B23 (2024) via rockyweb, read 2026-12-08; USDA NAIP (The National Map), 2026-12-08.
