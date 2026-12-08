@@ -1,0 +1,2525 @@
+{
+ "version": 1,
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "wy-boysen-tough-creek",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Tough Creek, Tough Creek Lodging",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 306,
+     "loop": "Tough Creek"
+    },
+    {
+     "id": 388,
+     "loop": "Tough Creek Lodging"
+    }
+   ],
+   "units": 70,
+   "spanM": 1352
+  },
+  {
+   "key": "wy-boysen-upper-wind-river",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Lower Wind River, Upper Wind River, UWR Lodging & Wall Tents",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 301,
+     "loop": "Lower Wind River"
+    },
+    {
+     "id": 307,
+     "loop": "Upper Wind River"
+    },
+    {
+     "id": 389,
+     "loop": "UWR Lodging & Wall Tents"
+    }
+   ],
+   "units": 65,
+   "spanM": 1595
+  },
+  {
+   "key": "wy-boysen-tamarask",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Brannon, Tamarask, Brannon Lodging",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 296,
+     "loop": "Brannon"
+    },
+    {
+     "id": 305,
+     "loop": "Tamarask"
+    },
+    {
+     "id": 386,
+     "loop": "Brannon Lodging"
+    }
+   ],
+   "units": 32,
+   "spanM": 1437
+  },
+  {
+   "key": "wy-boysen-lakeside",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Lakeside Lodging, Lakeside",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 300,
+     "loop": "Lakeside Lodging"
+    },
+    {
+     "id": 408,
+     "loop": "Lakeside"
+    }
+   ],
+   "units": 14,
+   "spanM": 221
+  },
+  {
+   "key": "wy-boysen-sandy-hills",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Sandy Hills, South Muddy",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 303,
+     "loop": "Sandy Hills"
+    },
+    {
+     "id": 304,
+     "loop": "South Muddy"
+    }
+   ],
+   "units": 7,
+   "spanM": 1642
+  },
+  {
+   "key": "wy-boysen-sand-mesa",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Freier Beach, Sand Mesa",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 298,
+     "loop": "Freier Beach"
+    },
+    {
+     "id": 302,
+     "loop": "Sand Mesa"
+    }
+   ],
+   "units": 4,
+   "spanM": 1075
+  },
+  {
+   "key": "wy-boysen-cottonwood-bay-group-site",
+   "state": "WY",
+   "route": "portal",
+   "name": "Boysen State Park: Cottonwood Bay Group Site",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 297,
+     "loop": "Cottonwood Bay Group Site"
+    }
+   ],
+   "units": 2,
+   "spanM": 206
+  },
+  {
+   "key": "wy-buffalo-bill-north-fork",
+   "state": "WY",
+   "route": "portal",
+   "name": "Buffalo Bill State Park: North Fork, Stagecoach Lodging",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 310,
+     "loop": "North Fork"
+    },
+    {
+     "id": 313,
+     "loop": "Stagecoach Lodging"
+    }
+   ],
+   "units": 94,
+   "spanM": 1865
+  },
+  {
+   "key": "wy-buffalo-bill-lake-shore",
+   "state": "WY",
+   "route": "portal",
+   "name": "Buffalo Bill State Park: Lake Shore",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 309,
+     "loop": "Lake Shore"
+    }
+   ],
+   "units": 36,
+   "spanM": 572
+  },
+  {
+   "key": "wy-curt-gowdy",
+   "state": "WY",
+   "route": "portal",
+   "name": "Curt Gowdy State Park: Aspen Grove, Camp Russell, Granite Point, Happy Jack, Jerre's Haven, North Causeway, Sherman Hills, Silver Crown, South Causeway, Tumbleweeds, Twin Bays, Sherman Hills Cabins",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 315,
+     "loop": "Aspen Grove"
+    },
+    {
+     "id": 316,
+     "loop": "Camp Russell"
+    },
+    {
+     "id": 319,
+     "loop": "Granite Point"
+    },
+    {
+     "id": 320,
+     "loop": "Happy Jack"
+    },
+    {
+     "id": 323,
+     "loop": "Jerre's Haven"
+    },
+    {
+     "id": 324,
+     "loop": "North Causeway"
+    },
+    {
+     "id": 325,
+     "loop": "Sherman Hills"
+    },
+    {
+     "id": 326,
+     "loop": "Silver Crown"
+    },
+    {
+     "id": 327,
+     "loop": "South Causeway"
+    },
+    {
+     "id": 328,
+     "loop": "Tumbleweeds"
+    },
+    {
+     "id": 329,
+     "loop": "Twin Bays"
+    },
+    {
+     "id": 391,
+     "loop": "Sherman Hills Cabins"
+    }
+   ],
+   "units": 130,
+   "spanM": 2205
+  },
+  {
+   "key": "wy-curt-gowdy-crystal",
+   "state": "WY",
+   "route": "portal",
+   "name": "Curt Gowdy State Park: Crystal, Twin Lakes",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 317,
+     "loop": "Crystal"
+    },
+    {
+     "id": 401,
+     "loop": "Twin Lakes"
+    }
+   ],
+   "units": 33,
+   "spanM": 946
+  },
+  {
+   "key": "wy-glendo-whiskey-gulch",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Custer Cove, Mule Hill, Red Hills, Reno Cove, Sagebrush, Soldier Rock, Whiskey Gulch",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 336,
+     "loop": "Custer Cove"
+    },
+    {
+     "id": 339,
+     "loop": "Mule Hill"
+    },
+    {
+     "id": 340,
+     "loop": "Red Hills"
+    },
+    {
+     "id": 341,
+     "loop": "Reno Cove"
+    },
+    {
+     "id": 342,
+     "loop": "Sagebrush"
+    },
+    {
+     "id": 346,
+     "loop": "Soldier Rock"
+    },
+    {
+     "id": 349,
+     "loop": "Whiskey Gulch"
+    }
+   ],
+   "units": 130,
+   "spanM": 3915
+  },
+  {
+   "key": "wy-glendo-sandy-beach-dune",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Broken Arrow, Cottonwood, Indian Point, Sandy Beach Dune, Sandy Beach Willow",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 333,
+     "loop": "Broken Arrow"
+    },
+    {
+     "id": 335,
+     "loop": "Cottonwood"
+    },
+    {
+     "id": 338,
+     "loop": "Indian Point"
+    },
+    {
+     "id": 343,
+     "loop": "Sandy Beach Dune"
+    },
+    {
+     "id": 344,
+     "loop": "Sandy Beach Willow"
+    }
+   ],
+   "units": 125,
+   "spanM": 2779
+  },
+  {
+   "key": "wy-glendo-two-moon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Two Moon, Two Moon Yurts",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 347,
+     "loop": "Two Moon"
+    },
+    {
+     "id": 394,
+     "loop": "Two Moon Yurts"
+    }
+   ],
+   "units": 85,
+   "spanM": 875
+  },
+  {
+   "key": "wy-glendo-bennett-hill",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Bennett Hill",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 332,
+     "loop": "Bennett Hill"
+    }
+   ],
+   "units": 41,
+   "spanM": 528
+  },
+  {
+   "key": "wy-glendo-elkhorn",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Elkhorn",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 337,
+     "loop": "Elkhorn"
+    }
+   ],
+   "units": 11,
+   "spanM": 577
+  },
+  {
+   "key": "wy-guernsey-sandy-beach",
+   "state": "WY",
+   "route": "portal",
+   "name": "Guernsey State Park: Cottonwood Cove, Sandy Point, Sandy Cove, Sandy Beach, Skyline",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 352,
+     "loop": "Cottonwood Cove"
+    },
+    {
+     "id": 365,
+     "loop": "Sandy Point"
+    },
+    {
+     "id": 364,
+     "loop": "Sandy Cove"
+    },
+    {
+     "id": 363,
+     "loop": "Sandy Beach"
+    },
+    {
+     "id": 366,
+     "loop": "Skyline"
+    }
+   ],
+   "units": 125,
+   "spanM": 3517
+  },
+  {
+   "key": "wy-guernsey-long-canyon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Guernsey State Park: Black Canyon Cove Group Sites, Black Canyon Point, Lower Spotted Tail, Red Cloud, Sitting Bull, Fish Canyon, Fish Canyon Cove, Davis Bay, Guernsey Yurt Area, Deadman Group Sites, Long Canyon",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 350,
+     "loop": "Black Canyon Cove Group Sites"
+    },
+    {
+     "id": 351,
+     "loop": "Black Canyon Point"
+    },
+    {
+     "id": 360,
+     "loop": "Lower Spotted Tail"
+    },
+    {
+     "id": 362,
+     "loop": "Red Cloud"
+    },
+    {
+     "id": 409,
+     "loop": "Sitting Bull"
+    },
+    {
+     "id": 355,
+     "loop": "Fish Canyon"
+    },
+    {
+     "id": 356,
+     "loop": "Fish Canyon Cove"
+    },
+    {
+     "id": 353,
+     "loop": "Davis Bay"
+    },
+    {
+     "id": 358,
+     "loop": "Guernsey Yurt Area"
+    },
+    {
+     "id": 354,
+     "loop": "Deadman Group Sites"
+    },
+    {
+     "id": 359,
+     "loop": "Long Canyon"
+    }
+   ],
+   "units": 76,
+   "spanM": 3426
+  },
+  {
+   "key": "wy-keyhole",
+   "state": "WY",
+   "route": "portal",
+   "name": "Keyhole State Park",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 368,
+     "loop": "Arch Rock"
+    },
+    {
+     "id": 369,
+     "loop": "Beach Area"
+    },
+    {
+     "id": 370,
+     "loop": "Cottonwood"
+    },
+    {
+     "id": 371,
+     "loop": "Coulter Bay"
+    },
+    {
+     "id": 372,
+     "loop": "Homestead"
+    },
+    {
+     "id": 373,
+     "loop": "Pat's Point"
+    },
+    {
+     "id": 374,
+     "loop": "Pronghorn"
+    },
+    {
+     "id": 375,
+     "loop": "Rocky Point"
+    },
+    {
+     "id": 376,
+     "loop": "Tatanka"
+    },
+    {
+     "id": 395,
+     "loop": "Cottonwood Camp Shacks & Treehouse"
+    },
+    {
+     "id": 397,
+     "loop": "Tatanka Cabins"
+    },
+    {
+     "id": 410,
+     "loop": "Coulter Bay Camp Shacks"
+    }
+   ],
+   "units": 295,
+   "spanM": 3759
+  },
+  {
+   "key": "wy-medicine-lodge",
+   "state": "WY",
+   "route": "portal",
+   "name": "Medicine Lodge State Archaeological Site",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 378,
+     "loop": "Lower"
+    },
+    {
+     "id": 379,
+     "loop": "Middle"
+    },
+    {
+     "id": 380,
+     "loop": "Upper"
+    }
+   ],
+   "units": 28,
+   "spanM": 922
+  },
+  {
+   "key": "wy-seminoe",
+   "state": "WY",
+   "route": "portal",
+   "name": "Seminoe State Park",
+   "place": 14,
+   "facilities": [
+    {
+     "id": 381,
+     "loop": "North Red Hills"
+    },
+    {
+     "id": 382,
+     "loop": "South Red Hills"
+    },
+    {
+     "id": 383,
+     "loop": "Sunshine Beach"
+    }
+   ],
+   "units": 82,
+   "spanM": 1625
+  },
+  {
+   "key": "wy-sinks-canyon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Sinks Canyon State Park",
+   "place": 15,
+   "facilities": [
+    {
+     "id": 384,
+     "loop": "Popo Agie"
+    },
+    {
+     "id": 385,
+     "loop": "Sawmill"
+    },
+    {
+     "id": 398,
+     "loop": "Popo Agie Yurts"
+    }
+   ],
+   "units": 29,
+   "spanM": 2200
+  },
+  {
+   "key": "nv-beaver-dam",
+   "state": "NV",
+   "route": "portal",
+   "name": "Beaver Dam State Park",
+   "place": 1,
+   "facilities": [
+    {
+     "id": 19,
+     "loop": "Campground A"
+    },
+    {
+     "id": 20,
+     "loop": "Campground B"
+    },
+    {
+     "id": 21,
+     "loop": "OHV Accessible Sites"
+    }
+   ],
+   "units": 33,
+   "spanM": 2158
+  },
+  {
+   "key": "nv-berlin-ichthyosaur",
+   "state": "NV",
+   "route": "portal",
+   "name": "Berlin-Ichthyosaur State Park",
+   "place": 2,
+   "facilities": [
+    {
+     "id": 24,
+     "loop": "Loop 1"
+    }
+   ],
+   "units": 14,
+   "spanM": 200
+  },
+  {
+   "key": "nv-big-bend-of-the-colorado",
+   "state": "NV",
+   "route": "portal",
+   "name": "Big Bend of the Colorado State Recreation Area",
+   "place": 3,
+   "facilities": [
+    {
+     "id": 3,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 82,
+     "loop": "Primitive Camping"
+    }
+   ],
+   "units": 31,
+   "spanM": 413
+  },
+  {
+   "key": "nv-cathedral-gorge",
+   "state": "NV",
+   "route": "portal",
+   "name": "Cathedral Gorge State Park",
+   "place": 4,
+   "facilities": [
+    {
+     "id": 26,
+     "loop": "Group Use Area"
+    },
+    {
+     "id": 27,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 28,
+     "loop": "Tent Only Sites"
+    }
+   ],
+   "units": 27,
+   "spanM": 292
+  },
+  {
+   "key": "nv-cave-lake",
+   "state": "NV",
+   "route": "portal",
+   "name": "Cave Lake State Park",
+   "place": 5,
+   "facilities": [
+    {
+     "id": 29,
+     "loop": "Elk Flat"
+    },
+    {
+     "id": 30,
+     "loop": "Group Use Areas"
+    },
+    {
+     "id": 31,
+     "loop": "Lake View"
+    }
+   ],
+   "units": 36,
+   "spanM": 2277
+  },
+  {
+   "key": "nv-dayton",
+   "state": "NV",
+   "route": "portal",
+   "name": "Dayton State Park",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 34,
+     "loop": "Loop 1"
+    }
+   ],
+   "units": 10,
+   "spanM": 137
+  },
+  {
+   "key": "nv-echo-canyon",
+   "state": "NV",
+   "route": "portal",
+   "name": "Echo Canyon State Park",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 37,
+     "loop": "North"
+    },
+    {
+     "id": 38,
+     "loop": "RV"
+    }
+   ],
+   "units": 53,
+   "spanM": 1208
+  },
+  {
+   "key": "nv-fort-churchill-samuel-buckland",
+   "state": "NV",
+   "route": "portal",
+   "name": "Fort Churchill State Historic Park: Samuel Buckland",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 7,
+     "loop": "Samuel Buckland"
+    }
+   ],
+   "units": 20,
+   "spanM": 239
+  },
+  {
+   "key": "nv-fort-churchill-scout-camp",
+   "state": "NV",
+   "route": "portal",
+   "name": "Fort Churchill State Historic Park: Scout Camp",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 80,
+     "loop": "Scout Camp"
+    }
+   ],
+   "units": 1,
+   "spanM": 0
+  },
+  {
+   "key": "nv-kershaw-ryan",
+   "state": "NV",
+   "route": "portal",
+   "name": "Kershaw Ryan State Park",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 40,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 41,
+     "loop": "Primitive Camping"
+    }
+   ],
+   "units": 19,
+   "spanM": 157
+  },
+  {
+   "key": "nv-lahontan-developed-7",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: Developed 7, Equestrian Group Use Areas",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 42,
+     "loop": "Developed 7"
+    },
+    {
+     "id": 45,
+     "loop": "Equestrian Group Use Areas"
+    }
+   ],
+   "units": 22,
+   "spanM": 420
+  },
+  {
+   "key": "nv-lahontan-river-camp",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: River Camp",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 46,
+     "loop": "River Camp"
+    }
+   ],
+   "units": 8,
+   "spanM": 122
+  },
+  {
+   "key": "nv-lahontan-9th-street",
+   "state": "NV",
+   "route": "portal",
+   "name": "Lahontan State Recreation Area: 9th Street",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 43,
+     "loop": "9th Street"
+    }
+   ],
+   "units": 5,
+   "spanM": 193
+  },
+  {
+   "key": "nv-rye-patch",
+   "state": "NV",
+   "route": "portal",
+   "name": "Rye Patch State Recreation Area",
+   "place": 16,
+   "facilities": [
+    {
+     "id": 73,
+     "loop": "Lower"
+    },
+    {
+     "id": 74,
+     "loop": "Upper"
+    },
+    {
+     "id": 75,
+     "loop": "River Bend Group Use Area"
+    },
+    {
+     "id": 76,
+     "loop": "East River Group Use Area"
+    }
+   ],
+   "units": 63,
+   "spanM": 865
+  },
+  {
+   "key": "nv-south-fork",
+   "state": "NV",
+   "route": "portal",
+   "name": "South Fork State Recreation Area",
+   "place": 18,
+   "facilities": [
+    {
+     "id": 8,
+     "loop": "East"
+    },
+    {
+     "id": 9,
+     "loop": "Southwest Shores"
+    },
+    {
+     "id": 10,
+     "loop": "Southwest Shores- Coyote Cove"
+    },
+    {
+     "id": 11,
+     "loop": "Southwest Shores- Jet Ski Beach"
+    },
+    {
+     "id": 12,
+     "loop": "Tomera Cove"
+    }
+   ],
+   "units": 51,
+   "spanM": 2454
+  },
+  {
+   "key": "nv-spooner-lake-campgrounds",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spooner Lake State Park: Campgrounds",
+   "place": 19,
+   "facilities": [
+    {
+     "id": 50,
+     "loop": "Campgrounds"
+    }
+   ],
+   "units": 3,
+   "spanM": 1727
+  },
+  {
+   "key": "nv-spooner-lake-spooner-lake-cabins",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spooner Lake State Park: Spooner Lake Cabins",
+   "place": 19,
+   "facilities": [
+    {
+     "id": 52,
+     "loop": "Spooner Lake Cabins"
+    }
+   ],
+   "units": 2,
+   "spanM": 1352
+  },
+  {
+   "key": "nv-spring-valley",
+   "state": "NV",
+   "route": "portal",
+   "name": "Spring Valley State Park",
+   "place": 21,
+   "facilities": [
+    {
+     "id": 55,
+     "loop": "Group Use Areas"
+    },
+    {
+     "id": 56,
+     "loop": "Horsethief Gultch Campground- Lower Loop"
+    },
+    {
+     "id": 58,
+     "loop": "Horsethief Gultch Campground- Upper Loop"
+    },
+    {
+     "id": 59,
+     "loop": "Ranch Camp"
+    }
+   ],
+   "units": 48,
+   "spanM": 2398
+  },
+  {
+   "key": "nv-valley-of-fire",
+   "state": "NV",
+   "route": "portal",
+   "name": "Valley of Fire State Park",
+   "place": 22,
+   "facilities": [
+    {
+     "id": 60,
+     "loop": "Atlatl Rock"
+    },
+    {
+     "id": 61,
+     "loop": "Arch Rock"
+    },
+    {
+     "id": 62,
+     "loop": "Group Camping Areas"
+    }
+   ],
+   "units": 74,
+   "spanM": 1125
+  },
+  {
+   "key": "nv-walker-river-quail-run",
+   "state": "NV",
+   "route": "portal",
+   "name": "Walker River State Recreation Area: Cabins, Quail Run, River Bend",
+   "place": 24,
+   "facilities": [
+    {
+     "id": 14,
+     "loop": "Cabins"
+    },
+    {
+     "id": 16,
+     "loop": "Quail Run"
+    },
+    {
+     "id": 17,
+     "loop": "River Bend"
+    }
+   ],
+   "units": 39,
+   "spanM": 1648
+  },
+  {
+   "key": "nv-walker-river-big-horn-campground-at-the-elbow",
+   "state": "NV",
+   "route": "portal",
+   "name": "Walker River State Recreation Area: Big Horn Campground at the Elbow",
+   "place": 24,
+   "facilities": [
+    {
+     "id": 13,
+     "loop": "Big Horn Campground at the Elbow"
+    }
+   ],
+   "units": 16,
+   "spanM": 1196
+  },
+  {
+   "key": "nv-ward-charcoal-ovens",
+   "state": "NV",
+   "route": "portal",
+   "name": "Ward Charcoal Ovens State Historic Park",
+   "place": 25,
+   "facilities": [
+    {
+     "id": 65,
+     "loop": "Willow Creek"
+    }
+   ],
+   "units": 16,
+   "spanM": 160
+  },
+  {
+   "key": "nv-washoe-lake",
+   "state": "NV",
+   "route": "portal",
+   "name": "Washoe Lake State Park",
+   "place": 26,
+   "facilities": [
+    {
+     "id": 68,
+     "loop": "Loop A"
+    },
+    {
+     "id": 69,
+     "loop": "Loop B"
+    }
+   ],
+   "units": 46,
+   "spanM": 389
+  },
+  {
+   "key": "nv-wild-horse",
+   "state": "NV",
+   "route": "portal",
+   "name": "Wild Horse State Recreation Area",
+   "place": 27,
+   "facilities": [
+    {
+     "id": 70,
+     "loop": "Cabins"
+    },
+    {
+     "id": 71,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 72,
+     "loop": "Loop 2"
+    }
+   ],
+   "units": 37,
+   "spanM": 368
+  },
+  {
+   "key": "mo-st-joe-campground-1",
+   "state": "MO",
+   "route": "portal",
+   "name": "St. Joe State Park: Campground 1",
+   "place": 1,
+   "facilities": [
+    {
+     "id": 824,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 860,
+     "loop": "Campground 1"
+    }
+   ],
+   "units": 73,
+   "spanM": 528
+  },
+  {
+   "key": "mo-st-joe-equestrian-campground-2",
+   "state": "MO",
+   "route": "portal",
+   "name": "St. Joe State Park: Equestrian Campground 2",
+   "place": 1,
+   "facilities": [
+    {
+     "id": 825,
+     "loop": "Equestrian Campground 2"
+    }
+   ],
+   "units": 25,
+   "spanM": 496
+  },
+  {
+   "key": "mo-montauk",
+   "state": "MO",
+   "route": "portal",
+   "name": "Montauk State Park",
+   "place": 4,
+   "facilities": [
+    {
+     "id": 806,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 807,
+     "loop": "Loop 2"
+    },
+    {
+     "id": 808,
+     "loop": "Loop 3"
+    },
+    {
+     "id": 809,
+     "loop": "Loop 4"
+    }
+   ],
+   "units": 141,
+   "spanM": 580
+  },
+  {
+   "key": "mo-onondaga-cave",
+   "state": "MO",
+   "route": "portal",
+   "name": "Onondaga Cave State Park",
+   "place": 5,
+   "facilities": [
+    {
+     "id": 810,
+     "loop": "Campground"
+    }
+   ],
+   "units": 64,
+   "spanM": 860
+  },
+  {
+   "key": "mo-arrow-rock",
+   "state": "MO",
+   "route": "portal",
+   "name": "Arrow Rock State Historic Site",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 761,
+     "loop": "Campground"
+    }
+   ],
+   "units": 47,
+   "spanM": 445
+  },
+  {
+   "key": "mo-battle-of-athens",
+   "state": "MO",
+   "route": "portal",
+   "name": "Battle of Athens State Historic Site",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 762,
+     "loop": "Campground"
+    }
+   ],
+   "units": 27,
+   "spanM": 293
+  },
+  {
+   "key": "mo-bennett-spring",
+   "state": "MO",
+   "route": "portal",
+   "name": "Bennett Spring State Park",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 763,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 764,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 765,
+     "loop": "Campground 3"
+    },
+    {
+     "id": 766,
+     "loop": "Campground 4"
+    },
+    {
+     "id": 767,
+     "loop": "Campground 5"
+    },
+    {
+     "id": 845,
+     "loop": "Campground 5"
+    }
+   ],
+   "units": 184,
+   "spanM": 1178
+  },
+  {
+   "key": "mo-big-lake",
+   "state": "MO",
+   "route": "portal",
+   "name": "Big Lake State Park",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 865,
+     "loop": "Campground"
+    },
+    {
+     "id": 869,
+     "loop": "Big Lake Premium Camper Cabins"
+    }
+   ],
+   "units": 70,
+   "spanM": 1165
+  },
+  {
+   "key": "mo-crowder",
+   "state": "MO",
+   "route": "portal",
+   "name": "Crowder State Park",
+   "place": 22,
+   "facilities": [
+    {
+     "id": 768,
+     "loop": "Campground"
+    }
+   ],
+   "units": 40,
+   "spanM": 298
+  },
+  {
+   "key": "mo-cuivre-river",
+   "state": "MO",
+   "route": "portal",
+   "name": "Cuivre River State Park",
+   "place": 23,
+   "facilities": [
+    {
+     "id": 769,
+     "loop": "Campground"
+    },
+    {
+     "id": 770,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 850,
+     "loop": "Campground"
+    }
+   ],
+   "units": 107,
+   "spanM": 3149
+  },
+  {
+   "key": "mo-dr-edmund-a-babler",
+   "state": "MO",
+   "route": "portal",
+   "name": "Dr. Edmund A. Babler Memorial SP",
+   "place": 28,
+   "facilities": [
+    {
+     "id": 771,
+     "loop": "Campground"
+    },
+    {
+     "id": 851,
+     "loop": "Campground"
+    }
+   ],
+   "units": 72,
+   "spanM": 705
+  },
+  {
+   "key": "mo-finger-lakes",
+   "state": "MO",
+   "route": "portal",
+   "name": "Finger Lakes State Park",
+   "place": 32,
+   "facilities": [
+    {
+     "id": 772,
+     "loop": "Campground"
+    }
+   ],
+   "units": 35,
+   "spanM": 365
+  },
+  {
+   "key": "mo-graham-cave",
+   "state": "MO",
+   "route": "portal",
+   "name": "Graham Cave State Park",
+   "place": 37,
+   "facilities": [
+    {
+     "id": 773,
+     "loop": "Campground"
+    },
+    {
+     "id": 852,
+     "loop": "Campground"
+    }
+   ],
+   "units": 52,
+   "spanM": 536
+  },
+  {
+   "key": "mo-harry-s-truman",
+   "state": "MO",
+   "route": "portal",
+   "name": "Harry S Truman State Park",
+   "place": 41,
+   "facilities": [
+    {
+     "id": 774,
+     "loop": "Bobcat Run"
+    },
+    {
+     "id": 775,
+     "loop": "Buck Ridge"
+    },
+    {
+     "id": 776,
+     "loop": "Devil's Backbone"
+    },
+    {
+     "id": 777,
+     "loop": "Raccoon Ridge"
+    },
+    {
+     "id": 778,
+     "loop": "Thorny Ridge"
+    },
+    {
+     "id": 779,
+     "loop": "Wild Turkey Ridge"
+    }
+   ],
+   "units": 181,
+   "spanM": 1548
+  },
+  {
+   "key": "mo-hawn",
+   "state": "MO",
+   "route": "portal",
+   "name": "Hawn State Park",
+   "place": 42,
+   "facilities": [
+    {
+     "id": 780,
+     "loop": "Campground"
+    }
+   ],
+   "units": 49,
+   "spanM": 461
+  },
+  {
+   "key": "mo-johnsons-shut-ins",
+   "state": "MO",
+   "route": "portal",
+   "name": "Johnson's Shut-Ins State Park",
+   "place": 47,
+   "facilities": [
+    {
+     "id": 781,
+     "loop": "Camper cabins"
+    },
+    {
+     "id": 782,
+     "loop": "Loop 1 (equestrian)"
+    },
+    {
+     "id": 783,
+     "loop": "Loop 2"
+    },
+    {
+     "id": 784,
+     "loop": "Loop 3"
+    },
+    {
+     "id": 785,
+     "loop": "Loop 4"
+    },
+    {
+     "id": 786,
+     "loop": "Loop 5 (walk-in)"
+    }
+   ],
+   "units": 83,
+   "spanM": 1566
+  },
+  {
+   "key": "mo-knob-noster",
+   "state": "MO",
+   "route": "portal",
+   "name": "Knob Noster State Park",
+   "place": 51,
+   "facilities": [
+    {
+     "id": 787,
+     "loop": "Campground"
+    }
+   ],
+   "units": 59,
+   "spanM": 483
+  },
+  {
+   "key": "mo-lake-of-the-ozarks-section-4",
+   "state": "MO",
+   "route": "portal",
+   "name": "Lake of the Ozarks State Park: Section 1, Section 2, Section 3, Section 4, Yurt Lodging",
+   "place": 52,
+   "facilities": [
+    {
+     "id": 789,
+     "loop": "Section 1"
+    },
+    {
+     "id": 790,
+     "loop": "Section 2"
+    },
+    {
+     "id": 791,
+     "loop": "Section 3"
+    },
+    {
+     "id": 792,
+     "loop": "Section 4"
+    },
+    {
+     "id": 793,
+     "loop": "Yurt Lodging"
+    },
+    {
+     "id": 853,
+     "loop": "Section 4"
+    }
+   ],
+   "units": 170,
+   "spanM": 780
+  },
+  {
+   "key": "mo-lake-of-the-ozarks-outpost-lodging",
+   "state": "MO",
+   "route": "portal",
+   "name": "Lake of the Ozarks State Park: Outpost Lodging",
+   "place": 52,
+   "facilities": [
+    {
+     "id": 788,
+     "loop": "Outpost Lodging"
+    }
+   ],
+   "units": 8,
+   "spanM": 240
+  },
+  {
+   "key": "mo-lake-wappapello",
+   "state": "MO",
+   "route": "portal",
+   "name": "Lake Wappapello State Park",
+   "place": 53,
+   "facilities": [
+    {
+     "id": 794,
+     "loop": "Asher Creek"
+    },
+    {
+     "id": 795,
+     "loop": "Ridge"
+    },
+    {
+     "id": 854,
+     "loop": "Ridge"
+    }
+   ],
+   "units": 73,
+   "spanM": 693
+  },
+  {
+   "key": "mo-lewis-and-clark",
+   "state": "MO",
+   "route": "portal",
+   "name": "Lewis and Clark State Park",
+   "place": 54,
+   "facilities": [
+    {
+     "id": 796,
+     "loop": "Campground"
+    }
+   ],
+   "units": 67,
+   "spanM": 270
+  },
+  {
+   "key": "mo-long-branch",
+   "state": "MO",
+   "route": "portal",
+   "name": "Long Branch State Park",
+   "place": 56,
+   "facilities": [
+    {
+     "id": 797,
+     "loop": "Campground"
+    },
+    {
+     "id": 855,
+     "loop": "Campground"
+    }
+   ],
+   "units": 65,
+   "spanM": 603
+  },
+  {
+   "key": "mo-mark-twain",
+   "state": "MO",
+   "route": "portal",
+   "name": "Mark Twain State Park",
+   "place": 58,
+   "facilities": [
+    {
+     "id": 798,
+     "loop": "Badger"
+    },
+    {
+     "id": 799,
+     "loop": "Camper Cabin Lodging"
+    },
+    {
+     "id": 800,
+     "loop": "Coyote"
+    },
+    {
+     "id": 801,
+     "loop": "Puma"
+    }
+   ],
+   "units": 98,
+   "spanM": 653
+  },
+  {
+   "key": "mo-meramec",
+   "state": "MO",
+   "route": "portal",
+   "name": "Meramec State Park",
+   "place": 60,
+   "facilities": [
+    {
+     "id": 802,
+     "loop": "Group Tenting"
+    },
+    {
+     "id": 803,
+     "loop": "Section 1"
+    },
+    {
+     "id": 804,
+     "loop": "Section 2"
+    },
+    {
+     "id": 805,
+     "loop": "Section 3"
+    }
+   ],
+   "units": 200,
+   "spanM": 1313
+  },
+  {
+   "key": "mo-pershing",
+   "state": "MO",
+   "route": "portal",
+   "name": "Pershing State Park",
+   "place": 70,
+   "facilities": [
+    {
+     "id": 811,
+     "loop": "Campground"
+    }
+   ],
+   "units": 38,
+   "spanM": 271
+  },
+  {
+   "key": "mo-pomme-de-terre",
+   "state": "MO",
+   "route": "portal",
+   "name": "Pomme de Terre State Park",
+   "place": 71,
+   "facilities": [
+    {
+     "id": 812,
+     "loop": "Hermitage"
+    },
+    {
+     "id": 813,
+     "loop": "Pittsburg"
+    },
+    {
+     "id": 844,
+     "loop": "Hermitage"
+    },
+    {
+     "id": 847,
+     "loop": "Pittsburg"
+    },
+    {
+     "id": 848,
+     "loop": "Pittsburg"
+    },
+    {
+     "id": 849,
+     "loop": "Pittsburg"
+    }
+   ],
+   "units": 235,
+   "spanM": 2057
+  },
+  {
+   "key": "mo-roaring-river",
+   "state": "MO",
+   "route": "portal",
+   "name": "Roaring River State Park",
+   "place": 73,
+   "facilities": [
+    {
+     "id": 816,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 817,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 818,
+     "loop": "Campground 3"
+    },
+    {
+     "id": 856,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 857,
+     "loop": "Campground 3"
+    }
+   ],
+   "units": 169,
+   "spanM": 1680
+  },
+  {
+   "key": "mo-robertsville",
+   "state": "MO",
+   "route": "portal",
+   "name": "Robertsville State Park",
+   "place": 74,
+   "facilities": [
+    {
+     "id": 819,
+     "loop": "Campground"
+    }
+   ],
+   "units": 25,
+   "spanM": 282
+  },
+  {
+   "key": "mo-sam-a-baker",
+   "state": "MO",
+   "route": "portal",
+   "name": "Sam A. Baker State Park",
+   "place": 79,
+   "facilities": [
+    {
+     "id": 820,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 821,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 822,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 858,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 859,
+     "loop": "Campground 2"
+    }
+   ],
+   "units": 194,
+   "spanM": 3389
+  },
+  {
+   "key": "mo-st-francois",
+   "state": "MO",
+   "route": "portal",
+   "name": "St. Francois State Park",
+   "place": 83,
+   "facilities": [
+    {
+     "id": 823,
+     "loop": "Campground"
+    },
+    {
+     "id": 861,
+     "loop": "Campground"
+    },
+    {
+     "id": 1021,
+     "loop": "Campground"
+    }
+   ],
+   "units": 171,
+   "spanM": 846
+  },
+  {
+   "key": "mo-stockton",
+   "state": "MO",
+   "route": "portal",
+   "name": "Stockton State Park",
+   "place": 85,
+   "facilities": [
+    {
+     "id": 826,
+     "loop": "West"
+    },
+    {
+     "id": 862,
+     "loop": "East"
+    }
+   ],
+   "units": 70,
+   "spanM": 644
+  },
+  {
+   "key": "mo-table-rock",
+   "state": "MO",
+   "route": "portal",
+   "name": "Table Rock State Park",
+   "place": 86,
+   "facilities": [
+    {
+     "id": 827,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 828,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 863,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 872,
+     "loop": "Premium Yurt Lodging"
+    }
+   ],
+   "units": 156,
+   "spanM": 588
+  },
+  {
+   "key": "mo-thousand-hills",
+   "state": "MO",
+   "route": "portal",
+   "name": "Thousand Hills State Park",
+   "place": 89,
+   "facilities": [
+    {
+     "id": 830,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 831,
+     "loop": "Campground 2"
+    }
+   ],
+   "units": 50,
+   "spanM": 730
+  },
+  {
+   "key": "mo-trail-of-tears",
+   "state": "MO",
+   "route": "portal",
+   "name": "Trail of Tears State Park",
+   "place": 91,
+   "facilities": [
+    {
+     "id": 832,
+     "loop": "Lake Boutin"
+    },
+    {
+     "id": 833,
+     "loop": "Mississippi River"
+    }
+   ],
+   "units": 52,
+   "spanM": 2069
+  },
+  {
+   "key": "mo-annie-and-abel-van-meter",
+   "state": "MO",
+   "route": "portal",
+   "name": "Annie and Abel Van Meter State Park",
+   "place": 93,
+   "facilities": [
+    {
+     "id": 834,
+     "loop": "Campground"
+    }
+   ],
+   "units": 21,
+   "spanM": 175
+  },
+  {
+   "key": "mo-wakonda",
+   "state": "MO",
+   "route": "portal",
+   "name": "Wakonda State Park",
+   "place": 94,
+   "facilities": [
+    {
+     "id": 835,
+     "loop": "Boulder Lake"
+    },
+    {
+     "id": 836,
+     "loop": "Wakonda Lake"
+    }
+   ],
+   "units": 96,
+   "spanM": 1699
+  },
+  {
+   "key": "mo-wallace",
+   "state": "MO",
+   "route": "portal",
+   "name": "Wallace State Park",
+   "place": 95,
+   "facilities": [
+    {
+     "id": 837,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 838,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 839,
+     "loop": "Campground 3"
+    },
+    {
+     "id": 840,
+     "loop": "Campground 4"
+    }
+   ],
+   "units": 81,
+   "spanM": 551
+  },
+  {
+   "key": "mo-washington",
+   "state": "MO",
+   "route": "portal",
+   "name": "Washington State Park",
+   "place": 96,
+   "facilities": [
+    {
+     "id": 841,
+     "loop": "Campground"
+    }
+   ],
+   "units": 48,
+   "spanM": 444
+  },
+  {
+   "key": "mo-watkins-mill",
+   "state": "MO",
+   "route": "portal",
+   "name": "Watkins Mill SP and SHS",
+   "place": 97,
+   "facilities": [
+    {
+     "id": 842,
+     "loop": "Campground"
+    }
+   ],
+   "units": 91,
+   "spanM": 396
+  },
+  {
+   "key": "mo-weston-bend",
+   "state": "MO",
+   "route": "portal",
+   "name": "Weston Bend State Park",
+   "place": 98,
+   "facilities": [
+    {
+     "id": 843,
+     "loop": "Campground"
+    }
+   ],
+   "units": 48,
+   "spanM": 427
+  },
+  {
+   "key": "mo-echo-bluff",
+   "state": "MO",
+   "route": "portal",
+   "name": "Echo Bluff State Park",
+   "place": 111,
+   "facilities": [
+    {
+     "id": 870,
+     "loop": "Timbuktu"
+    }
+   ],
+   "units": 72,
+   "spanM": 358
+  }
+ ],
+ "notBuilt": {
+  "WY": [
+   {
+    "id": 308,
+    "park": "Buffalo Bill State Park",
+    "name": "Barlett Lane Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 311,
+    "park": "Buffalo Bill State Park",
+    "name": "Sheep Mtn. Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 312,
+    "park": "Buffalo Bill State Park",
+    "name": "Shreve Lodge",
+    "why": "not overnight"
+   },
+   {
+    "id": 314,
+    "park": "Buffalo Bill State Park",
+    "name": "Trout Creek Groupsites and Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 318,
+    "park": "Curt Gowdy State Park",
+    "name": "Federal Bay Group Sites",
+    "why": "no units"
+   },
+   {
+    "id": 322,
+    "park": "Curt Gowdy State Park",
+    "name": "Hynds Lodge And Amphitheater",
+    "why": "not overnight"
+   },
+   {
+    "id": 330,
+    "park": "Curt Gowdy State Park",
+    "name": "Twin Lakes Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 404,
+    "park": "Curt Gowdy State Park",
+    "name": "Camp Jack",
+    "why": "no units"
+   },
+   {
+    "id": 331,
+    "park": "Edness K. Wilkins State Park",
+    "name": "EKW Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 403,
+    "park": "Edness K. Wilkins State Park",
+    "name": "Campshacks",
+    "why": "not overnight"
+   },
+   {
+    "id": 345,
+    "park": "Glendo State Park",
+    "name": "Shelter Point",
+    "why": "not overnight"
+   },
+   {
+    "id": 357,
+    "park": "Guernsey State Park",
+    "name": "Castle Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 361,
+    "park": "Guernsey State Park",
+    "name": "Newell Bay",
+    "why": "no units"
+   },
+   {
+    "id": 400,
+    "park": "Guernsey State Park",
+    "name": "Sandy Point Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 377,
+    "park": "Keyhole State Park",
+    "name": "Wind Creek",
+    "why": "no units"
+   },
+   {
+    "id": 411,
+    "park": "Medicine Lodge State Archaeological Site",
+    "name": "Group Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 406,
+    "park": "Hot Springs State Park",
+    "name": "Day Use Pavilions",
+    "why": "not overnight"
+   },
+   {
+    "id": 407,
+    "park": "Hot Springs State Park",
+    "name": "Day Use Shelters",
+    "why": "not overnight"
+   }
+  ],
+  "NV": [
+   {
+    "id": 23,
+    "park": "Berlin-Ichthyosaur State Park",
+    "name": "Group Use Area",
+    "why": "no unit with its own point (2 units)"
+   },
+   {
+    "id": 18,
+    "park": "Big Bend of the Colorado State Recreation Area",
+    "name": "Vehicle Parking Space Day Use Only",
+    "why": "not overnight"
+   },
+   {
+    "id": 81,
+    "park": "Big Bend of the Colorado State Recreation Area",
+    "name": "Day Use Ramadas",
+    "why": "not overnight"
+   },
+   {
+    "id": 91,
+    "park": "Big Bend of the Colorado State Recreation Area",
+    "name": "Vehicle w/Boat Trailer Parking Space Day Use Only",
+    "why": "not overnight"
+   },
+   {
+    "id": 25,
+    "park": "Cathedral Gorge State Park",
+    "name": "Wedding Sites",
+    "why": "not overnight"
+   },
+   {
+    "id": 33,
+    "park": "Dayton State Park",
+    "name": "Group Use Area",
+    "why": "no unit with its own point (1 units)"
+   },
+   {
+    "id": 36,
+    "park": "Echo Canyon State Park",
+    "name": "Group Use Area",
+    "why": "no unit with its own point (2 units)"
+   },
+   {
+    "id": 93,
+    "park": "Fort Churchill State Historic Park",
+    "name": "Group Use Areas",
+    "why": "no unit with its own point (2 units)"
+   },
+   {
+    "id": 39,
+    "park": "Kershaw Ryan State Park",
+    "name": "Group Day Use Areas",
+    "why": "not overnight"
+   },
+   {
+    "id": 44,
+    "park": "Lahontan State Recreation Area",
+    "name": "Silver Springs Group Use Areas",
+    "why": "not overnight"
+   },
+   {
+    "id": 78,
+    "park": "Lahontan State Recreation Area",
+    "name": "Dam Side Group Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 79,
+    "park": "Lahontan State Recreation Area",
+    "name": "Dispersed Campgrounds",
+    "why": "dispersed (waits on the dispersed design)"
+   },
+   {
+    "id": 47,
+    "park": "Mormon Station State Historic Park",
+    "name": "Group Pavilion",
+    "why": "not overnight"
+   },
+   {
+    "id": 48,
+    "park": "Mormon Station State Historic Park",
+    "name": "Group Stockade",
+    "why": "not overnight"
+   },
+   {
+    "id": 77,
+    "park": "Rye Patch State Recreation Area",
+    "name": "Ramada Group Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 49,
+    "park": "Sand Harbor State Park",
+    "name": "Group Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 94,
+    "park": "Sand Harbor State Park",
+    "name": "Day Use Parking Space - 7 days in advance or less",
+    "why": "not overnight"
+   },
+   {
+    "id": 95,
+    "park": "Sand Harbor State Park",
+    "name": "Day Use Parking Space - 30 days in advance or less",
+    "why": "not overnight"
+   },
+   {
+    "id": 96,
+    "park": "Sand Harbor State Park",
+    "name": "Day Use Parking Space - 90 days in advance or less",
+    "why": "not overnight"
+   },
+   {
+    "id": 97,
+    "park": "Sand Harbor State Park",
+    "name": "Day Use Parking Space - 1 day in advance or less",
+    "why": "not overnight"
+   },
+   {
+    "id": 51,
+    "park": "Spooner Lake State Park",
+    "name": "Group Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 53,
+    "park": "Spring Mountain Ranch State Park",
+    "name": "Group Day Use Areas",
+    "why": "not overnight"
+   },
+   {
+    "id": 57,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 2",
+    "why": "no units"
+   },
+   {
+    "id": 83,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 3",
+    "why": "no units"
+   },
+   {
+    "id": 84,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 4",
+    "why": "no units"
+   },
+   {
+    "id": 85,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 5",
+    "why": "no units"
+   },
+   {
+    "id": 86,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 6",
+    "why": "no units"
+   },
+   {
+    "id": 87,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 7",
+    "why": "no units"
+   },
+   {
+    "id": 88,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 8",
+    "why": "no units"
+   },
+   {
+    "id": 89,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 9",
+    "why": "no units"
+   },
+   {
+    "id": 90,
+    "park": "Spring Valley State Park",
+    "name": "Horsethief Gultch Campground- Lower Loop 10",
+    "why": "no units"
+   },
+   {
+    "id": 63,
+    "park": "Valley of Fire State Park",
+    "name": "Wedding Sites",
+    "why": "not overnight"
+   },
+   {
+    "id": 15,
+    "park": "Walker River State Recreation Area",
+    "name": "Group Day Use Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 67,
+    "park": "Washoe Lake State Park",
+    "name": "Group Use Areas",
+    "why": "no unit with its own point (4 units)"
+   }
+  ],
+  "MO": [
+   {
+    "id": 914,
+    "park": "St. Joe State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 902,
+    "park": "Montauk State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 904,
+    "park": "Onondaga Cave State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 874,
+    "park": "Arrow Rock State Historic Site",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 875,
+    "park": "Battle of Athens State Historic Site",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 878,
+    "park": "Bennett Spring State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 879,
+    "park": "Big Lake State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 881,
+    "park": "Bothwell Lodge State Historic Site",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 884,
+    "park": "Crowder State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 968,
+    "park": "Cuivre River State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 886,
+    "park": "Dillard Mill State Historic Site",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 888,
+    "park": "Dr. Edmund A. Babler Memorial SP",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 889,
+    "park": "Finger Lakes State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 994,
+    "park": "Finger Lakes State Park",
+    "name": "Rental",
+    "why": "not overnight"
+   },
+   {
+    "id": 890,
+    "park": "Graham Cave State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 892,
+    "park": "Harry S Truman State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 893,
+    "park": "Hawn State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 1006,
+    "park": "Hawn State Park",
+    "name": "Back Country Camping",
+    "why": "not overnight"
+   },
+   {
+    "id": 1008,
+    "park": "Johnsons Shut-Ins State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 894,
+    "park": "Knob Noster State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 1013,
+    "park": "Knob Noster State Park",
+    "name": "Backcountry Camping",
+    "why": "not overnight"
+   },
+   {
+    "id": 895,
+    "park": "Lake of the Ozarks State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 896,
+    "park": "Lake Wappapello State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 897,
+    "park": "Lewis and Clark State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 898,
+    "park": "Long Branch State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 899,
+    "park": "Mark Twain State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 901,
+    "park": "Meramec State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 905,
+    "park": "Pershing State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 906,
+    "park": "Pomme de Terre State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 1016,
+    "park": "Pomme de Terre State Park",
+    "name": "ADA Beach Chair",
+    "why": "not overnight"
+   },
+   {
+    "id": 815,
+    "park": "Prairie State Park",
+    "name": "Campground",
+    "why": "no units"
+   },
+   {
+    "id": 907,
+    "park": "Roaring River State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 908,
+    "park": "Robertsville State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 953,
+    "park": "Rock Bridge Memorial State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 911,
+    "park": "Sam A. Baker State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 913,
+    "park": "St. Francois State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 963,
+    "park": "Stockton State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 916,
+    "park": "Table Rock State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 829,
+    "park": "Taum Sauk Mountain State Park",
+    "name": "Campground",
+    "why": "no units"
+   },
+   {
+    "id": 917,
+    "park": "Trail of Tears State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 873,
+    "park": "Annie and Abel Van Meter State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 918,
+    "park": "Wakonda State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 956,
+    "park": "Wallace State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 920,
+    "park": "Washington State Park",
+    "name": "Shelters",
+    "why": "not overnight"
+   },
+   {
+    "id": 957,
+    "park": "Watkins Mill SP and SHS",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 1012,
+    "park": "Watkins Mill SP and SHS",
+    "name": "Rental",
+    "why": "not overnight"
+   },
+   {
+    "id": 958,
+    "park": "Weston Bend State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   }
+  ]
+ }
+}
