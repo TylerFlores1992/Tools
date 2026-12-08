@@ -1,0 +1,2224 @@
+{
+ "version": 1,
+ "about": "usd-2: every overnight campground in Florida's and Illinois' state-park booking portals (owner approved 2026-12-08), one map a park (the Suwannee River Wilderness Trail's river camps one each). Facilities from each portal's /rdr/fd/facilities (read 2026-12-08), web-bookable, minus shelters, pavilions, picnic and day-use entries, boat slips and facilities with no units. Units from /rdr/search/grid for the night below, read one at a time 1.5-2.5 s apart. Both portals answered 403 after about 130-145 reads; reading stopped there (not retried). Pilot maps (usd-1) rebuilt under their own keys.",
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "fl-alafia-river",
+   "state": "FL",
+   "route": "portal",
+   "name": "Alafia River State Park",
+   "place": 1,
+   "facilities": [
+    {
+     "id": 2,
+     "loop": "Loop LAL"
+    },
+    {
+     "id": 3,
+     "loop": "Loop LLL"
+    }
+   ]
+  },
+  {
+   "key": "fl-anastasia",
+   "state": "FL",
+   "route": "portal",
+   "name": "Anastasia State Park",
+   "place": 2,
+   "facilities": [
+    {
+     "id": 4,
+     "loop": "Loop AWNG"
+    },
+    {
+     "id": 5,
+     "loop": "Loop COQU"
+    },
+    {
+     "id": 6,
+     "loop": "Loop QCON"
+    },
+    {
+     "id": 7,
+     "loop": "Loop SAND"
+    },
+    {
+     "id": 8,
+     "loop": "Loop SEAB"
+    },
+    {
+     "id": 9,
+     "loop": "Loop SEAU"
+    },
+    {
+     "id": 10,
+     "loop": "Loop SEYE"
+    }
+   ]
+  },
+  {
+   "key": "fl-bahia-honda",
+   "state": "FL",
+   "route": "portal",
+   "name": "Bahia Honda State Park",
+   "place": 4,
+   "facilities": [
+    {
+     "id": 12,
+     "loop": "Loop BAYC"
+    },
+    {
+     "id": 13,
+     "loop": "Loop BAYS"
+    },
+    {
+     "id": 14,
+     "loop": "Loop BTWC"
+    },
+    {
+     "id": 15,
+     "loop": "Loop SSC"
+    }
+   ]
+  },
+  {
+   "key": "fl-big-lagoon",
+   "state": "FL",
+   "route": "portal",
+   "name": "Big Lagoon State Park",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 17,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 18,
+     "loop": "Loop 2"
+    },
+    {
+     "id": 19,
+     "loop": "Loop 3"
+    }
+   ]
+  },
+  {
+   "key": "fl-blackwater-river",
+   "state": "FL",
+   "route": "portal",
+   "name": "Blackwater River State Park",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 22,
+     "loop": "Loop MAGN"
+    },
+    {
+     "id": 23,
+     "loop": "Loop TITI"
+    }
+   ]
+  },
+  {
+   "key": "fl-blue-spring",
+   "state": "FL",
+   "route": "portal",
+   "name": "Blue Spring State Park",
+   "place": 9,
+   "facilities": [
+    {
+     "id": 24,
+     "loop": "Camping & Cabin Loop"
+    }
+   ]
+  },
+  {
+   "key": "fl-collier-seminole",
+   "state": "FL",
+   "route": "portal",
+   "name": "Collier-Seminole State Park",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 32,
+     "loop": "Loop A"
+    },
+    {
+     "id": 33,
+     "loop": "Loop B"
+    }
+   ]
+  },
+  {
+   "key": "fl-colt-creek",
+   "state": "FL",
+   "route": "portal",
+   "name": "Colt Creek State Park",
+   "place": 14,
+   "facilities": [
+    {
+     "id": 34,
+     "loop": "Colt Creek State Park"
+    }
+   ]
+  },
+  {
+   "key": "fl-curry-hammock",
+   "state": "FL",
+   "route": "portal",
+   "name": "Curry Hammock State Park",
+   "place": 15,
+   "facilities": [
+    {
+     "id": 35,
+     "loop": "AREA CURRY HAMMOCK SP"
+    }
+   ]
+  },
+  {
+   "key": "fl-st-george-island",
+   "state": "FL",
+   "route": "portal",
+   "name": "Dr. Julian G. Bruce St. George Island State Park",
+   "place": 16,
+   "facilities": [
+    {
+     "id": 37,
+     "loop": "Loop A"
+    }
+   ]
+  },
+  {
+   "key": "fl-falling-waters",
+   "state": "FL",
+   "route": "portal",
+   "name": "Falling Waters State Park",
+   "place": 17,
+   "facilities": [
+    {
+     "id": 42,
+     "loop": "AREA FALLING WATERS SP"
+    }
+   ]
+  },
+  {
+   "key": "fl-fanning-springs",
+   "state": "FL",
+   "route": "portal",
+   "name": "Fanning Springs State Park",
+   "place": 18,
+   "facilities": [
+    {
+     "id": 44,
+     "loop": "AREA FANNING SPRINGS SP"
+    }
+   ]
+  },
+  {
+   "key": "fl-faver-dykes",
+   "state": "FL",
+   "route": "portal",
+   "name": "Faver-Dykes State Park",
+   "place": 19,
+   "facilities": [
+    {
+     "id": 46,
+     "loop": "Loop CG1"
+    }
+   ]
+  },
+  {
+   "key": "fl-florida-caverns",
+   "state": "FL",
+   "route": "portal",
+   "name": "Florida Caverns State Park",
+   "place": 20,
+   "facilities": [
+    {
+     "id": 48,
+     "loop": "Loop BH1"
+    },
+    {
+     "id": 50,
+     "loop": "Loop HC1"
+    }
+   ]
+  },
+  {
+   "key": "fl-fort-clinch",
+   "state": "FL",
+   "route": "portal",
+   "name": "Fort Clinch State Park",
+   "place": 21,
+   "facilities": [
+    {
+     "id": 51,
+     "loop": "Loop BCH"
+    },
+    {
+     "id": 53,
+     "loop": "Loop RIVR"
+    }
+   ]
+  },
+  {
+   "key": "fl-rocky-bayou",
+   "state": "FL",
+   "route": "portal",
+   "name": "Fred Gannon Rocky Bayou State Park",
+   "place": 23,
+   "facilities": [
+    {
+     "id": 55,
+     "loop": "AREA ROCKY BAYOU SP"
+    }
+   ]
+  },
+  {
+   "key": "fl-gamble-rogers",
+   "state": "FL",
+   "route": "portal",
+   "name": "Gamble Rogers Memorial State Recreation Area at Flagler Beach",
+   "place": 24,
+   "facilities": [
+    {
+     "id": 56,
+     "loop": "BEACHSIDE"
+    },
+    {
+     "id": 57,
+     "loop": "Riverside"
+    }
+   ]
+  },
+  {
+   "key": "fl-grayton-beach",
+   "state": "FL",
+   "route": "portal",
+   "name": "Grayton Beach State Park",
+   "place": 25,
+   "facilities": [
+    {
+     "id": 58,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 59,
+     "loop": "Loop 2"
+    },
+    {
+     "id": 60,
+     "loop": "Loop 3"
+    },
+    {
+     "id": 61,
+     "loop": "CAMP"
+    }
+   ]
+  },
+  {
+   "key": "fl-henderson-beach",
+   "state": "FL",
+   "route": "portal",
+   "name": "Henderson Beach State Park",
+   "place": 26,
+   "facilities": [
+    {
+     "id": 63,
+     "loop": "Loop A"
+    },
+    {
+     "id": 64,
+     "loop": "Loop B"
+    },
+    {
+     "id": 65,
+     "loop": "Loop C"
+    },
+    {
+     "id": 66,
+     "loop": "Loop D"
+    }
+   ]
+  },
+  {
+   "key": "fl-highlands-hammock",
+   "state": "FL",
+   "route": "portal",
+   "name": "Highlands Hammock State Park",
+   "place": 27,
+   "facilities": [
+    {
+     "id": 68,
+     "loop": "Loop ELEC"
+    }
+   ]
+  },
+  {
+   "key": "fl-hillsborough-river",
+   "state": "FL",
+   "route": "portal",
+   "name": "Hillsborough River State Park",
+   "place": 28,
+   "facilities": [
+    {
+     "id": 71,
+     "loop": "Loop LP1"
+    },
+    {
+     "id": 72,
+     "loop": "Loop LP2"
+    },
+    {
+     "id": 73,
+     "loop": "Loop LP3"
+    }
+   ]
+  },
+  {
+   "key": "fl-john-pennekamp-coral-reef",
+   "state": "FL",
+   "route": "portal",
+   "name": "John Pennekamp Coral Reef State Park",
+   "place": 31,
+   "facilities": [
+    {
+     "id": 77,
+     "loop": "John Pennekamp Coral Reef State Park"
+    }
+   ]
+  },
+  {
+   "key": "fl-jonathan-dickinson",
+   "state": "FL",
+   "route": "portal",
+   "name": "Jonathan Dickinson State Park",
+   "place": 32,
+   "facilities": [
+    {
+     "id": 78,
+     "loop": "Cabin Loop"
+    },
+    {
+     "id": 81,
+     "loop": "Loop PG"
+    },
+    {
+     "id": 82,
+     "loop": "Loop RC"
+    }
+   ]
+  },
+  {
+   "key": "fl-kissimmee-prairie",
+   "state": "FL",
+   "route": "portal",
+   "name": "Kissimmee Prairie Preserve State Park",
+   "place": 34,
+   "facilities": [
+    {
+     "id": 86,
+     "loop": "Astronomy Pad"
+    },
+    {
+     "id": 87,
+     "loop": "Loop EQU"
+    },
+    {
+     "id": 88,
+     "loop": "Loop FAM"
+    }
+   ]
+  },
+  {
+   "key": "fl-koreshan",
+   "state": "FL",
+   "route": "portal",
+   "name": "Koreshan State Park",
+   "place": 35,
+   "facilities": [
+    {
+     "id": 90,
+     "loop": "Loop EAST"
+    },
+    {
+     "id": 91,
+     "loop": "Loop MIDDLE"
+    },
+    {
+     "id": 92,
+     "loop": "Loop NORTH"
+    },
+    {
+     "id": 93,
+     "loop": "Loop WEST"
+    }
+   ]
+  },
+  {
+   "key": "fl-lafayette-blue-springs",
+   "state": "FL",
+   "route": "portal",
+   "name": "Lafayette Blue Springs State Park",
+   "place": 36,
+   "facilities": [
+    {
+     "id": 94,
+     "loop": "CABIN LOOP"
+    }
+   ]
+  },
+  {
+   "key": "fl-lake-griffin",
+   "state": "FL",
+   "route": "portal",
+   "name": "Lake Griffin State Park",
+   "place": 37,
+   "facilities": [
+    {
+     "id": 97,
+     "loop": "Loop LG01"
+    }
+   ]
+  },
+  {
+   "key": "fl-lake-kissimmee",
+   "state": "FL",
+   "route": "portal",
+   "name": "Lake Kissimmee State Park",
+   "place": 38,
+   "facilities": [
+    {
+     "id": 99,
+     "loop": "Loop LK1"
+    },
+    {
+     "id": 100,
+     "loop": "Loop LK2"
+    }
+   ]
+  },
+  {
+   "key": "fl-lake-louisa",
+   "state": "FL",
+   "route": "portal",
+   "name": "Lake Louisa State Park",
+   "place": 39,
+   "facilities": [
+    {
+     "id": 102,
+     "loop": "Loop A"
+    },
+    {
+     "id": 103,
+     "loop": "Loop B"
+    },
+    {
+     "id": 104,
+     "loop": "Loop C"
+    },
+    {
+     "id": 105,
+     "loop": "Loop CA"
+    }
+   ]
+  },
+  {
+   "key": "fl-lake-manatee",
+   "state": "FL",
+   "route": "portal",
+   "name": "Lake Manatee State Park",
+   "place": 40,
+   "facilities": [
+    {
+     "id": 107,
+     "loop": "Loop 1"
+    },
+    {
+     "id": 108,
+     "loop": "Loop 2"
+    }
+   ]
+  },
+  {
+   "key": "fl-little-manatee-river",
+   "state": "FL",
+   "route": "portal",
+   "name": "Little Manatee River State Park",
+   "place": 41,
+   "facilities": [
+    {
+     "id": 110,
+     "loop": "Loop LMR1"
+    },
+    {
+     "id": 111,
+     "loop": "Loop LMRE"
+    }
+   ]
+  },
+  {
+   "key": "fl-little-talbot-island",
+   "state": "FL",
+   "route": "portal",
+   "name": "Little Talbot Island State Park",
+   "place": 42,
+   "facilities": [
+    {
+     "id": 112,
+     "loop": "AREA TALBOT ISLAND SP"
+    }
+   ]
+  },
+  {
+   "key": "fl-long-key",
+   "state": "FL",
+   "route": "portal",
+   "name": "Long Key State Park",
+   "place": 43,
+   "facilities": [
+    {
+     "id": 114,
+     "loop": "Orb Trail"
+    }
+   ]
+  },
+  {
+   "key": "fl-manatee-springs",
+   "state": "FL",
+   "route": "portal",
+   "name": "Manatee Springs State Park",
+   "place": 45,
+   "facilities": [
+    {
+     "id": 116,
+     "loop": "Loop HICK"
+    },
+    {
+     "id": 117,
+     "loop": "Loop MAG1"
+    },
+    {
+     "id": 118,
+     "loop": "Loop MAG2"
+    }
+   ]
+  },
+  {
+   "key": "fl-gold-head-branch",
+   "state": "FL",
+   "route": "portal",
+   "name": "Mike Roess Gold Head Branch State Park",
+   "place": 46,
+   "facilities": [
+    {
+     "id": 120,
+     "loop": "ADA/modern"
+    },
+    {
+     "id": 121,
+     "loop": "BLCK / modern"
+    },
+    {
+     "id": 122,
+     "loop": "CCC / historic"
+    },
+    {
+     "id": 123,
+     "loop": "Loop LAKE"
+    },
+    {
+     "id": 125,
+     "loop": "Loop SAND"
+    },
+    {
+     "id": 126,
+     "loop": "Loop TURK"
+    }
+   ]
+  },
+  {
+   "key": "fl-myakka-river",
+   "state": "FL",
+   "route": "portal",
+   "name": "Myakka River State Park",
+   "place": 47,
+   "facilities": [
+    {
+     "id": 127,
+     "loop": "Loop BF"
+    },
+    {
+     "id": 128,
+     "loop": "Loop CA"
+    },
+    {
+     "id": 130,
+     "loop": "Loop OP"
+    },
+    {
+     "id": 131,
+     "loop": "Loop PR"
+    }
+   ]
+  },
+  {
+   "key": "fl-ochlockonee-river",
+   "state": "FL",
+   "route": "portal",
+   "name": "Ochlockonee River State Park",
+   "place": 48,
+   "facilities": [
+    {
+     "id": 132,
+     "loop": "Loop A"
+    }
+   ]
+  },
+  {
+   "key": "fl-o-leno",
+   "state": "FL",
+   "route": "portal",
+   "name": "O'Leno State Park",
+   "place": 49,
+   "facilities": [
+    {
+     "id": 134,
+     "loop": "Loop DOG1"
+    },
+    {
+     "id": 135,
+     "loop": "Loop MAG1"
+    }
+   ]
+  },
+  {
+   "key": "fl-oleta-river",
+   "state": "FL",
+   "route": "portal",
+   "name": "Oleta River State Park",
+   "place": 50,
+   "facilities": [
+    {
+     "id": 138,
+     "loop": "Loop PRIM"
+    }
+   ]
+  },
+  {
+   "key": "fl-oscar-scherer",
+   "state": "FL",
+   "route": "portal",
+   "name": "Oscar Scherer State Park",
+   "place": 51,
+   "facilities": [
+    {
+     "id": 139,
+     "loop": "Loop A"
+    },
+    {
+     "id": 140,
+     "loop": "Loop B"
+    },
+    {
+     "id": 141,
+     "loop": "Loop C"
+    },
+    {
+     "id": 142,
+     "loop": "Loop D"
+    },
+    {
+     "id": 143,
+     "loop": "Loop E"
+    }
+   ]
+  },
+  {
+   "key": "fl-paynes-prairie",
+   "state": "FL",
+   "route": "portal",
+   "name": "Paynes Prairie Preserve State Park",
+   "place": 53,
+   "facilities": [
+    {
+     "id": 148,
+     "loop": "Loop PPCG"
+    }
+   ]
+  },
+  {
+   "key": "fl-rainbow-springs",
+   "state": "FL",
+   "route": "portal",
+   "name": "Rainbow Springs State Park",
+   "place": 54,
+   "facilities": [
+    {
+     "id": 149,
+     "loop": "LOOP A"
+    },
+    {
+     "id": 150,
+     "loop": "LOOP B"
+    },
+    {
+     "id": 151,
+     "loop": "LOOP C"
+    }
+   ]
+  },
+  {
+   "key": "fl-rodman",
+   "state": "FL",
+   "route": "portal",
+   "name": "Rodman Campground",
+   "place": 57,
+   "facilities": [
+    {
+     "id": 154,
+     "loop": "Campground"
+    }
+   ]
+  },
+  {
+   "key": "fl-ross-prairie",
+   "state": "FL",
+   "route": "portal",
+   "name": "Ross Prairie Trailhead and Campground",
+   "place": 58,
+   "facilities": [
+    {
+     "id": 158,
+     "loop": "Loop A"
+    },
+    {
+     "id": 159,
+     "loop": "Loop B"
+    },
+    {
+     "id": 160,
+     "loop": "Loop C"
+    },
+    {
+     "id": 161,
+     "loop": "Loop P"
+    },
+    {
+     "id": 162,
+     "loop": "Ross Prairie Trailhead and Campground"
+    }
+   ]
+  },
+  {
+   "key": "fl-gilchrist-blue-springs",
+   "state": "FL",
+   "route": "portal",
+   "name": "Ruth B. Kirby Gilchrist Blue Springs State Park",
+   "place": 59,
+   "facilities": [
+    {
+     "id": 163,
+     "loop": "Ruth B. Kirby Gilchrist Blue Springs State Park"
+    }
+   ]
+  },
+  {
+   "key": "fl-santos",
+   "state": "FL",
+   "route": "portal",
+   "name": "Santos Trailhead and Campground",
+   "place": 60,
+   "facilities": [
+    {
+     "id": 165,
+     "loop": "Santos Trailhead and Campground"
+    }
+   ]
+  },
+  {
+   "key": "fl-sebastian-inlet",
+   "state": "FL",
+   "route": "portal",
+   "name": "Sebastian Inlet State Park",
+   "place": 61,
+   "facilities": [
+    {
+     "id": 166,
+     "loop": "Loop 1"
+    }
+   ]
+  },
+  {
+   "key": "fl-shangri-la",
+   "state": "FL",
+   "route": "portal",
+   "name": "Shangri-La Trailhead and Campground",
+   "place": 62,
+   "facilities": [
+    {
+     "id": 167,
+     "loop": "SHANGRI-LA LOOP"
+    }
+   ]
+  },
+  {
+   "key": "fl-silver-springs",
+   "state": "FL",
+   "route": "portal",
+   "name": "Silver Springs State Park",
+   "place": 63,
+   "facilities": [
+    {
+     "id": 168,
+     "loop": "Loop CAB"
+    },
+    {
+     "id": 169,
+     "loop": "Loop FK1"
+    },
+    {
+     "id": 170,
+     "loop": "Loop FK2"
+    },
+    {
+     "id": 171,
+     "loop": "Loop SF1"
+    },
+    {
+     "id": 172,
+     "loop": "Loop SF2"
+    }
+   ]
+  },
+  {
+   "key": "fl-st-andrews",
+   "state": "FL",
+   "route": "portal",
+   "name": "St. Andrews State Park",
+   "place": 64,
+   "facilities": [
+    {
+     "id": 174,
+     "loop": "East Loop"
+    },
+    {
+     "id": 175,
+     "loop": "West Loop"
+    }
+   ]
+  },
+  {
+   "key": "fl-st-joseph-peninsula",
+   "state": "FL",
+   "route": "portal",
+   "name": "T.H. Stone Memorial St. Joseph Peninsula State Park",
+   "place": 65,
+   "facilities": [
+    {
+     "id": 177,
+     "loop": "Loop CAB"
+    },
+    {
+     "id": 180,
+     "loop": "Loop SP"
+    }
+   ]
+  },
+  {
+   "key": "fl-stephen-foster",
+   "state": "FL",
+   "route": "portal",
+   "name": "Stephen Foster Folk Culture Center State Park",
+   "place": 69,
+   "facilities": [
+    {
+     "id": 187,
+     "loop": "Loop CABI"
+    },
+    {
+     "id": 188,
+     "loop": "Canebreak"
+    },
+    {
+     "id": 189,
+     "loop": "Gopher"
+    },
+    {
+     "id": 191,
+     "loop": "Suwannee"
+    }
+   ]
+  },
+  {
+   "key": "fl-suwannee-river",
+   "state": "FL",
+   "route": "portal",
+   "name": "Suwannee River State Park",
+   "place": 70,
+   "facilities": [
+    {
+     "id": 192,
+     "loop": "Loop CABI"
+    },
+    {
+     "id": 193,
+     "loop": "Loop INNR"
+    },
+    {
+     "id": 194,
+     "loop": "Loop OUTR"
+    }
+   ]
+  },
+  {
+   "key": "fl-three-rivers",
+   "state": "FL",
+   "route": "portal",
+   "name": "Three Rivers State Park",
+   "place": 71,
+   "facilities": [
+    {
+     "id": 197,
+     "loop": "Lake View"
+    }
+   ]
+  },
+  {
+   "key": "fl-tomoka",
+   "state": "FL",
+   "route": "portal",
+   "name": "Tomoka State Park",
+   "place": 72,
+   "facilities": [
+    {
+     "id": 198,
+     "loop": "Loop CG1"
+    }
+   ]
+  },
+  {
+   "key": "fl-topsail-hill",
+   "state": "FL",
+   "route": "portal",
+   "name": "Topsail Hill Preserve State Park",
+   "place": 73,
+   "facilities": [
+    {
+     "id": 200,
+     "loop": "Loop 100"
+    },
+    {
+     "id": 201,
+     "loop": "Loop 101"
+    },
+    {
+     "id": 202,
+     "loop": "Loop 102"
+    },
+    {
+     "id": 203,
+     "loop": "Loop 103"
+    },
+    {
+     "id": 204,
+     "loop": "Loop 104"
+    },
+    {
+     "id": 205,
+     "loop": "Tent Loop"
+    }
+   ]
+  },
+  {
+   "key": "fl-torreya",
+   "state": "FL",
+   "route": "portal",
+   "name": "Torreya State Park",
+   "place": 74,
+   "facilities": [
+    {
+     "id": 206,
+     "loop": "AREA TORREYA SP"
+    },
+    {
+     "id": 209,
+     "loop": "Loop WRLO"
+    }
+   ]
+  },
+  {
+   "key": "fl-wekiwa-springs",
+   "state": "FL",
+   "route": "portal",
+   "name": "Wekiwa Springs State Park",
+   "place": 75,
+   "facilities": [
+    {
+     "id": 210,
+     "loop": "Wekiwa Campground"
+    }
+   ]
+  },
+  {
+   "key": "fl-swrwt-woods-ferry",
+   "state": "FL",
+   "route": "portal",
+   "name": "Woods Ferry River Camp (Suwannee River Wilderness Trail)",
+   "place": 166,
+   "facilities": [
+    {
+     "id": 212,
+     "loop": "Woods Ferry"
+    }
+   ]
+  },
+  {
+   "key": "fl-swrwt-holton-creek",
+   "state": "FL",
+   "route": "portal",
+   "name": "Holton Creek River Camp (Suwannee River Wilderness Trail)",
+   "place": 166,
+   "facilities": [
+    {
+     "id": 213,
+     "loop": "Holton Creek"
+    }
+   ]
+  },
+  {
+   "key": "fl-swrwt-dowling-park",
+   "state": "FL",
+   "route": "portal",
+   "name": "Dowling Park River Camp (Suwannee River Wilderness Trail)",
+   "place": 166,
+   "facilities": [
+    {
+     "id": 214,
+     "loop": "Dowling Park"
+    }
+   ]
+  },
+  {
+   "key": "fl-swrwt-peacock-slough",
+   "state": "FL",
+   "route": "portal",
+   "name": "Peacock Slough River Camp (Suwannee River Wilderness Trail)",
+   "place": 166,
+   "facilities": [
+    {
+     "id": 215,
+     "loop": "Peacock Slough"
+    }
+   ]
+  },
+  {
+   "key": "il-illinois-beach",
+   "state": "IL",
+   "route": "portal",
+   "name": "Adeline Jay Geo-Karis Illinois Beach State Park",
+   "place": 3,
+   "facilities": [
+    {
+     "id": 130,
+     "loop": "100s"
+    },
+    {
+     "id": 131,
+     "loop": "200s"
+    },
+    {
+     "id": 132,
+     "loop": "300s"
+    },
+    {
+     "id": 134,
+     "loop": "A-Pad (RV and Trailer ONLY)"
+    }
+   ]
+  },
+  {
+   "key": "il-apple-river-canyon",
+   "state": "IL",
+   "route": "portal",
+   "name": "Apple River Canyon State Park",
+   "place": 4,
+   "facilities": [
+    {
+     "id": 136,
+     "loop": "Canyon Ridge - Loop 1"
+    },
+    {
+     "id": 137,
+     "loop": "Canyon Ridge - Loop 2"
+    },
+    {
+     "id": 139,
+     "loop": "Walnut Grove Youth Campground"
+    }
+   ]
+  },
+  {
+   "key": "il-argyle-lake",
+   "state": "IL",
+   "route": "portal",
+   "name": "Argyle Lake State Park",
+   "place": 5,
+   "facilities": [
+    {
+     "id": 140,
+     "loop": "Big Oak Campground"
+    },
+    {
+     "id": 141,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 143,
+     "loop": "Twin Oaks"
+    },
+    {
+     "id": 144,
+     "loop": "Twisted Oak Campground"
+    },
+    {
+     "id": 145,
+     "loop": "Youth"
+    }
+   ]
+  },
+  {
+   "key": "il-beaver-dam",
+   "state": "IL",
+   "route": "portal",
+   "name": "Beaver Dam State Park",
+   "place": 6,
+   "facilities": [
+    {
+     "id": 146,
+     "loop": "Beaver Dam State Park"
+    }
+   ]
+  },
+  {
+   "key": "il-chain-o-lakes",
+   "state": "IL",
+   "route": "portal",
+   "name": "Chain O' Lakes State Park",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 152,
+     "loop": "Fox Den - No Alcohol"
+    },
+    {
+     "id": 153,
+     "loop": "Honeysuckle Hollow - No Alcohol"
+    },
+    {
+     "id": 154,
+     "loop": "Mud Lake East - No Alcohol"
+    },
+    {
+     "id": 155,
+     "loop": "Mud Lake West - No Alcohol"
+    },
+    {
+     "id": 156,
+     "loop": "Prairie View - No Alcohol"
+    },
+    {
+     "id": 158,
+     "loop": "Turner Lake South - No Alcohol"
+    }
+   ]
+  },
+  {
+   "key": "il-clinton-lake",
+   "state": "IL",
+   "route": "portal",
+   "name": "Clinton Lake State Recreation Area",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 159,
+     "loop": "Clinton Lake State Recreation Area"
+    },
+    {
+     "id": 160,
+     "loop": "Loop A"
+    },
+    {
+     "id": 161,
+     "loop": "Loop B"
+    },
+    {
+     "id": 162,
+     "loop": "Loop C"
+    },
+    {
+     "id": 163,
+     "loop": "Loop D"
+    },
+    {
+     "id": 164,
+     "loop": "Loop E"
+    },
+    {
+     "id": 165,
+     "loop": "Loop F"
+    },
+    {
+     "id": 166,
+     "loop": "Loop G"
+    },
+    {
+     "id": 167,
+     "loop": "Loop H"
+    },
+    {
+     "id": 168,
+     "loop": "Loop I"
+    },
+    {
+     "id": 169,
+     "loop": "Loop J"
+    },
+    {
+     "id": 170,
+     "loop": "Loop K"
+    }
+   ]
+  },
+  {
+   "key": "il-dixon-springs",
+   "state": "IL",
+   "route": "portal",
+   "name": "Dixon Springs State Park",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 173,
+     "loop": "Camping Area B/E"
+    },
+    {
+     "id": 175,
+     "loop": "Dixon Springs State Park"
+    }
+   ]
+  },
+  {
+   "key": "il-eagle-creek",
+   "state": "IL",
+   "route": "portal",
+   "name": "Eagle Creek State Recreation Area",
+   "place": 14,
+   "facilities": [
+    {
+     "id": 178,
+     "loop": "Campfire"
+    },
+    {
+     "id": 179,
+     "loop": "Eagle Creek State Recreation Area"
+    },
+    {
+     "id": 180,
+     "loop": "Eagle Point Drive In Tent"
+    },
+    {
+     "id": 181,
+     "loop": "Hawk Lane"
+    },
+    {
+     "id": 182,
+     "loop": "Hickory Lane"
+    },
+    {
+     "id": 183,
+     "loop": "Oak Ridge Walk In Tent"
+    },
+    {
+     "id": 184,
+     "loop": "Quail Drive"
+    },
+    {
+     "id": 186,
+     "loop": "Squirrel Lane"
+    }
+   ]
+  },
+  {
+   "key": "il-eldon-hazlet",
+   "state": "IL",
+   "route": "portal",
+   "name": "Eldon Hazlet State Recreation Area",
+   "place": 16,
+   "facilities": [
+    {
+     "id": 190,
+     "loop": "Illini"
+    }
+   ]
+  },
+  {
+   "key": "il-ferne-clyffe",
+   "state": "IL",
+   "route": "portal",
+   "name": "Ferne Clyffe State Park",
+   "place": 17,
+   "facilities": [
+    {
+     "id": 194,
+     "loop": "North Loop"
+    }
+   ]
+  },
+  {
+   "key": "il-fort-kaskaskia",
+   "state": "IL",
+   "route": "portal",
+   "name": "Fort Kaskaskia State Historic Site",
+   "place": 18,
+   "facilities": [
+    {
+     "id": 196,
+     "loop": "Main Loop-Class C & B/E"
+    }
+   ]
+  },
+  {
+   "key": "il-fort-massac",
+   "state": "IL",
+   "route": "portal",
+   "name": "Fort Massac State Park",
+   "place": 19,
+   "facilities": [
+    {
+     "id": 197,
+     "loop": "Area 1"
+    },
+    {
+     "id": 198,
+     "loop": "Area 2"
+    },
+    {
+     "id": 199,
+     "loop": "Group Area"
+    }
+   ]
+  },
+  {
+   "key": "il-fox-ridge",
+   "state": "IL",
+   "route": "portal",
+   "name": "Fox Ridge State Park",
+   "place": 20,
+   "facilities": [
+    {
+     "id": 201,
+     "loop": "Back Loop"
+    },
+    {
+     "id": 202,
+     "loop": "Cabin"
+    },
+    {
+     "id": 203,
+     "loop": "Front Loop"
+    },
+    {
+     "id": 205,
+     "loop": "Youth Group Camp"
+    }
+   ]
+  },
+  {
+   "key": "il-giant-city",
+   "state": "IL",
+   "route": "portal",
+   "name": "Giant City State Park",
+   "place": 24,
+   "facilities": [
+    {
+     "id": 214,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 215,
+     "loop": "Family Campground"
+    },
+    {
+     "id": 216,
+     "loop": "Giant City State Park"
+    },
+    {
+     "id": 217,
+     "loop": "Primitive"
+    },
+    {
+     "id": 219,
+     "loop": "Tent"
+    }
+   ]
+  },
+  {
+   "key": "il-hamilton-county",
+   "state": "IL",
+   "route": "portal",
+   "name": "Hamilton County State Fish & Wildlife Area",
+   "place": 26,
+   "facilities": [
+    {
+     "id": 221,
+     "loop": "Hamilton County State Fish and Wildlife Area"
+    },
+    {
+     "id": 222,
+     "loop": "Primitive"
+    },
+    {
+     "id": 224,
+     "loop": "Standard"
+    }
+   ]
+  },
+  {
+   "key": "il-illini",
+   "state": "IL",
+   "route": "portal",
+   "name": "Illini State Park",
+   "place": 30,
+   "facilities": [
+    {
+     "id": 230,
+     "loop": "Great Falls"
+    },
+    {
+     "id": 231,
+     "loop": "Illini State Park"
+    },
+    {
+     "id": 232,
+     "loop": "Pine Glen Youth Group"
+    },
+    {
+     "id": 234,
+     "loop": "Whitetail"
+    }
+   ]
+  },
+  {
+   "key": "il-jim-edgar-panther-creek",
+   "state": "IL",
+   "route": "portal",
+   "name": "Jim Edgar Panther Creek State Fish & Wildlife Area",
+   "place": 31,
+   "facilities": [
+    {
+     "id": 235,
+     "loop": "Cabin"
+    },
+    {
+     "id": 236,
+     "loop": "JEPC - Prairie Lake"
+    },
+    {
+     "id": 237,
+     "loop": "JEPC - Questing Hills (Equestrian Only)"
+    },
+    {
+     "id": 238,
+     "loop": "Jim Edgar Panther Creek State Fish & Wildlife Area"
+    },
+    {
+     "id": 239,
+     "loop": "Primitive"
+    }
+   ]
+  },
+  {
+   "key": "il-johnson-sauk-trail",
+   "state": "IL",
+   "route": "portal",
+   "name": "Johnson Sauk Trail State Recreation Area",
+   "place": 32,
+   "facilities": [
+    {
+     "id": 241,
+     "loop": "Chief Keokuk"
+    },
+    {
+     "id": 242,
+     "loop": "Chief Tecumseh"
+    },
+    {
+     "id": 243,
+     "loop": "Lakeshore Loop Rd."
+    }
+   ]
+  },
+  {
+   "key": "il-jubilee-college",
+   "state": "IL",
+   "route": "portal",
+   "name": "Jubilee College State Park",
+   "place": 33,
+   "facilities": [
+    {
+     "id": 245,
+     "loop": "A"
+    },
+    {
+     "id": 246,
+     "loop": "B"
+    },
+    {
+     "id": 247,
+     "loop": "C"
+    }
+   ]
+  },
+  {
+   "key": "il-kankakee-river",
+   "state": "IL",
+   "route": "portal",
+   "name": "Kankakee River State Park",
+   "place": 34,
+   "facilities": [
+    {
+     "id": 250,
+     "loop": "Chippewa"
+    },
+    {
+     "id": 251,
+     "loop": "Davis Crk"
+    },
+    {
+     "id": 252,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 254,
+     "loop": "Potawatomi Hawthorn"
+    },
+    {
+     "id": 255,
+     "loop": "Potawatomi Hickory"
+    },
+    {
+     "id": 256,
+     "loop": "Potawatomi Oak"
+    },
+    {
+     "id": 257,
+     "loop": "Potawatomi Osage"
+    }
+   ]
+  },
+  {
+   "key": "il-kickapoo",
+   "state": "IL",
+   "route": "portal",
+   "name": "Kickapoo State Recreation Area",
+   "place": 35,
+   "facilities": [
+    {
+     "id": 259,
+     "loop": "Erie Loop Non-Electric"
+    },
+    {
+     "id": 260,
+     "loop": "Fox Loop"
+    },
+    {
+     "id": 261,
+     "loop": "Group Camp"
+    },
+    {
+     "id": 262,
+     "loop": "Illini Loop"
+    },
+    {
+     "id": 263,
+     "loop": "Miami Loop"
+    },
+    {
+     "id": 264,
+     "loop": "RedearLoop Non-Electric"
+    },
+    {
+     "id": 265,
+     "loop": "Sauk Loop Non-Electric"
+    }
+   ]
+  },
+  {
+   "key": "il-lake-le-aqua-na",
+   "state": "IL",
+   "route": "portal",
+   "name": "Lake Le-Aqua-Na State Recreation Area",
+   "place": 36,
+   "facilities": [
+    {
+     "id": 267,
+     "loop": "Hickory Hill Campground"
+    },
+    {
+     "id": 269,
+     "loop": "Pine Ridge Campground"
+    }
+   ]
+  },
+  {
+   "key": "il-lake-murphysboro",
+   "state": "IL",
+   "route": "portal",
+   "name": "Lake Murphysboro State Park",
+   "place": 37,
+   "facilities": [
+    {
+     "id": 271,
+     "loop": "Big Oak"
+    },
+    {
+     "id": 272,
+     "loop": "Shady Rest"
+    },
+    {
+     "id": 274,
+     "loop": "Water Lily"
+    }
+   ]
+  },
+  {
+   "key": "il-lincoln-trail",
+   "state": "IL",
+   "route": "portal",
+   "name": "Lincoln Trail State Park",
+   "place": 39,
+   "facilities": [
+    {
+     "id": 277,
+     "loop": "Lakeside Campground"
+    },
+    {
+     "id": 278,
+     "loop": "Plainview"
+    }
+   ]
+  },
+  {
+   "key": "il-lowden",
+   "state": "IL",
+   "route": "portal",
+   "name": "Lowden State Park",
+   "place": 41,
+   "facilities": [
+    {
+     "id": 280,
+     "loop": "Shady Rest"
+    },
+    {
+     "id": 282,
+     "loop": "Sun Valley"
+    },
+    {
+     "id": 283,
+     "loop": "White Oak"
+    }
+   ]
+  },
+  {
+   "key": "il-marshall",
+   "state": "IL",
+   "route": "portal",
+   "name": "Marshall State Fish & Wildlife Area",
+   "place": 42,
+   "facilities": [
+    {
+     "id": 284,
+     "loop": "Marshal State Fish and Wildlife Area"
+    }
+   ]
+  },
+  {
+   "key": "il-mississippi-palisades",
+   "state": "IL",
+   "route": "portal",
+   "name": "Mississippi Palisades State Park",
+   "place": 43,
+   "facilities": [
+    {
+     "id": 285,
+     "loop": "Palisades Reservable"
+    },
+    {
+     "id": 286,
+     "loop": "Palisades Walk-in"
+    },
+    {
+     "id": 288,
+     "loop": "Youth Group Camp"
+    }
+   ]
+  },
+  {
+   "key": "il-pere-marquette",
+   "state": "IL",
+   "route": "portal",
+   "name": "Pere Marquette State Park",
+   "place": 48,
+   "facilities": [
+    {
+     "id": 303,
+     "loop": "Class A"
+    },
+    {
+     "id": 304,
+     "loop": "Duncan Hill"
+    }
+   ]
+  },
+  {
+   "key": "il-starved-rock",
+   "state": "IL",
+   "route": "portal",
+   "name": "Starved Rock State Park",
+   "place": 61,
+   "facilities": [
+    {
+     "id": 363,
+     "loop": "East"
+    },
+    {
+     "id": 364,
+     "loop": "West"
+    }
+   ]
+  }
+ ],
+ "notBuilt": [
+  {
+   "state": "FL",
+   "place": 10,
+   "park": "Caladesi Island State Park",
+   "why": "boat slips only (Dock A read: 15 boat units; Dock C not read)",
+   "facilities": [
+    25,
+    219
+   ]
+  },
+  {
+   "state": "FL",
+   "place": 12,
+   "park": "Cayo Costa State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "FL",
+   "place": 22,
+   "park": "Fort Cooper State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "FL",
+   "place": 29,
+   "park": "Hontoon Island State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "FL",
+   "place": 166,
+   "park": "Suwannee River Wilderness Trail: Adams Tract",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    216
+   ]
+  },
+  {
+   "state": "FL",
+   "place": 170,
+   "park": "William J. Rish Recreation Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    221
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 8,
+   "park": "Buffalo Rock State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 9,
+   "park": "Castle Rock State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 12,
+   "park": "Delabar State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 15,
+   "park": "Edward Madigan State Fish & Wildlife Area",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 21,
+   "park": "Frank Holten State Recreation Area",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 22,
+   "park": "Franklin Creek State Natural Area",
+   "why": "a single unit",
+   "facilities": [
+    210
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 27,
+   "park": "Hidden Springs State Forest",
+   "why": "a single unit",
+   "facilities": [
+    225
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 29,
+   "park": "Horseshoe Lake-Madison State Park",
+   "why": "a single unit",
+   "facilities": [
+    228
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 40,
+   "park": "Lincoln's New Salem State Historic Site",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    425
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 38,
+   "park": "Lincoln Trail Homestead State Memorial",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 45,
+   "park": "Moraine View State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    294,
+    295,
+    296,
+    298
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 46,
+   "park": "Morrison Rockwood State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    300
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 47,
+   "park": "Nauvoo State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    301
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 49,
+   "park": "Prophetstown State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    307
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 50,
+   "park": "Ramsey Lake State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    308,
+    310
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 51,
+   "park": "Randolph County State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    311,
+    312,
+    313
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 52,
+   "park": "Red Hills State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    315,
+    316,
+    317
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 53,
+   "park": "Rock Cut State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    319,
+    321,
+    322,
+    324,
+    325,
+    326,
+    327
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 54,
+   "park": "Sam Dale Lake State Fish & Wildlife Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    329,
+    330,
+    331,
+    332
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 55,
+   "park": "Sam Parr State Fish & Wildlife Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    334
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 56,
+   "park": "Sand Ridge State Forest",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    336,
+    337,
+    338,
+    339
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 57,
+   "park": "Sangchris Lake State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 58,
+   "park": "Shabbona Lake State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    350,
+    351,
+    353,
+    354
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 59,
+   "park": "Siloam Springs State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    355,
+    356,
+    357,
+    358,
+    360,
+    423
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 60,
+   "park": "Spitler Woods State Natural Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    362
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 62,
+   "park": "Stephen A Forbes State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    366,
+    367,
+    368,
+    369,
+    372
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 63,
+   "park": "Trail of Tears State Forest",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    374
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 64,
+   "park": "Walnut Point State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    375,
+    376,
+    377,
+    378,
+    379
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 65,
+   "park": "Washington County State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    381
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 66,
+   "park": "Wayne Fitzgerrell State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    383,
+    384,
+    385
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 67,
+   "park": "Weinberg-King State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    389,
+    391
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 68,
+   "park": "Weldon Springs State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    392,
+    393,
+    395,
+    396
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 69,
+   "park": "White Pines Forest State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    397,
+    398,
+    401
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 71,
+   "park": "Wolf Creek State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 72,
+   "park": "World Shooting & Recreation Complex",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    413,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422
+   ]
+  }
+ ]
+}

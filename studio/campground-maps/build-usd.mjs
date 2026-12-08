@@ -17,6 +17,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { buildRidbMap } from "./build.mjs";
 import { PORTALS, placedUnits, places, units } from "./usd.mjs";
+import { loopAwareNames, loopLabel } from "./usd-names.mjs";
 
 /** Units that are not campsites a camper books for the night, or that sit away from the roads. */
 const NOT_DRAWN = /shelter|pavilion|day.?use|parking|hike.?in|boat.?in|backpack|wedding|hunt|stall|banquet|meeting|amphithea/i;
@@ -54,14 +55,17 @@ export async function buildUsdMap(cg, night) {
     for (const u of list) {
       if (NOT_DRAWN.test(u.name) || skip?.test(u.name)) { notDrawn.push(u.name); continue; }
       all.push(u);
-      loops.set(u.id, f.loop);
+      loops.set(u.id, loopLabel(f.loop));
     }
   }
   const { placed, stackedOn, onRef } = placedUnits(all, refs);
   const placedIds = new Set(placed.map((u) => u.id));
   const id = `usd-${cg.key}`;
-  const list = all.map((u) => ({ ...u, at: placedIds.has(u.id) ? u.at : null }));
-  // Two loops selling the same number would be one name on the map: say so rather than guess.
+  // A number two loops sell is named "<loop> <number>" (owner, 2026-12-08), so each name is one site.
+  const names = loopAwareNames(all, loops);
+  const list = all.map((u) => ({ ...u, code: names.get(u.id), at: placedIds.has(u.id) ? u.at : null }));
+  const loopNamed = all.filter((u) => names.get(u.id) !== u.code).length;
+  // One loop selling the same number twice is still one name on the map: say so rather than guess.
   const seen = new Map();
   for (const u of list) seen.set(u.code, (seen.get(u.code) ?? 0) + 1);
   const repeated = [...seen].filter(([, n]) => n > 1).map(([c]) => c);
@@ -77,7 +81,7 @@ export async function buildUsdMap(cg, night) {
   map.source = { ridbExport: "", portal: `${p.name} booking site (${p.site}), unit list read ${new Date().toISOString().slice(0, 10)}`, built: map.source.built };
   map.credits = usdCredits(map.credits, p.name, p.site);
   map.sites = map.sites.map((s) => ({ ...s, loop: loopOf.get(s.name) }));
-  map.review = { notDrawnUnits: notDrawn, stackedUnits: stackedOn, onParkPoint: onRef, repeatedNumbers: repeated };
+  map.review = { notDrawnUnits: notDrawn, stackedUnits: stackedOn, onParkPoint: onRef, repeatedNumbers: repeated, loopNamed };
   return { map, qa };
 }
 
