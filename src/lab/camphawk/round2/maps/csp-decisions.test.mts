@@ -85,3 +85,15 @@ test("round 46 (owner, in chat, 2026-12-08): Valley of Fire approved as rebuilt,
   const names = JSON.stringify(map.sites ?? map.units ?? map);
   assert.ok(!/Atlatl Rock 20"|Atlatl Rock 21"/.test(names), "Atlatl Rock 20/21 are back on the map");
 });
+
+import cspDecisions04 from "./csp/decisions-04.json" with { type: "json" };
+import usdDecisions04 from "./usd/decisions-04.json" with { type: "json" };
+import { RECORDED as RIDB_RECORDED } from "./decisions.ts";
+
+test("park-map round (owner, in chat, 2026-12-08): First Landing, Gold Bluffs Beach, Shabbona, World Shooting and three Recreation.gov maps approved", () => {
+  const calls = finalCalls(cspDecisions02, cspDecisions03, cspDecisions04, usdDecisions, usdDecisions02, usdDecisions03, usdDecisions04);
+  const ids = ["csp-gold-bluffs-beach", "usd-va-first-landing", "usd-il-shabbona-lake", "usd-il-world-shooting-recreation-complex"];
+  assert.deepEqual([...cspDecisions04.decisions, ...usdDecisions04.decisions].map((d) => d.id).sort(), [...ids].sort());
+  for (const id of ids) assert.equal(calls[id], "approved", id);
+  for (const id of ["232593", "231900", "232489"]) assert.deepEqual([RIDB_RECORDED[id].decision, RIDB_RECORDED[id].by, RIDB_RECORDED[id].on], ["approved", "Owner", "2026-12-08"], id);
+});

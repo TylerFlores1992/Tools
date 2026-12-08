@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "source": "The owner, in chat, 2026-12-08, on rounds 47a and the park-map round: approve First Landing (OpenStreetMap points, approximate), Shabbona Lake and World Shooting. A later file wins.",
+ "decisions": [
+  {
+   "id": "usd-va-first-landing",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 47a: 153 of 201 sites from OpenStreetMap's numbered points, checked against Virginia's map and the lidar lanes (approximate). Approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-shabbona-lake",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Park maps (pm-state): now usable on a zoomed first look. Approved in chat 2026-12-08."
+  },
+  {
+   "id": "usd-il-world-shooting-recreation-complex",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Park maps (pm-state): now usable; aisles in the two central blocks not drawn. Approved in chat 2026-12-08."
+  }
+ ]
+}

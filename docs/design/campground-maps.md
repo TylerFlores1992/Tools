@@ -132,6 +132,11 @@ maps to improve existing ones. It is approved."*
 - **OpenStreetMap:** allowed for First Landing (VA) only (owner, "Sure", 2026-12-08): its numbered
   campsite points, credited (ODbL), checked against Virginia's map and the lidar lanes, labelled
   approximate. Any other use of OpenStreetMap is still the owner's call.
+- **Agreement with the agency's map counts (owner, "Yes", 2026-12-08):** where the photo or lidar
+  can't confirm a lane or pad to 3 m (canopy), a map may be called usable when its roads and sites
+  agree with the agency's own published campground map: same lanes and loops, every site on the
+  lane the agency map puts it on, in the same order. Labelled approximate and credited. Sites that
+  contradict the agency map, stacked sites, or a road the photo shows somewhere else still hold it.
 
 ## ReserveCalifornia: the State Parks campsite layer (2026-10-07, afternoon)
 
