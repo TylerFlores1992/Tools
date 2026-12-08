@@ -313,7 +313,7 @@ export function UnitMap({ map, name, provider, layout }: { map: SiteMapData; nam
       </Fact>}
     </dl>
   );
-  const credit = <p className="mt-4 px-1 text-[13px] leading-relaxed text-ch-muted sm:px-0">{map.credits ?? `Drawn by CampHawk from ${provider}’s published location (RIDB, CC BY 4.0).`} Terrain: USGS 3D Elevation Program (public domain). Roads and trails are for finding it, not directions: check the access before you go.</p>;
+  const credit = <p className="mt-4 px-1 text-[13px] leading-relaxed text-ch-muted sm:px-0">{map.credits && `${map.credits} `}Roads and trails are for finding it, not directions: check the access before you go.</p>;
   return (
     <section aria-labelledby="unit-map-h" className="mt-4 rounded-ch-card border border-ch-line bg-ch-card p-3 shadow-ch-card sm:mt-5 sm:p-6">
       <div className="px-1 sm:px-0">

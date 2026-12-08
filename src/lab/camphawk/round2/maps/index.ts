@@ -39,8 +39,11 @@ export type RoadSourceKey = "nps" | "csp" | "osm" | "usfs" | "tiger" | "none";
 export type SiteMapData = {
   facilityId: string;
   source: { ridbExport: string; built: string };
-  /** The map's credit line; Recreation.gov maps use the built-in one. */
+  /** What a camper sees as credit: only the license lines (OSM ODbL, RIDB CC BY 4.0), or none
+      (owner, 2026-12-08; studio/campground-maps/credits.mjs). */
   credits?: string;
+  /** The full source text, for review and traceability; never shown. */
+  provenance?: string;
   /** What the build left off on purpose, for a person to check. */
   review?: { duplicateNumbers: string[]; notInStateParksData: string[]; notDrawnKinds?: string[] };
   frame: { x: number; y: number; w: number; h: number };

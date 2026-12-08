@@ -28,9 +28,13 @@ Then, for context: `docs/NEXT-SESSION.md` ("Campground site maps"), `docs/design
 - **Measured vs estimated, always said.** Shares come with a 95% interval (`wilson()`).
   Thresholds are fixed before results; a later change is said out loud.
 - **State and federal agencies' own data and maps may be used** (the owner, 2026-12-08: verbal
-  approval from each). Credit every source by name; record each one's URL and date; positions
-  read off a booking site's map picture are approximate until checked over the photo, and say so.
-- **No recreation.gov `/api` scraping.** RIDB (CC BY 4.0) only. **OSM is ODbL**: credit it; a road
+  approval from each). Record each one's URL and date (design doc, and the map's `provenance`);
+  positions read off a booking site's map picture are approximate until checked over the photo.
+- **No credits on maps** (owner, 2026-12-08), except license conditions, pending the owner: "©
+  OpenStreetMap contributors" (ODbL) and "Sites: Recreation.gov (CC BY 4.0)" (RIDB). The builders
+  write the full source text to `provenance` (never shown); `credits` is only those lines
+  (`studio/campground-maps/credits.mjs`, one constant each; `no-credits.mjs` re-applies it).
+- **No recreation.gov `/api` scraping.** RIDB (CC BY 4.0) only. **OSM is ODbL**: its license line stays; a road
   name from OSM is OSM data. **Never trace from Google, Esri or Bing**; NAIP is public domain.
 - **Trace only what the photo shows**, and say what was left out in the trace's `note`. Check every
   trace over the photo after the rebuild.

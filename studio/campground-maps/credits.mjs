@@ -4,7 +4,8 @@
 // using the data, pending the owner's answer on those too:
 //   - OpenStreetMap is ODbL: a map that uses any OSM layer says "© OpenStreetMap contributors".
 //   - RIDB (Recreation.gov) is CC BY 4.0: a map whose site points come from it says so.
-// To drop either line later, empty its constant here (one place); the tests follow it.
+// To drop either line later, empty its constant here (one place), rerun the builders or
+// no-credits.mjs over the maps, and update scripts/campground-maps-credits.test.mts.
 
 /** ODbL's attribution, for a map that uses any OpenStreetMap layer. */
 export const OSM_LINE = "© OpenStreetMap contributors";

@@ -157,7 +157,7 @@ export function FirstComeMap({ map, name, facts, layout }: { map: SiteMapData; n
   const credit = (
     <p className="mt-4 px-1 text-[13px] leading-relaxed text-ch-muted sm:px-0">
       {o ? "The campground’s area is OpenStreetMap’s (© OpenStreetMap contributors). " : "OpenStreetMap doesn’t outline this campground, so the pin is where Recreation.gov lists it. "}
-      Facts from Recreation.gov (RIDB, CC BY 4.0). Terrain: USGS 3D Elevation Program (public domain). Check the listing before you go.
+      Facts from Recreation.gov (RIDB, CC BY 4.0). Check the listing before you go.
     </p>
   );
   return (

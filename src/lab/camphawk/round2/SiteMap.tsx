@@ -296,7 +296,7 @@ export function SiteMap({ map, name, provider, picked, openIds, selectedId, onSe
         </div>
       </div>
       <p className="mt-4 px-1 text-[13px] leading-relaxed text-ch-muted sm:px-0">
-        {map.credits ?? `Drawn by CampHawk from ${provider}’s published site locations (RIDB, CC BY 4.0), National Park Service roads and restrooms, and USGS water. Positions are approximate. Check the booking site before you go.`}
+        {map.credits && `${map.credits} `}Check the booking site before you go.
       </p>
     </section>
   );

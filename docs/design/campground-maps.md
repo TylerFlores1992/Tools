@@ -118,8 +118,16 @@ federal sites."*
   2026-12-08: no state's reply in the owner's Gmail or Yahoo; California's Public Records Act
   answer of 2026-10-16 only set a ~60-day date). If a state later asks for different terms, its
   maps come down.
-- **How:** credit each source by name on the map; record each source's URL and date here;
-  positions read off a map picture are labelled approximate until checked over the photo.
+- **How:** record each source's URL and date here and in the map's `provenance`; positions read
+  off a map picture are labelled approximate until checked over the photo.
+- **No credits on maps (owner, in chat, 2026-12-08: "Remove credits on all maps. They don't need
+  them."):** a camper sees only license conditions, pending the owner's answer on those too:
+  "© OpenStreetMap contributors" (ODbL) where any OSM layer is used, "Sites: Recreation.gov (CC BY
+  4.0)" where the site points are RIDB's. The full source text the builders wrote is kept as
+  `provenance` (not shown, not exported). Code: `studio/campground-maps/credits.mjs` (one constant
+  per line); `no-credits.mjs` applied it to every built map without a rebuild (3,611 files,
+  2026-12-08). Open question for the owner: State Parks' GIS terms ask that its data be
+  "attributed to CSP" (below), which is not shown now.
 
 ### Park maps for every map (owner, 2026-12-08)
 The owner, in chat, 2026-12-08, after round 46: *"Use the park maps for all missing maps. Use park
@@ -130,12 +138,12 @@ maps to improve existing ones. It is approved."*
 - **Existing maps:** a park map may correct site numbers, loop names, missing sites and roads on
   a drawn map; a changed approved map goes back to the owner as "improved".
 - **OpenStreetMap:** allowed for First Landing (VA) only (owner, "Sure", 2026-12-08): its numbered
-  campsite points, credited (ODbL), checked against Virginia's map and the lidar lanes, labelled
+  campsite points (ODbL: its license line stays), checked against Virginia's map and the lidar lanes, labelled
   approximate. Any other use of OpenStreetMap is still the owner's call.
 - **Agreement with the agency's map counts (owner, "Yes", 2026-12-08):** where the photo or lidar
   can't confirm a lane or pad to 3 m (canopy), a map may be called usable when its roads and sites
   agree with the agency's own published campground map: same lanes and loops, every site on the
-  lane the agency map puts it on, in the same order. Labelled approximate and credited. Sites that
+  lane the agency map puts it on, in the same order. Labelled approximate; the agency map is named in `provenance`. Sites that
   contradict the agency map, stacked sites, or a road the photo shows somewhere else still hold it.
 
 ## ReserveCalifornia: the State Parks campsite layer (2026-10-07, afternoon)
@@ -233,8 +241,9 @@ OpenStreetMap.
   areas. CampHawk's catalog (campsite-finder production) was not read.
 - **Credit wording:** State Parks' GIS terms (`https://www.parks.ca.gov/?page_id=29682`, read
   2026-12-08): materials "must be attributed to CSP"; "DPR is also known as California State Parks
-  ('CSP')". The maps say "Sites: California State Parks; site numbers and loops:
-  ReserveCalifornia", then each layer's own source. The same terms say materials "may not be sold
+  ('CSP')". The maps' `provenance` says "Sites: California State Parks; site numbers and loops:
+  ReserveCalifornia", then each layer's own source; since 2026-12-08 that is not shown (no credits
+  on maps), pending the owner's answer on this term. The same terms say materials "may not be sold
   or altered" and ask approval for commercial use; the owner's verbal approval (above) is what
   this rests on.
 

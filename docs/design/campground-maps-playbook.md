@@ -87,7 +87,7 @@ the design doc's "Wave 1".
   and why.
 
 **Data and licenses**
-- **Recreation.gov:** RIDB only (CC BY 4.0; credit it). **Never** recreation.gov's `/api/camps`:
+- **Recreation.gov:** RIDB only (CC BY 4.0; its license line stays on maps with RIDB sites). **Never** recreation.gov's `/api/camps`:
   robots.txt disallows it and the terms ban scraping.
 - **OpenStreetMap is ODbL.** Every map that uses any OSM layer carries "© OpenStreetMap
   contributors" (the build does this). A road name taken from OSM counts as OSM data.
@@ -98,8 +98,9 @@ the design doc's "Wave 1".
   state and federal sites are public and tax payer funded. I have verbal approval from each. Let's
   build anything we can't build on our own using the state or federal sites." This replaces the
   local-only rule for California State Parks' data and the ban on booking sites' map pictures.
-  Credit each source by name, record its URL and date in the design doc, and label positions read
-  off a map picture approximate until checked over the photo. Public data first; a state's or
+  No credits on maps (owner, 2026-12-08) except license conditions (OSM ODbL, RIDB CC BY 4.0),
+  pending the owner; record each source's URL and date in the design doc and the map's
+  `provenance` (`credits.mjs`), and label positions read off a map picture approximate until checked over the photo. Public data first; a state's or
   agency's own data where public data can't do it.
 - **`campsite-finder` (camphawk.app) is not changed from this repository.** Bringing maps into
   CampHawk is its own step (§9), gated on the owner.
@@ -118,7 +119,7 @@ the design doc's "Wave 1".
   - Service symbols are outlines.
   - Find a site; zoom draws the map at least 1,600 px wide.
   - Distances are called straight lines.
-  - The credits line names each layer's source.
+  - No credits shown but the license lines (`credits.mjs`); each layer's source is in `provenance`.
 - **Copy:** sentence case, US spelling (`src/lib/us-spelling.test.mts` checks identifiers too),
   plain words, no internals shown to campers.
 
@@ -471,7 +472,8 @@ downloads one extract.
 ### 6.1 Read the answer, then decide with the owner
 - **Permission granted:**
   - Record the exact terms (attribution wording, any limits) in the design doc.
-  - Credit State Parks exactly as asked.
+  - Record how State Parks asks to be credited; whether the maps show it is the owner's call
+    (no credits on maps, owner 2026-12-08).
 - **The records request delivers the data:**
   - Records released under the Public Records Act can't be tied to a license (*County of Santa
     Clara*, 2009). Still, record what was delivered, its date, and any cover-letter conditions.
@@ -498,7 +500,7 @@ downloads one extract.
   - restrooms and water per kind;
   - `qa.mjs`, plus its own check: the share of RC's units matched to a State Parks point
     (`match.mjs`);
-  - credits naming every source;
+  - `provenance` naming every source (`credits` only the license lines);
   - a manifest the review page reads.
 - **The spec** (`specs/<key>.json`) names the State Parks unit number, the campground name pattern,
   and RC's facility ids with their loop names (format in `build-csp.mjs`'s header).
