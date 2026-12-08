@@ -1,0 +1,750 @@
+{
+ "batch": "usd-il",
+ "built": "2026-12-08",
+ "state": "IL",
+ "portal": "UseDirect booking portal: the state's own unit positions (owner, 2026-12-08: state data allowed, credited)",
+ "spec": "studio/campground-maps/specs/usd-2.json",
+ "summary": {
+  "ready": 15,
+  "review": 18
+ },
+ "count": 33,
+ "entries": [
+  {
+   "id": "usd-il-illinois-beach",
+   "name": "Adeline Jay Geo-Karis Illinois Beach State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 216,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-apple-river-canyon",
+   "name": "Apple River Canyon State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 55,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-argyle-lake",
+   "name": "Argyle Lake State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 176,
+   "unplaced": 2,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-il-beaver-dam",
+   "name": "Beaver Dam State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 69,
+   "unplaced": 1,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-chain-o-lakes",
+   "name": "Chain O' Lakes State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 229,
+   "unplaced": 12,
+   "roads": "tiger",
+   "split": false
+  },
+  {
+   "id": "usd-il-clinton-lake",
+   "name": "Clinton Lake State Recreation Area",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 307,
+   "unplaced": 1,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-dixon-springs",
+   "name": "Dixon Springs State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 21,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-eagle-creek",
+   "name": "Eagle Creek State Recreation Area",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 176,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-il-eldon-hazlet",
+   "name": "Eldon Hazlet State Recreation Area",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 72,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-ferne-clyffe",
+   "name": "Ferne Clyffe State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 36,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-fort-kaskaskia",
+   "name": "Fort Kaskaskia State Historic Site",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 44,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-fort-massac",
+   "name": "Fort Massac State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 51,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-fox-ridge",
+   "name": "Fox Ridge State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 46,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-giant-city",
+   "name": "Giant City State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 127,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": true
+  },
+  {
+   "id": "usd-il-hamilton-county",
+   "name": "Hamilton County State Fish & Wildlife Area",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 74,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-illini",
+   "name": "Illini State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 103,
+   "unplaced": 5,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-il-jim-edgar-panther-creek-prairie-lake",
+   "name": "Jim Edgar Panther Creek State Fish & Wildlife Area: Prairie Lake",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 92,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": false
+  },
+  {
+   "id": "usd-il-jim-edgar-panther-creek-questing-hills",
+   "name": "Jim Edgar Panther Creek State Fish & Wildlife Area: Questing Hills (equestrian)",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 51,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": false
+  },
+  {
+   "id": "usd-il-johnson-sauk-trail",
+   "name": "Johnson Sauk Trail State Recreation Area",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 86,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-jubilee-college",
+   "name": "Jubilee College State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 107,
+   "unplaced": 27,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-kankakee-river-potawatomi",
+   "name": "Kankakee River State Park: Potawatomi",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 110,
+   "unplaced": 0,
+   "roads": "none",
+   "split": false
+  },
+  {
+   "id": "usd-il-kankakee-river-chippewa",
+   "name": "Kankakee River State Park: Chippewa",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 94,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-kankakee-river-equestrian",
+   "name": "Kankakee River State Park: Equestrian",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 8,
+   "unplaced": 0,
+   "roads": "none",
+   "split": false
+  },
+  {
+   "id": "usd-il-kankakee-river-davis-creek",
+   "name": "Kankakee River State Park: Davis Creek",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 12,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": false
+  },
+  {
+   "id": "usd-il-kickapoo",
+   "name": "Kickapoo State Recreation Area",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 180,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-il-lake-le-aqua-na",
+   "name": "Lake Le-Aqua-Na State Recreation Area",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 165,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-lake-murphysboro",
+   "name": "Lake Murphysboro State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 47,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-lincoln-trail",
+   "name": "Lincoln Trail State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 199,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-lowden",
+   "name": "Lowden State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 89,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-marshall",
+   "name": "Marshall State Fish & Wildlife Area",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 21,
+   "unplaced": 1,
+   "roads": "osm",
+   "split": false
+  },
+  {
+   "id": "usd-il-mississippi-palisades",
+   "name": "Mississippi Palisades State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 227,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-il-pere-marquette",
+   "name": "Pere Marquette State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "review",
+   "sites": 83,
+   "unplaced": 0,
+   "roads": "osm",
+   "split": true
+  },
+  {
+   "id": "usd-il-starved-rock",
+   "name": "Starved Rock State Park",
+   "agency": "Illinois Department of Natural Resources",
+   "state": "IL",
+   "verdict": "ready",
+   "sites": 126,
+   "unplaced": 0,
+   "roads": "tiger",
+   "split": false
+  }
+ ],
+ "notBuilt": [
+  {
+   "state": "IL",
+   "place": 8,
+   "park": "Buffalo Rock State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 9,
+   "park": "Castle Rock State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 12,
+   "park": "Delabar State Park",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 15,
+   "park": "Edward Madigan State Fish & Wildlife Area",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 21,
+   "park": "Frank Holten State Recreation Area",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 22,
+   "park": "Franklin Creek State Natural Area",
+   "why": "a single unit",
+   "facilities": [
+    210
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 27,
+   "park": "Hidden Springs State Forest",
+   "why": "a single unit",
+   "facilities": [
+    225
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 29,
+   "park": "Horseshoe Lake-Madison State Park",
+   "why": "a single unit",
+   "facilities": [
+    228
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 40,
+   "park": "Lincoln's New Salem State Historic Site",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    425
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 38,
+   "park": "Lincoln Trail Homestead State Memorial",
+   "why": "no overnight units (or one) in the portal's lists",
+   "facilities": []
+  },
+  {
+   "state": "IL",
+   "place": 45,
+   "park": "Moraine View State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    294,
+    295,
+    296,
+    298
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 46,
+   "park": "Morrison Rockwood State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    300
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 47,
+   "park": "Nauvoo State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    301
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 49,
+   "park": "Prophetstown State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    307
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 50,
+   "park": "Ramsey Lake State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    308,
+    310
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 51,
+   "park": "Randolph County State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    311,
+    312,
+    313
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 52,
+   "park": "Red Hills State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    315,
+    316,
+    317
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 53,
+   "park": "Rock Cut State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    319,
+    321,
+    322,
+    324,
+    325,
+    326,
+    327
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 54,
+   "park": "Sam Dale Lake State Fish & Wildlife Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    329,
+    330,
+    331,
+    332
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 55,
+   "park": "Sam Parr State Fish & Wildlife Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    334
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 56,
+   "park": "Sand Ridge State Forest",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    336,
+    337,
+    338,
+    339
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 57,
+   "park": "Sangchris Lake State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 58,
+   "park": "Shabbona Lake State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    350,
+    351,
+    353,
+    354
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 59,
+   "park": "Siloam Springs State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    355,
+    356,
+    357,
+    358,
+    360,
+    423
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 60,
+   "park": "Spitler Woods State Natural Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    362
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 62,
+   "park": "Stephen A Forbes State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    366,
+    367,
+    368,
+    369,
+    372
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 63,
+   "park": "Trail of Tears State Forest",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    374
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 64,
+   "park": "Walnut Point State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    375,
+    376,
+    377,
+    378,
+    379
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 65,
+   "park": "Washington County State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    381
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 66,
+   "park": "Wayne Fitzgerrell State Recreation Area",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    383,
+    384,
+    385
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 67,
+   "park": "Weinberg-King State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    389,
+    391
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 68,
+   "park": "Weldon Springs State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    392,
+    393,
+    395,
+    396
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 69,
+   "park": "White Pines Forest State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    397,
+    398,
+    401
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 71,
+   "park": "Wolf Creek State Park",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412
+   ]
+  },
+  {
+   "state": "IL",
+   "place": 72,
+   "park": "World Shooting & Recreation Complex",
+   "why": "unit list not read: the portal answered 403 (stopped reading, 2026-12-08)",
+   "facilities": [
+    413,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422
+   ]
+  }
+ ]
+}

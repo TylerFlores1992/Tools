@@ -1,7 +1,14 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { placedUnits } from "../studio/campground-maps/usd.mjs";
-import { loopAwareNames, ridbRowsOf, usdCredits } from "../studio/campground-maps/build-usd.mjs";
+import { ridbRowsOf, usdCredits } from "../studio/campground-maps/build-usd.mjs";
+import { loopAwareNames as loopNames } from "../studio/campground-maps/usd-names.mjs";
+/** The names in order, for units given as { code, loop }. */
+const loopAwareNames = (list: { code: string; loop: string }[]) => {
+  const units = list.map((u, i) => ({ id: i, code: u.code }));
+  const names = loopNames(units, new Map(list.map((u, i) => [i, u.loop])));
+  return units.map((u) => names.get(u.id));
+};
 import { clusterAreas, loopName, mergeWhileFits } from "../studio/campground-maps/usd-plan.mjs";
 import { fitReport, fitTransform } from "../studio/campground-maps/georef.mjs";
 

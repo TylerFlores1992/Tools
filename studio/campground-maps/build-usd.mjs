@@ -17,6 +17,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { buildRidbMap } from "./build.mjs";
 import { PORTALS, placedUnits, places, units } from "./usd.mjs";
+import { loopAwareNames, loopLabel } from "./usd-names.mjs";
 
 /** Units that are not campsites a camper books for the night, or that sit away from the roads. */
 const NOT_DRAWN = /shelter|pavilion|day.?use|parking|hike.?in|boat.?in|backpack|wedding|hunt|stall|banquet|meeting|amphithea/i;
@@ -40,17 +41,6 @@ export function usdCredits(credits, portalName, site) {
   return credits.replace(/^Drawn by CampHawk\. Sites: Recreation\.gov \(RIDB, CC BY 4\.0\)/, `Drawn by CampHawk. Sites: ${portalName} (${site})`);
 }
 
-/**
- * Loop-aware names (owner, 2026-12-08): where two loops sell the same number, each of those sites
- * is shown as "<loop> <number>" ("Arch Rock 05"); a number only one loop sells keeps its name.
- * Units are { code, loop }; returns each unit's display name, in order. Pure, tested.
- */
-export function loopAwareNames(list) {
-  const loopsOf = new Map();
-  for (const u of list) loopsOf.set(u.code, new Set([...(loopsOf.get(u.code) ?? []), u.loop]));
-  return list.map((u) => (u.loop && loopsOf.get(u.code).size > 1 ? `${u.loop} ${u.code}` : u.code));
-}
-
 export async function buildUsdMap(cg, night) {
   const p = PORTALS[cg.state];
   const skip = cg.skip ? new RegExp(cg.skip, "i") : null;
@@ -65,20 +55,23 @@ export async function buildUsdMap(cg, night) {
     for (const u of list) {
       if (NOT_DRAWN.test(u.name) || skip?.test(u.name)) { notDrawn.push(u.name); continue; }
       all.push(u);
-      loops.set(u.id, f.loop);
+      // A facility named after the park itself (its group camps, often) is labelled by the unit's type.
+      loops.set(u.id, loopLabel(f.loop).toLowerCase() === cg.name.toLowerCase() ? u.type : loopLabel(f.loop));
     }
   }
   const { placed, stackedOn, onRef } = placedUnits(all, refs);
   const placedIds = new Set(placed.map((u) => u.id));
   const id = `usd-${cg.key}`;
   const own = all.map((u) => ({ ...u, at: placedIds.has(u.id) ? u.at : null }));
-  // Two loops selling the same number would be one name on the map: the loop goes in front.
+  // A number two loops sell is named "<loop> <number>" (owner, 2026-12-08), so each name is one site.
+  const names = loopAwareNames(all, loops);
+  const loopNamed = all.filter((u) => names.get(u.id) !== u.code).length;
+  // One loop selling the same number twice is still one name on the map: say so rather than guess.
   const seen = new Map();
   for (const u of own) seen.set(u.code, (seen.get(u.code) ?? 0) + 1);
   const repeated = [...seen].filter(([, n]) => n > 1).map(([c]) => c);
-  const shown = loopAwareNames(own.map((u) => ({ code: u.code, loop: loops.get(u.id) })));
-  const numberOf = new Map(own.map((u, i) => [shown[i], u.code]));
-  const list = own.map((u, i) => ({ ...u, code: shown[i] }));
+  const numberOf = new Map(own.map((u) => [names.get(u.id), u.code]));
+  const list = own.map((u) => ({ ...u, code: names.get(u.id) }));
   const ridb = {
     facilities: new Map([[id, { FacilityName: cg.name, FacilityDescription: "", OrgFacilityID: "" }]]),
     sites: new Map([[id, ridbRowsOf(id, list)]]),
@@ -92,7 +85,7 @@ export async function buildUsdMap(cg, night) {
   map.credits = usdCredits(map.credits, p.name, p.site);
   // A loop-aware name keeps the portal's own number beside it (`number`), for matching a booking.
   map.sites = map.sites.map((s) => ({ ...s, ...(numberOf.get(s.name) !== s.name ? { number: numberOf.get(s.name) } : {}), loop: loopOf.get(s.name) }));
-  map.review = { notDrawnUnits: notDrawn, stackedUnits: stackedOn, onParkPoint: onRef, repeatedNumbers: repeated };
+  map.review = { notDrawnUnits: notDrawn, stackedUnits: stackedOn, onParkPoint: onRef, repeatedNumbers: repeated, loopNamed };
   return { map, qa };
 }
 
