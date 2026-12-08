@@ -3,7 +3,7 @@
  "map": "ridb-usd-fl-collier-seminole",
  "traced": "2026-12-08",
  "by": "Claude (CampHawk session)",
- "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
  "roads": [
   {
    "coords": [
@@ -176,8 +176,28 @@
      25.9923823
     ]
    ]
+  },
+  {
+   "coords": [
+    [
+     -81.5941718,
+     25.9911367
+    ],
+    [
+     -81.5941768,
+     25.9912721
+    ],
+    [
+     -81.5941818,
+     25.9913895
+    ],
+    [
+     -81.5941768,
+     25.9914888
+    ]
+   ]
   }
  ],
  "points": [],
- "note": "Traced over the NAIP photo: Loop B's west lane (sites 075-097) and its north lane round the building (028-045), which no source draws. Left out: the turnaround east of 047, and Loop A (001-019, under canopy)."
+ "note": "Traced over the NAIP photo: Loop B's west lane (sites 075-097) and its north lane round the building (028-045), which no source draws. Round 45: Loop A's entrance lane off the park road, over the USGS 3DEP lidar point-cloud intensity (FL_Southwest_B_2018, 3.4 ground points per m2), as far as it shows (about 40 m). Left out: the turnaround east of 047, and Loop A's lanes past 001-019 (under canopy; neither the photo nor the lidar shows them plainly)."
 }
