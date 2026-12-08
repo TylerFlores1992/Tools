@@ -64,6 +64,23 @@
     "after": 69
    },
    "minutes": 25
+  },
+  "232699": {
+   "name": "SANDY CREEK",
+   "was": "hold",
+   "call": "hold",
+   "traced": "4 lanes from the NAIP photo in the north part of the south area (the 2016-17 lidar, 1.35 ground points per m2 from the EPT bucket, is too sparse to add anything)",
+   "check": "Rebuilt and overlaid on the photo on 5 m grids: each lane on its grey band, within about 2-3 m.",
+   "note": "The north part of the south area is drawn: the teardrop loop past 33 and 31, the lane south along 34 toward 36, and the lane north to 35. Still held: the lane east of the loop toward 29 and 30 starts under trees, 36-67 are under canopy with no lane placeable (the lidar is under 1.5 points per m2), and the other areas weren't reopened.",
+   "minutes": 15
+  },
+  "231907": {
+   "name": "LUCERNE CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "traced": "nothing",
+   "note": "Not traced this round: the job is a replace of six dense, curving pull-through webs from the photo, and a session helper that reads the gravel lanes off the photo's colour gave broken, noisy centrelines (the pads and parking are the same grey as the lanes), so each lane would have to be read by hand at 5 m; it didn't fit after the lidar maps. Still best done with the review page's tracing tool, loop by loop.",
+   "minutes": 15
   }
  }
 }

@@ -1,0 +1,119 @@
+{
+ "version": 1,
+ "map": "ridb-232699",
+ "traced": "2026-12-08",
+ "by": "Claude (r48-trace)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -94.1714171,
+     30.8221099
+    ],
+    [
+     -94.1713502,
+     30.8221802
+    ],
+    [
+     -94.1712247,
+     30.8221983
+    ],
+    [
+     -94.1710575,
+     30.8221757
+    ],
+    [
+     -94.1708986,
+     30.8221261
+    ],
+    [
+     -94.1707387,
+     30.822054
+    ],
+    [
+     -94.1706886,
+     30.8219899
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -94.1706886,
+     30.8219899
+    ],
+    [
+     -94.1708182,
+     30.8219809
+    ],
+    [
+     -94.1709781,
+     30.8219899
+    ],
+    [
+     -94.171138,
+     30.8220152
+    ],
+    [
+     -94.1712979,
+     30.8220332
+    ],
+    [
+     -94.1714077,
+     30.8220585
+    ],
+    [
+     -94.1714171,
+     30.8221099
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -94.1714191,
+     30.822081
+    ],
+    [
+     -94.1714338,
+     30.8219728
+    ],
+    [
+     -94.1714212,
+     30.8218519
+    ],
+    [
+     -94.1713878,
+     30.8217311
+    ],
+    [
+     -94.1713376,
+     30.8216282
+    ],
+    [
+     -94.1712875,
+     30.8215245
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -94.1712979,
+     30.8223696
+    ],
+    [
+     -94.1713272,
+     30.8222307
+    ],
+    [
+     -94.1713376,
+     30.8221874
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Traced from the NAIP photo on 5 m grids, in the south area: the teardrop loop past 33 and 31 (both its sides), the lane south from it along the west of 34 toward 36, and the short lane north to 35. Left out: the lane east of the loop toward 29 and 30 (its first 20 m are under trees), the rest of the south area under canopy (36-67), and the other three areas."
+}
