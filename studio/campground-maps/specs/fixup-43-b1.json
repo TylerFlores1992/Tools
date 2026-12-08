@@ -1,0 +1,698 @@
+{
+ "version": 1,
+ "batch": 1,
+ "ridbExport": "2026-12-07",
+ "by": "Claude (fix-up 43 batch 1)",
+ "on": "2026-12-08",
+ "about": "All 139 maps rebuilt with RIDB 2026-12-07 and OSM extracts of 2026-12-07; only Fremont (234106) changed materially from the rebuild. Re-looks are over USGS 3DEP lidar point-cloud intensity (GROUND=intensity) and NAIP; proposed calls only, no decisions.",
+ "maps": [
+  {
+   "id": "231954",
+   "wave": 4,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Over the 2022 lidar intensity (5.5 pts/m²) every drawn road follows its band except the south lane from the middle loop's south-east corner, which OpenStreetMap cut across the trees up to 10 m west of the band; that stretch redrawn (replace trace keeping OSM's other roads), checked on a 5 m grid after the rebuild. The spurs to 024 to 035 and 041 to 047 show as pull-ins; only 043, 044 and 051 (3 of 64 placed) are more than 40 m from a road.",
+   "traced": true
+  },
+  {
+   "id": "232137",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Lanes replaced over the 2022 lidar intensity (6.3 pts/m²), which shows them plainly: the long west lane, round the north end and down the east side to the east road, the parallel inner lane past 026 and 028, and the south lane (the Forest Service outline ran 10 to 20 m off). Checked on a 5 m grid after the rebuild. No site more than 40 m from a lane; 10 sit 20 to 40 m out.",
+   "traced": true
+  },
+  {
+   "id": "232755",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. 2022 lidar intensity shows the lanes as faint broad bands (6 to 10 m wide); the drawn loops run 5 to 10 m off them in places and the band centres can't be placed to 3 m. Possible candidate for a careful replace; not traced.",
+   "traced": false
+  },
+  {
+   "id": "232805",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. East side redrawn over the 2022 lidar intensity (5.0 pts/m²): the lane south past 023 and the loop round 026 and 030 (Forest Service lines 3 to 8 m off, the loop's middle lane 7 m north of its band) and the parking strip. West half kept (on its bands). Checked on a 5 m grid after the rebuild. No site more than 40 m from a road; 006 to 009 north of the west loop sit 20 to 30 m out with no lane.",
+   "traced": true
+  },
+  {
+   "id": "232811",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Every campground lane replaced over the 2022 lidar intensity (5.2 pts/m²), where they show plainly: north lane, west loop, middle lane and south loop, the cross lane and the lane past 005 (OSM's coarse loop crossed the trees up to 15 m off). Checked after the rebuild: on the bands within about 2 to 3 m. Every site within 20 m of a lane.",
+   "traced": true
+  },
+  {
+   "id": "232814",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Every road replaced over the 2022 lidar intensity (5.4 ground points per m²), where the lanes show as plain dark bands under the pines: the access lane (OpenStreetMap's coarse loop ran up to 7 m off it), the north lane, the east horseshoe and the south lane, joined to the access lane at both ends, plus two spurs. Checked over the intensity after the rebuild: on the bands. All 25 placed sites within 20 m of a drawn lane; 2 have no point.",
+   "traced": true
+  },
+  {
+   "id": "232878",
+   "wave": 4,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Retraced over the 2022 lidar intensity (6.1 pts/m²): the inner lane from the main loop by 003 past 004 and 007 round the loop by 010 and 011 to 012, and the lane from the main road by 015/016 past 014 and 013 to 012; they replace October's photo traces (3 to 5 m off). Checked over the intensity on 5 m grids after the rebuild: within about 2 m. Only 019 (alone, 60 m south) is more than 40 m from a road.",
+   "traced": true
+  },
+  {
+   "id": "232893",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. The 2022 lidar intensity (6.6 pts/m²) shows the lanes plainly as grey bands, and the drawn west route and middle loops run 15 to 20 m off them. A full replace-trace candidate (about 6 lanes); not done this pass.",
+   "traced": false
+  },
+  {
+   "id": "232915",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. The 2021 lidar intensity (5.9 pts/m²) shows the south-east loops' lanes plainly and the drawn ones roughly on them, but the north-west ring round 014 and 028 to 034 still crosses open ground with only faint lanes. A replace-trace candidate; not done this pass.",
+   "traced": false
+  },
+  {
+   "id": "233102",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Over the 2022 lidar intensity (6.0 pts/m²) the paved loops show as grey bands and the drawn loops follow them within about 3 to 5 m. Borderline: 010 to 016 east of the loop sit on open ground with only a thin track; 010 to 012 (3 of 25) are more than 40 m from a road. Not traced.",
+   "traced": false
+  },
+  {
+   "id": "234106",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. Rebuilt: RIDB 2026-12-07 now gives 14 distinct points (no longer stacked) and the roads come from OpenStreetMap. Over the photo and the 2018 lidar intensity (dense oak canopy, lanes don't show) the drawn west lane crosses trees off the visible pavement, and 001, 003, 012 and 014 (29%) sit more than 40 m from any road with 002 and 013 20 to 40 m out. No trace possible.",
+   "traced": false
+  },
+  {
+   "id": "234210",
+   "wave": 4,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Loop redrawn over the 2022 lidar intensity (5.5 pts/m²): the east side moved 4 to 6 m east onto its band, the south-east corner squared, the south-west side moved onto its band and joined to the spur to 029; October's photo spurs retraced (up to 4 m off). Checked after the rebuild: on the bands. Every site within about 20 m of the loop (pads at the pull-in ends); 019 to 025 inside the loop sit on no pull-in.",
+   "traced": true
+  },
+  {
+   "id": "234401",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. Lidar point cloud download stalled (rockyweb, CA_OR_KLAMATHRIVER_2010); not checked over the point clouds. Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "234455",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. North ring redrawn over the 2022 lidar intensity (12.8 pts/m²): west lane, the tip and the inner lane back down past 016 (OSM ran the ring's east side through the trees 20 m from any lane). Middle and south loops kept (on their bands). Checked on a 5 m grid after the rebuild. Every site within 20 m of a lane.",
+   "traced": true
+  },
+  {
+   "id": "234535",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Over the 2022 lidar intensity (7.2 pts/m²) the two loops follow their bands; every site is within about 22 m of a drawn road (001 and 015 the farthest), so only short spurs are missing. Not traced.",
+   "traced": false
+  },
+  {
+   "id": "234542",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. 2021 lidar intensity (3.6 pts/m²) is mottled under the oaks; a faint band runs near the drawn lane but its west part can't be checked, and 12 of 15 sites sit 20 to 40 m from it (015 past 40). Not traced.",
+   "traced": false
+  },
+  {
+   "id": "234549",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Middle lane redrawn on the band the 2021 lidar intensity (4.9 pts/m²) shows (the Forest Service line ran up to 5 m east), plus the short lane east toward 010 and 005; October's photo spurs west kept. Checked after the rebuild. Borderline: 006 to 009 east under the oaks have no lane (20 to 45 m out); only 007 is more than 40 m.",
+   "traced": true
+  },
+  {
+   "id": "234608",
+   "wave": 12,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB 2026-12-07. Looked for a lidar point cloud: USGS has none here (ground.py: no USGS point cloud). Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "234738",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. 2021 lidar intensity shows the east ring as a thin faint band 10 to 20 m outside the drawn loop round 17 and 18, and the south-west lane only in pieces, so drawn roads are off the visible ones. A replace candidate if read on a fine grid; not traced.",
+   "traced": false
+  },
+  {
+   "id": "234739",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Over the 2022 lidar intensity (5.7 pts/m²) and the photo the drawn loops follow the grey lane bands within about 3 to 4 m, and every site is within about 15 m of a drawn lane (measured on the map: none past 20 m). The earlier note's 20 to 40 m was to the pads, not the lanes; only short spurs are missing. Not traced.",
+   "traced": false
+  },
+  {
+   "id": "234756",
+   "wave": 4,
+   "by": "delegated",
+   "was": "hold",
+   "call": "unsure",
+   "note": "Rebuilt with RIDB 2026-12-07. Every road replaced over the 2022 lidar intensity (4.3 pts/m²): the lanes and pull-ins show as thin dark bands and the source's straight cuts were often 10 m or more off. Checked after the rebuild: on the bands. Roads are now right, but about 10 of 45 pins (004, 006, 009, 014, 018, 020, 023, 042, 043 and others) sit 20 to 55 m out between lanes on no pull-in, so the sites may be misplaced; 002, 008 and 010 are more than 40 m from any lane.",
+   "traced": true
+  },
+  {
+   "id": "234761",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Campground loop redrawn on the band the 2022 lidar intensity (6.7 pts/m²) shows plainly (Census ran 4 to 6 m north of it and 4 m out at the west end). Checked after the rebuild: on the band. 09 and 10 (west, 2 of 10) are more than 40 m from a road; 02 to 05 sit between the loop and the north road within 20 m.",
+   "traced": true
+  },
+  {
+   "id": "249982",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. 2022 lidar intensity is interpolated (Voronoi patches) under the oaks; the road in and the inner lane show faintly, but the ring's north-west side and lanes to 07 to 12 north of it don't. Not traced.",
+   "traced": false
+  },
+  {
+   "id": "251008",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Rebuilt with RIDB 2026-12-07. Over the 2022 lidar intensity (6.6 pts/m²) the loop and the north-east loop follow their bands within a few metres; A to E and H are within 20 m of a drawn road (measured; none past 20 m). October's photo trace east past N toward G doesn't show in the intensity (a dirt track); it was checked on the photo then. Not traced.",
+   "traced": false
+  },
+  {
+   "id": "10044710",
+   "wave": 4,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. 2022 lidar intensity shows only the through road; no lanes to 02 to 21 under the forest. 14 of 19 sites more than 40 m from a road. Not traced.",
+   "traced": false
+  },
+  {
+   "id": "10077451",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with RIDB 2026-12-07. The 2021 lidar intensity now shows thin inner lanes inside the ring (past 29 to 31, by 33/34 and west of 38 to 46) that the map doesn't draw; 14 of 48 sites (29%) are more than 40 m from a road. A replace-trace candidate (faint, needs 5 m grids); not traced this pass.",
+   "traced": false
+  }
+ ],
+ "skipped": [
+  {
+   "id": "120990",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "231951",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "231955",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "231957",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "231963",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "231964",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "231965",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "231966",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "231968",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232022",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232048",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232053",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232068",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232107",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "232235",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "232240",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232246",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232261",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "232264",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "232267",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "232290",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232293",
+   "why": "split listing / areas, waits on the area design; rebuilt unchanged"
+  },
+  {
+   "id": "232295",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232321",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "232322",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "232348",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232351",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232361",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "232362",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232366",
+   "why": "point cloud fetched but not reviewed this pass (time); rebuilt unchanged"
+  },
+  {
+   "id": "232386",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232398",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232455",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232460",
+   "why": "point cloud fetched but not reviewed this pass (time); rebuilt unchanged"
+  },
+  {
+   "id": "232491",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232758",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232763",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232765",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232790",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232801",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232803",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232804",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232808",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232812",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232817",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232822",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "232823",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232830",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232859",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232875",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232879",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232891",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232909",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "232910",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "232913",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "233097",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "233256",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "233285",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "233303",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "233345",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "233347",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "233363",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "233366",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "233437",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "233439",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "233537",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "233775",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "233879",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "233933",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "234000",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "234001",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "234006",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "234072",
+   "why": "split listing / areas, waits on the area design; rebuilt unchanged"
+  },
+  {
+   "id": "234114",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "234116",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "234133",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "234135",
+   "why": "point cloud fetched but not reviewed this pass (time); rebuilt unchanged"
+  },
+  {
+   "id": "234172",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "234224",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "234348",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "234400",
+   "why": "point cloud fetched but not reviewed this pass (time); rebuilt unchanged"
+  },
+  {
+   "id": "234405",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "234458",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "234524",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "234530",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "234537",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "234541",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "234543",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "234548",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "234553",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "234598",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "234650",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "234691",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "234723",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "238331",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "246864",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "251615",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "272243",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "272248",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "273375",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "273376",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "273378",
+   "why": "single unit or group site whose pin no photo or lidar confirms; rebuilt unchanged, no public source places it"
+  },
+  {
+   "id": "273379",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "10029012",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "10039887",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "10039993",
+   "why": "boat-in, no roads by design; rebuilt unchanged"
+  },
+  {
+   "id": "10040012",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "10040022",
+   "why": "boat-in, no roads by design; rebuilt unchanged"
+  },
+  {
+   "id": "10040047",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  },
+  {
+   "id": "10047182",
+   "why": "point cloud fetched but not reviewed this pass (time); rebuilt unchanged"
+  },
+  {
+   "id": "10048998",
+   "why": "sites on open ground where the photo already shows no lane (lidar adds nothing there); rebuilt unchanged"
+  },
+  {
+   "id": "10221637",
+   "why": "stacked, one-spot or misplaced site points with no pad tied to a number; rebuilt unchanged"
+  },
+  {
+   "id": "10354715",
+   "why": "already checked over the lidar point clouds in the fix-after canopy passes; rebuilt unchanged"
+  }
+ ]
+}
