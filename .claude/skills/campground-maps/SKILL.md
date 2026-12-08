@@ -1,6 +1,6 @@
 ---
 name: campground-maps
-description: Drawing CampHawk's campground site maps in the lab (Recreation.gov from RIDB, ReserveCalifornia from California State Parks' data). Use when asked to "complete the maps", "finish the maps", "roll out the maps", "build a wave", "draw more campgrounds", "trace the missing roads", work the site-map "review queue", or when touching `studio/campground-maps/`, `src/lab/camphawk/round2/maps/`, `src/lab/camphawk/round2/admin/SiteMaps.tsx` / `TraceTool.tsx`, `public/private/camphawk/maps/`, `public/lab-local/`, RIDB exports, NAIP aerial photos, or State Parks' permission / Public Records Act request.
+description: Drawing CampHawk's campground site maps in the lab (Recreation.gov from RIDB, ReserveCalifornia from California State Parks' data). Use when asked to "complete the maps", "finish the maps", "roll out the maps", "build a wave", "draw more campgrounds", "trace the missing roads", work the site-map "review queue", or when touching `studio/campground-maps/`, `src/lab/camphawk/round2/maps/`, `src/lab/camphawk/round2/admin/SiteMaps.tsx` / `TraceTool.tsx`, `public/private/camphawk/maps/` (incl. `csp-*` ReserveCalifornia maps), RIDB exports, NAIP aerial photos, or State Parks' permission / Public Records Act request.
 ---
 
 # Campground site maps: how to finish them

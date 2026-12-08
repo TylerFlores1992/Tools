@@ -144,9 +144,9 @@ federal sites."*
     - A GIS database is a public record, not exempt software (*Sierra Club*, 2013).
   - **Not legal advice.**
   - **Answer due:** by about 2026-10-17 for the records request; the permission email has no deadline.
-- **Until State Parks approves, its data stays out of this public repository and every deploy.**
-  `build-csp.mjs` writes to `public/lab-local/` (git-ignored). Deployed, the page shows the
-  not-drawn state.
+- ~~Until State Parks approves, its data stays out of this public repository and every deploy.~~
+  **Lifted 2026-12-08** (the owner allowed state and federal data; see "ReserveCalifornia wave 1"
+  below). No written reply from State Parks is on file.
 
 ### How accurate it is (measured)
 - **Against real roads:** at 11 campgrounds, State Parks' points sit a median 0.8-9.5 m from the
@@ -198,6 +198,80 @@ off-road-vehicle "units" are left out, since they are not campsites.
 twice) and so is 57 (no point), and the 5 hike-in pads are left off by design. Cabins J24, J26,
 J30 and J105 sit on their real spots. Restrooms, water and the dump station come from
 OpenStreetMap.
+
+## ReserveCalifornia wave 1 (2026-12-08, branch `maps/csp-1`)
+
+### Sources (URL, date read) and credit
+- **California State Parks, campsite points:** `CampsiteSpur`, ArcGIS item
+  `f0374d8702f14ad5962023c7a502da65`,
+  `https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/InternalCampsiteSpur/FeatureServer/0`;
+  11,554 points, last edit 2026-12-04, read 2026-12-08.
+- **California State Parks, roads:** `RecreationalRoutes` (`ParkRoutes_OuterSpatial`, same account;
+  last edit 2022-09-12), read 2026-12-08: a pick-by-fit candidate (service, day-use, campground and
+  parking-lot roads only). It won 1 of the 40 maps; OpenStreetMap 34, TIGER 3, Park Service 2.
+  (`Park_Roads_for_Public` has 21 features and the buildings layer 12: not used.)
+- **ReserveCalifornia's public lists:** `fd/places` (299 parks), `fd/facilities` (514 areas) and
+  `search/grid` per area at `https://california-rdr.prod.cali.rd12.recreation-management.tylerapp.com/rdr/`,
+  read 2026-12-08, one request at a time with a 1.2 s pause. Facts used: unit numbers, kinds and
+  areas. CampHawk's catalog (campsite-finder production) was not read.
+- **Credit wording:** State Parks' GIS terms (`https://www.parks.ca.gov/?page_id=29682`, read
+  2026-12-08): materials "must be attributed to CSP"; "DPR is also known as California State Parks
+  ('CSP')". The maps say "Sites: California State Parks; site numbers and loops:
+  ReserveCalifornia", then each layer's own source. The same terms say materials "may not be sold
+  or altered" and ask approval for commercial use; the owner's verbal approval (above) is what
+  this rests on.
+
+### Specs for every RC area (`csp-specs.mjs`, measured 2026-12-08)
+Rules fixed before any map was built, written in the script's header. Two found while building
+wave 1 and added (said here because they changed the grouping): two RC units on one State Parks
+point are both left off (San Onofre's Bluff "B002" and San Mateo's "SM02" both reached "2"), and an
+area's campground must have a point within 1 km of RC's own point for the area, else exact numbers
+only within 3 km (Folsom's Peninsula, whose RC point is 5 km off; Moro, whose RC point is by the
+Lower Moro primitive camp). Hike-and-bike units aren't drawn; cottages and yurts match only roofed
+units (Crystal Cove's cottages matched Moro's campsites before).
+
+| | maps | RC areas | drawable units | matched |
+|---|---|---|---|---|
+| All read | 165 | 395 (87 skipped: day use, only hike-in/boat-in, no units) | 8,448 | 6,827 (81%) |
+| Automatic (90%+ matched) | 151 | | 6,554 | 6,522 |
+| Review (50-90%) | 13 | | 384 | 304 |
+| Manual (under 50%) | 1 | | 6 | 1 |
+| No State Parks points | | 92 | 1,504 | |
+
+The October one-off said 87% of 7,921; this count is stricter (the guards above) and over a
+different area list (RC's public one, not CampHawk's catalog). No points: Oceano Dunes (499
+off-road units), Humboldt Redwoods' camps, Big Basin, Mount Diablo, San Onofre's Bluff camp, Gold
+Bluffs Beach, Medeiros.
+
+### The wave (`specs/csp-1.json`; manifest `public/private/camphawk/maps/waves/csp-01.json`)
+- **Order, fixed before building:** every map of the campgrounds named as most watched
+  (Carpinteria's three, Jedediah Smith, Doheny, San Elijo, Moro at Crystal Cove, Pfeiffer Big Sur,
+  Leo Carrillo: 10 maps), then the 30 largest by RC units. Watch counts aren't in this repository,
+  so past the named ten it is size, not demand.
+- **Automatic check:** 23 ready, 17 review, 0 not drawn. **RC units matched to a State Parks
+  point: 3,598 of 3,654 (98.5%)**; 28 maps at 100%, the rest: Pfeiffer Big Sur 152/153, San Elijo
+  144/145, Jedediah Smith 75/77, Carpinteria Santa Cruz 38/42 and Anacapa 22/25, Lake Perris Deer
+  226/227, Cuyamaca 70/80, Borrego Palm Canyon 73/79, Morro Strand 54/73, Elk Prairie 57/61,
+  Sue-meg 57/58, Plumas-Eureka 54/58 (per map with its 95% interval in `csp-1.json`).
+- **First look over NAIP, every map** (`maps/csp/first-look-01.json`): **11 good, 21 usable, 8
+  hold.** Good: Leo Carrillo, Carpinteria Santa Rosa/San Miguel, Crystal Cove (Moro), Lake Perris
+  Deer and Coyote, Hearst San Simeon Creek and Washburn, New Brighton, Morro Bay, Bodega Dunes,
+  Pismo Oceano. Hold, all for roads no source has (the points sit on pads): Silverwood Lake,
+  Sugar Pine Point, Brannan Island (Willow), Lake Oroville Loafer Creek, San Clemente, Mill Creek
+  southern loop, Sue-meg, Plumas-Eureka. Five of the eight are under canopy (lidar next).
+- **Traced:** San Clemente's north lane (checked over NAIP after the rebuild, within about 5 m);
+  its middle lanes show only in part between parked RVs and are left for a person.
+- **Not checked:** not on a phone; the first look was at about 0.4-0.6 m a pixel overall, zoomed
+  only at Carpinteria and San Clemente; canopy maps weren't checked over lidar.
+
+### Placing sites from RC's map pictures (trial): blocked
+`csp-georef.mjs` is written (similarity fit from 4+ control points, leave-one-out error at each,
+an affine beside it; `--trace` writes the sites as a trace with `sitesFrom`, credited as
+approximate). It wasn't run: **RC's map pictures don't load.** `cali-content.usedirect.com`
+answers 404 for every facility picture and unit icon, including the URLs RC's own grid returns
+(`FacilityImageVBT`), with browser headers and a referer (2026-12-08); RC's enterprise settings
+name no other image host. Candidates when it works: San Onofre Bluff Camp (open bluff, 3 areas),
+Gold Bluffs Beach, Mount Diablo's Juniper.
 
 ## How long all of Recreation.gov and ReserveCalifornia would take (estimate, 2026-10-07)
 

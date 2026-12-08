@@ -453,10 +453,11 @@ updates, owner decisions; the `campground-maps` skill loads it on "complete the 
   - If refused: maps stay Recreation.gov-only. The fallback for RC is aerial photos and elevation
     data, which is hand work, about 30-90 min per campground.
 
-**Hard rule until then:** State Parks' data never enters this public repo or a deploy.
-`build-csp.mjs` writes to `public/lab-local/`, and its cache goes to `studio/campground-maps/.cache/`;
-both are git-ignored. Rebuild locally with
-`NODE_USE_ENV_PROXY=1 node studio/campground-maps/build-csp.mjs studio/campground-maps/specs/jedediah-smith.json`.
+**Lifted 2026-12-08** (the owner: state and federal agencies' data allowed, verbal approval; branch
+`maps/csp-1`): State Parks maps are committed to `public/private/camphawk/maps/csp-<key>.json`,
+credited "California State Parks", and `public/lab-local/` is gone. ReserveCalifornia wave 1 (40
+maps) is built: `docs/design/campground-maps.md`, "ReserveCalifornia wave 1". Rebuild with
+`NODE_USE_ENV_PROXY=1 node studio/campground-maps/build-csp.mjs studio/campground-maps/specs/csp-1.json [key…]`.
 `NODE_USE_ENV_PROXY=1` is required in a session, or RC's firewall answers 403.
 
 **Measured, so nobody re-derives it:**
