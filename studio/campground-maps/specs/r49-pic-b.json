@@ -8,12 +8,12 @@
  "manifests": "Maps rebuilt here were rebuilt with rebuild-aside.mjs: the committed waves/wave-NN.json manifests are untouched; the refreshed entries are in r49-pic-b-manifest-entries.json next to this file.",
  "counts": {
   "half": 124,
-  "looked": 39,
-  "usable": 13,
-  "held": 26,
+  "looked": 46,
+  "usable": 14,
+  "held": 32,
   "unsure": 0,
   "skippedQuickly": 13,
-  "notReached": 72
+  "notReached": 65
  },
  "results": {
   "234018": {
@@ -91,8 +91,8 @@
   "251356": {
    "name": "AUK VILLAGE CAMPGROUND",
    "call": "usable",
-   "action": "checked, agreement trace (no road)",
-   "reason": "Agrees with the Forest Service's map: the entry lane from the north gate with 1 and 9 west of it and 2 east, down round the south to 3, the west lane north past 5, 6 and 8 (west) and 4 and 7 (east) to the west gate, and the cross lane from it north-east past 11 to the junction by 10, each site on the same lane and side, in the same order. The drawn lanes run 3 to 13 m off the faint lidar bands (canopy). Credited, approximate.",
+   "action": "checked, not rebuilt (no agreement trace)",
+   "reason": "Agrees with the Forest Service's map as drawn (the Forest Service's roads, built 2026-10-08): the entry lane from the north gate with 1 and 9 west of it and 2 east, down round the south to 3, the west lane north past 5, 6 and 8 (west) and 4 and 7 (east) to the west gate, and the cross lane from it north-east past 11 to the junction by 10, each site on the same lane and side, in the same order. The drawn lanes run 3 to 13 m off the faint lidar bands (canopy). Not rebuilt: a rebuild now (OpenStreetMap through the API, wave 25) switches the roads to OpenStreetMap's, which lack the west lane and the cross lane, so the agreement credit isn't on the map; rebuilding would make it a hold.",
    "map": "http://cdn.recreation.gov/webphotos/facilitymaps/124890_E890.pdf",
    "mapRead": "2026-12-08"
   },
@@ -327,6 +327,62 @@
    "reason": "Disagrees with the Forest Service's map (to scale): the map puts 1 to 5 all outside the west loop on spurs (3 off its north end), but RIDB's 03 sits inside the drawn loop, which is smaller than the map's; the east loop round 6 to 9 is drawn as a narrow triangle the map doesn't show.",
    "map": "https://cdn.recreation.gov/public/2026/02/26/18/58/10377502_6f520943-be88-48fd-8fc0-23f347bf7f0f.pdf",
    "mapRead": "2026-12-08"
+  },
+  "234148": {
+   "name": "Deer Flat Group Site (Horseshoe Bend Campground)",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's Horseshoe Bend map: Deer Flat Reservation Group Site (sites 27 to 35) is the oval loop west off the east road, entered at its east end, and the pin sits on the drawn loop by that junction. The loop is under the firs, so its line rests on the agreement. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74177_DFGS.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234784": {
+   "name": "ICICLE GROUP CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The linked map is a hand sketch of 'Little Icicle Group Site' (Icicle Road north, a gated lane in from the west round a large rock, Icicle Creek south), not to scale; it can't be matched to the drawn lane or say whether the pin on the wooded mound is the site.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/112839_A839.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "267072": {
+   "name": "CULTUS CORRAL HORSE CAMP",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Agrees in order (1 to 6 down the east side, 7 to 9 south, 10 and 11 west, all outside the ring), but the Forest Service's map draws the ring passing close by every site, while the drawn ring is smaller, its east leg cutting through the pines 25 to 45 m inside 001 to 007. The ring would need retracing on the map's line, which the photo doesn't show on the east.",
+   "map": "https://cdn.recreation.gov/public/2020/04/20/12/27/267072_b3c520ff-f05e-4e3b-8416-f4b0636abe0a.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251449": {
+   "name": "Rock Creek Campground (Deschutes National Forest, OR)",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Agrees in plan with the Forest Service's map (the north lane past 2 to 8 to its end loop, and four hub loops with 9 to 32 round them), but RIDB's points spread 20 to 60 m out from the small drawn hubs, where the map puts each site on a short spur round its hub: most sites are still without a drawn road.",
+   "map": "https://cdn.recreation.gov/public/2020/04/20/15/48/251449_1f76f5dd-a259-4da9-827d-4062649dcb53.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251577": {
+   "name": "ALLEN SPRINGS CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Can't be matched site by site: the Forest Service's map (rotated, 2008) numbers only 7 to 13, on spurs off the loop's river side, and shows the rest as unnumbered tent sites by two parking lots; RIDB's 004 to 012 sit 20 to 80 m west of the drawn loop along the river.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/127640_J640.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "267080": {
+   "name": "CANDLE CREEK CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the drawn map: the Forest Service's map has FS Road 1400-980 with spurs to 1 to 4 and 8 to 10 and a loop with 5 to 7 at its end, between Candle Creek and the Metolius; only a forest road is drawn, about 10 m off the dirt strip the photo shows, and the camp lanes aren't drawn.",
+   "map": "https://cdn.recreation.gov/public/2020/04/15/16/32/267080_4653104d-0977-480a-b7d7-9912521e29bc.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "267557": {
+   "name": "CRESCENT CREEK CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Agrees in order (1 west, 5 and 6 inside, 2 to 4, 7 and 8 on spurs off the south side, 9 east), but the Forest Service's map runs the loop's south side right by 2 to 4, 7 and 8, while the drawn loop is smaller and further north, leaving them 20 to 50 m off it.",
+   "map": "https://cdn.recreation.gov/public/2020/04/20/17/12/267557_f697e1aa-c643-4238-836b-88fbbe6cd972.pdf",
+   "mapRead": "2026-12-08"
   }
  },
  "skipped": {
@@ -419,7 +475,6 @@
   "234116",
   "234133",
   "234135",
-  "234148",
   "234151",
   "234167",
   "234208",
@@ -446,22 +501,16 @@
   "234760",
   "234780",
   "234781",
-  "234784",
   "234794",
   "250031",
   "251008",
   "251365",
-  "251449",
-  "251577",
   "251580",
   "251615",
   "266137",
-  "267072",
   "267073",
   "267077",
-  "267080",
   "267553",
-  "267557",
   "274471",
   "10008944",
   "10040012",
@@ -469,5 +518,15 @@
   "10114392",
   "10114427",
   "10165435"
- ]
+ ],
+ "method": "Each park map rendered from its PDF and laid side by side with the drawn map over the photo (aerial-grid.mjs), turned where the page's north arrow says. Site by site: same lane, same side, same order. Where a map is to scale and numbered (Monty), its site positions were fitted to RIDB's points to measure agreement. No road was traced this round: every usable call is on agreement alone (agreesWith trace, no road).",
+ "tooling": "rebuild-aside.mjs now reads OpenStreetMap the way build-wave.mjs does for a wave planned on the API (Alaska, Hawaii): it failed on Auke Village (wave 25) with 'no OSM extract covers'. With the fix the rebuild ran but switched Auke Village's roads from the Forest Service's to OpenStreetMap's (which lack its west and cross lanes), so that rebuild was undone and Auke Village keeps its October map without the agreement credit: an API-wave rebuild can change roads, look before keeping one. Manifest copies were kept in this worker's own scratch folder; the entries file holds only this half's rebuilt ids.",
+ "nextCandidates": {
+  "251616": "Santiam Flats: Linn County's map is to scale and the lidar and photo show every lane on the flat; trace them with a frame widened about 200 m east to where they meet OR 22 (27 of 29 sites waiting).",
+  "10377563": "South Umpqua Falls: to-scale map; the two east lanes past 2 to 9 need the map laid over the lidar.",
+  "267076": "Monty: to-scale 2019 map with two loops; RIDB's points are 24 m (median) off it, so a rebuild placing sites and lanes off the map (sitesFrom), checked over the open photo.",
+  "251454": "Whispering Pine: order agrees; nine spurs to trace off the lidar where the loop shows plainly.",
+  "234086": "Big Creek (WA): a lidar retrace of the ring's east side would settle 14.",
+  "234502": "Alder Dune: the agency map's three wider loops over the photo."
+ }
 }

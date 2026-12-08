@@ -42,7 +42,7 @@
   },
   "251356": {
    "call": "usable",
-   "note": "Agrees with the Forest Service's map: the entry lane from the north gate with 1 and 9 west of it and 2 east, down round the south to 3, the west lane north past 5, 6 and 8 (west) and 4 and 7 (east) to the west gate, and the cross lane from it north-east past 11 to the junction by 10, each site on the same lane and side, in the same order. The drawn lanes run 3 to 13 m off the faint lidar bands (canopy). Credited, approximate."
+   "note": "Agrees with the Forest Service's map as drawn (the Forest Service's roads, built 2026-10-08): the entry lane from the north gate with 1 and 9 west of it and 2 east, down round the south to 3, the west lane north past 5, 6 and 8 (west) and 4 and 7 (east) to the west gate, and the cross lane from it north-east past 11 to the junction by 10, each site on the same lane and side, in the same order. The drawn lanes run 3 to 13 m off the faint lidar bands (canopy). Not rebuilt: a rebuild now (OpenStreetMap through the API, wave 25) switches the roads to OpenStreetMap's, which lack the west lane and the cross lane, so the agreement credit isn't on the map; rebuilding would make it a hold."
   },
   "251534": {
    "call": "hold",
@@ -159,6 +159,34 @@
   "10377502": {
    "call": "hold",
    "note": "Disagrees with the Forest Service's map (to scale): the map puts 1 to 5 all outside the west loop on spurs (3 off its north end), but RIDB's 03 sits inside the drawn loop, which is smaller than the map's; the east loop round 6 to 9 is drawn as a narrow triangle the map doesn't show."
+  },
+  "234148": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's Horseshoe Bend map: Deer Flat Reservation Group Site (sites 27 to 35) is the oval loop west off the east road, entered at its east end, and the pin sits on the drawn loop by that junction. The loop is under the firs, so its line rests on the agreement. Credited, approximate."
+  },
+  "234784": {
+   "call": "hold",
+   "note": "The linked map is a hand sketch of 'Little Icicle Group Site' (Icicle Road north, a gated lane in from the west round a large rock, Icicle Creek south), not to scale; it can't be matched to the drawn lane or say whether the pin on the wooded mound is the site."
+  },
+  "267072": {
+   "call": "hold",
+   "note": "Agrees in order (1 to 6 down the east side, 7 to 9 south, 10 and 11 west, all outside the ring), but the Forest Service's map draws the ring passing close by every site, while the drawn ring is smaller, its east leg cutting through the pines 25 to 45 m inside 001 to 007. The ring would need retracing on the map's line, which the photo doesn't show on the east."
+  },
+  "251449": {
+   "call": "hold",
+   "note": "Agrees in plan with the Forest Service's map (the north lane past 2 to 8 to its end loop, and four hub loops with 9 to 32 round them), but RIDB's points spread 20 to 60 m out from the small drawn hubs, where the map puts each site on a short spur round its hub: most sites are still without a drawn road."
+  },
+  "251577": {
+   "call": "hold",
+   "note": "Can't be matched site by site: the Forest Service's map (rotated, 2008) numbers only 7 to 13, on spurs off the loop's river side, and shows the rest as unnumbered tent sites by two parking lots; RIDB's 004 to 012 sit 20 to 80 m west of the drawn loop along the river."
+  },
+  "267080": {
+   "call": "hold",
+   "note": "Disagrees with the drawn map: the Forest Service's map has FS Road 1400-980 with spurs to 1 to 4 and 8 to 10 and a loop with 5 to 7 at its end, between Candle Creek and the Metolius; only a forest road is drawn, about 10 m off the dirt strip the photo shows, and the camp lanes aren't drawn."
+  },
+  "267557": {
+   "call": "hold",
+   "note": "Agrees in order (1 west, 5 and 6 inside, 2 to 4, 7 and 8 on spurs off the south side, 9 east), but the Forest Service's map runs the loop's south side right by 2 to 4, 7 and 8, while the drawn loop is smaller and further north, leaving them 20 to 50 m off it."
   }
  }
 }
