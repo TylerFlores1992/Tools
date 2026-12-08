@@ -8,7 +8,7 @@ units = []
 for f in sys.argv[3].split(","):
     if f:
         d = json.load(open(f)); units += [dict(u, facility=d["facility"]["id"]) for u in d["units"]]
-sites = {s["code"]: s for s in json.load(open(job["out"] + "-sites.json"))}
+sites = {s["code"]: s for o in job.get("outs", [job.get("out")]) for s in json.load(open(o + "-sites.json"))}
 fr = frame["frame"]; w, s_, e, n = frame["bbox"]
 lon = lambda x: w + (x - fr["x"]) / fr["w"] * (e - w)
 lat = lambda y: n - (y - fr["y"]) / fr["h"] * (n - s_)
@@ -24,7 +24,7 @@ for u in units:
     elif k in sites:
         m = sites[k]["m"]; how = "label" if sites[k]["snapM"] <= 4 else "label (not on pavement)"
     else:
-        left.append({"code": c, "why": "not numbered on the park map"}); continue
+        left.append({"code": c, "why": "no label for it was read on the park map"}); continue
     rec = {"code": c, "facility": u["facility"], "at": [round(lon(m[0]), 6), round(lat(m[1]), 6)], "m": m, "how": how}
     if k in sites: rec["labelPx"] = sites[k]["labelPx"]
     out.append(rec)

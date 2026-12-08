@@ -18,6 +18,14 @@
    "name": "Catalina State Park",
    "place": 3,
    "facilities": [{ "id": 17, "loop": "A Loop" }, { "id": 18, "loop": "B Loop" }, { "id": 19, "loop": "Ringtail Loop" }]
+  },
+  {
+   "key": "az-dead-horse-ranch",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Dead Horse Ranch State Park",
+   "place": 5,
+   "facilities": [{ "id": 27, "loop": "Blackhawk Loop" }, { "id": 29, "loop": "Cooper's Hawk Loop" }, { "id": 34, "loop": "Quail Loop" }, { "id": 36, "loop": "Red-Tailed Hawk Loop" }]
   }
  ]
 }

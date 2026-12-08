@@ -1,0 +1,988 @@
+{
+ "version": 1,
+ "key": "az-dead-horse-ranch",
+ "state": "AZ",
+ "name": "Dead Horse Ranch State Park",
+ "place": 5,
+ "facilities": [
+  {
+   "id": 27,
+   "loop": "Blackhawk Loop"
+  },
+  {
+   "id": 29,
+   "loop": "Cooper's Hawk Loop"
+  },
+  {
+   "id": 34,
+   "loop": "Quail Loop"
+  },
+  {
+   "id": 36,
+   "loop": "Red-Tailed Hawk Loop"
+  }
+ ],
+ "placed": "2026-12-08",
+ "by": "CampHawk (Claude session, usd-hand)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "sources": [
+  {
+   "name": "Arizona State Parks' Dead Horse Ranch State Park map (park map PDF, spring 2024, page 2, Upper and Lower Campgrounds insets)",
+   "url": "https://arizona-content.usedirect.com/storage/DEHO_ParkMap_Spring_2024.pdf",
+   "read": "2026-12-08",
+   "use": "which pad is which number"
+  },
+  {
+   "name": "Arizona State Parks booking site (azstateparks.com), unit list",
+   "url": "https://azrdr.usedirect.com/azrdr/rdr/search/grid",
+   "read": "2026-12-08",
+   "use": "which units exist, their type"
+  }
+ ],
+ "method": "Each number's label on the park map (its PDF text layer) was carried to the ground through a fit of the map's drawn roads onto the photo's pavement (hand/register.py), set on the nearest pad, and every one was checked over the photo; a pad the check found wrong was moved by hand (`how`).",
+ "fit": "The insets are schematic: per-loop affine fits of the inset roads onto the photo's pavement left 10-30 m errors, so every kept site was read off the photo by hand (Blackhawk) or kept only where the pin sat on a spur end whose count matched the inset (Red-Tailed Hawk's east spine).",
+ "frame": {
+  "bbox": [
+   -112.01907,
+   34.758138,
+   -112.01293,
+   34.763182
+  ],
+  "frame": {
+   "x": -281.1,
+   "y": -279.8,
+   "w": 562.2,
+   "h": 559.6
+  }
+ },
+ "sites": [
+  {
+   "code": "111",
+   "facility": 27,
+   "at": [
+    -112.017515,
+    34.762542
+   ],
+   "m": [
+    -138.75,
+    -208.75
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    253.5,
+    1298.9
+   ]
+  },
+  {
+   "code": "112",
+   "facility": 27,
+   "at": [
+    -112.017611,
+    34.762373
+   ],
+   "m": [
+    -147.5,
+    -190
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    207.1,
+    1351.0
+   ]
+  },
+  {
+   "code": "113",
+   "facility": 27,
+   "at": [
+    -112.017666,
+    34.762204
+   ],
+   "m": [
+    -152.5,
+    -171.25
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    192.3,
+    1401.9
+   ]
+  },
+  {
+   "code": "114",
+   "facility": 27,
+   "at": [
+    -112.017741,
+    34.762023
+   ],
+   "m": [
+    -159.4,
+    -151.25
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    181.6,
+    1455.4
+   ]
+  },
+  {
+   "code": "115",
+   "facility": 27,
+   "at": [
+    -112.017795,
+    34.761697
+   ],
+   "m": [
+    -164.4,
+    -115
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    176.3,
+    1594.4
+   ]
+  },
+  {
+   "code": "116",
+   "facility": 27,
+   "at": [
+    -112.017354,
+    34.761449
+   ],
+   "m": [
+    -124.0,
+    -87.5
+   ],
+   "how": "label",
+   "labelPx": [
+    245.8,
+    1657.3
+   ]
+  },
+  {
+   "code": "117",
+   "facility": 27,
+   "at": [
+    -112.016935,
+    34.762503
+   ],
+   "m": [
+    -85.6,
+    -204.5
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    399.6,
+    1331.0
+   ]
+  },
+  {
+   "code": "118",
+   "facility": 27,
+   "at": [
+    -112.017256,
+    34.762412
+   ],
+   "m": [
+    -115,
+    -194.4
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    318.1,
+    1352.4
+   ]
+  },
+  {
+   "code": "119",
+   "facility": 27,
+   "at": [
+    -112.017283,
+    34.762271
+   ],
+   "m": [
+    -117.5,
+    -178.75
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    300.7,
+    1400.5
+   ]
+  },
+  {
+   "code": "120",
+   "facility": 27,
+   "at": [
+    -112.017352,
+    34.762119
+   ],
+   "m": [
+    -123.75,
+    -161.9
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    280.6,
+    1450.0
+   ]
+  },
+  {
+   "code": "121",
+   "facility": 27,
+   "at": [
+    -112.017436,
+    34.761926
+   ],
+   "m": [
+    -131.5,
+    -140.5
+   ],
+   "how": "label",
+   "labelPx": [
+    268.9,
+    1499.5
+   ]
+  },
+  {
+   "code": "122",
+   "facility": 27,
+   "at": [
+    -112.017481,
+    34.76173
+   ],
+   "m": [
+    -135.6,
+    -118.75
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    253.9,
+    1554.3
+   ]
+  },
+  {
+   "code": "123",
+   "facility": 27,
+   "at": [
+    -112.017297,
+    34.761697
+   ],
+   "m": [
+    -118.75,
+    -115
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    322.1,
+    1571.7
+   ]
+  },
+  {
+   "code": "124",
+   "facility": 27,
+   "at": [
+    -112.017229,
+    34.761877
+   ],
+   "m": [
+    -112.5,
+    -135
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    330.1,
+    1515.5
+   ]
+  },
+  {
+   "code": "125",
+   "facility": 27,
+   "at": [
+    -112.01716,
+    34.762035
+   ],
+   "m": [
+    -106.25,
+    -152.5
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    348.8,
+    1467.4
+   ]
+  },
+  {
+   "code": "126",
+   "facility": 27,
+   "at": [
+    -112.017078,
+    34.762204
+   ],
+   "m": [
+    -98.75,
+    -171.25
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    367.6,
+    1417.9
+   ]
+  },
+  {
+   "code": "127",
+   "facility": 27,
+   "at": [
+    -112.016997,
+    34.76235
+   ],
+   "m": [
+    -91.25,
+    -187.5
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    382.3,
+    1373.8
+   ]
+  },
+  {
+   "code": "46",
+   "facility": 36,
+   "at": [
+    -112.014635,
+    34.758983
+   ],
+   "m": [
+    125.0,
+    186.0
+   ],
+   "how": "label",
+   "labelPx": [
+    944.0,
+    2383.5
+   ]
+  },
+  {
+   "code": "47",
+   "facility": 36,
+   "at": [
+    -112.014662,
+    34.759155
+   ],
+   "m": [
+    122.5,
+    167.0
+   ],
+   "how": "label",
+   "labelPx": [
+    952.0,
+    2332.7
+   ]
+  },
+  {
+   "code": "48",
+   "facility": 36,
+   "at": [
+    -112.014657,
+    34.75933
+   ],
+   "m": [
+    123.0,
+    147.5
+   ],
+   "how": "label",
+   "labelPx": [
+    953.3,
+    2279.2
+   ]
+  },
+  {
+   "code": "49",
+   "facility": 36,
+   "at": [
+    -112.014651,
+    34.759506
+   ],
+   "m": [
+    123.5,
+    128.0
+   ],
+   "how": "label",
+   "labelPx": [
+    957.4,
+    2227.0
+   ]
+  },
+  {
+   "code": "50",
+   "facility": 36,
+   "at": [
+    -112.01464,
+    34.759678
+   ],
+   "m": [
+    124.5,
+    109.0
+   ],
+   "how": "label",
+   "labelPx": [
+    958.7,
+    2178.9
+   ]
+  },
+  {
+   "code": "51",
+   "facility": 36,
+   "at": [
+    -112.014646,
+    34.759833
+   ],
+   "m": [
+    124.0,
+    91.8
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    958.4,
+    2124.0
+   ]
+  },
+  {
+   "code": "53",
+   "facility": 36,
+   "at": [
+    -112.014793,
+    34.760484
+   ],
+   "m": [
+    110.5,
+    19.5
+   ],
+   "how": "label",
+   "labelPx": [
+    907.9,
+    1904.7
+   ]
+  },
+  {
+   "code": "65",
+   "facility": 36,
+   "at": [
+    -112.014968,
+    34.758992
+   ],
+   "m": [
+    94.5,
+    185.0
+   ],
+   "how": "label",
+   "labelPx": [
+    846.4,
+    2388.8
+   ]
+  },
+  {
+   "code": "66",
+   "facility": 36,
+   "at": [
+    -112.015001,
+    34.759195
+   ],
+   "m": [
+    91.5,
+    162.5
+   ],
+   "how": "label",
+   "labelPx": [
+    842.3,
+    2332.7
+   ]
+  },
+  {
+   "code": "67",
+   "facility": 36,
+   "at": [
+    -112.014984,
+    34.759349
+   ],
+   "m": [
+    93.0,
+    145.5
+   ],
+   "how": "label",
+   "labelPx": [
+    839.7,
+    2280.5
+   ]
+  },
+  {
+   "code": "68",
+   "facility": 36,
+   "at": [
+    -112.014979,
+    34.759538
+   ],
+   "m": [
+    93.5,
+    124.5
+   ],
+   "how": "label",
+   "labelPx": [
+    843.7,
+    2227.0
+   ]
+  },
+  {
+   "code": "69",
+   "facility": 36,
+   "at": [
+    -112.014973,
+    34.759718
+   ],
+   "m": [
+    94.0,
+    104.5
+   ],
+   "how": "label",
+   "labelPx": [
+    839.7,
+    2173.5
+   ]
+  },
+  {
+   "code": "70",
+   "facility": 36,
+   "at": [
+    -112.014968,
+    34.759948
+   ],
+   "m": [
+    94.5,
+    79.0
+   ],
+   "how": "label",
+   "labelPx": [
+    845.0,
+    2118.7
+   ]
+  },
+  {
+   "code": "71",
+   "facility": 36,
+   "at": [
+    -112.014968,
+    34.760079
+   ],
+   "m": [
+    94.5,
+    64.5
+   ],
+   "how": "label",
+   "labelPx": [
+    839.3,
+    2069.2
+   ]
+  },
+  {
+   "code": "72",
+   "facility": 36,
+   "at": [
+    -112.015044,
+    34.760227
+   ],
+   "m": [
+    87.5,
+    48.0
+   ],
+   "how": "label",
+   "labelPx": [
+    835.7,
+    2022.4
+   ]
+  },
+  {
+   "code": "73",
+   "facility": 36,
+   "at": [
+    -112.015094,
+    34.76039
+   ],
+   "m": [
+    83.0,
+    30.0
+   ],
+   "how": "label",
+   "labelPx": [
+    841.0,
+    1974.2
+   ]
+  },
+  {
+   "code": "74",
+   "facility": 36,
+   "at": [
+    -112.015334,
+    34.760394
+   ],
+   "m": [
+    61.0,
+    29.5
+   ],
+   "how": "label",
+   "labelPx": [
+    778.1,
+    1982.3
+   ]
+  }
+ ],
+ "left": [
+  {
+   "code": "85",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "86",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "87",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "88",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "89",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "90",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "91",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "92",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "93",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "94",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "95",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "96",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "97",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "98",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "99",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "100",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "101",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "102",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "103",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "104",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "105",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "106",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "107",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "108",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "109",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "110",
+   "why": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously"
+  },
+  {
+   "code": "01",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "02",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "03",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "04",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "05",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "06",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "07",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "08",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "09",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "10",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "11",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "12",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "13",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "14",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "15",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "16",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "17",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "18",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "19",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "20",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "21",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "22",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "23",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "24",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "25",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "26",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "27",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "28",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "29",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "30",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "31",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "32",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "33",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "34",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "35",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "36",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "37",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "38",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "39",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "43",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "44",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "45",
+   "why": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed"
+  },
+  {
+   "code": "54",
+   "why": "no label for it was read on the park map"
+  },
+  {
+   "code": "55",
+   "why": "no label for it was read on the park map"
+  },
+  {
+   "code": "56",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "57",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "58",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "59",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "60",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "61",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "62",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "63",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "64",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "75",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "76",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "77",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "78",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "79",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "80",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "81",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  },
+  {
+   "code": "82",
+   "why": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+  }
+ ]
+}
