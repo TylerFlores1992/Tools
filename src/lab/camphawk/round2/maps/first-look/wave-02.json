@@ -73,8 +73,8 @@
    "note": "Unchanged. Zoomed on a 5 m grid, the lane along the row 045 to 062 is under full fall canopy and doesn't show, so nothing was traced; the sites sit among the trees west of the drawn loop. The drawn road up to the north loop runs about 5 to 8 m east of the visible pavement between 049 and 046 (the TIGER line), close enough to read but not exact."
   },
   "232103": {
-   "call": "hold",
-   "note": "A canyon campground strung along 1.6 km. The lane the sites line (002 to 038 in the west, 058 to 093 in the east) isn't drawn for most of its length; only the highway, the group area and one spur are. A winter photo, so the lane may show on a later one."
+   "call": "usable",
+   "note": "Fix-up 41 (2026-12-08): rebuilt, and OpenStreetMap now draws the canyon lane the sites line (002 to 038 in the west, 040 to 093 in the east). The photo is a winter one under snow, so it was checked over the 2020 lidar intensity (7.4 ground points per m²): the west lanes and loop sit on the dark asphalt bands, and most east lanes do too. The long south loop past 049 doesn't show plainly."
   },
   "232127": {
    "call": "hold",
@@ -314,7 +314,7 @@
   },
   "232553": {
    "call": "hold",
-   "note": "Can't be drawn as built: RIDB places site E18 2,300 km away (in southern California), so the frame takes in half the country. The other 100 sites are in one place; dropping that one point would fix it, a build rule not yet written."
+   "note": "Fix-up 41 (2026-12-08): rebuilt, and the stray-point rule now leaves E18 off (2,420 km away), so the map frames the campground. Still held: the D and E sites (D01 to E20, 40 of 101) sit inside the big drawn ring under forest with no inner lanes drawn, and no lane shows through the canopy."
   },
   "232580": {
    "call": "usable",

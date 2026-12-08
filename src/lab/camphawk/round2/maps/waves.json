@@ -2,7 +2,7 @@
  "waves": [
   {
    "wave": 1,
-   "built": "2026-10-09",
+   "built": "2026-12-08",
    "count": 100,
    "summary": {
     "ready": 45,
@@ -117,7 +117,7 @@
   },
   {
    "wave": 2,
-   "built": "2026-10-09",
+   "built": "2026-12-08",
    "count": 100,
    "summary": {
     "ready": 39,

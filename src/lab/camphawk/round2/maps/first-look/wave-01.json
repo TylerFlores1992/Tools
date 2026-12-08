@@ -230,7 +230,7 @@
   },
   "232781": {
    "call": "hold",
-   "note": "Only some loops are drawn. Sites 019 to 029, 042 to 043 and 050 to 068 sit 30 to 70 m from any drawn road, and dirt lanes to several of them show on the photo (south-east of 017, along 058 to 064, by 024 to 028). Tracing those would make it usable."
+   "note": "Fix-up 41 (2026-12-08): rebuilt and zoomed on a 5 m grid. The dirt road south of 022 and 023 east to the lot by 028, and the lane from it south-west past 065 and 067, show plainly and could be traced, but the west group (050 to 064) sits in open dirt among the trees with no distinct lanes, so about a third of the sites would still have no road. Not traced."
   },
   "232815": {
    "call": "hold",
@@ -398,7 +398,7 @@
   },
   "232673": {
    "call": "hold",
-   "note": "Only the entrance road and one loop are drawn (from the Census Bureau). The lanes to 003 to 030, 031 to 054, 055 to 081 and 084 to 137 show in places through the pines, and none is drawn. A trace would fix much of it."
+   "note": "Fix-up 41 (2026-12-08): rebuilt and zoomed on a 5 m grid over the north group (003 to 030): full pine canopy, with only short pieces of lane between crowns, nothing that can be placed to 3 m from the photo. Never checked over the lidar point clouds; a candidate for that."
   },
   "232608": {
    "call": "good",
