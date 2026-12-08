@@ -23,6 +23,21 @@
 - **State booking sites:** always a fixed 2-3 s between requests (an Illinois read once went 93 in 6 s); FL and IL
   answered 403 to the container after ~130 reads.
 
+
+### Park maps and agency-map agreement (2026-12-08, rounds 46-48; all merged into `maps/state-parks`)
+- Owner approved: Valley of Fire (rebuilt), First Landing (OSM points, 153/201, approximate), Gold Bluffs Beach,
+  Shabbona, World Shooting, Gunter Hill, Deer Run, North Rim. Rules added: park maps for missing/existing maps;
+  OSM for First Landing only; agency-map agreement may count as usable (design doc "Park maps for every map").
+- **Waiting on the owner (18 proposed usable):** r48-agree 233284 234548 251470 232863 233294 251583 233295 232854
+  251452 10132176 232562; r48-search 10130532 10083831 232676 232150 232752; r48-agree-2 234542 232847. Giant City
+  improved (56 lanes traced). South Fork 231833 (tent sites across the bridge?) held unless the owner says.
+- First looks pm-ridb / r48-agree / r48-agree-2 / r48-search / r48-trace (in `first-look/`) aren't in `first-look/index.ts`
+  (non-numeric waves; wire them when the review page learns these rounds). Waves 14/16/18 manifests are stale for r48-trace
+  rebuilds: regenerate at export.
+- Yields: park maps alone ~3 of 12 (schematic maps, canopy); agreement 37% then 18%; agency websites found maps for
+  29/583 (USACE/BLM hosts 403). Not reached: 29 text-layer + 249 picture-only park maps; Winfield west point (~60 min),
+  Lucerne (review-page tool), San Onofre Bluffs (~2 h, unsure), Eagle Rock/White Cloud/Buckeye Flat/Parksville traces.
+
 ## Money: pay stubs read reliably and tick the right work days (2026-11-17, #152, #153, #154)
 Three owner reports in one day, all on Income. Details in `docs/MONEY.md#income`.
 - **Uploads "didn't go through" (#152).** Three phone photos never reached the server: no rows, no
