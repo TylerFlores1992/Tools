@@ -114,6 +114,34 @@
     "firstLook": "good sites; roads missing (trace)",
     "note": "The inset is close to scale (78% of road pixels within 2 m after the fit). Every number checked over the photo; 43 moved by hand to its spur end. The map's 8, 10, 61 and 62 aren't sold on the portal; circled 1-4 are cabins (excluded). OSM has no campground lanes here (QA review: sites a median 102 m from roads): trace them before review."
    }
+  },
+  {
+   "key": "az-picacho-peak",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Picacho Peak State Park",
+   "place": 17,
+   "facilities": [
+    {
+     "id": 82,
+     "loop": "A Loop"
+    },
+    {
+     "id": 83,
+     "loop": "B Loop"
+    },
+    {
+     "id": 84,
+     "loop": "C Loop"
+    }
+   ],
+   "result": {
+    "placed": 57,
+    "of": 77,
+    "minutes": 45,
+    "firstLook": "unsure (order-matched)",
+    "note": "Schematic inset: each loop fitted on its own, then every placed site read off the photo by hand as the pad at the end of the spur whose order around the ring matches the inset (74% placed). 20 numbers left where the order was ambiguous (B east side, parts of C). Bobcat Rustic (6 units) is not on the inset and not included."
+   }
   }
  ],
  "notPlaced": {
