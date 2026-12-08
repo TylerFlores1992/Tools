@@ -31,6 +31,7 @@ import { applySiteMoves, readTrace } from "./trace.mjs";
 import { poiKind } from "./pois.mjs";
 import { outlineEvidence, tracedOver } from "./build.mjs";
 import { entryOf } from "./build-wave.mjs";
+import { indexRow } from "./lab-index.mjs";
 import { CSP_CREDIT, CSP_ROADS, cspAllSites, cspRoadWhere, isCspRoad, rcArea } from "./csp.mjs";
 import { wilson } from "../../src/lab/camphawk/round2/maps/sample.ts";
 
@@ -197,7 +198,11 @@ export async function buildCspMap(spec, meta = {}) {
   const roadCredit = replaced ? SRC.traced
     : [roadSource !== "none" && SRC[roadSource], traced.length && (roadSource === "none" ? SRC.traced : `campground roads CampHawk traced from ${over}`)].filter(Boolean).join(", and ");
   const credit = [
-    `Drawn by CampHawk. Sites: ${CSP_CREDIT}; site numbers and loops: ReserveCalifornia${moved ? `; ${moved === 1 ? "one" : moved} placed by CampHawk where aerial photos show ${moved === 1 ? "it" : "them"}` : ""}.`,
+    // A trace with `sitesFrom` placed its sites from RC's own map picture (csp-georef.mjs): those
+    // positions are approximate, and said so.
+    trace?.sitesFrom && !match.matched.length
+      ? `Drawn by CampHawk. Site numbers and loops: ReserveCalifornia; site positions read off ReserveCalifornia's campground map and fitted to aerial photos by CampHawk, approximate.`
+      : `Drawn by CampHawk. Sites: ${CSP_CREDIT}; site numbers and loops: ReserveCalifornia${moved ? `; ${moved === 1 ? "one" : moved} placed by CampHawk ${trace?.sitesFrom ? "from ReserveCalifornia's campground map, approximate" : `where aerial photos show ${moved === 1 ? "it" : "them"}`}` : ""}.`,
     roadCredit && `Roads: ${roadCredit}.`,
     poiSrc.length && `Restrooms and water: ${poiSrc.map((k) => SRC[k]).join(" and ")}.`,
     (waterParts.length || flowlines.length) && `Lakes and rivers: ${SRC[waterSource]}.`,
@@ -285,6 +290,11 @@ export async function buildCspWave(specFile, only = [], log = console.log) {
   };
   mkdirSync(join(MAPS, "waves"), { recursive: true });
   writeFileSync(manifestFile, JSON.stringify(manifest) + "\n");
+  // The review page's list of RC waves (src/lab/camphawk/round2/maps/csp.ts), one row a wave.
+  const indexFile = join(ROOT, "src/lab/camphawk/round2/maps/csp/waves.json");
+  const index = existsSync(indexFile) ? JSON.parse(readFileSync(indexFile, "utf8")) : { waves: [] };
+  index.waves = [...index.waves.filter((w) => w.wave !== n), indexRow(manifest)].sort((a, b) => a.wave - b.wave);
+  writeFileSync(indexFile, JSON.stringify(index, null, 1) + "\n");
   log(JSON.stringify({ ...manifest.summary, rcMatch: manifest.rcMatch }));
   return manifest;
 }
