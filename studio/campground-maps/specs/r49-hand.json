@@ -10,6 +10,12 @@
    "url": "https://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf",
    "read": "2026-12-08",
    "use": "positions of tent sites 10-14 across the trail bridge (schematic; placed by number, approximate)"
+  },
+  {
+   "name": "U.S. Army Corps of Engineers (Savannah District), Hawe Creek Campground map (Recreation.gov Print Facility Map)",
+   "url": "https://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf",
+   "read": "2026-12-08",
+   "use": "checked whether 26 and 27 are walk-ins (they aren't)"
   }
  ],
  "maps": {
@@ -36,6 +42,16 @@
     "after": 50
    },
    "minutes": 75
+  },
+  "232596": {
+   "name": "HAWE CREEK",
+   "was": "hold",
+   "call": "hold",
+   "action": "park map checked; nothing changed",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf",
+   "mapRead": "2026-12-08",
+   "note": "26 and 27 are not walk-ins: the Corps' map draws both as drive-in sites with 30-amp hookups (RIDB: STANDARD ELECTRIC), 26 at the west end of a lane that leaves the east point's road by 34 and runs west past 25, and 27 on a short spur off that lane. That lane isn't drawn: the 2025 relief shows a broad smooth strip where it should be, but profiles across it don't agree on a bed within 3 m (its north edge and the smooth run disagree by about 7 m), so it wasn't traced. Stays held for 26 and 27 (55 and 83 m from a road).",
+   "minutes": 15
   }
  }
 }

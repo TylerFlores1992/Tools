@@ -11,6 +11,10 @@
   "232749": {
    "call": "hold",
    "note": "Improved: the road between the points (along the causeway's bed), the lane north of 061-063 and the north spur to 059-060 are now drawn from the 2025 lidar; sites more than 40 m from a road fell from 69 to 50 of 79. Still held: the far-west lanes (069-076), 064-068, the 052-055 loop, 077-080, and most of the east point's lanes (009-047) aren't drawn."
+  },
+  "232596": {
+   "call": "hold",
+   "note": "The Corps' map shows 26 and 27 are drive-in sites (30-amp), not walk-ins: 26 at the end of a lane west from the east road past 25, 27 on a spur off it. That lane can't be placed within 3 m on the 2025 relief, so it isn't drawn and the map stays held for 26 and 27."
   }
  }
 }
