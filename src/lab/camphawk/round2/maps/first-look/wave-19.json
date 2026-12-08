@@ -113,8 +113,8 @@
    "note": "The loops and the lane east to the turnaround follow the visible pavement, but the walk-to tent sites (035 to 039, 048 to 061 and others) sit in the woods with footpaths only, and 29 of 84 sites, about a third, are more than 40 m from any drawn road, some 60 to 90 m."
   },
   "233425": {
-   "call": "hold",
-   "note": "The C area (C001 to C114) still has no road drawn, so 73 of 91 sites sit over 40 m from one; zoomed, its gravel lanes are a web of short pull-ins half hidden under the trees, and the sites sit near pads that can't be told apart one by one, so nothing was moved or traced. It needs the tracing tool over the whole area; the B row (B002 to B008) sits on its lane."
+   "call": "usable",
+   "note": "Lidar round (2026-12-08): the C area's lanes traced over the 2023 lidar intensity (5.4 ground points per m²), where its paved lanes show as plain bands under the trees: the road in, the cross road, the west lane and its cul-de-sac, the long middle loop, the north outer and inner arcs and the east hairpin. Checked over the intensity after the rebuild (within about 3 m). The C sites now sit by their lanes; a few on the east side (C048 to C056, C013, C014) sit 20 to 30 m out on pull-ins that aren't drawn. The B sites line the drawn highway."
   },
   "233432": {
    "call": "usable",
@@ -322,7 +322,7 @@
   },
   "233672": {
    "call": "hold",
-   "note": "Fix-up 41 (2026-12-08): rebuilt; RIDB now lists 41 sites (61 in October) and the check passes, but the photo still holds it: OpenStreetMap's loops round the north and middle areas are smooth bubbles, not the visible lanes (the east one crosses the trees past 51), 10, 12 and 14 sit 15 to 30 m west of the drawn loop, and the south-east lane runs about 8 m east of the pavement 75 to 79 sit on."
+   "note": "Fix-up 41 (2026-12-08): rebuilt; RIDB now lists 41 sites (61 in October) and the check passes, but the photo still holds it: OpenStreetMap's loops round the north and middle areas are smooth bubbles, not the visible lanes, 10, 12 and 14 sit 15 to 30 m west of the drawn loop, and the south-east lane runs about 8 m east of the pavement 75 to 79 sit on. Over the 2018 lidar (2.4 ground points per m²) the north area shows as a herringbone of pull-in lanes off a central spine, which a replace trace with the review page's tool could draw; the lanes in the south half (09 to 31) don't show."
   },
   "233689": {
    "call": "usable",
