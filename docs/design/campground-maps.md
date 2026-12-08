@@ -1443,3 +1443,26 @@ checked over the photo, and a wrong pad is moved by hand.
   scrub, so it needs the lidar point cloud and site-by-site reading (estimate 1.5-2 hours).
 - **Measured rate:** a map drawn to scale takes 20-30 minutes (Catalina, Kartchner, Homolovi). A
   schematic one takes 40+ minutes and often can't reach 70%. Of 9 Arizona maps tried, 4 were to scale.
+
+## Park maps for Recreation.gov's hidden maps: pm-ridb pilot (2026-12-08, owner approved)
+Pool: the 959 RIDB campgrounds recorded hidden. Results, per id, in `studio/campground-maps/specs/pm-ridb.json`;
+first looks in `src/lab/camphawk/round2/maps/first-look/pm-ridb.json` (not yet wired into `first-look/index.ts`).
+- **Found:** 376 of 959 (39%) have a map linked in the RIDB export (mostly "Print Facility Map" on
+  `cdn.recreation.gov`); 331 fetched as a PDF or picture (one at a time, fixed 2.5 s pause, 2026-12-08); USACE
+  district pages answered 403; some links are lake or river maps, not campground plans (Westwater, Fort Peck).
+  74 have site numbers in the PDF's text layer for half or more of the sites (`parkmap_fit.py`). Agency pages
+  for the 583 with no RIDB link were not searched.
+- **What the park maps agree with:** of those 74, RIDB's points sit within 15 m of the fitted label for a median
+  of about 60% of sites; the maps are mostly schematic (5-10 m median residual), so they give numbers and
+  topology, not positions to 3 m.
+- **Pilot (12 looked at):** 3 now proposed usable or good, 8 still held, 1 not a campground map: 25%, about
+  11 minutes a look (Gunter Hill 40 with the tooling). Under the 40% bar set before the pilot, so the pool
+  was not worked further. Most holds are lanes under canopy, which a schematic park map can't place.
+  - **Gunter Hill (232593): usable.** Park map's topology, every lane traced off the 2021 lidar intensity.
+    Map: USACE Mobile District, `https://cdn.recreation.gov/webphotos/facilitymaps/71187_GUNT.pdf` (read 2026-12-08).
+  - **Deer Run (231900): good.** Ten stray sites placed by number at their spur ends. Map: Forest Service,
+    `https://cdn.recreation.gov/webphotos/facilitymaps/70085_DEEN.pdf` (read 2026-12-08); credited on the map,
+    positions approximate. The PDF's Google aerial was not used.
+  - **North Rim (232489): usable, unchanged.** The park map shows the drawn ring is the lane between the outer and
+    inner rows. Map: NPS, `https://cdn.recreation.gov/public/2023/12/14/22/56/232489_8e4ca9b5-5979-4ee7-92ad-d80f0853b79e.pdf`.
+- **Tooling:** `sitesFrom` in a trace (credits), `APPEND=1` for trace-from-grid, `parkmap_fit.py` (README).

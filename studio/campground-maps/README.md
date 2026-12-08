@@ -112,6 +112,15 @@ The whole procedure (when to trace, when to replace, naming, checking over the p
   and in aerial-check/aerial-grid), says so in the credits, and the check sends the map to a person.
   A name the listing doesn't have stops the build. The review page's tool has **Move a site**; the
   grid spec takes `"sites": [{ "name": "J15", "at": [x, y] }]` in map metres.
+- **`sitesFrom` names the agency's campground map** the moved sites' numbers were read from
+  (title, URL, date read; park maps allowed by the owner, 2026-12-08). The credits then say the
+  sites were "placed by CampHawk by number from …, checked over aerial photos (approximate)".
+- **`APPEND=1 trace-from-grid.mjs …` adds to the earlier trace** (roads, points, site moves, both
+  credits and notes) instead of replacing it.
+- **Park maps with a text layer: `parkmap_fit.py`** reads each site number's position off the PDF,
+  fits it to RIDB's points (RANSAC similarity or affine) and prints each site's disagreement; with
+  `--grid <aerial-grid.png> x0 y0 x1 y1` it lays the park map half over the photo or lidar. Pure
+  parts: `python3 -I studio/campground-maps/test_parkmap_fit.py`. Results: `specs/pm-ridb.json`.
 - **The build stops on a bad file** (another map's, a road far outside the frame, an unknown point
   type): a trace that silently fails to apply is a map that silently keeps its gap.
 - Trace only what you can see on the photo, and say in `note` what you left out.

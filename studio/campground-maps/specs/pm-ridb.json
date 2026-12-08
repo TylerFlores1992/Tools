@@ -1,0 +1,7104 @@
+{
+ "version": 1,
+ "about": "Park maps for Recreation.gov's missing maps (owner approved, 2026-12-08; branch maps/pm-ridb). Pool: every RIDB campground recorded hidden in decisions/*.json (959). Step 1: each one's agency map linked in the RIDB export (Links: 'Print Facility Map' and similar), fetched one at a time with a fixed 2.5 s pause (2026-12-08). Step 2: a pilot over the photo and lidar. Proposed calls only; the owner decides.",
+ "ridbExport": "2026-12-07",
+ "on": "2026-12-08",
+ "by": "Claude (park maps, pm-ridb)",
+ "foundRate": {
+  "pool": 959,
+  "linkedInRidb": 376,
+  "fetchedAsMap": 331,
+  "withTextLabelsForHalfTheSites": 74,
+  "note": "A linked file is not always a campground plan: some are lake or river maps (Westwater, Fort Peck), and USACE district sites answered 403. Agency pages for the maps with no RIDB link were not searched in this pass."
+ },
+ "pilot": {
+  "232593": {
+   "name": "GUNTER HILL",
+   "map": "https://cdn.recreation.gov/webphotos/facilitymaps/71187_GUNT.pdf",
+   "mapKind": "USACE campground map, to scale, no text layer",
+   "action": "traced",
+   "call": "usable",
+   "minutes": 40,
+   "note": "The park map gave the east peninsula's lane topology (076 to 142) and the north lobe's two rings (034 to 048); every lane traced off the 2021 USGS 3DEP lidar intensity (2.8 points per m\u00b2), where each shows as a dark band, and checked over it on a 5 m grid after the rebuild (peninsula within about 3 m; north lobe within about 3 to 5 m). Sites to drawn roads: median 101 m to 20 m, 9 in 10 within 268 m to 41 m. Left out: the 100 to 105 teardrop and the 117 to 124 west lane (bands not plain enough). Minutes include building the overlay tool."
+  },
+  "232489": {
+   "name": "North Rim Campground (AZ)",
+   "map": "https://cdn.recreation.gov/public/2023/12/14/22/56/232489_8e4ca9b5-5979-4ee7-92ad-d80f0853b79e.pdf",
+   "mapKind": "NPS campground map, schematic, text layer",
+   "action": "checked, nothing changed",
+   "call": "usable",
+   "minutes": 8,
+   "note": "Was unsure because in the south half (011 to 024) the ring shows as two parallel bands and nothing said which is the lane. The park map answers it: the one-way lane runs between the outer row (011, 014, 015, 016, 018, 019, 021, 023, 024) and the inner block (012, 013, 017, 020, 022), and the drawn ring separates exactly those two sets of RIDB points over the photo."
+  },
+  "232730": {
+   "name": "VICTORIA CAMPGROUND",
+   "map": "https://cdn.recreation.gov (Print Facility Map, RIDB link)",
+   "mapKind": "USACE map, schematic (text-layer fit: median 13 m, 53 of 72 labels within 25 m)",
+   "action": "overlaid on the lidar relief, not traced",
+   "call": "hold",
+   "minutes": 12,
+   "note": "The park map's network is schematic: shifted 10 to 30 m loop by loop, so it can't place the intricate lanes the relief shows to 3 m; it confirms the topology only."
+  },
+  "232615": {
+   "name": "KENDALL CAMPGROUND",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71239_KEND.pdf",
+   "mapKind": "USACE map, roughly to scale",
+   "action": "compared, not traced",
+   "call": "hold",
+   "minutes": 10,
+   "note": "The park map's A loop is a branched spine from 063 down to 077, but RIDB's 057 to 068 sit 50 to 120 m east of the traced lane in a pattern that matches neither the spine nor the faint ring the 2023 lidar shows; many points would need moving by number onto pads the lidar doesn't separate."
+  },
+  "10058090": {
+   "name": "Self Creek",
+   "map": "RIDB links (two Forest Service maps)",
+   "mapKind": "two partial maps; text-layer fits poor (12 to 23 of 47 labels within 25 m)",
+   "action": "fitted, nothing placed",
+   "call": "hold",
+   "minutes": 5,
+   "note": "Neither map is to scale against RIDB's points; the stacked 35/36/39 and 64/65 can't be told apart from them."
+  },
+  "231900": {
+   "name": "DEER RUN CAMPGROUND",
+   "map": "https://cdn.recreation.gov/webphotos/facilitymaps/70085_DEEN.pdf",
+   "mapKind": "Forest Service diagram, not to scale, numbered spurs (the PDF also holds a Google aerial, not used)",
+   "action": "10 sites placed by number",
+   "call": "good",
+   "minutes": 12,
+   "note": "001, 004, 005, 008, 009, 010 and 015 to 018 sat 30 to 60 m off the lane on open slope. The map numbers every spur in order along the lane, so each went to the end of its own spur (as OpenStreetMap draws them and the photo shows them); checked over the photo after the rebuild. Credits name the map and call the positions approximate. The map's site 19 is not in the listing."
+  },
+  "232830": {
+   "name": "GRASSHOPPER FLAT",
+   "map": "RIDB Print Facility Map",
+   "mapKind": "Forest Service sketch, numbered",
+   "action": "compared",
+   "call": "hold",
+   "minutes": 5,
+   "note": "The map shows loop 1's west lane past 016 to 025, but it is under full canopy on the photo, so it can't be traced; 017's place on the map is by the shore, which doesn't settle a pad."
+  },
+  "231907": {
+   "name": "LUCERNE CAMPGROUND",
+   "map": "RIDB Print Facility Map",
+   "mapKind": "sketch",
+   "action": "looked",
+   "call": "hold",
+   "minutes": 4,
+   "note": "The lanes are crisp on the photo; what is missing is a replace trace of six dense pull-through webs, a photo job for the review page's tracing tool. The park map adds nothing the photo doesn't show."
+  },
+  "232909": {
+   "name": "CRANE VALLEY",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71719_CRVA.pdf",
+   "mapKind": "hand sketch of the group loop, not to scale",
+   "action": "looked",
+   "call": "hold",
+   "minutes": 4,
+   "note": "The sketch puts the group sites around a loop much larger than the map's 136 m frame, under trees; it can't place them to a pad."
+  },
+  "232637": {
+   "name": "MCCOWN VALLEY",
+   "map": "RIDB Print Facility Map (text layer)",
+   "mapKind": "USACE map, text-layer fit median 7.6 m (63 of 105 within 15 m)",
+   "action": "overlaid",
+   "call": "hold",
+   "minutes": 6,
+   "note": "066 to 075 are numbers spread over an open horse-camp lot on the map, with no pads to tie them to; the north lanes past 016 to 054 are still undrawn."
+  },
+  "232817": {
+   "name": "MAMMOTH POOL",
+   "map": "RIDB Print Facility Map",
+   "mapKind": "Forest Service sketch, two loops with numbered spurs",
+   "action": "looked",
+   "call": "hold",
+   "minutes": 8,
+   "note": "The photo shows a two-loop lane system 100 to 200 m north-west of RIDB's points, shaped like the sketch's, but with no spurs or pads on it (the area burned in 2020), so no site can be tied to a pad."
+  },
+  "10216501": {
+   "name": "Westwater Campground",
+   "map": "https://www.blm.gov/sites/blm.gov/files/docs/2021-06/Westwater%20River%20Recreation.pdf",
+   "mapKind": "river recreation map at 1:50,000, no campground plan",
+   "action": "none",
+   "call": "hold",
+   "minutes": 2,
+   "note": "Not a campground map."
+  }
+ },
+ "found": {
+  "232507": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234039": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74045_MANL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251431": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70855_B855.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232448": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232593": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71187_GUNT.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232489": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Campground Map with Max Site Lengths",
+     "url": "https://cdn.recreation.gov/public/2023/12/14/22/56/232489_8e4ca9b5-5979-4ee7-92ad-d80f0853b79e.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 87,
+    "matched": 75,
+    "within15m": 34,
+    "medianM": 9.4
+   }
+  },
+  "234674": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Seawall Campground Map",
+     "url": "https://cdn.recreation.gov/public/2022/05/29/15/24/234674_cac3a494-6c81-4296-9c21-7271e7493070.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 178,
+    "matched": 178,
+    "within15m": 160,
+    "medianM": 8.1
+   }
+  },
+  "232607": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234060": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232727": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231980": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Diamond Lake Campground Site Map",
+     "url": "https://cdn.recreation.gov/public/2024/05/23/18/16/231980_6aff8176-6e68-405b-8329-74dcb6797bbd.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 226,
+    "matched": 226,
+    "within15m": 139,
+    "medianM": 0.6
+   }
+  },
+  "10028875": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233420": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73073_BAIP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 215,
+    "matched": 212,
+    "within15m": 72,
+    "medianM": 10.2
+   }
+  },
+  "232615": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71239_KEND.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 108,
+    "matched": 107,
+    "within15m": 34,
+    "medianM": 6.4
+   }
+  },
+  "233700": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.nwk.usace.army.mil/Locations/District-Lakes/Clinton-Lake/Maps-Brochures/",
+     "http": "403",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "232541": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232037": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70258_DOGW.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232567": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Dam Site Park Map",
+     "url": "https://cdn.recreation.gov/public/2021/01/13/20/55/232567_5a7d4f12-c887-4680-afa2-5dbf8221e52a.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 211,
+    "matched": 211,
+    "within15m": 39,
+    "medianM": 7.8
+   }
+  },
+  "232673": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "256367": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233613": {
+   "found": true,
+   "maps": [
+    {
+     "title": "South Sandusky Campground Map",
+     "url": "https://cdn.recreation.gov/public/2024/03/26/13/45/233613_ca12a6ad-5d81-4b40-b011-fbdac67c033e.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233408": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232194": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232613": {
+   "found": true,
+   "maps": [
+    {
+     "title": "John F. Kennedy Park Map",
+     "url": "https://cdn.recreation.gov/public/2021/01/14/14/01/232613_f67832d6-cf44-4de5-a26b-96a60b451819.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 67,
+    "matched": 67,
+    "within15m": 21,
+    "medianM": 8.5
+   }
+  },
+  "249981": {
+   "found": false,
+   "maps": [
+    {
+     "title": "National Geographic Map for Purchase",
+     "url": "https://www.jnpa.com/prod-699-1-1085-454/map-voyageurs-national-park.htm",
+     "http": "not",
+     "file": ""
+    }
+   ]
+  },
+  "233597": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233472": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Park Brochure and Map ",
+     "url": "https://www.mvp.usace.army.mil/Portals/57/docs/Public%20Affairs/Brochure/Recreation/2021_Cross_Lake_Brochure_Web.pdf?ver=9L8Nk35oxDhRH-TvrNY9TQ%3d%3d",
+     "http": "403",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "251434": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/125541_E541.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 83,
+    "matched": 80,
+    "within15m": 26,
+    "medianM": 10.0
+   }
+  },
+  "232553": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "253730": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233556": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232715": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2026/04/13/18/43/232715_704c6550-76f4-4d46-aae0-a716f4ce4b12.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 150,
+    "matched": 147,
+    "within15m": 29,
+    "medianM": 10.2
+   }
+  },
+  "233539": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233651": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73445_THOS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232696": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232056": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "255201": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233518": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232730": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2026/04/13/18/48/232730_85d0d92c-b7d8-42a0-9493-21e4c98035e9.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 72,
+    "matched": 72,
+    "within15m": 28,
+    "medianM": 8.4
+   }
+  },
+  "234130": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232138": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233099": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232606": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71210_HOL1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233671": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73473_WEST.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232752": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232735": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Printable Map",
+     "url": "https://cdn.recreation.gov/public/2019/12/13/15/06/232735_33be3971-9dda-4d70-a44d-ee524939deed.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232781": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71547_HULA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233703": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73533_BURW.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 119,
+    "matched": 119,
+    "within15m": 34,
+    "medianM": 8.7
+   }
+  },
+  "232815": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232782": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71548_PRCS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233489": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Fort Peck Lake Map (PDF)",
+     "url": "https://www.nwo.usace.army.mil/Portals/23/siteimages/recreation/FtPeck.pdf",
+     "http": "403",
+     "file": "HTML document"
+    },
+    {
+     "title": "Fort Peck Vicinity Map",
+     "url": "https://cdn.recreation.gov/public/2020/03/27/13/11/233489_c792db92-41fd-4bc9-be41-0e4778be36c8.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234156": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74186_BUTL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 78,
+    "matched": 78,
+    "within15m": 22,
+    "medianM": 10.0
+   }
+  },
+  "233434": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232595": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233687": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73500_GOPO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233877": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73799_LAWI.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10227416": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233467": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73135_COTO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232193": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70467_CANY.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234287": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232574": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233643": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232742": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10083831": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232821": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233697": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/02/12/16/20/233697_c700b562-b2b3-4587-ab52-bf383fe856bb.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10083845": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232539": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "250032": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/116439_C439.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232699": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71407_SANC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 72,
+    "matched": 72,
+    "within15m": 34,
+    "medianM": 7.3
+   }
+  },
+  "232743": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71500_WHITT.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232271": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70567_SHEC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233532": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234590": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75484_MGTP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232637": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71286_MCCO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 105,
+    "matched": 105,
+    "within15m": 63,
+    "medianM": 7.6
+   }
+  },
+  "232669": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71349_PICK.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "231990": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.dropbox.com/s/oq3o03sf3z2hh62/Clear%20Creek%20Recreation%20Area%20Map.pdf?dl=0",
+     "http": "200",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "233510": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Eau Galle Recreation Area: Directions and Map",
+     "url": "https://www.mvp.usace.army.mil/Portals/57/docs/Recreation/maps/MapandDirections-2007.pdf?ver=2013-01-31-184500-830",
+     "http": "403",
+     "file": "HTML document"
+    },
+    {
+     "title": "Eau Galle Recreation Area: Equestrian Trail Map",
+     "url": "https://www.mvp.usace.army.mil/Portals/57/docs/Public%20Affairs/Brochure/Recreation/Equestrian%20and%20Hiking%20trails-2015.pdf?ver=2015-07-23-172005-593",
+     "http": "403",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "232213": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232684": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232677": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71362_POOK.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 78,
+    "matched": 40,
+    "within15m": 10,
+    "medianM": 6.8
+   }
+  },
+  "233692": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233545": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234040": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74046_SULS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232127": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232802": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233616": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73384_SBRA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232513": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71005_AMI1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233830": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73735_OLDS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233535": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73246_LEEL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233911": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73840_BADL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233910": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232088": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "119140": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232528": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71040_BLUB.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232515": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233412": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232547": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233284": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.nps.gov/grsm/planyourvisit/upload/Cataloochee_Campground_Map-2.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 27,
+    "matched": 27,
+    "within15m": 25,
+    "medianM": 5.6
+   }
+  },
+  "232430": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232651": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.swf-wc.usace.army.mil/navarro/maps/02_NM%20Oak%20Park.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232634": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231907": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70093_LUCE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233439": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232801": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71578_SPCO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232284": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70583_ROSE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10156125": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233431": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "240242": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234362": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75227_RATC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10040047": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/22/58/10040047_fc7b4f82-2df6-4a28-9317-9226635467e8.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 55,
+    "matched": 44,
+    "within15m": 37,
+    "medianM": 6.4
+   }
+  },
+  "256932": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233390": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10207636": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.nps.gov/grsm/planyourvisit/upload/Look_Rock_Campground_Map-2.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 62,
+    "matched": 52,
+    "within15m": 15,
+    "medianM": 5.0
+   }
+  },
+  "250036": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/117489_A489.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234794": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/113789_C789.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232568": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234628": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234526": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233493": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251365": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/124990_H990.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10044710": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Atwell Mill Campground Map",
+     "url": "https://www.nps.gov/seki/planyourvisit/upload/atwell_mill2.pdf",
+     "http": "404",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "232722": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71457_TOWN.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232423": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.dropbox.com/s/42vlrbdsumzix9a/Corinth%20Recreation%20Area%20Map.pdf?dl=0",
+     "http": "200",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "251865": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Campground Map",
+     "url": "https://www.nps.gov/apis/planyourvisit/maps.htm",
+     "http": "200",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "251938": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/ThunderRock-251938.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 38,
+    "matched": 37,
+    "within15m": 32,
+    "medianM": 8.1
+   }
+  },
+  "234648": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/79060_VACA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "250031": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Hyatt Lake Campground Map",
+     "url": "https://cdn.recreation.gov/public/2021/10/04/20/59/250031_70a97a9c-603b-43bf-92a6-bc70eb7fffbf.pdf",
+     "http": "200",
+     "file": "PDF document"
+    },
+    {
+     "title": "Print Facility Map",
+     "url": "/webphotos/facilitymaps/151325_HLRA.jpg",
+     "http": "not",
+     "file": ""
+    }
+   ]
+  },
+  "251580": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/13/32/251580_d6064078-a715-47c0-8c19-2b856cf0d59d.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233635": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234228": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10218892": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10119505": {
+   "found": true,
+   "maps": [
+    {
+     "title": "H\u014dlua Wilderness Tent Area Map",
+     "url": "https://cdn.recreation.gov/public/2021/04/14/20/21/10119505_36245a37-cf0f-4510-9374-95793f0aea2a.pdf",
+     "http": "200",
+     "file": "PDF document"
+    },
+    {
+     "title": "Palik\u016b Wilderness Tent Area Map",
+     "url": "https://cdn.recreation.gov/public/2021/04/14/20/21/10119505_c333f921-1b29-4d06-bbd2-e88333669eb3.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234086": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74098_BCRK.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232562": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Printable Map",
+     "url": "https://cdn.recreation.gov/public/2019/12/13/14/48/232562_24335e52-3c12-44e3-8942-3b3fc21033b9.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 36,
+    "matched": 36,
+    "within15m": 36,
+    "medianM": 8.5
+   }
+  },
+  "232698": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231962": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70166_MCGI.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "246852": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251548": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/123941_D941.pdf",
+     "http": "200",
+     "file": "PDF document"
+    },
+    {
+     "title": "Thiesen View Campground Map",
+     "url": "https://cdn.recreation.gov/public/2020/06/15/18/35/251548_61beafe0-82bf-4011-8679-5fa8daaaa448.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 61,
+    "matched": 61,
+    "within15m": 24,
+    "medianM": 10.1
+   }
+  },
+  "233571": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233885": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73813_SUTT.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234756": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/110533_D533.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232747": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Dale Hollow Lake Map and Public Use Guide 2023",
+     "url": "https://cdn.recreation.gov/public/2025/01/30/16/19/232747_af9bb94d-f4a4-4755-8847-999190b969a4.pdf",
+     "http": "200",
+     "file": "PDF document"
+    },
+    {
+     "title": "Accordian Bluff Trail Map",
+     "url": "https://cdm16021.contentdm.oclc.org/digital/collection/p16021coll11/id/35",
+     "http": "403",
+     "file": "HTML document"
+    },
+    {
+     "title": "Willow Grove Campground Map 2025",
+     "url": "https://cdn.recreation.gov/public/2025/02/06/15/46/232747_95aa4fd5-70e0-4be2-830e-2ff5a8d5a594.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 81,
+    "matched": 80,
+    "within15m": 49,
+    "medianM": 7.6
+   }
+  },
+  "233694": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Cove Creek Campground Map",
+     "url": "https://cdn.recreation.gov/public/2025/06/12/22/11/233694_4dc7d5ee-1d62-4afd-b5c8-6b634cb22078.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233117": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233581": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73337_PETT.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232322": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232491": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231935": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70123_LITM.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234575": {
+   "found": true,
+   "maps": [
+    {
+     "title": "2022 Campground Brochure & Map",
+     "url": "https://cdn.recreation.gov/public/2022/02/18/17/21/234575_aa15488a-6979-40a5-8255-5fa1fe4d6c16.pdf",
+     "http": "200",
+     "file": "PDF document"
+    },
+    {
+     "title": "Forest Service Interactive Visitor Map",
+     "url": "https://www.fs.usda.gov/ivm/index.html?minx=-9093142&miny=4419886&maxx=-8506411&maxy=4706372&exploremenu=no",
+     "http": "200",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "251353": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231938": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70128_TIMP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251438": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/127440_G440.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 16,
+    "matched": 15,
+    "within15m": 13,
+    "medianM": 7.7
+   }
+  },
+  "233579": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233500": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "258992": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233415": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233241": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233946": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234114": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74128_BOCA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "252494": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10354715": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233815": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73715_MONL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232611": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233630": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232755": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71516_GOOM.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234501": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Middle%20Fork.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "232849": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71633_CLLA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10288329": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233515": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73211_HOPO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233672": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232089": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70316_REDM.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234072": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232685": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232560": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232018": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Beckler%20River.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "232366": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70757_WOLA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "246864": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Cold Springs Campground Map",
+     "url": "https://www.nps.gov/seki/planyourvisit/upload/Cold_Springs_handout.pdf",
+     "http": "404",
+     "file": ""
+    }
+   ]
+  },
+  "233317": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232113": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Tinkham.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233954": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233891": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CGN%20Map%20Mineral%20Park.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "234110": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233538": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233119": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232892": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71688_IND3.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232120": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Verlot.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233790": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234080": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74092_BREV.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 69,
+    "matched": 69,
+    "within15m": 33,
+    "medianM": 8.9
+   }
+  },
+  "10003362": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251452": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Printable Campground Map",
+     "url": "https://cdn.recreation.gov/public/2026/11/25/19/16/251452_113323de-d044-4e59-8af0-38cb8a197142.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 18,
+    "matched": 9,
+    "within15m": 9,
+    "medianM": 7.3
+   }
+  },
+  "232713": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Sugar Loaf Park Map",
+     "url": "https://cdn.recreation.gov/public/2021/01/14/15/18/232713_8550bcd9-e7f3-4fe5-aba1-39ea559247ed.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 70,
+    "matched": 70,
+    "within15m": 29,
+    "medianM": 8.9
+   }
+  },
+  "233476": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "255135": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Southshore Campground Map",
+     "url": "https://cdn.recreation.gov/public/2025/06/12/22/08/255135_c843c96d-a13d-4d0a-99b6-70ee1c50c7cc.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234783": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251355": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233596": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73358_PRIE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232403": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Olallie Campground Map",
+     "url": "https://cdn.recreation.gov/public/2025/06/12/22/34/232403_138b5970-f1c7-4fae-845b-9f9dd066c51e.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "273821": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.nps.gov/grsm/planyourvisit/upload/Big_Creek_Campground_Map-2.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "10075391": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/11/12/23/08/10075391_33424d5a-c646-4062-bd01-2e0378019a4b.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "231998": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70210_ONEG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "273352": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Map of Campground",
+     "url": "https://usfs.box.com/s/n24hic5jw67sa94myvhqduk0o1flq20x",
+     "http": "404",
+     "file": "HTML document"
+    }
+   ]
+  },
+  "232862": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71648_PACR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233828": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10296828": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232830": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Grasshopper Flats Campground Map ",
+     "url": "https://cdn.recreation.gov/public/2021/04/03/02/40/232830_1a96b166-12b8-4a87-85ff-cd95fe533ad8.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233446": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232024": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2021/06/30/19/49/232024_d5010556-7c7b-4249-a136-2314f2c1f8b9.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232663": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71330_OUTL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232709": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232096": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CGN%20Map%20Shannon%20Creek.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233464": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73130_COBE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232074": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Money%20Creek.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233281": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72290_PIPT.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10203811": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "272248": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251854": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Current Campsite Map (more up to date than map at bottom of page)",
+     "url": "https://www.nps.gov/cana/planyourvisit/upload/Back-Country-Camping.pdf",
+     "http": "404",
+     "file": ""
+    }
+   ]
+  },
+  "231999": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234485": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75369_BCCG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233343": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72374_CHCG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 29,
+    "matched": 29,
+    "within15m": 25,
+    "medianM": 5.4
+   }
+  },
+  "232703": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Shiloh Park Map",
+     "url": "https://cdn.recreation.gov/public/2021/06/17/19/59/232703_c79623a4-0607-4172-92af-1d7446260404.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 82,
+    "matched": 81,
+    "within15m": 49,
+    "medianM": 6.4
+   }
+  },
+  "10035048": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "250860": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232688": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232870": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71656_CLA1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 44,
+    "matched": 44,
+    "within15m": 22,
+    "medianM": 7.7
+   }
+  },
+  "251577": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/127640_J640.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233533": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232118": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Turlo.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "234135": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74162_FASH.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "267079": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/17/19/267079_3ac4e2be-3c5d-4522-ad7b-0ee6da867d93.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232891": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71679_GOED.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233264": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232873": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233301": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Breitenbush Campground Map",
+     "url": "https://cdn.recreation.gov/public/2025/06/12/22/18/233301_b7116707-51e7-47d4-93c6-f86190ad050a.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 28,
+    "matched": 28,
+    "within15m": 12,
+    "medianM": 9.8
+   }
+  },
+  "234001": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10040547": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233198": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/15/16/29/233198_16cc72ed-a6de-4d8c-b699-76c845aa6950.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "272174": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251364": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/125040_I040.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 25,
+    "matched": 25,
+    "within15m": 11,
+    "medianM": 6.6
+   }
+  },
+  "233442": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234548": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/21/50/234548_f578b851-d242-4deb-9155-784eb372786e.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 16,
+    "matched": 16,
+    "within15m": 14,
+    "medianM": 8.1
+   }
+  },
+  "234643": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/79012_TEPA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 12,
+    "matched": 11,
+    "within15m": 7,
+    "medianM": 6.0
+   }
+  },
+  "232212": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233295": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72305_TCCG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 23,
+    "matched": 23,
+    "within15m": 13,
+    "medianM": 8.6
+   }
+  },
+  "232860": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71646_WALP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233258": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Riverside Campground Map",
+     "url": "https://cdn.recreation.gov/public/2025/06/12/22/28/233258_50c6be86-8a20-459c-b8d0-d3ecbe8d2dbf.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233720": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "272092": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "262754": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232566": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233444": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73107_BUNC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 53,
+    "matched": 53,
+    "within15m": 35,
+    "medianM": 8.0
+   }
+  },
+  "232315": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Troublesome%20Creek.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "234469": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75347_LWSC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232235": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233102": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/RobinsonCreek-232090-233102.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233644": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73431_SUSQ.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233303": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72313_FRYC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10177495": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251616": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Santiam Flats Campground Map",
+     "url": "https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233294": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72304_HRCG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 16,
+    "matched": 16,
+    "within15m": 11,
+    "medianM": 6.5
+   }
+  },
+  "232913": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Lone Rock Campground Map ",
+     "url": "https://cdn.recreation.gov/public/2021/04/03/02/53/232913_408fc498-5660-401e-808c-52bc6797f26b.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251008": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72486_CSCS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232107": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70336_STUM.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "231864": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70040_BIGL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232009": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70224_LAWV.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "122490": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Ice Cap Campground Map",
+     "url": "https://cdn.recreation.gov/public/2025/06/10/15/08/122490_d919464a-4b2f-4814-b7ce-d6a475051b49.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "231849": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70024_ASGL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10047182": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232022": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232321": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/17/59/232321_a17dd36d-fc37-4740-b8f7-6650c0a7c2b9.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 44,
+    "matched": 42,
+    "within15m": 35,
+    "medianM": 8.0
+   }
+  },
+  "232875": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71663_KASP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232261": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/04/15/51/232261_2214c811-79ce-474e-a010-54bcfef678ea.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 30,
+    "matched": 29,
+    "within15m": 15,
+    "medianM": 9.7
+   }
+  },
+  "234106": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232386": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70790_CRAB.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232676": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10132176": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Ivan Oakes Campground Map",
+     "url": "https://cdn.recreation.gov/public/2021/05/05/21/33/10132176_a3481861-3136-40f5-be4c-27940937347d.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 24,
+    "matched": 24,
+    "within15m": 24,
+    "medianM": 0.5
+   }
+  },
+  "251471": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/124140_F140.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 27,
+    "matched": 27,
+    "within15m": 27,
+    "medianM": 4.4
+   }
+  },
+  "232169": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233363": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232854": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71639_KIN1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 23,
+    "matched": 23,
+    "within15m": 13,
+    "medianM": 6.3
+   }
+  },
+  "251356": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/124890_E890.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234502": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75387_ALDE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234010": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233963": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73917_ROOR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10130532": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231884": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232150": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233865": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Clear%20Creek.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "251538": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/16/01/251538_974d3984-2d3c-435c-84c5-ccbc18c5668c.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251534": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Otter Creek Campground Facility Map-Printable",
+     "url": "https://cdn.recreation.gov/public/2022/12/02/19/45/251534_acadade3-ad26-4726-bc52-25dc141d50b0.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "239417": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232051": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Gold%20Basin%202025.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233215": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/20/05/233215_a5250cd2-f857-45c5-abac-08cc23830b8e.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10122789": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231906": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70092_HIDE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233973": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234196": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233277": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10052638": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Redbud Bay Site Map",
+     "url": "https://cdn.recreation.gov/public/2020/06/30/14/16/10052638_48946d35-1094-4474-afac-68afbc72717e.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232102": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70330_SPRI.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "267556": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/16/12/57/267556_05e053cc-497f-4ba1-8c45-fe76b438c32a.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "266142": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/19/57/266142_ad95e90c-a0ed-4f7b-bde5-5cca10b877c3.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233964": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73918_BLBE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10124956": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10060948": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234200": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "266139": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/16/12/38/266139_bd92609e-395b-4ff4-8387-77fdb5f4628f.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10003401": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10101324": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234474": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251583": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/130290_K290.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 20,
+    "matched": 19,
+    "within15m": 12,
+    "medianM": 7.3
+   }
+  },
+  "232267": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Red Feather Campground Map",
+     "url": "https://cdn.recreation.gov/public/2024/06/13/23/14/232267_849fb2a7-4754-440a-aee5-64e5cb5776fd.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251567": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/17/07/251567_49fd14c9-b841-4c92-8ffa-68ef15e2a821.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10039887": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/01/30/20/14/10039887_0056f175-2420-4525-93a1-b86440f72f37.pdf",
+     "http": "200",
+     "file": "PDF document"
+    },
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/23/15/10039887_79fe78a3-f0b3-4715-9f6c-343a24389e04.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 10,
+    "matched": 10,
+    "within15m": 7,
+    "medianM": 8.5
+   }
+  },
+  "266141": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/15/19/266141_97670d7e-fba3-4df3-8dc3-bbd5d810d6b5.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "267070": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/17/27/267070_5a3dc86f-f481-4c94-8b92-68ffe390a5e9.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232838": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71621_LSTC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 14,
+    "matched": 14,
+    "within15m": 12,
+    "medianM": 6.1
+   }
+  },
+  "232872": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71658_LIT1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 15,
+    "matched": 15,
+    "within15m": 7,
+    "medianM": 7.6
+   }
+  },
+  "234542": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/18/48/234542_e9d54109-e80f-4c1e-a7b8-3855f31e5776.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 15,
+    "matched": 15,
+    "within15m": 15,
+    "medianM": 5.0
+   }
+  },
+  "232895": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71698_PETE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234535": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/17/44/234535_1d52e4f9-ef81-4c47-844a-f602c122594b.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 16,
+    "matched": 16,
+    "within15m": 15,
+    "medianM": 6.1
+   }
+  },
+  "262756": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251713": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/127940_K940.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232812": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71590_COLL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234549": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/21/57/234549_24cbc9c4-064e-4920-90ae-a1729999d8bd.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 10,
+    "matched": 10,
+    "within15m": 6,
+    "medianM": 8.0
+   }
+  },
+  "251544": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10145521": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "266138": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/17/16/266138_7facced9-3548-4ec7-89b3-38bc8889887c.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "264293": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.nps.gov/acad/images/IAHMap-01.png",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233856": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232857": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71642_ADFO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "272230": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Campground Map",
+     "url": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd647156.pdf",
+     "http": "404",
+     "file": ""
+    }
+   ]
+  },
+  "233217": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/11/54/233217_38d244e6-2f74-4728-a23e-f0160407eab0.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234116": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74130_BOSP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234717": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "267073": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/13/38/267073_5a67bdc9-93b9-4913-838a-48ae53043561.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232795": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234112": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10122722": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233788": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/15/31/233788_07555712-3784-4d95-9f0e-10333d3f2289.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10039993": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234167": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75001_LOSL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232179": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231833": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 13,
+    "matched": 13,
+    "within15m": 8,
+    "medianM": 8.9
+   }
+  },
+  "251449": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/15/48/251449_1f76f5dd-a259-4da9-827d-4062649dcb53.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232894": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71697_PACK.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 36,
+    "matched": 35,
+    "within15m": 16,
+    "medianM": 7.1
+   }
+  },
+  "232217": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234739": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/KitCarson-234739.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233861": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Buck%20Creek%202025.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "234669": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10058090": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Area Map of Jim Wylie:  Sites 47 - 72",
+     "url": "https://cdn.recreation.gov/public/2020/08/11/20/11/10058090_4b95a2e1-416e-4fd8-a5ab-138350994f79.pdf",
+     "http": "200",
+     "file": "PDF document"
+    },
+    {
+     "title": "Area Map of Self Creek:  Sites 1 - 46",
+     "url": "https://cdn.recreation.gov/public/2020/08/11/20/09/10058090_452f5449-6ef7-46c0-9410-0f8ad0f1f025.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232799": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71574_MOSS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232258": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://usfs-public.app.box.com/s/wmwd44d3zi74a1whm9cf7o30v1vmgnys",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "251887": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232318": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70643_CAMS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 38,
+    "matched": 36,
+    "within15m": 13,
+    "medianM": 8.9
+   }
+  },
+  "266140": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Printable Map",
+     "url": "https://cdn.recreation.gov/public/2019/12/13/14/38/266140_a8789d97-38fd-49ea-b3e1-f4832436d611.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233388": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231900": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70085_DEEN.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234729": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/108983_E983.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234537": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/18/15/234537_d18d85da-1421-45f8-b6a2-fceaad1a423f.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 19,
+    "matched": 19,
+    "within15m": 11,
+    "medianM": 6.4
+   }
+  },
+  "232537": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251470": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Whispering Falls Campground Map",
+     "url": "https://cdn.recreation.gov/public/2025/06/12/22/23/251470_9a00690b-493e-4db5-89ff-13a1b0ca0bfc.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 14,
+    "matched": 14,
+    "within15m": 12,
+    "medianM": 6.5
+   }
+  },
+  "231883": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233603": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232141": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233892": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "250046": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/LeighCreek-250046.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 10,
+    "matched": 10,
+    "within15m": 8,
+    "medianM": 5.5
+   }
+  },
+  "234153": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232864": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71650_BGWR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232852": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71637_NOFO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "246520": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234541": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/18/36/234541_c6098761-8b70-4f48-a8e4-5f84b95f800d.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 19,
+    "matched": 18,
+    "within15m": 9,
+    "medianM": 6.2
+   }
+  },
+  "232855": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71640_TOWR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234751": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/110134_F134.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "275092": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10011396": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231963": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Lakes Basin Campsite Map",
+     "url": "https://cdn.recreation.gov/public/2021/03/08/22/23/231963_6fbaca5c-1260-4290-948f-78333fc3fb15.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234194": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232155": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251757": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/BackboneRock-251757.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "273358": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "119240": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232758": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231997": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70209_DEEL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234018": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74019_HECR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "272093": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233263": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10128465": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10216501": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Westwater River Recreation Map",
+     "url": "https://www.blm.gov/sites/blm.gov/files/docs/2021-06/Westwater%20River%20Recreation.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "267080": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Printable Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/15/16/32/267080_4653104d-0977-480a-b7d7-9912521e29bc.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232384": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Campground Brochure & Map",
+     "url": "https://usfs.box.com/s/bwjl9mc03yy40tyu23n4cic63tn37nam",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "267552": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/16/12/48/267552_a240132d-5953-45a4-ac7c-1754356b6b89.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234574": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "275029": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231882": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251939": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "259170": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10363702": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233253": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234731": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/108985_B985.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234028": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233186": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10050235": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232510": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233345": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "259031": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232289": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10169589": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251575": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233141": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232149": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70411_CLUB.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234564": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10238170": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234193": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233308": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "267078": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Printable Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/14/12/54/267078_e034b8ed-d410-4653-b52c-f7e9d53b5fb9.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233949": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73897_PANH.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10040012": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/23/20/10040012_ef95d86c-6ff3-4fbf-8b7b-e90b0b5af70f.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "236991": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/16/03/236991_62444b7f-c1f7-40a8-ae34-2ba10c560e00.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232295": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70603_HEA4.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234008": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251570": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/130190_F190.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 14,
+    "matched": 9,
+    "within15m": 4,
+    "medianM": 5.2
+   }
+  },
+  "251908": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232800": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71575_OKLA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234379": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232325": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233402": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Area Map",
+     "url": "https://cdn.recreation.gov/public/2023/06/05/22/28/233402_f0fe1380-1b04-4f03-b01f-c6289d2f693b.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "272243": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233743": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251963": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233021": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234083": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74095_CARP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 20,
+    "matched": 20,
+    "within15m": 11,
+    "medianM": 9.1
+   }
+  },
+  "233010": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10300370": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233740": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233848": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10048215": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/11/04/15/43/10048215_527621f8-d175-48f6-b5de-b319e6ea0074.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234723": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234691": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10060971": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232939": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232456": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233321": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233769": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73628_GLHU.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 6,
+    "matched": 6,
+    "within15m": 6,
+    "medianM": 8.9
+   }
+  },
+  "234208": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75051_TIMB.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232774": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/Rattin-232774.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 6,
+    "matched": 6,
+    "within15m": 5,
+    "medianM": 5.7
+   }
+  },
+  "273780": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233210": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72113_CLDC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 4,
+    "matched": 4,
+    "within15m": 4,
+    "medianM": 0.0
+   }
+  },
+  "275085": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "249291": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234378": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233342": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72373_PBRG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234790": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/113389_D389.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232828": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Cottonwood Campground Map ",
+     "url": "https://cdn.recreation.gov/public/2021/03/31/01/18/232828_7a558ac4-f693-4499-9bc4-9689740a4602.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234164": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233001": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233347": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234103": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233179": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232945": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232859": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71645_EMIG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233255": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251861": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72498_AIBC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232863": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71649_JOE1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 13,
+    "matched": 13,
+    "within15m": 11,
+    "medianM": 5.5
+   }
+  },
+  "234431": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233850": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73760_WLNR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233023": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234629": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234235": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75085_MCEE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251263": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "267553": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/12/21/267553_3a8759e0-c5a0-4a0a-a59b-5b8c1bf0d1a6.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "269838": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234565": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10236797": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232192": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234092": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234201": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232189": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "266136": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273361": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232151": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234091": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232910": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71720_RECR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232840": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71623_RIVX.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 15,
+    "matched": 15,
+    "within15m": 12,
+    "medianM": 4.8
+   }
+  },
+  "234351": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232293": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234190": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233228": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72136_BYSC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "273346": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234029": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165440": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "274471": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Valley View Campground Site Map",
+     "url": "https://cdn.recreation.gov/public/2022/05/09/10/49/274471_46f4ea81-3fcf-4368-9460-35b3dc4296c3.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234020": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74021_COUG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234734": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233176": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72069_EFGC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232285": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232720": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10300372": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233006": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232596": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 32,
+    "matched": 32,
+    "within15m": 8,
+    "medianM": 8.4
+   }
+  },
+  "233047": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232989": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232503": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234353": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234151": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74180_FRIE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "267557": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/17/12/267557_f697e1aa-c643-4238-836b-88fbbe6cd972.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233145": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234410": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273379": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234350": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "236938": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/11/52/236938_c2e4a181-fe5c-408d-bad8-89d87ed0f328.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232304": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd647159.pdf",
+     "http": "404",
+     "file": ""
+    }
+   ]
+  },
+  "233995": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73952_JARF.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233729": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Horse Camp Map",
+     "url": "https://cdn.recreation.gov/public/2024/06/13/23/20/233729_e5680a32-992d-4eba-a8e2-df9764d1070f.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233040": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233045": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233051": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232850": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71634_RAAB.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233928": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234593": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75487_ROCA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232482": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.nps.gov/grsm/planyourvisit/upload/Cataloochee_Campground_Map-2.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "234377": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273340": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232995": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10132085": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "120990": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232947": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234598": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233052": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234172": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234383": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75248_MCGU.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251714": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273334": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165270": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234098": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234368": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234423": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273333": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10114427": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Queen Lily Campground Map",
+     "url": "https://cdn.recreation.gov/public/2021/03/31/01/05/10114427_a9735047-7ca2-4f56-8563-e0e8f39b41fb.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232455": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232779": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/17/21/232779_3029b17d-a9ec-4f54-8940-87fab4b50f3c.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "231994": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233039": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234129": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233109": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234405": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234585": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233171": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232938": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233038": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233105": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234174": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234268": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234584": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233366": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72401_MGCG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232048": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70269_GATE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234401": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10220609": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "118991": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231951": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233053": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "266137": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/16/10/266137_1f308654-1ab7-47d0-b2b0-d2d253c17d4c.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "273347": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10283369": {
+   "found": false,
+   "maps": [
+    {
+     "title": "BLM Utah Interactive Map",
+     "url": "https://blm-egis.maps.arcgis.com/apps/instant/sidebar/index.html?appid=e84f92a84afb44b1ad7f65984332b4f2",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "232978": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233048": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234609": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10341416": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "237056": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/14/48/237056_38d2b569-8550-4426-bab6-c2dbea3c1050.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251454": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/16/13/08/251454_7d5352fb-6283-4562-8498-f81cb3e00207.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234175": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233256": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234100": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234126": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234335": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234461": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232994": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10008944": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Greenville Campground Map",
+     "url": "https://cdn.recreation.gov/public/2021/06/06/15/15/10008944_1854019d-8372-4e68-97fc-6d53b9f42c99.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "273342": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233385": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10048253": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/11/04/15/45/10048253_d361da76-f4ed-4503-8dd8-ed8697f35799.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10048998": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10322742": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231905": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70090_ARCH.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232053": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/GreenCreekGroup-232053.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233050": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234179": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "253457": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234348": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234006": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "272097": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232687": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232942": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233725": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234743": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/109584_G584.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "264686": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234458": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "272098": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10041495": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Sunset Bay Campground Map and Rules",
+     "url": "https://cdn.recreation.gov/public/2024/10/30/18/50/10041495_ccc37594-c5a6-4cbc-adc3-ea4b36303454.pdf",
+     "http": "200",
+     "file": "PDF document"
+    },
+    {
+     "title": "Sunset Bay Campground Map and Rules",
+     "url": "https://cdn.recreation.gov/public/2024/12/14/22/11/10041495_15598ba8-5322-435c-b801-0f754410ebbf.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 14,
+    "matched": 13,
+    "within15m": 10,
+    "medianM": 3.7
+   }
+  },
+  "232264": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70556_TUNN.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232375": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Wiley%20Creek%20Group.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233046": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233537": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234306": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234784": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/112839_A839.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251903": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232928": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234630": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234289": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/17/09/234289_a0f35571-94cf-42e9-b915-8cec2deddf8c.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251883": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "259345": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233997": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233064": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273355": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233252": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234096": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232951": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10029012": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231983": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233022": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71846_CASK.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232968": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232240": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233049": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10156151": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10317346": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231909": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233212": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72115_D115.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233962": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234450": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234531": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273357": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232975": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233222": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232972": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233916": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73847_CANC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234681": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165195": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165686": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231984": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233068": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273351": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232209": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234554": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75444_CLTR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234608": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233005": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71829_BREI.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233025": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71850_BEEP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233065": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234077": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234632": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75544_SWLK.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10191011": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232822": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71605_LONM.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233058": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233079": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233775": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73635_PINS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234320": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234503": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231893": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233805": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73671_LAIS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233933": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73867_QUAC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234572": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "267072": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/12/27/267072_b3c520ff-f05e-4e3b-8416-f4b0636abe0a.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232946": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232953": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233031": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71856_WENT.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233154": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234284": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234626": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233143": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273353": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233139": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233938": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234498": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233019": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71843_KAHB.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233793": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234184": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232469": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234216": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75064_HROC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "238331": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231937": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70127_THEA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232314": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70637_LONO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233027": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71852_SPUR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233986": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234760": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/110537_B537.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232988": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233004": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71828_CARV.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233078": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233305": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72315_OLRG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233682": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233941": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd1098572.pdf",
+     "http": "404",
+     "file": ""
+    }
+   ]
+  },
+  "233985": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234516": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234627": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232374": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Coal%20Creek%20Group.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "232383": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233062": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233114": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Boardman%20Creek%20Group.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "234781": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/112390_C390.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251836": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251981": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232373": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Esswine%20Group.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "232749": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71506_WINF.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 79,
+    "matched": 79,
+    "within15m": 16,
+    "medianM": 8.1
+   }
+  },
+  "232897": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232922": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232935": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233804": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73670_LAPO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233879": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "238333": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232959": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233041": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233285": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72294_PCOV.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233406": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234218": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75066_REDD.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234400": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231887": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251615": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/130240_K240.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232377": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Tulalip%20Mill%20Site%20Group.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233894": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234211": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd1098579.pdf",
+     "http": "404",
+     "file": ""
+    }
+   ]
+  },
+  "234310": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234780": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/112389_V389.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232246": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232361": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232379": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232944": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233070": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233288": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233979": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234133": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74160_SILG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "231885": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232950": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232290": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233002": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71826_CAFL.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233067": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234732": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/108986_B985.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232898": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232962": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233817": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10064546": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232072": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.fs.usda.gov/sites/nfs/files/r06/mbs/publication/CG%20Map%20Miller%20River%20Group.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233998": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234705": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234720": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/107683_BSGC.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233090": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233095": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233259": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72187_B187.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234148": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/74177_DFGS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232068": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232362": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232407": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233990": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73947_GATW.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232397": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232954": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232993": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71817_SCEA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232996": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71820_PEUR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233097": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273375": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10006208": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232949": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234519": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75404_CGCS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234706": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10276314": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232923": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234678": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232041": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232763": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232937": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234275": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234466": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75344_TICA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "251847": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232929": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232955": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233071": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231955": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231964": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232765": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233094": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233234": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234460": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165535": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233030": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232808": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232926": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232997": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71821_KADK.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233060": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233088": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233224": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233233": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232208": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232331": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232925": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232936": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232961": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233077": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233085": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233087": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232999": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71823_DEVW.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233036": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234000": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10191115": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232927": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233063": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233080": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231966": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70170_BOUG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232921": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232973": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232984": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234530": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273376": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231965": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70169_BLUG.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232351": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70697_GRES.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232979": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233820": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73723_CLCR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233011": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71835_BJOH.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233015": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71839_TOWA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233032": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233054": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233061": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273378": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10075403": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232986": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233035": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233073": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10317439": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233034": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233056": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "251884": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165435": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2026/06/15/17/57/10165435_e372436c-1b5e-41fe-834f-a95aea423075.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232957": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233033": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233081": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231968": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70172_DEER.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232933": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232970": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232971": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165606": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232008": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70223_BLUE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232484": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.nps.gov/grsm/planyourvisit/upload/Horse_Camps_Map-2.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "232509": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232919": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233200": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233732": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.mthigh.com/site/mountain/mountain-info/camping",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "233780": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234524": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75409_JLGR.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10040022": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/23/11/10040022_ee4ccd85-7d70-406b-8e51-6153fab7b0b1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 10,
+    "matched": 10,
+    "within15m": 6,
+    "medianM": 4.8
+   }
+  },
+  "10165155": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232977": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233066": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233086": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234224": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75073_POSO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10165305": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232232": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70513_TINN.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232958": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232964": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233084": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233183": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10158892": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165105": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10314707": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "231957": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70159_PUMI.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232965": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232967": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233044": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233075": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233814": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/73714_NOBP.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 30,
+    "matched": 30,
+    "within15m": 21,
+    "medianM": 9.1
+   }
+  },
+  "233833": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Campground Map",
+     "url": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd1098621.pdf",
+     "http": "404",
+     "file": ""
+    }
+   ]
+  },
+  "272094": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10004932": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10038994": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10047913": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/06/09/19/33/10047913_32951e74-34b3-473c-ad95-588210a90b91.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10077501": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10110742": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Sundew Campground Map ",
+     "url": "https://cdn.recreation.gov/public/2021/03/31/01/15/10110742_36927684-cdbd-49e8-a515-ac5d21966e32.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10114392": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Mill Creek Campground Map",
+     "url": "https://cdn.recreation.gov/public/2021/06/09/18/10/10114392_d439ffb8-6ae3-4478-95ce-81fee57c4a60.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10145639": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165145": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165175": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165200": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165325": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165345": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165360": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165365": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165375": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165430": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165475": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165540": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165631": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165706": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10165721": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10168487": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10191054": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.blm.gov/sites/default/files/documents/files/CBY_SixesRiver_map.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "10191075": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10191100": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10192067": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10192127": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10215904": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10215919": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10221637": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10296998": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10322643": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10325233": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10325252": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10325266": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10341414": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10364920": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10377487": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Ash Flat Campground Map",
+     "url": "https://cdn.recreation.gov/public/2026/02/26/18/40/10377487_e8d7e250-e10e-418f-9e02-e6ab9065b1bc.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10377492": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Boulder Creek Campground Map",
+     "url": "https://cdn.recreation.gov/public/2026/02/26/18/42/10377492_bf78773d-95f2-4c10-b207-81f552cde38f.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10377502": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Clearwater Falls Campground Map",
+     "url": "https://cdn.recreation.gov/public/2026/02/26/18/58/10377502_6f520943-be88-48fd-8fc0-23f347bf7f0f.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10377563": {
+   "found": true,
+   "maps": [
+    {
+     "title": "South Umpqua Falls Campground Map",
+     "url": "https://cdn.recreation.gov/public/2026/02/26/18/48/10377563_bbdd6730-ed4e-4e7d-8c22-6baa0dae4267.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "10377584": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Steamboat Falls Campground Map",
+     "url": "https://cdn.recreation.gov/public/2026/01/20/20/27/10377584_68a0ae49-4284-446e-91ad-87e7d8aa0e2e.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 9,
+    "matched": 8,
+    "within15m": 6,
+    "medianM": 2.9
+   }
+  },
+  "10377600": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10382456": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "10406480": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232043": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/70264_EXCE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232348": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232398": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232460": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://www.nps.gov/seki/planyourvisit/upload/DorstCreekCampground_20130607_ewilliams.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "232465": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232519": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232531": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232578": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232657": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232700": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232790": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71563_LIVO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232803": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71581_JAAS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232804": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71582_MONO.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232817": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71597_MAMM.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232823": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71606_HOLE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232839": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71622_FLI1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232842": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71625_LOCK.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 29,
+    "matched": 29,
+    "within15m": 13,
+    "medianM": 6.3
+   }
+  },
+  "232843": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71626_ARMS.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 11,
+    "matched": 11,
+    "within15m": 10,
+    "medianM": 5.5
+   }
+  },
+  "232847": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71631_ROA1.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 14,
+    "matched": 14,
+    "within15m": 11,
+    "medianM": 7.3
+   }
+  },
+  "232851": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71636_INDH.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 25,
+    "matched": 22,
+    "within15m": 8,
+    "medianM": 3.6
+   }
+  },
+  "232879": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71667_TEXA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232909": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/71719_CRVA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "232969": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "232980": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233043": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233340": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72371_DLTA.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "233437": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233983": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "233988": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234160": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234161": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234321": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234326": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234482": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234543": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2024/12/03/18/54/234543_270359e4-ee27-4a4c-9499-608432134752.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 16,
+    "matched": 16,
+    "within15m": 10,
+    "medianM": 3.7
+   }
+  },
+  "234553": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234620": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/75516_THRE.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "234650": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "234703": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "249982": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map ",
+     "url": "http://cdn.recreation.gov/webphotos/facilitymaps/72462_C462.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ],
+   "textLabels": {
+    "sites": 26,
+    "matched": 26,
+    "within15m": 26,
+    "medianM": 5.5
+   }
+  },
+  "251940": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "252035": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "267076": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Printable Campground Map",
+     "url": "https://cdn.recreation.gov/public/2019/12/13/15/42/267076_26d6c4aa-4e22-4492-9808-3671147f1e10.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "267077": {
+   "found": true,
+   "maps": [
+    {
+     "title": "Print Facility Map",
+     "url": "https://cdn.recreation.gov/public/2020/04/20/15/43/267077_16acee65-f26e-4798-873e-8c747e9b0c5a.pdf",
+     "http": "200",
+     "file": "PDF document"
+    }
+   ]
+  },
+  "272246": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "273309": {
+   "found": false,
+   "maps": [
+    {
+     "title": "Map of Whittaker Creek Recreation Site",
+     "url": "https://www.blm.gov/sites/default/files/documents/files/EUG_WhittakerCreek_map.pdf",
+     "http": "200",
+     "file": ""
+    }
+   ]
+  },
+  "274288": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  },
+  "274721": {
+   "found": false,
+   "why": "no map linked in RIDB (agency pages not searched in this pass)"
+  }
+ }
+}
