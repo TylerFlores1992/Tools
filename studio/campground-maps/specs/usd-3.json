@@ -252,45 +252,6 @@
    "spanM": 946
   },
   {
-   "key": "wy-glendo-whiskey-gulch",
-   "state": "WY",
-   "route": "portal",
-   "name": "Glendo State Park: Custer Cove, Mule Hill, Red Hills, Reno Cove, Sagebrush, Soldier Rock, Whiskey Gulch",
-   "place": 10,
-   "facilities": [
-    {
-     "id": 336,
-     "loop": "Custer Cove"
-    },
-    {
-     "id": 339,
-     "loop": "Mule Hill"
-    },
-    {
-     "id": 340,
-     "loop": "Red Hills"
-    },
-    {
-     "id": 341,
-     "loop": "Reno Cove"
-    },
-    {
-     "id": 342,
-     "loop": "Sagebrush"
-    },
-    {
-     "id": 346,
-     "loop": "Soldier Rock"
-    },
-    {
-     "id": 349,
-     "loop": "Whiskey Gulch"
-    }
-   ],
-   "units": 130,
-   "spanM": 3915
-  },
-  {
    "key": "wy-glendo-sandy-beach-dune",
    "state": "WY",
    "route": "portal",
@@ -341,6 +302,56 @@
    "spanM": 875
   },
   {
+   "key": "wy-glendo-reno-cove",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Custer Cove, Red Hills, Reno Cove, Soldier Rock",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 336,
+     "loop": "Custer Cove"
+    },
+    {
+     "id": 340,
+     "loop": "Red Hills"
+    },
+    {
+     "id": 341,
+     "loop": "Reno Cove"
+    },
+    {
+     "id": 346,
+     "loop": "Soldier Rock"
+    }
+   ],
+   "units": 69,
+   "spanM": 2270
+  },
+  {
+   "key": "wy-glendo-whiskey-gulch",
+   "state": "WY",
+   "route": "portal",
+   "name": "Glendo State Park: Mule Hill, Sagebrush, Whiskey Gulch",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 339,
+     "loop": "Mule Hill"
+    },
+    {
+     "id": 342,
+     "loop": "Sagebrush"
+    },
+    {
+     "id": 349,
+     "loop": "Whiskey Gulch"
+    }
+   ],
+   "units": 61,
+   "spanM": 1920
+  },
+  {
    "key": "wy-glendo-bennett-hill",
    "state": "WY",
    "route": "portal",
@@ -374,7 +385,7 @@
    "key": "wy-guernsey-sandy-beach",
    "state": "WY",
    "route": "portal",
-   "name": "Guernsey State Park: Cottonwood Cove, Sandy Point, Sandy Cove, Sandy Beach, Skyline",
+   "name": "Guernsey State Park: Cottonwood Cove, Sandy Point, Sandy Cove, Sandy Beach",
    "place": 11,
    "facilities": [
     {
@@ -392,20 +403,16 @@
     {
      "id": 363,
      "loop": "Sandy Beach"
-    },
-    {
-     "id": 366,
-     "loop": "Skyline"
     }
    ],
-   "units": 125,
-   "spanM": 3517
+   "units": 113,
+   "spanM": 1168
   },
   {
-   "key": "wy-guernsey-long-canyon",
+   "key": "wy-guernsey-fish-canyon",
    "state": "WY",
    "route": "portal",
-   "name": "Guernsey State Park: Black Canyon Cove Group Sites, Black Canyon Point, Lower Spotted Tail, Red Cloud, Sitting Bull, Fish Canyon, Fish Canyon Cove, Davis Bay, Guernsey Yurt Area, Deadman Group Sites, Long Canyon",
+   "name": "Guernsey State Park: Black Canyon Cove Group Sites, Black Canyon Point, Lower Spotted Tail, Red Cloud, Sitting Bull, Fish Canyon, Fish Canyon Cove, Davis Bay, Guernsey Yurt Area, Deadman Group Sites",
    "place": 11,
    "facilities": [
     {
@@ -447,20 +454,46 @@
     {
      "id": 354,
      "loop": "Deadman Group Sites"
-    },
+    }
+   ],
+   "units": 49,
+   "spanM": 2826
+  },
+  {
+   "key": "wy-guernsey-long-canyon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Guernsey State Park: Long Canyon",
+   "place": 11,
+   "facilities": [
     {
      "id": 359,
      "loop": "Long Canyon"
     }
    ],
-   "units": 76,
-   "spanM": 3426
+   "units": 27,
+   "spanM": 509
   },
   {
-   "key": "wy-keyhole",
+   "key": "wy-guernsey-skyline",
    "state": "WY",
    "route": "portal",
-   "name": "Keyhole State Park",
+   "name": "Guernsey State Park: Skyline",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 366,
+     "loop": "Skyline"
+    }
+   ],
+   "units": 12,
+   "spanM": 155
+  },
+  {
+   "key": "wy-keyhole-cottonwood",
+   "state": "WY",
+   "route": "portal",
+   "name": "Keyhole State Park: Arch Rock, Tatanka, Tatanka Cabins, Pronghorn, Beach Area, Homestead, Cottonwood, Cottonwood Camp Shacks & Treehouse, Rocky Point, Pat's Point",
    "place": 12,
    "facilities": [
     {
@@ -468,52 +501,63 @@
      "loop": "Arch Rock"
     },
     {
-     "id": 369,
-     "loop": "Beach Area"
-    },
-    {
-     "id": 370,
-     "loop": "Cottonwood"
-    },
-    {
-     "id": 371,
-     "loop": "Coulter Bay"
-    },
-    {
-     "id": 372,
-     "loop": "Homestead"
-    },
-    {
-     "id": 373,
-     "loop": "Pat's Point"
-    },
-    {
-     "id": 374,
-     "loop": "Pronghorn"
-    },
-    {
-     "id": 375,
-     "loop": "Rocky Point"
-    },
-    {
      "id": 376,
      "loop": "Tatanka"
-    },
-    {
-     "id": 395,
-     "loop": "Cottonwood Camp Shacks & Treehouse"
     },
     {
      "id": 397,
      "loop": "Tatanka Cabins"
     },
     {
+     "id": 374,
+     "loop": "Pronghorn"
+    },
+    {
+     "id": 369,
+     "loop": "Beach Area"
+    },
+    {
+     "id": 372,
+     "loop": "Homestead"
+    },
+    {
+     "id": 370,
+     "loop": "Cottonwood"
+    },
+    {
+     "id": 395,
+     "loop": "Cottonwood Camp Shacks & Treehouse"
+    },
+    {
+     "id": 375,
+     "loop": "Rocky Point"
+    },
+    {
+     "id": 373,
+     "loop": "Pat's Point"
+    }
+   ],
+   "units": 251,
+   "spanM": 2417
+  },
+  {
+   "key": "wy-keyhole-coulter-bay",
+   "state": "WY",
+   "route": "portal",
+   "name": "Keyhole State Park: Coulter Bay, Coulter Bay Camp Shacks",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 371,
+     "loop": "Coulter Bay"
+    },
+    {
      "id": 410,
      "loop": "Coulter Bay Camp Shacks"
     }
    ],
-   "units": 295,
-   "spanM": 3759
+   "units": 44,
+   "spanM": 1110
   },
   {
    "key": "wy-medicine-lodge",
@@ -1228,10 +1272,10 @@
    "spanM": 298
   },
   {
-   "key": "mo-cuivre-river",
+   "key": "mo-cuivre-river-campground",
    "state": "MO",
    "route": "portal",
-   "name": "Cuivre River State Park",
+   "name": "Cuivre River State Park: Campground",
    "place": 23,
    "facilities": [
     {
@@ -1239,16 +1283,27 @@
      "loop": "Campground"
     },
     {
-     "id": 770,
-     "loop": "Equestrian"
-    },
-    {
      "id": 850,
      "loop": "Campground"
     }
    ],
-   "units": 107,
-   "spanM": 3149
+   "units": 94,
+   "spanM": 799
+  },
+  {
+   "key": "mo-cuivre-river-equestrian",
+   "state": "MO",
+   "route": "portal",
+   "name": "Cuivre River State Park: Equestrian",
+   "place": 23,
+   "facilities": [
+    {
+     "id": 770,
+     "loop": "Equestrian"
+    }
+   ],
+   "units": 13,
+   "spanM": 141
   },
   {
    "key": "mo-dr-edmund-a-babler",
@@ -1661,16 +1716,31 @@
    "spanM": 282
   },
   {
-   "key": "mo-sam-a-baker",
+   "key": "mo-sam-a-baker-campground-1",
    "state": "MO",
    "route": "portal",
-   "name": "Sam A. Baker State Park",
+   "name": "Sam A. Baker State Park: Campground 1",
    "place": 79,
    "facilities": [
     {
      "id": 820,
      "loop": "Campground 1"
     },
+    {
+     "id": 858,
+     "loop": "Campground 1"
+    }
+   ],
+   "units": 97,
+   "spanM": 453
+  },
+  {
+   "key": "mo-sam-a-baker-campground-2",
+   "state": "MO",
+   "route": "portal",
+   "name": "Sam A. Baker State Park: Campground 2, Equestrian",
+   "place": 79,
+   "facilities": [
     {
      "id": 821,
      "loop": "Campground 2"
@@ -1680,16 +1750,12 @@
      "loop": "Equestrian"
     },
     {
-     "id": 858,
-     "loop": "Campground 1"
-    },
-    {
      "id": 859,
      "loop": "Campground 2"
     }
    ],
-   "units": 194,
-   "spanM": 3389
+   "units": 97,
+   "spanM": 1519
   },
   {
    "key": "mo-st-francois",

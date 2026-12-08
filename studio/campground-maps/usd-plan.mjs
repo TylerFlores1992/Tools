@@ -16,8 +16,9 @@ export const NOT_OVERNIGHT = /shelter|pavilion|day.?use|picnic|ramada|wedding|pa
 /** FacilityBehaviourType: 2 weddings/rentals, 3 day use, 4 rentals (read off the lists, 2026-12-08). */
 const NOT_OVERNIGHT_TYPE = new Set([2, 3, 4]);
 const NOT_DRAWN = /shelter|pavilion|day.?use|parking|hike.?in|boat.?in|backpack|wedding|hunt|stall|banquet|meeting|amphithea/i;
-/** One map's sites must fit this box (m); the frame adds a margin and stops at 5 km (build.mjs). */
-export const ONE_MAP_M = 4000;
+/** One map's sites fit this box (m). The frame stops at 5 km (build.mjs), but a 3.6 km map of two
+    corners and empty land between (Guernsey, first try) is no use to a camper: 3 km. */
+export const ONE_MAP_M = 3000;
 /** Areas closer than this (nearest sites, m) stay on one map when the park is split. */
 const LINK_M = 1500;
 
@@ -46,9 +47,9 @@ export function clusterAreas(areas, link = LINK_M) {
   return [...groups.values()];
 }
 
-/** Merge the two nearest groups while their sites still fit one map: fewer, fuller maps than one
-    an area. Pure, tested. */
-export function mergeWhileFits(groups, max = ONE_MAP_M) {
+/** Merge the two nearest groups (nearest sites within `link`) while their sites still fit one
+    map: an over-wide cluster cut into its areas is put back together in pieces. Pure, tested. */
+export function mergeWhileFits(groups, max = ONE_MAP_M, link = LINK_M) {
   const gs = groups.map((g) => [...g]);
   const near = (a, b) => Math.min(...a.flatMap((x) => x.pts).flatMap((p) => b.flatMap((y) => y.pts).map((q) => dist(p, q))));
   for (;;) {
@@ -57,7 +58,7 @@ export function mergeWhileFits(groups, max = ONE_MAP_M) {
       for (let j = i + 1; j < gs.length; j++) {
         if (boxM([...gs[i], ...gs[j]].flatMap((a) => a.pts)) > max) continue;
         const d = near(gs[i], gs[j]);
-        if (!best || d < best.d) best = { i, j, d };
+        if (d <= link && (!best || d < best.d)) best = { i, j, d };
       }
     if (!best) return gs;
     gs[best.i].push(...gs[best.j]);

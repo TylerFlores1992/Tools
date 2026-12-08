@@ -112,6 +112,7 @@ const area = (id: number, lon: number) => ({ id, pts: [[lon, 43], [lon + 0.0005,
 test("areas whose sites are near each other share a map; far ones don't", () => {
   const groups = clusterAreas([area(1, -105), area(2, -104.988), area(3, -104.94)]);
   assert.deepEqual(groups.map((g: { id: number }[]) => g.map((a) => a.id).sort()), [[1, 2], [3]]);
-  assert.equal(mergeWhileFits(groups, 6000).length, 1);
-  assert.equal(mergeWhileFits(groups, 4000).length, 2);
+  assert.equal(mergeWhileFits(groups, 6000, 5000).length, 1);
+  assert.equal(mergeWhileFits(groups, 4000, 5000).length, 2, "the box limit stops a merge");
+  assert.equal(mergeWhileFits(groups, 6000).length, 2, "groups 3.9 km apart stay apart");
 });
