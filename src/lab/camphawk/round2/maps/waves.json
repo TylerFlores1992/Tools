@@ -3769,6 +3769,23 @@
     "10192027",
     "10192142"
    ]
+  },
+  {
+   "wave": 42,
+   "built": "2026-12-08",
+   "count": 2,
+   "summary": {
+    "ready": 0,
+    "review": 2,
+    "notDrawn": 0,
+    "failed": 0
+   },
+   "order": "Watched on CampHawk (read 2026-11-22) with no map, outside the population rule (under 90% of sites with a point): Willow Creek Horse Camp (8 of 9) and Kelty Meadow (7 of 15). Sites with no point are listed, never guessed.",
+   "export": "RIDB full export, 2026-12-07",
+   "ids": [
+    "231843",
+    "232880"
+   ]
   }
  ]
 }
