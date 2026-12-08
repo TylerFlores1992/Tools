@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "about": "Round 48a: hand tracing from lidar and photo (owner approved, 2026-12-08; branch maps/r48-trace). Maps whose lanes show plainly and careful tracing decides. Proposed calls only; the owner decides. Lanes were read off 5 m grids with a helper that follows the centre of the band in the lidar intensity (the band's skeleton between hand-picked areas, pieces dropped by hand where they were parking edges or pad spurs), then every lane checked over the picture after the rebuild.",
+ "on": "2026-12-08",
+ "by": "Claude (r48-trace)",
+ "maps": {
+  "usd-il-giant-city": {
+   "name": "Giant City State Park (family campground)",
+   "was": "approved (usable)",
+   "call": "improved",
+   "traced": "56 lanes over the 2025 lidar intensity (cached frame .cache/pointcloud/ridb-pm-giant-family; IL_22County_5_D25, QL1, 17 ground points per m2)",
+   "check": "Rebuilt and overlaid on the intensity: every traced lane on its band (median 0.2-0.5 m from the band centre, the worst vertices 2.5-4 m, at junctions); sites 001-085 each beside a lane.",
+   "note": "Every lane of the family campground is now drawn: the 001-010 loop, the web of pull-throughs 011-033, the 034-047 ladder, the 048-065 loop and the 068-085 loop. The campground road itself stays Census TIGER's, along the west edge of its band (4-9 m from the centre), as approved; the lanes are joined to it. Tent area (T-01 to T-14) and the other areas are outside the lidar frame and unchanged.",
+   "minutes": 70
+  }
+ }
+}
