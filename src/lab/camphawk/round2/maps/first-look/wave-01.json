@@ -354,7 +354,7 @@
   },
   "232727": {
    "call": "hold",
-   "note": "The north point (001 to 024) and the south cluster (069 to 101) have no roads drawn, and under the spring canopy no lane shows clearly enough to trace. Only the middle loop is drawn."
+   "note": "Lidar round (2026-12-08): the 2020 lidar intensity (1.4 ground points per m², sparse) shows dark lane lines in both undrawn groups, the north point (001 to 024: a lane from the main road up past 020 to the loop at the tip, and the loops by 001 to 005) and the south cluster (069 to 101). A candidate for the review page's tracing tool over the lidar; not traced here. Still held."
   },
   "233683": {
    "call": "good",
