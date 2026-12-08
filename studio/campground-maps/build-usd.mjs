@@ -1,0 +1,96 @@
+// Builds a state park's campground map from its UseDirect booking portal's own unit positions
+// (FL, IL, MO, NV, WY: each unit's latitude and longitude, in the portal's unit list), with the
+// same layers, road pick, traces and automatic check as a Recreation.gov map (build.mjs
+// buildRidbMap: the portal's units stand in for RIDB's campsite rows).
+//
+//   NODE_USE_ENV_PROXY=1 OSM_FROM=api node studio/campground-maps/build-usd.mjs <spec.json> [key…]
+//   → public/private/camphawk/maps/usd-<key>.json, and the spec's results printed
+//
+// spec (studio/campground-maps/specs/usd-1.json):
+//   { "night": "2027-01-07", "campgrounds": [{ "key": "fl-anastasia", "state": "FL", "name": "Anastasia State Park",
+//       "facilities": [{ "id": 4, "loop": "Loop AWNG" }, …], "skip": "optional regex of unit names not drawn" }] }
+//
+// Source: the state's own data (the owner, 2026-12-08: state and federal agencies' data and maps
+// may be used; credited by name on the map). Arizona (pixel positions on a picture: georef.mjs) and
+// Virginia (no unit list from here) are not built by this script.
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { buildRidbMap } from "./build.mjs";
+import { PORTALS, placedUnits, units } from "./usd.mjs";
+
+/** Units that are not campsites a camper books for the night, or that sit away from the roads. */
+const NOT_DRAWN = /shelter|pavilion|day.?use|parking|hike.?in|boat.?in|backpack|wedding|hunt|stall|banquet|meeting|amphithea/i;
+
+/** Turn the portal's units into the rows buildRidbMap reads (RIDB's column names). Pure, tested. */
+export function ridbRowsOf(id, list) {
+  return list.map((u) => ({
+    FacilityID: id,
+    CampsiteID: `${id}:${u.id}`,
+    CampsiteName: u.code,
+    CampsiteType: u.type.toUpperCase(),
+    TypeOfUse: "Overnight",
+    CampsiteAccessible: u.ada ? "true" : "false",
+    CampsiteLatitude: u.at ? String(u.at[1]) : "0",
+    CampsiteLongitude: u.at ? String(u.at[0]) : "0",
+  }));
+}
+
+/** The credits line: the state's portal named for the sites, the rest as buildRidbMap wrote it. */
+export function usdCredits(credits, portalName, site) {
+  return credits.replace(/^Drawn by CampHawk\. Sites: Recreation\.gov \(RIDB, CC BY 4\.0\)/, `Drawn by CampHawk. Sites: ${portalName} (${site})`);
+}
+
+export async function buildUsdMap(cg, night) {
+  const p = PORTALS[cg.state];
+  const skip = cg.skip ? new RegExp(cg.skip, "i") : null;
+  const all = [], loops = new Map(), notDrawn = [];
+  for (const f of cg.facilities) {
+    const { units: list } = await units(cg.state, f.id, night);
+    if (!list.length) throw new Error(`${cg.state} facility ${f.id} has no units`);
+    for (const u of list) {
+      if (NOT_DRAWN.test(u.name) || skip?.test(u.name)) { notDrawn.push(u.name); continue; }
+      all.push(u);
+      loops.set(u.id, f.loop);
+    }
+  }
+  const { placed, stackedOn } = placedUnits(all);
+  const placedIds = new Set(placed.map((u) => u.id));
+  const id = `usd-${cg.key}`;
+  const list = all.map((u) => ({ ...u, at: placedIds.has(u.id) ? u.at : null }));
+  // Two loops selling the same number would be one name on the map: say so rather than guess.
+  const seen = new Map();
+  for (const u of list) seen.set(u.code, (seen.get(u.code) ?? 0) + 1);
+  const repeated = [...seen].filter(([, n]) => n > 1).map(([c]) => c);
+  const ridb = {
+    facilities: new Map([[id, { FacilityName: cg.name, FacilityDescription: "", OrgFacilityID: "" }]]),
+    sites: new Map([[id, ridbRowsOf(id, list)]]),
+    attrs: new Map(list.filter((u) => u.vehicleFt).map((u) => [`${id}:${u.id}`, { "Max Vehicle Length": String(u.vehicleFt) }])),
+  };
+  const { map, qa } = await buildRidbMap(ridb, id, { name: cg.name, agency: p.name, state: cg.state, split: cg.split });
+  const loopOf = new Map(list.map((u) => [u.code, loops.get(u.id)]));
+  map.kind = "usedirect";
+  map.agency = p.name;
+  map.source = { ridbExport: "", portal: `${p.name} booking site (${p.site}), unit list read ${new Date().toISOString().slice(0, 10)}`, built: map.source.built };
+  map.credits = usdCredits(map.credits, p.name, p.site);
+  map.sites = map.sites.map((s) => ({ ...s, loop: loopOf.get(s.name) }));
+  map.review = { notDrawnUnits: notDrawn, stackedUnits: stackedOn, repeatedNumbers: repeated };
+  return { map, qa };
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const [specFile, ...keys] = process.argv.slice(2);
+  const spec = JSON.parse(readFileSync(specFile, "utf8"));
+  const OUT = join(import.meta.dirname, "../../public/private/camphawk/maps");
+  mkdirSync(OUT, { recursive: true });
+  for (const cg of spec.campgrounds.filter((c) => c.route === "portal" && (!keys.length || keys.includes(c.key)))) {
+    const t0 = Date.now();
+    try {
+      const { map, qa } = await buildUsdMap(cg, spec.night);
+      writeFileSync(join(OUT, `usd-${cg.key}.json`), JSON.stringify(map) + "\n");
+      const unplaced = map.sites.filter((s) => !s.at).length;
+      console.log(`usd-${cg.key}: ${map.sites.length} units, ${unplaced} unplaced, ${map.review.notDrawnUnits.length} not drawn, repeated ${map.review.repeatedNumbers.join(",") || "none"}; roads ${map.sources.roads} (${map.sources.roadPick.why}); frame ${map.frame.w}x${map.frame.h} m; QA ${qa.verdict}${qa.reasons.length ? ": " + qa.reasons.map((r) => r.text).join("; ") : ""} (${Math.round((Date.now() - t0) / 1000)} s)`);
+    } catch (e) {
+      console.log(`usd-${cg.key}: FAILED ${e.message}`);
+    }
+  }
+}
