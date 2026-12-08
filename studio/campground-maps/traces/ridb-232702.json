@@ -68,30 +68,6 @@
   {
    "coords": [
     [
-     -86.5734696,
-     36.1352722
-    ],
-    [
-     -86.5734884,
-     36.1352992
-    ],
-    [
-     -86.5735807,
-     36.1353443
-    ],
-    [
-     -86.5736473,
-     36.1353668
-    ],
-    [
-     -86.5737229,
-     36.1353731
-    ]
-   ]
-  },
-  {
-   "coords": [
-    [
      -86.5735251,
      36.13447
     ],
@@ -204,22 +180,6 @@
   {
    "coords": [
     [
-     -86.5724696,
-     36.1352992
-    ],
-    [
-     -86.572434,
-     36.1353145
-    ],
-    [
-     -86.5723762,
-     36.1354236
-    ]
-   ]
-  },
-  {
-   "coords": [
-    [
      -86.5745251,
      36.1326132
     ],
@@ -300,22 +260,6 @@
   {
    "coords": [
     [
-     -86.5740807,
-     36.1334244
-    ],
-    [
-     -86.574054,
-     36.1334488
-    ],
-    [
-     -86.5738751,
-     36.1334975
-    ]
-   ]
-  },
-  {
-   "coords": [
-    [
      -86.5743696,
      36.1328746
     ],
@@ -384,22 +328,6 @@
   {
    "coords": [
     [
-     -86.5728029,
-     36.1326763
-    ],
-    [
-     -86.572644,
-     36.1326763
-    ],
-    [
-     -86.5725696,
-     36.1326403
-    ]
-   ]
-  },
-  {
-   "coords": [
-    [
      -86.5727473,
      36.1320634
     ],
@@ -412,28 +340,8 @@
      36.1319246
     ]
    ]
-  },
-  {
-   "coords": [
-    [
-     -86.5728696,
-     36.1324961
-    ],
-    [
-     -86.5729162,
-     36.132497
-    ],
-    [
-     -86.5729684,
-     36.1324555
-    ],
-    [
-     -86.5730518,
-     36.132414
-    ]
-   ]
   }
  ],
  "points": [],
- "note": "Seven Points pull-in lanes traced over the 2022 USGS 3DEP lidar intensity and relief (13 ground points per m2): the spurs to 15, 13, 20, 22, 21 and 23 (west), 01, 03, 07, 10, 28, 30, 31, 32, 33, 34, 35, 49, 54, 55 and 58, the inner arc by 18 and the lane west below 23. Left out: spurs too faint to place in either layer (to 04, 05, 06, 08, 09, 11, 12, 14, 25, 27, 29, 36 to 48, 50 to 53, 56, 57, 59), the parallel lane east of the road by 57, and the divided road and parking west of 26."
+ "note": "Seven Points pull-in lanes traced over the 2022 USGS 3DEP lidar intensity, with the relief for 01, 03 and 10 (13 ground points per m2): the spurs to 15, 20, 22, 21 and 23 (west), 01, 03, 10, 30, 31, 32, 33, 34, 35, 49 and 58, the inner arc by 18 and the lane west below 23. Left out: spurs too faint to place in either layer (to 04 to 09, 11 to 14, 25 to 29, 36 to 48, 50 to 57, 59), the parallel lane east of the road by 57, and the divided road and parking west of 26."
 }

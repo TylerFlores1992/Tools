@@ -144,8 +144,8 @@
   {
    "coords": [
     [
-     -85.1483654,
-     36.8766139
+     -85.1483688,
+     36.8765823
     ],
     [
      -85.1483576,
@@ -216,12 +216,160 @@
      36.8745675
     ],
     [
-     -85.1491247,
-     36.8744576
+     -85.1490272,
+     36.8744693
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -85.1480649,
+     36.8744801
+    ],
+    [
+     -85.1479549,
+     36.8744909
+    ],
+    [
+     -85.1478977,
+     36.8744531
+    ],
+    [
+     -85.1478843,
+     36.8743711
+    ],
+    [
+     -85.1478372,
+     36.8743333
+    ],
+    [
+     -85.1476319,
+     36.8742405
+    ],
+    [
+     -85.1475579,
+     36.8741657
+    ],
+    [
+     -85.1474783,
+     36.8740368
+    ],
+    [
+     -85.1474615,
+     36.8740008
+    ],
+    [
+     -85.1474682,
+     36.8739359
+    ],
+    [
+     -85.1476218,
+     36.8736791
+    ],
+    [
+     -85.1476196,
+     36.873643
+    ],
+    [
+     -85.1477004,
+     36.8735493
+    ],
+    [
+     -85.1478226,
+     36.8734457
+    ],
+    [
+     -85.147882,
+     36.8734115
+    ],
+    [
+     -85.1480772,
+     36.8733196
+    ],
+    [
+     -85.1482701,
+     36.8732736
+    ],
+    [
+     -85.1484215,
+     36.8732808
+    ],
+    [
+     -85.1484967,
+     36.8733277
+    ],
+    [
+     -85.148555,
+     36.8734115
+    ],
+    [
+     -85.1486043,
+     36.8735142
+    ],
+    [
+     -85.1486413,
+     36.8735349
+    ],
+    [
+     -85.1486234,
+     36.8735683
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -85.1479034,
+     36.8742017
+    ],
+    [
+     -85.1478305,
+     36.8740197
+    ],
+    [
+     -85.1478652,
+     36.8739007
+    ],
+    [
+     -85.147909,
+     36.8738178
+    ],
+    [
+     -85.1479953,
+     36.873725
+    ],
+    [
+     -85.1480626,
+     36.8736584
+    ],
+    [
+     -85.1481243,
+     36.8736304
+    ],
+    [
+     -85.1482533,
+     36.8735881
+    ],
+    [
+     -85.1484496,
+     36.8736214
+    ],
+    [
+     -85.1485337,
+     36.8736737
+    ],
+    [
+     -85.1486413,
+     36.8737863
+    ],
+    [
+     -85.1487389,
+     36.8738638
     ]
    ]
   }
  ],
  "points": [],
- "note": "Kendall's middle area traced over the 2023 USGS 3DEP lidar intensity (3.4 ground points per m2): the loop lane up the west side past 043 to 054A and back down past 055, and the lane south from it past 069 to 077 to the south loop. Left out: the lanes among 057 to 068 and the inner lanes of the south loop (029 to 040), which don't show plainly enough to place, and any link from the middle area north-east to the main road."
+ "note": "Kendall's middle area and the south loop's inner lanes traced over the 2023 USGS 3DEP lidar intensity (3.4 ground points per m2): the loop lane up the west side past 043 to 054A and back down past 055, the lane south from it past 069 to 077 to the south loop, and the south loop's two inner arcs past 029 to 040 (their west ends fade out in the lidar and are left open). Left out: the lanes among 057 to 068, which don't show plainly enough to place, and any link from the middle area north-east to the main road."
 }
