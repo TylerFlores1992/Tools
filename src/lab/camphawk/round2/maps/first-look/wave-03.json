@@ -265,8 +265,8 @@
    "note": "The road and both loops follow the visible lanes, and Sites 1 to 63 line them."
   },
   "249979": {
-   "call": "hold",
-   "note": "Unchanged: only the entrance road is drawn, so Sites 01 to 40 sit with no road, but zoomed on a 10 m grid each site sits beside a grey paved lane or pad, so the points aren't what's wrong and nothing was moved. The lanes show in pieces between the oak crowns (past 12 to 14, by 10, 11 and 09, and by 26 and 27) but join in ways the photo doesn't settle, so the loop network wasn't traced."
+   "call": "usable",
+   "note": "Lidar round (2026-12-08): traced over the 2022 lidar intensity (5.9 ground points per m²), where the gravel lanes show as plain bands under the oaks: the ring road round the campground and the two lanes across the middle. Checked over the intensity after the rebuild (within about 3 m). Sites 01 to 40 now sit along drawn lanes; the second, parallel lane on the west side by 17 to 19 and the short spurs to 26, 32 and 33 aren't drawn."
   },
   "250009": {
    "call": "good",
