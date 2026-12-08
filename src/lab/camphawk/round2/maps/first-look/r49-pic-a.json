@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "wave": "r49-pic-a",
+ "by": "Claude (r49-pic-a)",
+ "on": "2026-12-08",
+ "looks": {
+  "231997": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map: South Deer Lake's diagonal lane (024S, 023S, 022S, then 021S to 015S) and the lower lane (010S to 001S, odd and even on the sides the map gives), and North Deer Lake's shore lane (001N to 009N, 015N) are the map's lanes, each site in the map's order on the side it gives. Canopy; the 2012 lidar is too sparse to confirm, and nothing contradicts. Credited, approximate."
+  },
+  "232008": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's GIS map (near to scale): one lane along Anthony Creek with a turnaround loop at the west end; 002, 004, 009, 013, 015, 018 on the north side, 003 to 017's odd and even south-side sites and 021 on the south side, 019 and 020 west of the loop, in the map's order. Canopy; lidar shows no band and nothing contradicts. Credited, approximate."
+  },
+  "232024": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: 020 and 022 sit by the small east loop (023 to 026), where the map puts 20 and 22 on the west road toward the parking; 001 to 003 sit west of the main road, where the map puts 1 to 4 on the loop's west lane."
+  },
+  "232089": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's sketch: the sketch has one west loop (23 to 38 on the outside, 39 to 44 on the inner side back to the junction, plus a diagonal from 28 to the fee booth), but two nested west loops are drawn, with 023 to 027 30 to 40 m west of both and 033 and 035 inside the inner one."
+  },
+  "232102": {
+   "call": "usable",
+   "note": "Agrees with the campground map linked on Recreation.gov (no agency or author named on it): the west loop off the road by the parking (002 north, 001 and 005 inside, 003 and 004 outside to the west) and the east lane with its turnaround (007, 008 and 009 on the west side, 013, 012 and 011 on the east, 010 at the loop) in the map's order, and the road south to the group sites. Canopy; positions approximate (013 and 010 sit 25 to 40 m off the lane, on the side the map gives). Credited."
+  },
+  "232107": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: on the map one loop carries every site from 1 to 40, with 9 to 24 on its outer edge, but the drawn loop is smaller and 008 to 014 sit 30 to 50 m outside it in the north-west with no lane; the photo shows the lane only in pieces under the pines."
+  },
+  "232149": {
+   "call": "hold",
+   "note": "The Forest Service's map has three lanes in the north area (the outer lane past 19 to 7, an inner lane past 17, 15, 13, 11 and 9, and a lane past 1 to 4); only one loop is drawn, so 013, 011 and 009 sit 20 m inside it where the map puts them on the undrawn inner lane."
+  },
+  "232232": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: the map puts every site 1 to 13 on the outside of one loop in order, but 002, 004, 008, 009 and 012 sit inside the drawn loop and 003, 011 and 013 20 to 30 m outside it, out of the map's order."
+  },
+  "232264": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's plan: one gravel lane in from the Texas Hill Road gate, parallel to the road, with group site 1 at its north end and group site 2 at its south end, both on the lane's west side, as drawn. Under pines the lidar shows no lane plainly and no other lane that contradicts it. Credited, approximate."
+  },
+  "232267": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's site plan: the plan packs Loop D (1 to 20) and Loop E (21 to 62) into two adjoining loops, but RIDB's points for 001 to 020 spread 500 m south and through open forest between the drawn loops."
+  },
+  "232800": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (to scale): one lane west of Road 18 with 001 to 005, 012/013 and 014 on its river side, 006, 009 and 011 on the road side, 007 and 008 at the small loop and 015 at the north end, in the map's order. Under full canopy; 011 and 015 sit 25 to 29 m off the lane on the side the map gives. Credited, approximate."
+  },
+  "232850": {
+   "call": "usable",
+   "note": "Agrees with the campground map linked on Recreation.gov (no agency or author named on it): two loops, with area B west and A north-east of the north loop, F on its east lane, C inside the south loop, D west of it and E east, as the map lays them out (the map's north is to the right). Area points, not single sites; the sparse lidar can't confirm and nothing contradicts. Credited, approximate."
+  },
+  "232857": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map (north to the right): the map puts 14, 17 and 19 inside the south lane and 15 to 25 on it, but they sit 15 to 50 m south of the drawn loop, outside it."
+  },
+  "233340": {
+   "call": "usable",
+   "note": "Agrees with the campground map linked on Recreation.gov (no agency or author named on it) (north to the left): one big loop with 02 to 10 on the river side, 19 to 37 on the creek side and 13 to 18 round the west end in order, 08 and 11 inside, 12 on the cross lanes, as drawn. The lidar covers only two strips; nothing contradicts. Credited, approximate."
+  },
+  "233535": {
+   "call": "usable",
+   "note": "Agrees with the Corps of Engineers' brochure map: every lane drawn (north loop, the north-south lane, the entry road, the west loop, the middle and east loops) is on the map, and each site sits on the side and in the order the map gives (01 to 75 checked label by label; 50, 52 and 65 to 73 on the outsides as on the map). 76 to 79 are tent sites the map reaches by a trail, with no lane on either. Canopy; credited, approximate."
+  }
+ }
+}
