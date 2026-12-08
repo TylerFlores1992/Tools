@@ -1585,3 +1585,22 @@ page tried with its answer, and the maps worked: `studio/campground-maps/specs/r
   agency map (`agreesWith`); Yegua Creek's replace trace marks the roads it kept from OpenStreetMap
   (`kept: "osm"` on a road, trace.mjs; `keptSources` in build.mjs), so its roads credit names both.
   Not reached: 29 text-layer maps and the 249 picture-only park maps.
+
+## Agency-map agreement, round 49a: text-layer maps and Fort Worth District (2026-12-08, branch `maps/r49-text`, owner approved)
+Results per id (call, reason, map URL, date read): `studio/campground-maps/specs/r49-text.json`; first looks in
+`src/lab/camphawk/round2/maps/first-look/r49-text.json` (not wired into `first-look/index.ts`); refreshed manifest
+entries in `specs/r49-text-manifest-entries.json`.
+- **Looked at: 41. Proposed usable: 3 (7%); held: 38.** Usable on agreement (agreement trace, no road changed):
+  Clackamas Lake (232870) and Little Crater Lake (232872), both Forest Service maps, schematic
+  (`http://cdn.recreation.gov/webphotos/facilitymaps/71656_CLA1.pdf`, `.../71658_LIT1.pdf`), and Packsaddle (234535,
+  near to scale, `https://cdn.recreation.gov/public/2024/12/03/17/44/234535_1d52e4f9-ef81-4c47-844a-f602c122594b.pdf`).
+  All read 2026-12-08. Clackamas and Little Crater were first-look usable and held at the owner's final check for
+  sites 20 to 40 m off the lanes; the agency maps put them on spurs off those lanes, same side and order.
+- **The 29 text-layer maps:** 3 usable; 7 held for reasons outside agreement (split listings, walk-ins, stacked
+  sites); the rest for lanes the agency map has that aren't drawn, or RIDB points 25 to 300 m from the map's numbers.
+- **r48-search's candidates and the Fort Worth District maps (Corps, `https://www.swf-wc.usace.army.mil/<lake>/maps/…`,
+  read 2026-12-08):** none usable. Cedron Creek's north-west lanes and Rayburn's lane show only in pieces between oaks
+  and pines or as dirt among dirt; Steamboat Falls' ring doesn't show under the firs; Rocky Point and San Augustine
+  have herringbone webs not drawn; Ebenezer's tent sites contradict the map. No road was traced this round.
+- **Trace candidates** (listed in the spec): Poole Knobs first (ring shows plainly on the lidar relief), then John F
+  Kennedy, Rayburn, Cedron Creek (add-only: north lane and the spur to 45), Eagle Rock, Rattin, Rocky Rest.

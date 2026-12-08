@@ -119,6 +119,54 @@
   "251434": {
    "call": "hold",
    "note": "Held as a split listing (H004 and H005 1.5 km down the lake), not for its lanes."
+  },
+  "232547": {
+   "call": "hold",
+   "note": "The east loop agrees with the Corps of Engineers' map (r48-search). In the north-west, the Corps' map matches the drawn north loop within about 5 to 10 m but has lanes that aren't drawn (the north lane from 36 east to the park road, which the photo shows plainly; the spur south to 45; the loop west to 50), and the middle loop's diagonal lane runs about 8 m west of the drawn one on the photo. A replace trace was started and not finished: between 47 and 57 the lanes are bare dirt among bare dirt and oaks, and couldn't be told from the open ground to 3 m."
+  },
+  "119240": {
+   "call": "hold",
+   "note": "Unchanged from r48-search: the Forest Service's (schematic) map runs the west loop's north side south of 01, 02, 04 and 05, the drawn loop 20 to 30 m further north. A retrace from a schematic picture map under canopy needs lidar to confirm it; none fetched this round."
+  },
+  "232088": {
+   "call": "hold",
+   "note": "Unchanged from r48-search: the Forest Service's to-scale picture map puts the three loops along the shore with the sites on their spurs, not where the drawn loops run; its labels are in the picture (no text layer) and need control points read by hand before a retrace under canopy. Not done this round."
+  },
+  "10377584": {
+   "call": "hold",
+   "note": "The Forest Service's map fits 6 of RIDB's points at 2.9 m and is a one-way ring with spurs to 3 to 9, but under the firs the photo shows only pieces (the lot by 4 and 5, a spur near 2, patches inside the ring), not the ring itself, so the ring's north and south sides can't be placed to 3 m between the map (about 10 m south of the drawn north side) and the drawn line. RIDB's 9 sits 25 m from the map's 9, and 1 and 2 share the map's '1-2' label. Still held."
+  },
+  "232696": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map (2013, text layer; 54 of 123 labels within 12 m) shows herringbone lane webs through the A, B and D areas and a lane down the C shore; only a few through lines are drawn, so most sites have no lane the map gives them."
+  },
+  "232698": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map (text layer; 34 of 99 labels within 12 m) shows branching lane webs on each point (pull-ins off spines past 1 to 30, 40 to 60 and 80 to 99); the drawn map has the park road and loops but not the spines, so many sites sit off any drawn lane."
+  },
+  "233790": {
+   "call": "hold",
+   "note": "Contradicts the Corps of Engineers' map: its tent sites 14 to 30 sit along the lane loops by the shore, while RIDB's 014 to 030 sit 25 to 60 m from their labels; the horse loop (Horse 001 to 013) roughly agrees."
+  },
+  "232685": {
+   "call": "hold",
+   "note": "The drawn loop cuts through the site area; the Corps of Engineers' map has a lane past 33 to 48 with pull-throughs on one side and pull-ins on the other, and the photo shows paved pads but the lane between them only in pieces under the pines (NAIP at 0.6 m), so a retrace to 3 m wasn't safe. A good candidate for the review page's tracing tool over lidar."
+  },
+  "251471": {
+   "call": "hold",
+   "note": "The lidar intensity (contrast raised) shows dark lane bands: the south lane where it's drawn, but an inner lane west of 029 turning south and round 020, 021 and 024 about 10 m inside the drawn west loop, which differs from both the drawn loop and the Forest Service's map's lanes; the web wasn't resolved to 3 m. Best with the review page's tool over the intensity."
+  },
+  "232321": {
+   "call": "hold",
+   "note": "Not traced this round (r48-agree: the Forest Service's map's branch lane past 42 to 46 and the spurs to 20 to 34 aren't drawn)."
+  },
+  "249982": {
+   "call": "hold",
+   "note": "Not traced this round (no point-cloud intensity fetched; the Park Service's lane runs about 10 m north of the drawn ring)."
+  },
+  "251438": {
+   "call": "hold",
+   "note": "Not traced this round (the Forest Service's north lane past P6, P7 and P9 to P12 isn't drawn; the lidar is sparse at 2 points per m2)."
   }
  }
 }

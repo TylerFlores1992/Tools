@@ -6,11 +6,11 @@
  "by": "Claude (r49-text)",
  "credit": "A map called usable on agreement carries a trace with agreesWith, so its credits say 'Lanes and site order checked against <the agency's map> (approximate)' (build.mjs agreementCredit).",
  "manifests": "Maps rebuilt here went through rebuild-aside.mjs: the committed waves/wave-NN.json manifests are untouched; refreshed entries are in r49-text-manifest-entries.json next to this file.",
- "method": "Overlays from r48-agree-2 (parkmap_fit.py --grid over NAIP) looked at for the 29 text-layer maps; the earlier first-look notes were read with them.",
+ "method": "Overlays from r48-agree-2 (parkmap_fit.py --grid over NAIP) looked at for the 29 text-layer maps; the earlier first-look notes were read with them. r48-search's candidates and the Fort Worth District maps: new parkmap_fit.py overlays over NAIP (5 m grids for Cedron Creek, Rayburn and Steamboat Falls); Eagle Rock over its cached 2024 lidar intensity with the contrast raised. No new road was traced: where a lane couldn't be placed to 3 m on the photo or lidar, it was left and the map held.",
  "counts": {
-  "lookedAt": 29,
+  "lookedAt": 41,
   "usable": 3,
-  "hold": 26,
+  "hold": 38,
   "unsure": 0
  },
  "results": {
@@ -274,6 +274,126 @@
    "reason": "Held as a split listing (H004 and H005 1.5 km down the lake), not for its lanes.",
    "map": "http://cdn.recreation.gov/webphotos/facilitymaps/125541_E541.pdf",
    "mapRead": "2026-12-08"
+  },
+  "232547": {
+   "name": "CEDRON CREEK",
+   "was": "hold",
+   "call": "hold",
+   "action": "looked over the photo (5 m grid) and the Corps' map, not traced",
+   "reason": "The east loop agrees with the Corps of Engineers' map (r48-search). In the north-west, the Corps' map matches the drawn north loop within about 5 to 10 m but has lanes that aren't drawn (the north lane from 36 east to the park road, which the photo shows plainly; the spur south to 45; the loop west to 50), and the middle loop's diagonal lane runs about 8 m west of the drawn one on the photo. A replace trace was started and not finished: between 47 and 57 the lanes are bare dirt among bare dirt and oaks, and couldn't be told from the open ground to 3 m.",
+   "map": "https://www.swf-wc.usace.army.mil/whitney/maps/cedron26.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "119240": {
+   "name": "DOE POINT CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "not reached for a retrace",
+   "reason": "Unchanged from r48-search: the Forest Service's (schematic) map runs the west loop's north side south of 01, 02, 04 and 05, the drawn loop 20 to 30 m further north. A retrace from a schematic picture map under canopy needs lidar to confirm it; none fetched this round.",
+   "map": "https://www.fs.usda.gov/sites/nfs/files/r06/rogue-siskiyou/image/Doe%20Point%20Campground%20map.webp",
+   "mapRead": "2026-12-08"
+  },
+  "232088": {
+   "name": "RED BRIDGE (PA)",
+   "was": "hold",
+   "call": "hold",
+   "action": "not reached",
+   "reason": "Unchanged from r48-search: the Forest Service's to-scale picture map puts the three loops along the shore with the sites on their spurs, not where the drawn loops run; its labels are in the picture (no text layer) and need control points read by hand before a retrace under canopy. Not done this round.",
+   "map": "https://www.fs.usda.gov/sites/nfs/files/r09/allegheny/image/Red%20Bridge%20(B%26W)_2026_03_09.jpg",
+   "mapRead": "2026-12-08"
+  },
+  "10377584": {
+   "name": "Steamboat Falls Campground",
+   "was": "hold",
+   "call": "hold",
+   "action": "retrace looked at over a 5 m grid, not traced",
+   "reason": "The Forest Service's map fits 6 of RIDB's points at 2.9 m and is a one-way ring with spurs to 3 to 9, but under the firs the photo shows only pieces (the lot by 4 and 5, a spur near 2, patches inside the ring), not the ring itself, so the ring's north and south sides can't be placed to 3 m between the map (about 10 m south of the drawn north side) and the drawn line. RIDB's 9 sits 25 m from the map's 9, and 1 and 2 share the map's '1-2' label. Still held.",
+   "map": "https://cdn.recreation.gov/public/2026/01/20/20/27/10377584_68a0ae49-4284-446e-91ad-87e7d8aa0e2e.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232696": {
+   "name": "ROCKY POINT(WRIGHT PATMAN DAM)",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map (2013, text layer; 54 of 123 labels within 12 m) shows herringbone lane webs through the A, B and D areas and a lane down the C shore; only a few through lines are drawn, so most sites have no lane the map gives them.",
+   "map": "https://www.swf-wc.usace.army.mil/wrightpatman/maps/2013_Rocky_Point_Campground.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232698": {
+   "name": "SAN AUGUSTINE",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "The Corps of Engineers' map (text layer; 34 of 99 labels within 12 m) shows branching lane webs on each point (pull-ins off spines past 1 to 30, 40 to 60 and 80 to 99); the drawn map has the park road and loops but not the spines, so many sites sit off any drawn lane.",
+   "map": "https://www.swf-wc.usace.army.mil/samray/maps/SA%20Park%20map.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233790": {
+   "name": "EBENEZER PARK",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "Contradicts the Corps of Engineers' map: its tent sites 14 to 30 sit along the lane loops by the shore, while RIDB's 014 to 030 sit 25 to 60 m from their labels; the horse loop (Horse 001 to 013) roughly agrees.",
+   "map": "https://www.swf-wc.usace.army.mil/samray/maps/EbenezerParkmap.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232685": {
+   "name": "RAYBURN",
+   "was": "hold",
+   "call": "hold",
+   "action": "looked over the photo (5 m grid), not traced",
+   "reason": "The drawn loop cuts through the site area; the Corps of Engineers' map has a lane past 33 to 48 with pull-throughs on one side and pull-ins on the other, and the photo shows paved pads but the lane between them only in pieces under the pines (NAIP at 0.6 m), so a retrace to 3 m wasn't safe. A good candidate for the review page's tracing tool over lidar.",
+   "map": "https://www.swf-wc.usace.army.mil/samray/maps/RA%20Park%20map.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251471": {
+   "name": "EAGLE ROCK CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "looked over the 2024 lidar intensity, not traced",
+   "reason": "The lidar intensity (contrast raised) shows dark lane bands: the south lane where it's drawn, but an inner lane west of 029 turning south and round 020, 021 and 024 about 10 m inside the drawn west loop, which differs from both the drawn loop and the Forest Service's map's lanes; the web wasn't resolved to 3 m. Best with the review page's tool over the intensity.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/124140_F140.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232321": {
+   "name": "WHITE CLOUD",
+   "was": "hold",
+   "call": "hold",
+   "action": "not reached",
+   "reason": "Not traced this round (r48-agree: the Forest Service's map's branch lane past 42 to 46 and the spurs to 20 to 34 aren't drawn).",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/17/59/232321_a17dd36d-fc37-4740-b8f7-6650c0a7c2b9.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "249982": {
+   "name": "BUCKEYE FLAT",
+   "was": "hold",
+   "call": "hold",
+   "action": "not reached",
+   "reason": "Not traced this round (no point-cloud intensity fetched; the Park Service's lane runs about 10 m north of the drawn ring).",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/72462_C462.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251438": {
+   "name": "PARKSVILLE LAKE",
+   "was": "hold",
+   "call": "hold",
+   "action": "not reached",
+   "reason": "Not traced this round (the Forest Service's north lane past P6, P7 and P9 to P12 isn't drawn; the lidar is sparse at 2 points per m2).",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/127440_G440.pdf",
+   "mapRead": "2026-12-08"
   }
+ },
+ "traceCandidates": {
+  "232677": "Poole Knobs: the Corps' ring and inner lane past 72 to 87 show plainly on the lidar relief (earlier look); the best next trace.",
+  "232613": "John F Kennedy: the A row lane and D loop off the Corps' map over the lidar (USGS download failed before; retry).",
+  "232685": "Rayburn: paved pads show; the lane between them in pieces; review page tool over lidar.",
+  "232547": "Cedron Creek: the north lane east of 36 and the spur to 45 show plainly on the photo (add-only trace); the middle loop needs the lidar.",
+  "251471": "Eagle Rock: lidar intensity (contrast raised) shows the inner lane bands; review page tool.",
+  "232774": "Rattin: the Forest Service's spur to 1 to 3 (about 35 m), if lidar shows it.",
+  "234549": "Rocky Rest: the Forest Service's east ring past 5 to 10, if lidar shows it under the oaks."
+ },
+ "notReached": {
+  "pictureOnly": "The 249 picture-only park maps (pm-ridb) not started."
  }
 }
