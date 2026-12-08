@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "source": "The owner, in chat, 2026-12-08, on round 48a: keep Giant City's approval in its improved version (56 lanes traced over the 2025 lidar). A later file wins.",
+ "decisions": [
+  {
+   "id": "usd-il-giant-city",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 48a: improved, every family-campground lane traced over the 2025 USGS lidar; the campground road is still the Census road (4-9 m off its band). Approval kept in chat 2026-12-08."
+  }
+ ]
+}

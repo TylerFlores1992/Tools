@@ -97,3 +97,12 @@ test("park-map round (owner, in chat, 2026-12-08): First Landing, Gold Bluffs Be
   for (const id of ids) assert.equal(calls[id], "approved", id);
   for (const id of ["232593", "231900", "232489"]) assert.deepEqual([RIDB_RECORDED[id].decision, RIDB_RECORDED[id].by, RIDB_RECORDED[id].on], ["approved", "Owner", "2026-12-08"], id);
 });
+
+import usdDecisions05 from "./usd/decisions-05.json" with { type: "json" };
+
+test("round 48 (owner, in chat, 2026-12-08): 18 maps approved on agency-map agreement; Giant City kept as improved", () => {
+  const ids = "233284 234548 251470 232863 233294 251583 233295 232854 251452 10132176 232562 10130532 10083831 232676 232150 232752 234542 232847".split(" ");
+  for (const id of ids) assert.deepEqual([RIDB_RECORDED[id]?.decision, RIDB_RECORDED[id]?.by, RIDB_RECORDED[id]?.on], ["approved", "Owner", "2026-12-08"], id);
+  assert.equal(finalCalls(usdDecisions, usdDecisions02, usdDecisions03, usdDecisions04, usdDecisions05)["usd-il-giant-city"], "approved");
+  assert.deepEqual(usdDecisions05.decisions.map((d) => [d.id, d.by, d.on]), [["usd-il-giant-city", "Owner", "2026-12-08"]]);
+});
