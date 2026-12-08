@@ -1328,3 +1328,47 @@ FL 140 / 173, IL 70 / 283, MO 47 / 165, NV 25 / 85, WY 11 / 103 (portal route: ~
 facilities include shelters and day use), AZ 20 / 62 (by hand), VA 39 / 196 (blocked). At ~10
 minutes a park plus tracing where OSM has no lanes (3 of 10 pilots), the five portal states are
 roughly 60-80 hours of first looks and traces; the builds themselves are minutes. Not scaled up.
+
+## Arizona and Virginia by hand: usd-hand (2026-12-08, owner approved)
+Arizona's portal gives every unit 0.0 and Virginia's unit list answers 403 from here (not worked
+around), so each site is placed by hand over NAIP. A site is placed only where the photo shows a
+pad and the state's own park map says unambiguously which number it is. Positions are labelled
+approximate in the credits ("numbers from Arizona State Parks' … map, placed by hand by CampHawk
+over USDA aerial photos (approximate)"). A map under about 70% placed stays held. Spec and results:
+`studio/campground-maps/specs/usd-hand.json`. Placements, one committed file per campground, each
+site checkable: `studio/campground-maps/hand/<key>.json`. Method and tools: `hand/README.md`. Build:
+`build-usd.mjs` route `hand`, tested in `scripts/campground-maps-usd.test.mts` (the guard that stops
+on a placed number no unit carries was mutation-tested).
+
+**What made it fast:** Arizona's park maps are PDFs whose site numbers sit in the text layer, so
+each label's exact position is read, not guessed. Where the map is drawn to scale, a chamfer fit
+of its grey roads onto the photo's pavement carries every label to its pad. Each pin is then
+checked over the photo, and a wrong pad is moved by hand.
+
+**Sources (read 2026-12-08):**
+- Arizona State Parks' Lost Dutchman State Park map (2024):
+  `https://arizona-content.usedirect.com/storage/20241107094817lodu_park-map.pdf`
+- Arizona State Parks' Catalina State Park map (2026):
+  `https://arizona-content.usedirect.com/storage/20260807073250cata_parkmap_2026.pdf`
+- Arizona State Parks' Dead Horse Ranch State Park map (spring 2024):
+  `https://arizona-content.usedirect.com/storage/DEHO_ParkMap_Spring_2024.pdf`
+- Which units exist and their type: the portal's unit list (`azrdr.usedirect.com/azrdr/rdr/search/grid`).
+
+**Results (minutes include the first look):**
+
+| Campground | Placed | Fit of the map's roads to the photo | Call | Minutes |
+|---|---|---|---|---|
+| Lost Dutchman | 126 of 126 | 63% of road pixels within 2 m (one affine) | good; 3 pins moved by hand | 75 (incl. building the tools) |
+| Catalina | 123 of 153 (80%) | 89% within 2 m | good; Ringtail's 30 overflow stalls (one unmarked dirt lot) unplaced | 25 |
+| Dead Horse Ranch | 34 of 121 (28%) | schematic insets, 10-30 m off per loop | hold | 40 |
+
+- **Dead Horse Ranch is held.** Its insets are schematic. Cooper's Hawk's single diagonal spine
+  doesn't match the photo's inner oval. Quail's spur count and spacing don't match. Red-Tailed
+  Hawk's west spine has 7 spurs a side on the inset and 6 on the photo. Placed: Blackhawk (read off
+  the photo by hand), and Red-Tailed Hawk's east spine plus 74.
+- **Not reached:** Patagonia Lake was started. Its map has every number (West W39-W108, East
+  E-1 to E-37; the circled 1-12 are cabins), but the roads are light gravel under trees and the
+  pavement fit didn't converge. It needs more hand control points or per-loop fits. Kartchner and the
+  other Arizona parks' maps were found, not started. Virginia was not started.
+- **Measured rate:** a map drawn to scale takes 20-30 minutes. A schematic one takes 40+ and may not
+  reach 70%. Of 3 Arizona maps tried, 2 were to scale.
