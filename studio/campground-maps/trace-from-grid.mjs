@@ -8,7 +8,11 @@
 //              "points": [{ "type": "Restroom" | "Water", "at": [x, y] }],
 //              "sites": [{ "name": "A09", "at": [x, y] }],   (a site moved to where the photo shows it)
 //              "replace": false, "note": "what was left out and why",
-//              "sitesFrom": "the agency's campground map the site numbers came from (title, URL, date)" }
+//              "sitesFrom": "the agency's campground map the site numbers came from (title, URL, date)" (RIDB);
+//              (ReserveCalifornia: "sitesFrom": how the sites were placed,) "sitesMap": "the park map, as credited",
+//              "sources": [{ "name", "url", "read" }] }   (the last three: sites from a park's own map)
+// A map with no sites yet (a park-map placement): give it a blank frame (georef.mjs frame) whose
+// facilityId is the map's key (csp-<key>) and whose `sites` list the names to place.
 // Traced over the lidar relief (aerial-grid.mjs with LIDAR=1)? Run this with LIDAR=1 too, so the
 // file credits it. Over the ground from the lidar point clouds (GROUND=intensity or relief)? Run it
 // with that GROUND too.
@@ -41,7 +45,10 @@ const out = {
   points: (t.points ?? []).map((p) => ({ type: p.type, at: deg(p.at) })),
   ...(t.sites?.length ? { sites: t.sites.map((m) => ({ name: m.name, at: deg(m.at) })) } : {}),
   ...(t.replace ? { replace: true } : {}),
+  // Sites placed from a park's own campground map (build-csp.mjs cspSitesCredit): which map, and how.
   ...(t.sitesFrom ? { sitesFrom: t.sitesFrom } : {}),
+  ...(t.sitesMap ? { sitesMap: t.sitesMap } : {}),
+  ...(t.sources ? { sources: t.sources } : {}),
   note: t.note ?? "",
 };
 // APPEND=1 keeps the earlier trace whole and adds this spec to it: its roads, points and site moves

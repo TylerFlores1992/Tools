@@ -209,6 +209,22 @@
     "csp-van-damme-group-camping",
     "csp-brannan-island-cabin-colony"
    ]
+  },
+  {
+   "wave": 4,
+   "built": "2026-12-08",
+   "count": 1,
+   "summary": {
+    "ready": 0,
+    "review": 1,
+    "notDrawn": 0,
+    "failed": 0
+   },
+   "order": "ReserveCalifornia areas with no State Parks campsite point, built from the park's own campground map (owner, 2026-12-08: 'Use the park maps for all missing maps'); specs/pm-state-csp.json.",
+   "export": "RC public lists (search/grid) read 2026-12-08; sites placed from California State Parks' own campground map PDFs (parks.ca.gov) over USDA NAIP and USGS 3DEP lidar",
+   "ids": [
+    "csp-gold-bluffs-beach"
+   ]
   }
  ]
 }

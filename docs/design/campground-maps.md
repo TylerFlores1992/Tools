@@ -1481,3 +1481,24 @@ first looks in `src/lab/camphawk/round2/maps/first-look/pm-ridb.json` (not yet w
   - **North Rim (232489): usable, unchanged.** The park map shows the drawn ring is the lane between the outer and
     inner rows. Map: NPS, `https://cdn.recreation.gov/public/2023/12/14/22/56/232489_8e4ca9b5-5979-4ee7-92ad-d80f0853b79e.pdf`.
 - **Tooling:** `sitesFrom` in a trace (credits), `APPEND=1` for trace-from-grid, `parkmap_fit.py` (README).
+
+## Park maps for the state parks' missing maps: pm-state (2026-12-08, owner approved)
+Results, sources (URL, date read) and every area tried: `studio/campground-maps/specs/pm-state.json`.
+- **California, no State Parks point:** an area is built by `build-csp.mjs` from a trace whose `sites`
+  place every unit, with `sitesFrom` and `sitesMap` (`trace-from-grid.mjs` writes them from a blank
+  frame). Credits: "site positions read off <the park's map> and placed by hand by CampHawk over
+  USDA aerial photos (approximate)" (`cspSitesCredit`, tested, mutation-checked). ReserveCalifornia
+  wave 4 (`specs/pm-state-csp.json`, `csp/first-look-04.json`).
+- **Placed: Gold Bluffs Beach** (24 of 24; the park's map is near to scale, affine at 6 control points,
+  held-out 2-9 m; first look usable). 25 minutes.
+- **Looked at, not placed:** Loafer Creek 1-43 (schematic inset; lidar shows a web of lanes that
+  doesn't match it), Castle Crags Riverside and Calaveras North Grove 60-74 (schematic; order
+  ambiguous), Albee Creek (redwoods; 2.3 ground points/m², no pads), Mount Diablo, Westport-Union
+  Landing, San Luis and Salton Sea (no campground plan published). **San Onofre Bluffs (151 units) is the
+  best next one:** a schematic strip of number ranges between numbered restrooms, and NAIP shows the
+  sites as painted stalls along one road; a linear order-match would take about 2 hours (unsure until
+  checked). Most of California's no-point areas are group camps or under canopy with schematic maps:
+  the yield from park maps alone is low.
+- **Illinois:** Shabbona Lake and World Shooting Complex usable on a zoomed look; Sam Dale Lake still
+  unsure. **Giant City:** 2025 lidar fetched for the family campground (17 points/m², lanes crisp,
+  cached); not traced (a dense web, best with the review page's tool); the DNR's map has no campground plan.

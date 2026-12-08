@@ -7,6 +7,7 @@ import index from "./csp/waves.json" with { type: "json" };
 import look01 from "./csp/first-look-01.json" with { type: "json" };
 import look02 from "./csp/first-look-02.json" with { type: "json" };
 import look03 from "./csp/first-look-03.json" with { type: "json" };
+import look04 from "./csp/first-look-04.json" with { type: "json" };
 import type { Looks, WaveInfo } from "./waves";
 
 export const CSP_BASE = 1000;
@@ -16,7 +17,7 @@ export const cspManifestPath = (n: number) => `/private/camphawk/maps/waves/csp-
 /** RC wave n's rows, renumbered past CSP_BASE. */
 export const CSP_WAVES: WaveInfo[] = (index.waves as WaveInfo[]).map((w) => ({ ...w, wave: CSP_BASE + w.wave })).sort((a, b) => a.wave - b.wave);
 export type CspLookFile = Looks & { version: 1; wave: number };
-export const CSP_LOOK_FILES: CspLookFile[] = [look01 as CspLookFile, look02 as CspLookFile, look03 as CspLookFile];
+export const CSP_LOOK_FILES: CspLookFile[] = [look01 as CspLookFile, look02 as CspLookFile, look03 as CspLookFile, look04 as CspLookFile];
 /** The first look for a (renumbered) RC wave. */
 export const cspLooks = (n: number): Looks | null => {
   const f = CSP_LOOK_FILES.find((x) => CSP_BASE + x.wave === n);
