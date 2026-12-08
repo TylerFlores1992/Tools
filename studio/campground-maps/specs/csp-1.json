@@ -5,26 +5,26 @@
   "count": 40,
   "planned": "2026-12-08",
   "export": "RC public lists (RDR fd/places, fd/facilities, search/grid) and State Parks CampsiteSpur, read 2026-12-08",
-  "order": "The campgrounds the brief names as most watched on CampHawk (Carpinteria, its three maps; Jedediah Smith; Doheny; San Elijo; Moro at Crystal Cove; Pfeiffer Big Sur; Leo Carrillo), then the largest maps by RC units. Watch counts per campground are not in this repository (campsite-finder production, not read), so the rest is by size, not demand."
+  "order": "The campgrounds the brief names as most watched on CampHawk (every map of Carpinteria, Jedediah Smith, Doheny, San Elijo, Moro at Crystal Cove, Pfeiffer Big Sur and Leo Carrillo; areas under 5 units left out), then the largest maps by RC units. Watch counts per campground are not in this repository (campsite-finder production, not read), so the rest is by size, not demand."
  },
  "population": {
   "measured": "2026-12-08",
   "rcAreasRead": 395,
-  "maps": 157,
-  "rcAreasWithPoints": 237,
-  "rcAreasNoPoints": 79,
+  "maps": 170,
+  "rcAreasWithPoints": 220,
+  "rcAreasNoPoints": 96,
   "rcAreasSkipped": 79,
   "drawableUnits": 8471,
-  "matchedUnits": 7111,
+  "matchedUnits": 6836,
   "automatic": {
-   "maps": 143,
-   "units": 6772,
-   "matched": 6735
+   "maps": 156,
+   "units": 6565,
+   "matched": 6530
   },
   "review": {
    "maps": 13,
-   "units": 516,
-   "matched": 375
+   "units": 385,
+   "matched": 305
   },
   "manual": {
    "maps": 1,
@@ -32,150 +32,11 @@
    "matched": 1
   },
   "noPoints": {
-   "areas": 79,
-   "units": 1177
+   "areas": 96,
+   "units": 1515
   }
  },
  "picked": [
-  {
-   "key": "carpinteria-santa-rosa",
-   "name": "Carpinteria: San Miguel (sites 401-460); Santa Rosa (sites 301-380)",
-   "park": "Carpinteria SB",
-   "unit": 514,
-   "campgrounds": [
-    "San Miguel 401-456 Campground",
-    "Santa Rosa backrow 306-338 Campground",
-    "Sanmiguel 401-456 Campground",
-    "SanMiguel 401-456 Campground",
-    "San Miguel 401-456  Campground",
-    "SAN MIGUEL 401-456 Campground"
-   ],
-   "facilities": [
-    {
-     "id": 359,
-     "loop": "San Miguel (sites 401-460)"
-    },
-    {
-     "id": 360,
-     "loop": "Santa Rosa (sites 301-380)"
-    }
-   ]
-  },
-  {
-   "key": "carpinteria-santa-cruz",
-   "name": "Carpinteria: Santa Cruz (sites 201-244 & group sites)",
-   "park": "Carpinteria SB",
-   "unit": 514,
-   "campgrounds": [
-    "Santa Cruz 201-244Campground"
-   ],
-   "facilities": [
-    {
-     "id": 358,
-     "loop": "Santa Cruz (sites 201-244 & group sites)"
-    }
-   ]
-  },
-  {
-   "key": "carpinteria-anacapa",
-   "name": "Carpinteria: Anacapa (sites 101-127 & group sites)",
-   "park": "Carpinteria SB",
-   "unit": 514,
-   "campgrounds": [
-    "Anacapa Campground",
-    "Anacapa  Campground",
-    "Anacapa Loop Campground"
-   ],
-   "facilities": [
-    {
-     "id": 357,
-     "loop": "Anacapa (sites 101-127 & group sites)"
-    }
-   ]
-  },
-  {
-   "key": "jedediah-smith",
-   "name": "Jedediah Smith Redwoods SP",
-   "park": "Jedediah Smith Redwoods SP",
-   "unit": 102,
-   "campgrounds": [
-    "Jedediah Smith CG",
-    "Jedediah Smith Campground",
-    "Jedidiah Smith CG"
-   ],
-   "facilities": [
-    {
-     "id": 517,
-     "loop": "Main Loop (sites 1-44, 92-106)"
-    },
-    {
-     "id": 791,
-     "loop": "Outer Loop (sites 45-60, 76-91)"
-    },
-    {
-     "id": 903,
-     "loop": "Redwoods Cabin Area"
-    }
-   ]
-  },
-  {
-   "key": "doheny-south-loop",
-   "name": "Doheny: North Loop (sites 1-59, 120, 122); South Loop (sites 60-119, 121)",
-   "park": "Doheny SB",
-   "unit": 610,
-   "campgrounds": [
-    "Doheny Beach Campground"
-   ],
-   "facilities": [
-    {
-     "id": 462,
-     "loop": "North Loop (sites 1-59, 120, 122)"
-    },
-    {
-     "id": 464,
-     "loop": "South Loop (sites 60-119, 121)"
-    }
-   ]
-  },
-  {
-   "key": "san-elijo",
-   "name": "San Elijo SB",
-   "park": "San Elijo SB",
-   "unit": 654,
-   "campgrounds": [
-    "San Elijo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 665,
-     "loop": "Middle Section (sites 1-39, 93-128)"
-    },
-    {
-     "id": 666,
-     "loop": "Northern Section (sites 130-171)"
-    },
-    {
-     "id": 670,
-     "loop": "Southern Section (sites 40-92)"
-    }
-   ]
-  },
-  {
-   "key": "crystal-cove",
-   "name": "Crystal Cove SP Moro Campground",
-   "park": "Crystal Cove SP Moro Campground",
-   "unit": 594,
-   "campgrounds": [
-    "Moro Campground",
-    "Morro Campground"
-   ],
-   "facilities": [
-    {
-     "id": 447,
-     "loop": "Moro Campground"
-    }
-   ]
-  },
   {
    "key": "pfeiffer-big-sur",
    "name": "Pfeiffer Big Sur SP",
@@ -220,49 +81,153 @@
    ]
   },
   {
-   "key": "san-onofre",
-   "name": "San Onofre SB",
-   "park": "San Onofre SB",
-   "unit": 663,
+   "key": "carpinteria-santa-rosa",
+   "name": "Carpinteria: San Miguel (sites 401-460); Santa Rosa (sites 301-380)",
+   "park": "Carpinteria SB",
+   "unit": 514,
    "campgrounds": [
-    "San Mateo Campground"
+    "San Miguel 401-456 Campground",
+    "Santa Rosa backrow 306-338 Campground",
+    "Sanmiguel 401-456 Campground",
+    "SanMiguel 401-456 Campground",
+    "San Miguel 401-456  Campground",
+    "SAN MIGUEL 401-456 Campground"
    ],
    "facilities": [
     {
-     "id": 674,
-     "loop": "Bluff Camp (sites 1-23)"
+     "id": 359,
+     "loop": "San Miguel (sites 401-460)"
     },
     {
-     "id": 675,
-     "loop": "Bluff Camp (sites 120-145)"
+     "id": 360,
+     "loop": "Santa Rosa (sites 301-380)"
+    }
+   ]
+  },
+  {
+   "key": "doheny-south-loop",
+   "name": "Doheny: North Loop (sites 1-59, 120, 122); South Loop (sites 60-119, 121)",
+   "park": "Doheny SB",
+   "unit": 610,
+   "campgrounds": [
+    "Doheny Beach Campground"
+   ],
+   "facilities": [
+    {
+     "id": 462,
+     "loop": "North Loop (sites 1-59, 120, 122)"
     },
     {
-     "id": 678,
-     "loop": "Bluff Camp (sites 24-45)"
+     "id": 464,
+     "loop": "South Loop (sites 60-119, 121)"
+    }
+   ]
+  },
+  {
+   "key": "san-elijo-southern-section",
+   "name": "San Elijo: Northern Section (sites 130-171); Southern Section (sites 40-92)",
+   "park": "San Elijo SB",
+   "unit": 654,
+   "campgrounds": [
+    "San Elijo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 666,
+     "loop": "Northern Section (sites 130-171)"
     },
     {
-     "id": 680,
-     "loop": "Bluff Camp (sites 46-66)"
+     "id": 670,
+     "loop": "Southern Section (sites 40-92)"
+    }
+   ]
+  },
+  {
+   "key": "jedediah-smith",
+   "name": "Jedediah Smith Redwoods SP",
+   "park": "Jedediah Smith Redwoods SP",
+   "unit": 102,
+   "campgrounds": [
+    "Jedediah Smith CG",
+    "Jedediah Smith Campground",
+    "Jedidiah Smith CG"
+   ],
+   "facilities": [
+    {
+     "id": 517,
+     "loop": "Main Loop (sites 1-44, 92-106)"
     },
     {
-     "id": 681,
-     "loop": "Bluff Camp (sites 67-93)"
+     "id": 791,
+     "loop": "Outer Loop (sites 45-60, 76-91)"
     },
     {
-     "id": 683,
-     "loop": "San Mateo Camp (sites 101-140)"
-    },
+     "id": 903,
+     "loop": "Redwoods Cabin Area"
+    }
+   ]
+  },
+  {
+   "key": "san-elijo-middle-section",
+   "name": "San Elijo: Middle Section (sites 1-39, 93-128)",
+   "park": "San Elijo SB",
+   "unit": 654,
+   "campgrounds": [
+    "San Elijo Campground"
+   ],
+   "facilities": [
     {
-     "id": 684,
-     "loop": "San Mateo Camp (sites 141-157)"
-    },
+     "id": 665,
+     "loop": "Middle Section (sites 1-39, 93-128)"
+    }
+   ]
+  },
+  {
+   "key": "crystal-cove",
+   "name": "Crystal Cove SP Moro Campground",
+   "park": "Crystal Cove SP Moro Campground",
+   "unit": 594,
+   "campgrounds": [
+    "Moro Campground",
+    "Morro Campground"
+   ],
+   "facilities": [
     {
-     "id": 685,
-     "loop": "San Mateo Camp (sites 1-67)"
-    },
+     "id": 447,
+     "loop": "Moro Campground"
+    }
+   ],
+   "exactOnly": true
+  },
+  {
+   "key": "carpinteria-santa-cruz",
+   "name": "Carpinteria: Santa Cruz (sites 201-244 & group sites)",
+   "park": "Carpinteria SB",
+   "unit": 514,
+   "campgrounds": [
+    "Santa Cruz 201-244Campground"
+   ],
+   "facilities": [
     {
-     "id": 686,
-     "loop": "San Mateo Camp (sites 68-100)"
+     "id": 358,
+     "loop": "Santa Cruz (sites 201-244 & group sites)"
+    }
+   ]
+  },
+  {
+   "key": "carpinteria-anacapa",
+   "name": "Carpinteria: Anacapa (sites 101-127 & group sites)",
+   "park": "Carpinteria SB",
+   "unit": 514,
+   "campgrounds": [
+    "Anacapa Campground",
+    "Anacapa  Campground",
+    "Anacapa Loop Campground"
+   ],
+   "facilities": [
+    {
+     "id": 357,
+     "loop": "Anacapa (sites 101-127 & group sites)"
     }
    ]
   },
@@ -331,71 +296,29 @@
    ]
   },
   {
-   "key": "lake-oroville-loafer-creek",
-   "name": "Lake Oroville: Bidwell Canyon (sites 40-75); Loafer Creek Horse Campground; Bidwell Canyon (sites 1-39); Loafer Creek Camp (sites 44-81); Loafer Creek Camp (sites 82-137)",
-   "park": "Lake Oroville SRA",
-   "unit": 151,
+   "key": "san-onofre",
+   "name": "San Onofre SB",
+   "park": "San Onofre SB",
+   "unit": 663,
    "campgrounds": [
-    "Loafer Creek Campground"
+    "San Mateo Campground"
    ],
    "facilities": [
     {
-     "id": 544,
-     "loop": "Bidwell Canyon (sites 40-75)"
+     "id": 683,
+     "loop": "San Mateo Camp (sites 101-140)"
     },
     {
-     "id": 575,
-     "loop": "Loafer Creek Horse Campground"
+     "id": 684,
+     "loop": "San Mateo Camp (sites 141-157)"
     },
     {
-     "id": 797,
-     "loop": "Bidwell Canyon (sites 1-39)"
+     "id": 685,
+     "loop": "San Mateo Camp (sites 1-67)"
     },
     {
-     "id": 798,
-     "loop": "Loafer Creek Camp (sites 44-81)"
-    },
-    {
-     "id": 799,
-     "loop": "Loafer Creek Camp (sites 82-137)"
-    }
-   ]
-  },
-  {
-   "key": "san-luis-reservoir-medeiros",
-   "name": "San Luis Reservoir: Los Banos Creek  Campground; Medeiros Campground",
-   "park": "San Luis Reservoir SRA",
-   "unit": 333,
-   "campgrounds": [
-    "Basalt CG"
-   ],
-   "facilities": [
-    {
-     "id": 2046,
-     "loop": "Los Banos Creek  Campground"
-    },
-    {
-     "id": 2047,
-     "loop": "Medeiros Campground"
-    }
-   ]
-  },
-  {
-   "key": "pismo-north-beach",
-   "name": "Pismo: North Beach Campground; Oceano Camp (sites 1-42)",
-   "park": "Pismo SB",
-   "unit": 446,
-   "campgrounds": [
-    "North Beach Campground"
-   ],
-   "facilities": [
-    {
-     "id": 615,
-     "loop": "North Beach Campground"
-    },
-    {
-     "id": 616,
-     "loop": "Oceano Camp (sites 1-42)"
+     "id": 686,
+     "loop": "San Mateo Camp (sites 68-100)"
     }
    ]
   },
@@ -465,29 +388,6 @@
    ]
   },
   {
-   "key": "morro-bay-lower-section",
-   "name": "Morro Bay: Lower Section (sites 1-85); Upper Section (sites 86-140); Morro Lottery sites",
-   "park": "Morro Bay SP",
-   "unit": 443,
-   "campgrounds": [
-    "Morro bay CG "
-   ],
-   "facilities": [
-    {
-     "id": 582,
-     "loop": "Lower Section (sites 1-85)"
-    },
-    {
-     "id": 583,
-     "loop": "Upper Section (sites 86-140)"
-    },
-    {
-     "id": 2185,
-     "loop": "Morro Lottery sites"
-    }
-   ]
-  },
-  {
    "key": "sugar-pine-point",
    "name": "Sugar Pine Point SP",
    "park": "Sugar Pine Point SP",
@@ -511,29 +411,6 @@
     {
      "id": 726,
      "loop": "dukMéʔem wáťa Middle Loop (sites 76-125)"
-    }
-   ]
-  },
-  {
-   "key": "anza-borrego-desert-borrego-palm-canyon",
-   "name": "Anza-Borrego Desert: Borrego Palm Canyon (sites 53-89); Borrego Palm Canyon (sites 1-52); Borrego Palm Canyon (sites 90-120)",
-   "park": "Anza-Borrego Desert SP",
-   "unit": 622,
-   "campgrounds": [
-    "Borrego Palm Canyon CG"
-   ],
-   "facilities": [
-    {
-     "id": 327,
-     "loop": "Borrego Palm Canyon (sites 53-89)"
-    },
-    {
-     "id": 776,
-     "loop": "Borrego Palm Canyon (sites 1-52)"
-    },
-    {
-     "id": 777,
-     "loop": "Borrego Palm Canyon (sites 90-120)"
     }
    ]
   },
@@ -600,6 +477,25 @@
    ]
   },
   {
+   "key": "morro-bay-lower-section",
+   "name": "Morro Bay: Lower Section (sites 1-85); Upper Section (sites 86-140)",
+   "park": "Morro Bay SP",
+   "unit": 443,
+   "campgrounds": [
+    "Morro bay CG "
+   ],
+   "facilities": [
+    {
+     "id": 582,
+     "loop": "Lower Section (sites 1-85)"
+    },
+    {
+     "id": 583,
+     "loop": "Upper Section (sites 86-140)"
+    }
+   ]
+  },
+  {
    "key": "brannan-island-cottonwood",
    "name": "Brannan Island: Cottonwood Campground; Willow Campground",
    "park": "Brannan Island SRA",
@@ -620,22 +516,40 @@
    ]
   },
   {
-   "key": "sunset",
-   "name": "Sunset SB",
-   "park": "Sunset SB",
-   "unit": 410,
+   "key": "lake-oroville-loafer-creek",
+   "name": "Lake Oroville: Loafer Creek Horse Campground; Loafer Creek Camp (sites 44-81); Loafer Creek Camp (sites 82-137)",
+   "park": "Lake Oroville SRA",
+   "unit": 151,
    "campgrounds": [
-    "Pine Hollow and Dunes Campground",
-    "Sunset State Beach 1-37"
+    "Loafer Creek Campground"
    ],
    "facilities": [
     {
-     "id": 734,
-     "loop": "Pines Hollow and Dunes Camp (Sites 38 – 90)"
+     "id": 575,
+     "loop": "Loafer Creek Horse Campground"
     },
     {
-     "id": 737,
-     "loop": "South Camp (sites 1-37)"
+     "id": 798,
+     "loop": "Loafer Creek Camp (sites 44-81)"
+    },
+    {
+     "id": 799,
+     "loop": "Loafer Creek Camp (sites 82-137)"
+    }
+   ]
+  },
+  {
+   "key": "pismo-north-beach",
+   "name": "Pismo: North Beach Campground",
+   "park": "Pismo SB",
+   "unit": 446,
+   "campgrounds": [
+    "North Beach Campground"
+   ],
+   "facilities": [
+    {
+     "id": 615,
+     "loop": "North Beach Campground"
     }
    ]
   },
@@ -652,7 +566,8 @@
      "id": 487,
      "loop": "Peninsula Campground (sites 1-86)"
     }
-   ]
+   ],
+   "exactOnly": true
   },
   {
    "key": "sonoma-coast-bodega-dunes",
@@ -681,6 +596,25 @@
     {
      "id": 370,
      "loop": "Paso Picacho Campground & Cabins"
+    }
+   ]
+  },
+  {
+   "key": "anza-borrego-desert-borrego-palm-canyon",
+   "name": "Anza-Borrego Desert: Borrego Palm Canyon (sites 53-89); Borrego Palm Canyon (sites 1-52)",
+   "park": "Anza-Borrego Desert SP",
+   "unit": 622,
+   "campgrounds": [
+    "Borrego Palm Canyon CG"
+   ],
+   "facilities": [
+    {
+     "id": 327,
+     "loop": "Borrego Palm Canyon (sites 53-89)"
+    },
+    {
+     "id": 776,
+     "loop": "Borrego Palm Canyon (sites 1-52)"
     }
    ]
   },
@@ -748,21 +682,21 @@
    ]
   },
   {
-   "key": "castle-crags",
-   "name": "Castle Crags SP",
-   "park": "Castle Crags SP",
-   "unit": 316,
+   "key": "pismo-oceano",
+   "name": "Pismo: Oceano Camp (sites 1-42); Oceano Camp (sites 43-82)",
+   "park": "Pismo SB",
+   "unit": 446,
    "campgrounds": [
-    "Salmon bend CG"
+    "Oceano Campground"
    ],
    "facilities": [
     {
-     "id": 431,
-     "loop": "Castle Crags Campground"
+     "id": 616,
+     "loop": "Oceano Camp (sites 1-42)"
     },
     {
-     "id": 432,
-     "loop": "Riverside Campground"
+     "id": 618,
+     "loop": "Oceano Camp (sites 43-82)"
     }
    ]
   },
@@ -801,25 +735,6 @@
    ]
   },
   {
-   "key": "san-clemente-rv",
-   "name": "San Clemente: Tent Group Camp; RV Campground (sites 1-72)",
-   "park": "San Clemente SB",
-   "unit": 663,
-   "campgrounds": [
-    "San Mateo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 659,
-     "loop": "Tent Group Camp"
-    },
-    {
-     "id": 661,
-     "loop": "RV Campground (sites 1-72)"
-    }
-   ]
-  },
-  {
    "key": "prairie-creek-redwoods-elk-prairie",
    "name": "Prairie Creek Redwoods: Elk Prairie Campground (sites 1-75)",
    "park": "Prairie Creek Redwoods SP Elk Prairie Campground",
@@ -836,25 +751,17 @@
    ]
   },
   {
-   "key": "calaveras-big-trees-north-grove",
-   "name": "Calaveras Big Trees: North Grove (sites 1-26); North Grove (sites 27-59); North Grove (sites 60-74)",
-   "park": "Calaveras Big Trees SP",
-   "unit": 306,
+   "key": "san-clemente-rv",
+   "name": "San Clemente: RV Campground (sites 1-72)",
+   "park": "San Clemente SB",
+   "unit": 611,
    "campgrounds": [
-    "North Grove Campground"
+    "San Clemente SB Campground"
    ],
    "facilities": [
     {
-     "id": 344,
-     "loop": "North Grove (sites 1-26)"
-    },
-    {
-     "id": 346,
-     "loop": "North Grove (sites 27-59)"
-    },
-    {
-     "id": 348,
-     "loop": "North Grove (sites 60-74)"
+     "id": 661,
+     "loop": "RV Campground (sites 1-72)"
     }
    ]
   },
@@ -885,6 +792,36 @@
     {
      "id": 602,
      "loop": "Abalone Campground (sites 16-85)"
+    }
+   ]
+  },
+  {
+   "key": "plumas-eureka",
+   "name": "Plumas-Eureka SP",
+   "park": "Plumas-Eureka SP",
+   "unit": 321,
+   "campgrounds": [
+    "Upper Jamison Creek Campground"
+   ],
+   "facilities": [
+    {
+     "id": 622,
+     "loop": "Jamison Creek Campground (sites 1-70)"
+    }
+   ]
+  },
+  {
+   "key": "clear-lake-kelsey-creek",
+   "name": "Clear Lake: Kelsey Creek (sites 27-91)",
+   "park": "Clear Lake SP",
+   "unit": 218,
+   "campgrounds": [
+    "Kelsey creek CG"
+   ],
+   "facilities": [
+    {
+     "id": 442,
+     "loop": "Kelsey Creek (sites 27-91)"
     }
    ]
   }

@@ -1,1 +1,59 @@
-{ "waves": [] }
+{
+ "waves": [
+  {
+   "wave": 1,
+   "built": "2026-12-08",
+   "count": 40,
+   "summary": {
+    "ready": 23,
+    "review": 17,
+    "notDrawn": 0,
+    "failed": 0
+   },
+   "order": "The campgrounds the brief names as most watched on CampHawk (every map of Carpinteria, Jedediah Smith, Doheny, San Elijo, Moro at Crystal Cove, Pfeiffer Big Sur and Leo Carrillo; areas under 5 units left out), then the largest maps by RC units. Watch counts per campground are not in this repository (campsite-finder production, not read), so the rest is by size, not demand.",
+   "export": "RC public lists (RDR fd/places, fd/facilities, search/grid) and State Parks CampsiteSpur, read 2026-12-08",
+   "ids": [
+    "csp-pfeiffer-big-sur",
+    "csp-leo-carrillo",
+    "csp-carpinteria-santa-rosa",
+    "csp-doheny-south-loop",
+    "csp-san-elijo-southern-section",
+    "csp-jedediah-smith",
+    "csp-san-elijo-middle-section",
+    "csp-crystal-cove",
+    "csp-carpinteria-santa-cruz",
+    "csp-carpinteria-anacapa",
+    "csp-lake-perris-deer-loop",
+    "csp-south-carlsbad",
+    "csp-san-onofre",
+    "csp-hearst-san-simeon-creek-lower-section",
+    "csp-silverwood-lake-old-mesa",
+    "csp-silver-strand",
+    "csp-sugar-pine-point",
+    "csp-new-brighton",
+    "csp-henry-cowell-redwoods",
+    "csp-lake-perris-coyote-loop",
+    "csp-morro-bay-lower-section",
+    "csp-brannan-island-cottonwood",
+    "csp-lake-oroville-loafer-creek",
+    "csp-pismo-north-beach",
+    "csp-folsom-lake-peninsula",
+    "csp-sonoma-coast-bodega-dunes",
+    "csp-cuyamaca-rancho-paso-picacho-cabins",
+    "csp-anza-borrego-desert-borrego-palm-canyon",
+    "csp-emma-wood",
+    "csp-morro-strand",
+    "csp-benbow",
+    "csp-pismo-oceano",
+    "csp-grover-hot-springs",
+    "csp-hearst-san-simeon-washburn",
+    "csp-prairie-creek-redwoods-elk-prairie",
+    "csp-san-clemente-rv",
+    "csp-del-norte-coast-redwood-mill-creek-southern-loop",
+    "csp-sue-meg-abalone",
+    "csp-plumas-eureka",
+    "csp-clear-lake-kelsey-creek"
+   ]
+  }
+ ]
+}

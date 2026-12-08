@@ -61,3 +61,16 @@ test("a cottage or yurt is a roofed unit, never matched to a campsite of the sam
   assert.equal(r.matched.length, 0);
   assert.deepEqual(r.notFound, ["Cottage #12", "Yurt #12"]);
 });
+
+test("two RC units that reach one State Parks point are both left off, never drawn on one spot", () => {
+  const pts = [{ properties: { SITE_NBR: "2", SITE_TYPE: "Tent, Non-elect, std", CampgroundName: "San Mateo Campground" } }, { properties: { SITE_NBR: "3", SITE_TYPE: "Tent, Non-elect, std", CampgroundName: "San Mateo Campground" } }];
+  const r = matchUnits([{ name: "Campsite #B002", code: "B002", loop: "Bluff" }, { name: "Campsite #SM02", code: "SM02", loop: "San Mateo" }, { name: "Campsite #SM03", code: "SM03", loop: "San Mateo" }], pts as never);
+  assert.deepEqual(r.matched.map((m) => m.unit.code), ["SM03"]);
+  assert.deepEqual(r.shared, ["Campsite #B002", "Campsite #SM02"]);
+});
+
+test("with the prefix rule off, only exact numbers match", () => {
+  const pts = [{ properties: { SITE_NBR: "2", SITE_TYPE: "Tent, Non-elect, std", CampgroundName: "San Mateo Campground" } }];
+  assert.equal(matchUnits([{ name: "Campsite #B002", code: "B002", loop: "Bluff" }], pts as never).matched.length, 1);
+  assert.equal(matchUnits([{ name: "Campsite #B002", code: "B002", loop: "Bluff" }], pts as never, { prefix: false }).matched.length, 0);
+});

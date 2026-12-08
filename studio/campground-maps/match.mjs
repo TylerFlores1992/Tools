@@ -13,11 +13,12 @@ const isCabin = (t) => /cabin|cottage|yurt/i.test(t ?? "");
  * Returns the units drawn (with their point), and what was left off and why:
  * - a unit with no point, or with two (State Parks recorded the number twice): never guessed,
  *   because a wrong site is worse than a missing one;
- * - hike-in and boat-in units: they sit away from the campground's roads.
+ * - hike-in and boat-in units: they sit away from the campground's roads;
+ * - units that would share one point with another unit (`shared`): one of them is wrong.
  * Kinds must agree: RC's cabin "J24" is State Parks' cabin "24", never campsite 24. Points in a
  * separate hike-and-bike area are not the campground's sites (both have an "A" at Jedediah Smith).
  */
-export function matchUnits(units, points) {
+export function matchUnits(units, points, { prefix = true } = {}) {
   const matched = [], notFound = [], dupes = [], skipped = [];
   for (const u of units) {
     if (/hike.?in|boat.?in/i.test(u.name)) { skipped.push(u.name); continue; }
@@ -30,12 +31,19 @@ export function matchUnits(units, points) {
     // layout, privately: the prefix matches agree as closely as exact ones (median 15 m vs 14 m).
     // Only when nothing matches exactly, and only onto a plain-number State Parks site (norm()
     // equal to bare digits implies one). Cabins already had their prefix stripped above.
-    const m = !cands.length && String(u.code).match(/^[A-Z]{1,2}0*(\d+)$/i);
+    // `prefix: false` turns it off, for an area placed by distance alone (csp-specs.mjs).
+    const m = prefix && !cands.length && String(u.code).match(/^[A-Z]{1,2}0*(\d+)$/i);
     if (m) cands = points.filter((f) => norm(f.properties.SITE_NBR) === m[1] && ours(f));
     if (cands.length === 1) matched.push({ unit: u, f: cands[0] });
     else (cands.length ? dupes : notFound).push(u.name);
   }
-  return { matched, notFound, dupes, skipped };
+  // One point is one site. Two RC units on one point (San Onofre's Bluff Camp "B002" and San Mateo's
+  // "SM02" both reach State Parks' plain "2" by the prefix rule) means at least one is wrong, and
+  // nothing says which: both are left off and listed (2026-12-08, wave 1 found 4 maps like this).
+  const claims = new Map();
+  for (const x of matched) claims.set(x.f, (claims.get(x.f) ?? 0) + 1);
+  const shared = matched.filter((x) => claims.get(x.f) > 1).map((x) => x.unit.name);
+  return { matched: matched.filter((x) => claims.get(x.f) === 1), notFound, dupes, skipped, shared };
 }
 
 /** "Tent, Non-elect, std" → "TENT NONELECTRIC" (the shape the lab's type label reads). */

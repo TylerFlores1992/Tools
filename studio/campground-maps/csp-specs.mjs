@@ -57,12 +57,32 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     try { area = await rcArea(fac.FacilityId); } catch (e) { skipped.push({ id: fac.FacilityId, name: fac.Name, why: `RC grid failed: ${e.message}` }); continue; }
     const drawable = area.units.filter((u) => !/hike.?in|boat.?in/i.test(u.name));
     if (!drawable.length) { skipped.push({ id: fac.FacilityId, name: fac.Name, why: area.units.length ? "only hike-in or boat-in units" : "no units" }); continue; }
-    const at = area.at ?? (place?.Latitude && place?.Longitude ? [place.Longitude, place.Latitude] : null);
+    // RC's own point for the area, unless it is missing or far from its park's (San Clemente's
+    // tent area has its longitude's sign flipped, +117.6).
+    const placeAt = place?.Latitude && place?.Longitude ? [place.Longitude, place.Latitude] : null;
+    const own = area.at && (!placeAt || mPer(area.at, placeAt) < 30000) ? area.at : null;
+    const at = own ?? placeAt;
     const base = { id: fac.FacilityId, name: fac.Name, park: place?.Name ?? "", placeId: fac.PlaceId, at, image: area.image, units: drawable.length, unitsAll: area.units.length };
-    const near = at ? names.filter((n) => n.pts.some((f) => mPer(f.geometry.coordinates, at) < 3000)) : [];
-    const score = (set) => matchUnits(drawable, set.flatMap((n) => n.pts));
-    let best = null, bestM = null;
-    for (const n of near) { const m = score([n]); if (m.matched.length && (!bestM || m.matched.length > bestM.matched.length)) { best = n; bestM = m; } }
+    // With the area's own point, a point of its campground must lie within 1 km of it: San Onofre's
+    // Bluff Camp "B002" otherwise reaches San Mateo's "2", 2.6 km inland, by the prefix rule.
+    // When nothing is that close (RC's point for Folsom's Peninsula is 5 km off), names with a
+    // point within 3 km are tried, exact numbers only (`exactOnly`, the build matches the same way).
+    const within = (p, m) => (n) => n.pts.some((f) => mPer(f.geometry.coordinates, p) < m);
+    let exactOnly = !own, near = at ? names.filter(own ? within(own, 1000) : within(at, 3000)) : [];
+    const pick = () => {
+      let b = null, bm = null;
+      for (const n of near) { const m = score([n]); if (m.matched.length && (!bm || m.matched.length > bm.matched.length)) { b = n; bm = m; } }
+      return [b, bm];
+    };
+    const score = (set) => matchUnits(drawable, set.flatMap((n) => n.pts), { prefix: !exactOnly });
+    let [best, bestM] = pick();
+    // Also when the close names match under half the units: Moro's RC point sits by the Lower Moro
+    // primitive camp, whose 8 numbers coincide with Moro Campground's (50 of 50 at 1.2 km).
+    if (own && (!best || bestM.matched.length < 0.5 * drawable.length)) {
+      const keep = [best, bestM, near];
+      exactOnly = true; near = names.filter(within(own, 3000)); [best, bestM] = pick();
+      if (keep[0] && (!best || bestM.matched.length <= keep[1].matched.length)) { exactOnly = false; [best, bestM, near] = keep; }
+    }
     if (!best) { noPoints.push(base); continue; }
     const chosen = [best];
     for (;;) {
@@ -75,16 +95,19 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       if (!add) break;
       chosen.push(add); bestM = addM;
     }
-    areas.push({ ...base, unit: best.unit, campgrounds: chosen.map((n) => n.name), matched: bestM.matched.length, notFound: bestM.notFound.length, dupes: bestM.dupes.length });
+    areas.push({ ...base, drawable, exactOnly, unit: best.unit, campgrounds: chosen.map((n) => n.name), matched: bestM.matched.length, notFound: bestM.notFound.length, dupes: bestM.dupes.length });
     if (i % 25 === 0) console.log(`${i}/${todo.length} areas read`);
   }
 
   // Areas of one park whose State Parks names overlap are one map.
   const groups = [];
   for (const a of areas) {
-    const g = groups.find((x) => x.placeId === a.placeId && x.unit === a.unit && x.campgrounds.some((c) => a.campgrounds.includes(c)));
+    // ...unless together two of their units would claim one point (match.mjs `shared`).
+    const ptsOf = (cgs) => names.filter((n) => n.unit === a.unit && cgs.includes(n.name)).flatMap((n) => n.pts);
+    const g = groups.find((x) => x.placeId === a.placeId && x.unit === a.unit && x.exactOnly === a.exactOnly && x.campgrounds.some((c) => a.campgrounds.includes(c))
+      && !matchUnits([...x.areas.flatMap((y) => y.drawable), ...a.drawable], ptsOf([...new Set([...x.campgrounds, ...a.campgrounds])]), { prefix: !a.exactOnly }).shared.length);
     if (g) { g.areas.push(a); for (const c of a.campgrounds) if (!g.campgrounds.includes(c)) g.campgrounds.push(c); }
-    else groups.push({ placeId: a.placeId, unit: a.unit, park: a.park, campgrounds: [...a.campgrounds], areas: [a] });
+    else groups.push({ placeId: a.placeId, unit: a.unit, exactOnly: a.exactOnly, park: a.park, campgrounds: [...a.campgrounds], areas: [a] });
   }
   // The key and name: the park's (RC's ShortName without "SP", "SB" and the like) when the park
   // is one map; with several maps, the park's plus the first RC area's name ("carpinteria-anacapa").
@@ -94,7 +117,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const perPark = new Map();
   for (const g of groups) perPark.set(g.placeId, (perPark.get(g.placeId) ?? 0) + 1);
   const specs = groups.map((g) => {
-    const units = g.areas.reduce((s, a) => s + a.units, 0), matched = g.areas.reduce((s, a) => s + a.matched, 0);
+    const units = g.areas.reduce((s, a) => s + a.units, 0), matched = matchUnits(g.areas.flatMap((a) => a.drawable), names.filter((n) => n.unit === g.unit && g.campgrounds.includes(n.name)).flatMap((n) => n.pts), { prefix: !g.exactOnly }).matched.length;
     const several = perPark.get(g.placeId) > 1;
     const first = g.areas.slice().sort((a, b) => b.units - a.units)[0];
     let key = slug(several ? `${parkStem(g.park)} ${areaStem(first.name)}` : parkStem(g.park));
@@ -106,6 +129,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     return {
       key, name, park: g.park, unit: g.unit, campgrounds: g.campgrounds,
       facilities: g.areas.map((a) => ({ id: a.id, loop: a.name })),
+      sharedPoint: matchUnits(g.areas.flatMap((a) => a.drawable), names.filter((n) => n.unit === g.unit && g.campgrounds.includes(n.name)).flatMap((n) => n.pts), { prefix: !g.exactOnly }).shared.length,
+      ...(g.exactOnly ? { exactOnly: true } : {}),
       units, matched, class: share >= 0.9 ? "automatic" : share >= 0.5 ? "review" : "manual",
     };
   }).sort((a, b) => b.units - a.units);
@@ -119,7 +144,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     rcAreasNoPoints: noPoints.length,
     rcAreasSkipped: skipped.length,
     drawableUnits: sum(areas, "units") + sum(noPoints, "units"),
-    matchedUnits: sum(areas, "matched"),
+    matchedUnits: sum(specs, "matched"),
     ...Object.fromEntries(["automatic", "review", "manual"].map((c) => [c, { maps: count(c).length, units: sum(count(c), "units"), matched: sum(count(c), "matched") }])),
     noPoints: { areas: noPoints.length, units: sum(noPoints, "units") },
   };

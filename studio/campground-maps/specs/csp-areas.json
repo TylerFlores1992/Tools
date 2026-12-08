@@ -3,21 +3,21 @@
  "coverage": {
   "measured": "2026-12-08",
   "rcAreasRead": 395,
-  "maps": 157,
-  "rcAreasWithPoints": 237,
-  "rcAreasNoPoints": 79,
+  "maps": 170,
+  "rcAreasWithPoints": 220,
+  "rcAreasNoPoints": 96,
   "rcAreasSkipped": 79,
   "drawableUnits": 8471,
-  "matchedUnits": 7111,
+  "matchedUnits": 6836,
   "automatic": {
-   "maps": 143,
-   "units": 6772,
-   "matched": 6735
+   "maps": 156,
+   "units": 6565,
+   "matched": 6530
   },
   "review": {
    "maps": 13,
-   "units": 516,
-   "matched": 375
+   "units": 385,
+   "matched": 305
   },
   "manual": {
    "maps": 1,
@@ -25,61 +25,11 @@
    "matched": 1
   },
   "noPoints": {
-   "areas": 79,
-   "units": 1177
+   "areas": 96,
+   "units": 1515
   }
  },
  "specs": [
-  {
-   "key": "san-onofre",
-   "name": "San Onofre SB",
-   "park": "San Onofre SB",
-   "unit": 663,
-   "campgrounds": [
-    "San Mateo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 674,
-     "loop": "Bluff Camp (sites 1-23)"
-    },
-    {
-     "id": 675,
-     "loop": "Bluff Camp (sites 120-145)"
-    },
-    {
-     "id": 678,
-     "loop": "Bluff Camp (sites 24-45)"
-    },
-    {
-     "id": 680,
-     "loop": "Bluff Camp (sites 46-66)"
-    },
-    {
-     "id": 681,
-     "loop": "Bluff Camp (sites 67-93)"
-    },
-    {
-     "id": 683,
-     "loop": "San Mateo Camp (sites 101-140)"
-    },
-    {
-     "id": 684,
-     "loop": "San Mateo Camp (sites 141-157)"
-    },
-    {
-     "id": 685,
-     "loop": "San Mateo Camp (sites 1-67)"
-    },
-    {
-     "id": 686,
-     "loop": "San Mateo Camp (sites 68-100)"
-    }
-   ],
-   "units": 241,
-   "matched": 241,
-   "class": "automatic"
-  },
   {
    "key": "lake-perris-deer-loop",
    "name": "Lake Perris: Bobcat Loop (sites 354-390); Deer Loop (sites 192-202, 271-351); Roadrunner Loop (sites 391-432); Deer Loop (sites 221-270); Deer Loop (sites 203-220, 283-317); Deer Loop (sites 318-353)",
@@ -115,6 +65,7 @@
      "loop": "Deer Loop (sites 318-353)"
     }
    ],
+   "sharedPoint": 0,
    "units": 227,
    "matched": 226,
    "class": "automatic"
@@ -146,6 +97,7 @@
      "loop": "Northern End (sites 35-102)"
     }
    ],
+   "sharedPoint": 0,
    "units": 199,
    "matched": 199,
    "class": "automatic"
@@ -173,112 +125,40 @@
      "loop": "Main Camp (sites 131-188)"
     }
    ],
+   "sharedPoint": 0,
    "units": 153,
    "matched": 152,
    "class": "automatic"
   },
   {
-   "key": "lake-oroville-loafer-creek",
-   "name": "Lake Oroville: Bidwell Canyon (sites 40-75); Loafer Creek Horse Campground; Bidwell Canyon (sites 1-39); Loafer Creek Camp (sites 44-81); Loafer Creek Camp (sites 82-137)",
-   "park": "Lake Oroville SRA",
-   "unit": 151,
+   "key": "san-onofre",
+   "name": "San Onofre SB",
+   "park": "San Onofre SB",
+   "unit": 663,
    "campgrounds": [
-    "Loafer Creek Campground"
+    "San Mateo Campground"
    ],
    "facilities": [
     {
-     "id": 544,
-     "loop": "Bidwell Canyon (sites 40-75)"
+     "id": 683,
+     "loop": "San Mateo Camp (sites 101-140)"
     },
     {
-     "id": 575,
-     "loop": "Loafer Creek Horse Campground"
+     "id": 684,
+     "loop": "San Mateo Camp (sites 141-157)"
     },
     {
-     "id": 797,
-     "loop": "Bidwell Canyon (sites 1-39)"
+     "id": 685,
+     "loop": "San Mateo Camp (sites 1-67)"
     },
     {
-     "id": 798,
-     "loop": "Loafer Creek Camp (sites 44-81)"
-    },
-    {
-     "id": 799,
-     "loop": "Loafer Creek Camp (sites 82-137)"
+     "id": 686,
+     "loop": "San Mateo Camp (sites 68-100)"
     }
    ],
-   "units": 150,
-   "matched": 150,
-   "class": "automatic"
-  },
-  {
-   "key": "san-elijo",
-   "name": "San Elijo SB",
-   "park": "San Elijo SB",
-   "unit": 654,
-   "campgrounds": [
-    "San Elijo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 665,
-     "loop": "Middle Section (sites 1-39, 93-128)"
-    },
-    {
-     "id": 666,
-     "loop": "Northern Section (sites 130-171)"
-    },
-    {
-     "id": 670,
-     "loop": "Southern Section (sites 40-92)"
-    }
-   ],
-   "units": 146,
-   "matched": 145,
-   "class": "automatic"
-  },
-  {
-   "key": "san-luis-reservoir-medeiros",
-   "name": "San Luis Reservoir: Los Banos Creek  Campground; Medeiros Campground",
-   "park": "San Luis Reservoir SRA",
-   "unit": 333,
-   "campgrounds": [
-    "Basalt CG"
-   ],
-   "facilities": [
-    {
-     "id": 2046,
-     "loop": "Los Banos Creek  Campground"
-    },
-    {
-     "id": 2047,
-     "loop": "Medeiros Campground"
-    }
-   ],
-   "units": 139,
-   "matched": 82,
-   "class": "review"
-  },
-  {
-   "key": "pismo-north-beach",
-   "name": "Pismo: North Beach Campground; Oceano Camp (sites 1-42)",
-   "park": "Pismo SB",
-   "unit": 446,
-   "campgrounds": [
-    "North Beach Campground"
-   ],
-   "facilities": [
-    {
-     "id": 615,
-     "loop": "North Beach Campground"
-    },
-    {
-     "id": 616,
-     "loop": "Oceano Camp (sites 1-42)"
-    }
-   ],
-   "units": 121,
-   "matched": 121,
+   "sharedPoint": 0,
+   "units": 140,
+   "matched": 140,
    "class": "automatic"
   },
   {
@@ -299,6 +179,7 @@
      "loop": "Canyon Campground (sites 25-77, 134-139)"
     }
    ],
+   "sharedPoint": 0,
    "units": 118,
    "matched": 118,
    "class": "automatic"
@@ -326,6 +207,7 @@
      "loop": "Santa Rosa (sites 301-380)"
     }
    ],
+   "sharedPoint": 0,
    "units": 117,
    "matched": 117,
    "class": "automatic"
@@ -352,6 +234,7 @@
      "loop": "Creek Campground Upper Section (sites 1-35)"
     }
    ],
+   "sharedPoint": 0,
    "units": 114,
    "matched": 114,
    "class": "automatic"
@@ -378,6 +261,7 @@
      "loop": "Old Mesa Campground (sites 66-95)"
     }
    ],
+   "sharedPoint": 0,
    "units": 114,
    "matched": 114,
    "class": "automatic"
@@ -400,34 +284,9 @@
      "loop": "Silver Strand Southern Section"
     }
    ],
+   "sharedPoint": 0,
    "units": 113,
    "matched": 113,
-   "class": "automatic"
-  },
-  {
-   "key": "morro-bay-lower-section",
-   "name": "Morro Bay: Lower Section (sites 1-85); Upper Section (sites 86-140); Morro Lottery sites",
-   "park": "Morro Bay SP",
-   "unit": 443,
-   "campgrounds": [
-    "Morro bay CG "
-   ],
-   "facilities": [
-    {
-     "id": 582,
-     "loop": "Lower Section (sites 1-85)"
-    },
-    {
-     "id": 583,
-     "loop": "Upper Section (sites 86-140)"
-    },
-    {
-     "id": 2185,
-     "loop": "Morro Lottery sites"
-    }
-   ],
-   "units": 108,
-   "matched": 108,
    "class": "automatic"
   },
   {
@@ -448,6 +307,7 @@
      "loop": "South Loop (sites 60-119, 121)"
     }
    ],
+   "sharedPoint": 0,
    "units": 107,
    "matched": 107,
    "class": "automatic"
@@ -478,34 +338,9 @@
      "loop": "dukMéʔem wáťa Middle Loop (sites 76-125)"
     }
    ],
+   "sharedPoint": 0,
    "units": 105,
    "matched": 105,
-   "class": "automatic"
-  },
-  {
-   "key": "anza-borrego-desert-borrego-palm-canyon",
-   "name": "Anza-Borrego Desert: Borrego Palm Canyon (sites 53-89); Borrego Palm Canyon (sites 1-52); Borrego Palm Canyon (sites 90-120)",
-   "park": "Anza-Borrego Desert SP",
-   "unit": 622,
-   "campgrounds": [
-    "Borrego Palm Canyon CG"
-   ],
-   "facilities": [
-    {
-     "id": 327,
-     "loop": "Borrego Palm Canyon (sites 53-89)"
-    },
-    {
-     "id": 776,
-     "loop": "Borrego Palm Canyon (sites 1-52)"
-    },
-    {
-     "id": 777,
-     "loop": "Borrego Palm Canyon (sites 90-120)"
-    }
-   ],
-   "units": 103,
-   "matched": 96,
    "class": "automatic"
   },
   {
@@ -531,6 +366,7 @@
      "loop": "Campground Northern End (sites 44-111)"
     }
    ],
+   "sharedPoint": 0,
    "units": 103,
    "matched": 103,
    "class": "automatic"
@@ -553,6 +389,7 @@
      "loop": "Cowell Campground North (sites 52-113)"
     }
    ],
+   "sharedPoint": 0,
    "units": 99,
    "matched": 99,
    "class": "automatic"
@@ -575,8 +412,32 @@
      "loop": "Coyote Loop (sites 137-190)"
     }
    ],
+   "sharedPoint": 0,
    "units": 98,
    "matched": 98,
+   "class": "automatic"
+  },
+  {
+   "key": "morro-bay-lower-section",
+   "name": "Morro Bay: Lower Section (sites 1-85); Upper Section (sites 86-140)",
+   "park": "Morro Bay SP",
+   "unit": 443,
+   "campgrounds": [
+    "Morro bay CG "
+   ],
+   "facilities": [
+    {
+     "id": 582,
+     "loop": "Lower Section (sites 1-85)"
+    },
+    {
+     "id": 583,
+     "loop": "Upper Section (sites 86-140)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 93,
+   "matched": 93,
    "class": "automatic"
   },
   {
@@ -598,29 +459,53 @@
      "loop": "Willow Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 91,
    "matched": 91,
    "class": "automatic"
   },
   {
-   "key": "sunset",
-   "name": "Sunset SB",
-   "park": "Sunset SB",
-   "unit": 410,
+   "key": "lake-oroville-loafer-creek",
+   "name": "Lake Oroville: Loafer Creek Horse Campground; Loafer Creek Camp (sites 44-81); Loafer Creek Camp (sites 82-137)",
+   "park": "Lake Oroville SRA",
+   "unit": 151,
    "campgrounds": [
-    "Pine Hollow and Dunes Campground",
-    "Sunset State Beach 1-37"
+    "Loafer Creek Campground"
    ],
    "facilities": [
     {
-     "id": 734,
-     "loop": "Pines Hollow and Dunes Camp (Sites 38 – 90)"
+     "id": 575,
+     "loop": "Loafer Creek Horse Campground"
     },
     {
-     "id": 737,
-     "loop": "South Camp (sites 1-37)"
+     "id": 798,
+     "loop": "Loafer Creek Camp (sites 44-81)"
+    },
+    {
+     "id": 799,
+     "loop": "Loafer Creek Camp (sites 82-137)"
     }
    ],
+   "sharedPoint": 0,
+   "units": 88,
+   "matched": 88,
+   "class": "automatic"
+  },
+  {
+   "key": "pismo-north-beach",
+   "name": "Pismo: North Beach Campground",
+   "park": "Pismo SB",
+   "unit": 446,
+   "campgrounds": [
+    "North Beach Campground"
+   ],
+   "facilities": [
+    {
+     "id": 615,
+     "loop": "North Beach Campground"
+    }
+   ],
+   "sharedPoint": 0,
    "units": 87,
    "matched": 87,
    "class": "automatic"
@@ -639,6 +524,8 @@
      "loop": "Peninsula Campground (sites 1-86)"
     }
    ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 81,
    "matched": 81,
    "class": "automatic"
@@ -657,6 +544,7 @@
      "loop": "Bodega Dunes"
     }
    ],
+   "sharedPoint": 0,
    "units": 81,
    "matched": 81,
    "class": "automatic"
@@ -675,9 +563,33 @@
      "loop": "Paso Picacho Campground & Cabins"
     }
    ],
+   "sharedPoint": 0,
    "units": 80,
    "matched": 70,
    "class": "review"
+  },
+  {
+   "key": "anza-borrego-desert-borrego-palm-canyon",
+   "name": "Anza-Borrego Desert: Borrego Palm Canyon (sites 53-89); Borrego Palm Canyon (sites 1-52)",
+   "park": "Anza-Borrego Desert SP",
+   "unit": 622,
+   "campgrounds": [
+    "Borrego Palm Canyon CG"
+   ],
+   "facilities": [
+    {
+     "id": 327,
+     "loop": "Borrego Palm Canyon (sites 53-89)"
+    },
+    {
+     "id": 776,
+     "loop": "Borrego Palm Canyon (sites 1-52)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 79,
+   "matched": 73,
+   "class": "automatic"
   },
   {
    "key": "emma-wood",
@@ -697,6 +609,30 @@
      "loop": "North Beach Lower (sites 24-90)"
     }
    ],
+   "sharedPoint": 0,
+   "units": 79,
+   "matched": 79,
+   "class": "automatic"
+  },
+  {
+   "key": "san-elijo-southern-section",
+   "name": "San Elijo: Northern Section (sites 130-171); Southern Section (sites 40-92)",
+   "park": "San Elijo SB",
+   "unit": 654,
+   "campgrounds": [
+    "San Elijo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 666,
+     "loop": "Northern Section (sites 130-171)"
+    },
+    {
+     "id": 670,
+     "loop": "Southern Section (sites 40-92)"
+    }
+   ],
+   "sharedPoint": 0,
    "units": 79,
    "matched": 79,
    "class": "automatic"
@@ -725,6 +661,7 @@
      "loop": "Redwoods Cabin Area"
     }
    ],
+   "sharedPoint": 0,
    "units": 77,
    "matched": 75,
    "class": "automatic"
@@ -747,6 +684,7 @@
      "loop": "Morro Strand Campground (sites 1-18, 67-81)"
     }
    ],
+   "sharedPoint": 0,
    "units": 73,
    "matched": 54,
    "class": "review"
@@ -775,30 +713,51 @@
      "loop": "Upper Loop (sites 48-75)"
     }
    ],
+   "sharedPoint": 0,
    "units": 68,
    "matched": 68,
    "class": "automatic"
   },
   {
-   "key": "castle-crags",
-   "name": "Castle Crags SP",
-   "park": "Castle Crags SP",
-   "unit": 316,
+   "key": "pismo-oceano",
+   "name": "Pismo: Oceano Camp (sites 1-42); Oceano Camp (sites 43-82)",
+   "park": "Pismo SB",
+   "unit": 446,
    "campgrounds": [
-    "Salmon bend CG"
+    "Oceano Campground"
    ],
    "facilities": [
     {
-     "id": 431,
-     "loop": "Castle Crags Campground"
+     "id": 616,
+     "loop": "Oceano Camp (sites 1-42)"
     },
     {
-     "id": 432,
-     "loop": "Riverside Campground"
+     "id": 618,
+     "loop": "Oceano Camp (sites 43-82)"
     }
    ],
-   "units": 66,
-   "matched": 65,
+   "sharedPoint": 0,
+   "units": 67,
+   "matched": 67,
+   "class": "automatic"
+  },
+  {
+   "key": "san-elijo-middle-section",
+   "name": "San Elijo: Middle Section (sites 1-39, 93-128)",
+   "park": "San Elijo SB",
+   "unit": 654,
+   "campgrounds": [
+    "San Elijo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 665,
+     "loop": "Middle Section (sites 1-39, 93-128)"
+    }
+   ],
+   "sharedPoint": 2,
+   "units": 67,
+   "matched": 64,
    "class": "automatic"
   },
   {
@@ -819,6 +778,7 @@
      "loop": "Hot Springs Campground (sites 37-76)"
     }
    ],
+   "sharedPoint": 0,
    "units": 66,
    "matched": 66,
    "class": "automatic"
@@ -837,30 +797,9 @@
      "loop": "Washburn Campground (sites 201-268)"
     }
    ],
+   "sharedPoint": 0,
    "units": 65,
    "matched": 65,
-   "class": "automatic"
-  },
-  {
-   "key": "san-clemente-rv",
-   "name": "San Clemente: Tent Group Camp; RV Campground (sites 1-72)",
-   "park": "San Clemente SB",
-   "unit": 663,
-   "campgrounds": [
-    "San Mateo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 659,
-     "loop": "Tent Group Camp"
-    },
-    {
-     "id": 661,
-     "loop": "RV Campground (sites 1-72)"
-    }
-   ],
-   "units": 62,
-   "matched": 62,
    "class": "automatic"
   },
   {
@@ -878,32 +817,26 @@
      "loop": "Elk Prairie Campground (sites 1-75)"
     }
    ],
+   "sharedPoint": 0,
    "units": 61,
    "matched": 57,
    "class": "automatic"
   },
   {
-   "key": "calaveras-big-trees-north-grove",
-   "name": "Calaveras Big Trees: North Grove (sites 1-26); North Grove (sites 27-59); North Grove (sites 60-74)",
-   "park": "Calaveras Big Trees SP",
-   "unit": 306,
+   "key": "san-clemente-rv",
+   "name": "San Clemente: RV Campground (sites 1-72)",
+   "park": "San Clemente SB",
+   "unit": 611,
    "campgrounds": [
-    "North Grove Campground"
+    "San Clemente SB Campground"
    ],
    "facilities": [
     {
-     "id": 344,
-     "loop": "North Grove (sites 1-26)"
-    },
-    {
-     "id": 346,
-     "loop": "North Grove (sites 27-59)"
-    },
-    {
-     "id": 348,
-     "loop": "North Grove (sites 60-74)"
+     "id": 661,
+     "loop": "RV Campground (sites 1-72)"
     }
    ],
+   "sharedPoint": 0,
    "units": 60,
    "matched": 60,
    "class": "automatic"
@@ -922,6 +855,7 @@
      "loop": "Mill Creek Southern Loop (sites 1-74)"
     }
    ],
+   "sharedPoint": 0,
    "units": 59,
    "matched": 59,
    "class": "automatic"
@@ -940,6 +874,7 @@
      "loop": "Abalone Campground (sites 16-85)"
     }
    ],
+   "sharedPoint": 0,
    "units": 58,
    "matched": 57,
    "class": "automatic"
@@ -958,30 +893,9 @@
      "loop": "Jamison Creek Campground (sites 1-70)"
     }
    ],
+   "sharedPoint": 0,
    "units": 58,
    "matched": 54,
-   "class": "automatic"
-  },
-  {
-   "key": "refugio-refugio",
-   "name": "Refugio: Refugio Campground; Hike and Bike",
-   "park": "Refugio SB",
-   "unit": 527,
-   "campgrounds": [
-    "Refugio Campground"
-   ],
-   "facilities": [
-    {
-     "id": 633,
-     "loop": "Refugio Campground"
-    },
-    {
-     "id": 2177,
-     "loop": "Hike and Bike"
-    }
-   ],
-   "units": 58,
-   "matched": 58,
    "class": "automatic"
   },
   {
@@ -998,6 +912,7 @@
      "loop": "Kelsey Creek (sites 27-91)"
     }
    ],
+   "sharedPoint": 0,
    "units": 57,
    "matched": 57,
    "class": "automatic"
@@ -1016,6 +931,26 @@
      "loop": "Mill Creek Northern Loop (sites 75-145)"
     }
    ],
+   "sharedPoint": 0,
+   "units": 57,
+   "matched": 57,
+   "class": "automatic"
+  },
+  {
+   "key": "refugio-refugio",
+   "name": "Refugio: Refugio Campground",
+   "park": "Refugio SB",
+   "unit": 527,
+   "campgrounds": [
+    "Refugio Campground"
+   ],
+   "facilities": [
+    {
+     "id": 633,
+     "loop": "Refugio Campground"
+    }
+   ],
+   "sharedPoint": 0,
    "units": 57,
    "matched": 57,
    "class": "automatic"
@@ -1034,31 +969,9 @@
      "loop": "Middle Section (sites 29-91) & Anza Group)"
     }
    ],
+   "sharedPoint": 0,
    "units": 56,
    "matched": 56,
-   "class": "automatic"
-  },
-  {
-   "key": "westport-union-landing-westport-union-landing-sb-abalone-point",
-   "name": "Westport-Union Landing: Westport-Union Landing SB; Westport-Union Landing SB – Abalone Point",
-   "park": "Westport-Union Landing SB",
-   "unit": 150,
-   "campgrounds": [
-    "Westport UnionLanding Campground.",
-    "Abalone CG"
-   ],
-   "facilities": [
-    {
-     "id": 1103,
-     "loop": "Westport-Union Landing SB"
-    },
-    {
-     "id": 2070,
-     "loop": "Westport-Union Landing SB – Abalone Point"
-    }
-   ],
-   "units": 56,
-   "matched": 55,
    "class": "automatic"
   },
   {
@@ -1079,8 +992,54 @@
      "loop": "Group Camping"
     }
    ],
+   "sharedPoint": 0,
    "units": 55,
    "matched": 52,
+   "class": "automatic"
+  },
+  {
+   "key": "castle-crags",
+   "name": "Castle Crags SP",
+   "park": "Castle Crags SP",
+   "unit": 124,
+   "campgrounds": [
+    "Lower Loop Campground ",
+    "Upper Loop  Campground ",
+    "Upper Loop Campground ",
+    "Vista Point Rd Campground ",
+    "Little Loop Campground ",
+    "Little Loop Campground"
+   ],
+   "facilities": [
+    {
+     "id": 431,
+     "loop": "Castle Crags Campground"
+    }
+   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
+   "units": 53,
+   "matched": 53,
+   "class": "automatic"
+  },
+  {
+   "key": "sunset-pines-hollow-and-dunes",
+   "name": "Sunset: Pines Hollow and Dunes Camp (Sites 38 – 90)",
+   "park": "Sunset SB",
+   "unit": 410,
+   "campgrounds": [
+    "Pine Hollow and Dunes Campground",
+    "Sunset State Beach 1-37"
+   ],
+   "facilities": [
+    {
+     "id": 734,
+     "loop": "Pines Hollow and Dunes Camp (Sites 38 – 90)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 53,
+   "matched": 53,
    "class": "automatic"
   },
   {
@@ -1101,6 +1060,7 @@
      "loop": "Campground (sites 32-57)"
     }
    ],
+   "sharedPoint": 0,
    "units": 52,
    "matched": 52,
    "class": "automatic"
@@ -1123,33 +1083,7 @@
      "loop": "Lower Loop (sites 42-63)"
     }
    ],
-   "units": 52,
-   "matched": 52,
-   "class": "automatic"
-  },
-  {
-   "key": "mcarthur-burney-falls-memorial-pioneer",
-   "name": "Mcarthur-Burney Falls Memorial: Pioneer Camp; Lottery Campsites; Lottery Mini Group sites",
-   "park": "Mcarthur-Burney Falls Memorial SP",
-   "unit": 125,
-   "campgrounds": [
-    "Cabin loop campground",
-    "Rim Campground"
-   ],
-   "facilities": [
-    {
-     "id": 567,
-     "loop": "Pioneer Camp"
-    },
-    {
-     "id": 2186,
-     "loop": "Lottery Campsites"
-    },
-    {
-     "id": 2187,
-     "loop": "Lottery Mini Group sites"
-    }
-   ],
+   "sharedPoint": 0,
    "units": 52,
    "matched": 52,
    "class": "automatic"
@@ -1168,6 +1102,7 @@
      "loop": "Mecca Beach Campground (sites 106-159)"
     }
    ],
+   "sharedPoint": 0,
    "units": 52,
    "matched": 52,
    "class": "automatic"
@@ -1187,6 +1122,7 @@
      "loop": "Lower Eagle Point (sites 34-100)"
     }
    ],
+   "sharedPoint": 0,
    "units": 51,
    "matched": 51,
    "class": "automatic"
@@ -1205,6 +1141,8 @@
      "loop": "Rim Camp (sites 1-62)"
     }
    ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 51,
    "matched": 51,
    "class": "automatic"
@@ -1224,6 +1162,7 @@
      "loop": "Hickey Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 51,
    "matched": 51,
    "class": "automatic"
@@ -1243,34 +1182,8 @@
      "loop": "Moro Campground"
     }
    ],
-   "units": 50,
-   "matched": 50,
-   "class": "automatic"
-  },
-  {
-   "key": "samuel-p-taylor",
-   "name": "Samuel P. Taylor SP",
-   "park": "Samuel P. Taylor SP",
-   "unit": 233,
-   "campgrounds": [
-    "Creekside Campground ",
-    "Creekside  Campground",
-    "Creekside Campground Group  ",
-    "Madrone Group Camping",
-    "Orchard Hill Campground ",
-    "Orchard Hill Campground  ",
-    "Orchard Hill Campground Group "
-   ],
-   "facilities": [
-    {
-     "id": 653,
-     "loop": "Creekside Loop (sites 1-25)"
-    },
-    {
-     "id": 657,
-     "loop": "Orchard Hill Loop (sites 26-59)"
-    }
-   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 50,
    "matched": 50,
    "class": "automatic"
@@ -1294,6 +1207,7 @@
      "loop": "Ritchey Creek Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 50,
    "matched": 41,
    "class": "review"
@@ -1312,6 +1226,7 @@
      "loop": "Green Valley Campground (sites 22-85)"
     }
    ],
+   "sharedPoint": 0,
    "units": 49,
    "matched": 49,
    "class": "automatic"
@@ -1330,6 +1245,7 @@
      "loop": "Sycamore Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 49,
    "matched": 49,
    "class": "automatic"
@@ -1348,6 +1264,8 @@
      "loop": "Ricardo Campground"
     }
    ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 49,
    "matched": 49,
    "class": "automatic"
@@ -1366,8 +1284,32 @@
      "loop": "Oak Hollow Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 48,
    "matched": 48,
+   "class": "automatic"
+  },
+  {
+   "key": "calaveras-big-trees-north-grove",
+   "name": "Calaveras Big Trees: North Grove (sites 1-26); North Grove (sites 27-59)",
+   "park": "Calaveras Big Trees SP",
+   "unit": 306,
+   "campgrounds": [
+    "North Grove Campground"
+   ],
+   "facilities": [
+    {
+     "id": 344,
+     "loop": "North Grove (sites 1-26)"
+    },
+    {
+     "id": 346,
+     "loop": "North Grove (sites 27-59)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 47,
+   "matched": 47,
    "class": "automatic"
   },
   {
@@ -1384,6 +1326,7 @@
      "loop": "Upper Pine (sites 33-88)"
     }
    ],
+   "sharedPoint": 0,
    "units": 47,
    "matched": 47,
    "class": "automatic"
@@ -1407,28 +1350,30 @@
      "loop": "Portola Campground (sites 5-19, 46-53)"
     }
    ],
+   "sharedPoint": 0,
    "units": 47,
    "matched": 47,
    "class": "automatic"
   },
   {
-   "key": "lake-perris-quail-loop",
-   "name": "Lake Perris: Group Camp; Quail Loop (sites 1-44)",
-   "park": "Lake Perris SRA",
-   "unit": 665,
+   "key": "san-clemente-tent-east-section",
+   "name": "San Clemente: Tent Group Camp; Tent Campground East Section (sites 100-160)",
+   "park": "San Clemente SB",
+   "unit": 611,
    "campgrounds": [
-    "Quail (a) Campground"
+    "San Clemente SB Campground"
    ],
    "facilities": [
     {
-     "id": 532,
-     "loop": "Group Camp"
+     "id": 659,
+     "loop": "Tent Group Camp"
     },
     {
-     "id": 536,
-     "loop": "Quail Loop (sites 1-44)"
+     "id": 662,
+     "loop": "Tent Campground East Section (sites 100-160)"
     }
    ],
+   "sharedPoint": 0,
    "units": 46,
    "matched": 46,
    "class": "automatic"
@@ -1447,6 +1392,7 @@
      "loop": "Creek Campground (sites 50-107}"
     }
    ],
+   "sharedPoint": 0,
    "units": 45,
    "matched": 45,
    "class": "automatic"
@@ -1466,6 +1412,7 @@
      "loop": "Meadows Loop (sites 92-148)"
     }
    ],
+   "sharedPoint": 0,
    "units": 45,
    "matched": 45,
    "class": "automatic"
@@ -1485,24 +1432,7 @@
      "loop": "Francis Beach Campground"
     }
    ],
-   "units": 44,
-   "matched": 44,
-   "class": "automatic"
-  },
-  {
-   "key": "san-clemente-tent-east-section",
-   "name": "San Clemente: Tent Campground East Section (sites 100-160)",
-   "park": "San Clemente SB",
-   "unit": 611,
-   "campgrounds": [
-    "San Clemente SB Campground"
-   ],
-   "facilities": [
-    {
-     "id": 662,
-     "loop": "Tent Campground East Section (sites 100-160)"
-    }
-   ],
+   "sharedPoint": 0,
    "units": 44,
    "matched": 44,
    "class": "automatic"
@@ -1522,6 +1452,7 @@
      "loop": "Fort Miller and Dumna Strands Loops (sites 38-84)"
     }
    ],
+   "sharedPoint": 0,
    "units": 44,
    "matched": 44,
    "class": "automatic"
@@ -1540,6 +1471,7 @@
      "loop": "Ridge Campground (sites 1-49)"
     }
    ],
+   "sharedPoint": 0,
    "units": 43,
    "matched": 43,
    "class": "automatic"
@@ -1558,6 +1490,7 @@
      "loop": "Wildcat Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 43,
    "matched": 43,
    "class": "automatic"
@@ -1576,6 +1509,7 @@
      "loop": "Stone Creek Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 43,
    "matched": 43,
    "class": "automatic"
@@ -1598,6 +1532,7 @@
      "loop": "Sugarloaf Ridge Campground (sites 15-28)"
     }
    ],
+   "sharedPoint": 0,
    "units": 43,
    "matched": 43,
    "class": "automatic"
@@ -1616,13 +1551,14 @@
      "loop": "Santa Cruz (sites 201-244 & group sites)"
     }
    ],
+   "sharedPoint": 0,
    "units": 42,
    "matched": 38,
    "class": "automatic"
   },
   {
-   "key": "san-luis-reservoir-san-luis-creek",
-   "name": "San Luis Reservoir: San Luis Creek Campground",
+   "key": "san-luis-reservoir",
+   "name": "San Luis Reservoir SRA",
    "park": "San Luis Reservoir SRA",
    "unit": 333,
    "campgrounds": [
@@ -1634,6 +1570,7 @@
      "loop": "San Luis Creek Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 42,
    "matched": 42,
    "class": "automatic"
@@ -1652,6 +1589,7 @@
      "loop": "Quail Loop (sites 45-88)"
     }
    ],
+   "sharedPoint": 0,
    "units": 42,
    "matched": 42,
    "class": "automatic"
@@ -1670,28 +1608,26 @@
      "loop": "Islay Creek Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 41,
    "matched": 41,
    "class": "automatic"
   },
   {
-   "key": "gaviota",
-   "name": "Gaviota SP",
-   "park": "Gaviota SP",
-   "unit": 542,
+   "key": "lake-perris-quail-loop",
+   "name": "Lake Perris: Quail Loop (sites 1-44)",
+   "park": "Lake Perris SRA",
+   "unit": 665,
    "campgrounds": [
-    "Gaviota Campground 1-39"
+    "Quail (a) Campground"
    ],
    "facilities": [
     {
-     "id": 491,
-     "loop": "Gaviota Campground"
-    },
-    {
-     "id": 2175,
-     "loop": "Hike/Bike Campsite"
+     "id": 536,
+     "loop": "Quail Loop (sites 1-44)"
     }
    ],
+   "sharedPoint": 0,
    "units": 40,
    "matched": 40,
    "class": "automatic"
@@ -1710,6 +1646,7 @@
      "loop": "Upper Loop (sites 31-74)"
     }
    ],
+   "sharedPoint": 0,
    "units": 40,
    "matched": 40,
    "class": "automatic"
@@ -1728,8 +1665,28 @@
      "loop": "Splitrock Campground (sites 108-152)"
     }
    ],
+   "sharedPoint": 0,
    "units": 39,
    "matched": 39,
+   "class": "automatic"
+  },
+  {
+   "key": "gaviota-gaviota",
+   "name": "Gaviota: Gaviota Campground",
+   "park": "Gaviota SP",
+   "unit": 542,
+   "campgrounds": [
+    "Gaviota Campground 1-39"
+   ],
+   "facilities": [
+    {
+     "id": 491,
+     "loop": "Gaviota Campground"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 38,
+   "matched": 38,
    "class": "automatic"
   },
   {
@@ -1746,6 +1703,7 @@
      "loop": "West Pinewood Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 38,
    "matched": 38,
    "class": "automatic"
@@ -1765,6 +1723,7 @@
      "loop": "Upper Section (sites 92-132) & Portola Group"
     }
    ],
+   "sharedPoint": 0,
    "units": 37,
    "matched": 37,
    "class": "automatic"
@@ -1783,6 +1742,7 @@
      "loop": "Lime Saddle Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 37,
    "matched": 37,
    "class": "automatic"
@@ -1802,6 +1762,7 @@
      "loop": "Beach Cottages"
     }
    ],
+   "sharedPoint": 0,
    "units": 37,
    "matched": 27,
    "class": "review"
@@ -1820,6 +1781,7 @@
      "loop": "Beals Point Campground (sites 1-49)"
     }
    ],
+   "sharedPoint": 0,
    "units": 36,
    "matched": 36,
    "class": "automatic"
@@ -1838,6 +1800,7 @@
      "loop": "Azalea Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 36,
    "matched": 36,
    "class": "automatic"
@@ -1856,6 +1819,7 @@
      "loop": "Woodside Upper Loop (sites 71-109)"
     }
    ],
+   "sharedPoint": 0,
    "units": 35,
    "matched": 35,
    "class": "automatic"
@@ -1874,6 +1838,26 @@
      "loop": "Woodside Lower Loop (sites 31-70)"
     }
    ],
+   "sharedPoint": 0,
+   "units": 34,
+   "matched": 34,
+   "class": "automatic"
+  },
+  {
+   "key": "sunset-south",
+   "name": "Sunset: South Camp (sites 1-37)",
+   "park": "Sunset SB",
+   "unit": 410,
+   "campgrounds": [
+    "Sunset State Beach 1-37"
+   ],
+   "facilities": [
+    {
+     "id": 737,
+     "loop": "South Camp (sites 1-37)"
+    }
+   ],
+   "sharedPoint": 0,
    "units": 34,
    "matched": 34,
    "class": "automatic"
@@ -1892,6 +1876,7 @@
      "loop": "Thornhill Broome Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 34,
    "matched": 34,
    "class": "automatic"
@@ -1910,6 +1895,7 @@
      "loop": "Upper Bay View (sites 113-147)"
     }
    ],
+   "sharedPoint": 0,
    "units": 33,
    "matched": 32,
    "class": "automatic"
@@ -1928,24 +1914,7 @@
      "loop": "East Pinewood  Campground"
     }
    ],
-   "units": 33,
-   "matched": 33,
-   "class": "automatic"
-  },
-  {
-   "key": "pismo-oceano",
-   "name": "Pismo: Oceano Camp (sites 43-82)",
-   "park": "Pismo SB",
-   "unit": 446,
-   "campgrounds": [
-    "Oceano Campground"
-   ],
-   "facilities": [
-    {
-     "id": 618,
-     "loop": "Oceano Camp (sites 43-82)"
-    }
-   ],
+   "sharedPoint": 0,
    "units": 33,
    "matched": 33,
    "class": "automatic"
@@ -1965,31 +1934,28 @@
      "loop": "Madrone Campground (sites 37-76)"
     }
    ],
+   "sharedPoint": 0,
    "units": 33,
    "matched": 33,
    "class": "automatic"
   },
   {
-   "key": "millerton-lake-rocky-point-and-mono-loops",
-   "name": "Millerton Lake: Rocky Point and Mono Loops (sites 1-37); Horse Camp",
-   "park": "Millerton Lake SRA",
-   "unit": 378,
+   "key": "mcarthur-burney-falls-memorial-pioneer",
+   "name": "Mcarthur-Burney Falls Memorial: Pioneer Camp",
+   "park": "Mcarthur-Burney Falls Memorial SP",
+   "unit": 125,
    "campgrounds": [
-    "Rocky point CG",
-    "Mono CG "
+    "Cabin loop campground"
    ],
    "facilities": [
     {
-     "id": 1119,
-     "loop": "Rocky Point and Mono Loops (sites 1-37)"
-    },
-    {
-     "id": 2120,
-     "loop": "Horse Camp"
+     "id": 567,
+     "loop": "Pioneer Camp"
     }
    ],
-   "units": 33,
-   "matched": 33,
+   "sharedPoint": 0,
+   "units": 32,
+   "matched": 32,
    "class": "automatic"
   },
   {
@@ -2006,31 +1972,68 @@
      "loop": "Agate Campground (sites 86-124)"
     }
    ],
+   "sharedPoint": 0,
    "units": 32,
    "matched": 31,
    "class": "automatic"
   },
   {
-   "key": "china-camp",
-   "name": "China Camp SP",
-   "park": "China Camp SP",
-   "unit": 508,
+   "key": "millerton-lake-rocky-point-and-mono-loops",
+   "name": "Millerton Lake: Rocky Point and Mono Loops (sites 1-37)",
+   "park": "Millerton Lake SRA",
+   "unit": 378,
    "campgrounds": [
-    "Rolling M Ranch Campground"
+    "Rocky point CG",
+    "Mono CG "
    ],
    "facilities": [
     {
-     "id": 436,
-     "loop": "China Camp Group Camping Area"
-    },
-    {
-     "id": 437,
-     "loop": "Campground (sites 1-30)"
+     "id": 1119,
+     "loop": "Rocky Point and Mono Loops (sites 1-37)"
     }
    ],
-   "units": 30,
-   "matched": 15,
-   "class": "review"
+   "sharedPoint": 0,
+   "units": 32,
+   "matched": 32,
+   "class": "automatic"
+  },
+  {
+   "key": "lake-oroville-bidwell-canyon",
+   "name": "Lake Oroville: Bidwell Canyon (sites 40-75)",
+   "park": "Lake Oroville SRA",
+   "unit": 151,
+   "campgrounds": [
+    "Bidwell Canyon - Big Pine CG"
+   ],
+   "facilities": [
+    {
+     "id": 544,
+     "loop": "Bidwell Canyon (sites 40-75)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 31,
+   "matched": 31,
+   "class": "automatic"
+  },
+  {
+   "key": "lake-oroville-bidwell-canyon-2",
+   "name": "Lake Oroville: Bidwell Canyon (sites 1-39)",
+   "park": "Lake Oroville SRA",
+   "unit": 151,
+   "campgrounds": [
+    "Gold Flat Campground "
+   ],
+   "facilities": [
+    {
+     "id": 797,
+     "loop": "Bidwell Canyon (sites 1-39)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 31,
+   "matched": 31,
+   "class": "automatic"
   },
   {
    "key": "richardson-grove-huckleberry",
@@ -2046,8 +2049,30 @@
      "loop": "Huckleberry Campground (sites 1-36)"
     }
    ],
+   "sharedPoint": 0,
    "units": 30,
    "matched": 30,
+   "class": "automatic"
+  },
+  {
+   "key": "china-camp",
+   "name": "China Camp SP",
+   "park": "China Camp SP",
+   "unit": 202,
+   "campgrounds": [
+    "Back Ranch Meadows Campground",
+    "Back Ranch Meadows "
+   ],
+   "facilities": [
+    {
+     "id": 437,
+     "loop": "Campground (sites 1-30)"
+    }
+   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
+   "units": 29,
+   "matched": 29,
    "class": "automatic"
   },
   {
@@ -2064,6 +2089,7 @@
      "loop": "Upper Eagle Point (sites 1-33)"
     }
    ],
+   "sharedPoint": 0,
    "units": 29,
    "matched": 24,
    "class": "review"
@@ -2084,6 +2110,7 @@
      "loop": "Surfwood Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 28,
    "matched": 28,
    "class": "automatic"
@@ -2102,6 +2129,30 @@
      "loop": "Idyllwild Campground"
     }
    ],
+   "sharedPoint": 0,
+   "units": 28,
+   "matched": 28,
+   "class": "automatic"
+  },
+  {
+   "key": "samuel-p-taylor-orchard-hill-loop",
+   "name": "Samuel P. Taylor: Orchard Hill Loop (sites 26-59)",
+   "park": "Samuel P. Taylor SP",
+   "unit": 233,
+   "campgrounds": [
+    "Orchard Hill Campground ",
+    "Orchard Hill Campground  ",
+    "Orchard Hill Campground Group ",
+    "Orchard Hill CG Group Camp - MG3"
+   ],
+   "facilities": [
+    {
+     "id": 657,
+     "loop": "Orchard Hill Loop (sites 26-59)"
+    }
+   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 28,
    "matched": 28,
    "class": "automatic"
@@ -2120,31 +2171,9 @@
      "loop": "Rock Creek Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 28,
    "matched": 28,
-   "class": "automatic"
-  },
-  {
-   "key": "d-l-bliss-lower-pine",
-   "name": "D.L. Bliss: Group Camp; Lower Pine (sites 1-32)",
-   "park": "D.L. Bliss SP",
-   "unit": 303,
-   "campgrounds": [
-    "Lower Pine Campground",
-    "Lower Pines Campground"
-   ],
-   "facilities": [
-    {
-     "id": 451,
-     "loop": "Group Camp"
-    },
-    {
-     "id": 453,
-     "loop": "Lower Pine (sites 1-32)"
-    }
-   ],
-   "units": 27,
-   "matched": 27,
    "class": "automatic"
   },
   {
@@ -2161,6 +2190,7 @@
      "loop": "Chute Hill Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 27,
    "matched": 27,
    "class": "automatic"
@@ -2179,35 +2209,10 @@
      "loop": "Doane Valley Family Camp"
     }
    ],
+   "sharedPoint": 0,
    "units": 27,
    "matched": 20,
    "class": "review"
-  },
-  {
-   "key": "russian-gulch",
-   "name": "Russian Gulch SP",
-   "park": "Russian Gulch SP",
-   "unit": 141,
-   "campgrounds": [
-    "Russian Gulch Campground."
-   ],
-   "facilities": [
-    {
-     "id": 645,
-     "loop": "Group Camping Area"
-    },
-    {
-     "id": 646,
-     "loop": "Campground (sites 1-30)"
-    },
-    {
-     "id": 2174,
-     "loop": "Hike/Bike Campsite"
-    }
-   ],
-   "units": 27,
-   "matched": 27,
-   "class": "automatic"
   },
   {
    "key": "carpinteria-anacapa",
@@ -2225,28 +2230,27 @@
      "loop": "Anacapa (sites 101-127 & group sites)"
     }
    ],
+   "sharedPoint": 0,
    "units": 26,
    "matched": 23,
    "class": "review"
   },
   {
-   "key": "salt-point-gerstle-cove",
-   "name": "Salt Point: Warren Group Camp Area; Gerstle Cove Campground (sites 1-30)",
-   "park": "Salt Point SP",
-   "unit": 248,
+   "key": "d-l-bliss-lower-pine",
+   "name": "D.L. Bliss: Lower Pine (sites 1-32)",
+   "park": "D.L. Bliss SP",
+   "unit": 303,
    "campgrounds": [
-    "Gerstle Cove Campground"
+    "Lower Pines Campground",
+    "Lower Pine Campground"
    ],
    "facilities": [
     {
-     "id": 613,
-     "loop": "Warren Group Camp Area"
-    },
-    {
-     "id": 648,
-     "loop": "Gerstle Cove Campground (sites 1-30)"
+     "id": 453,
+     "loop": "Lower Pine (sites 1-32)"
     }
    ],
+   "sharedPoint": 0,
    "units": 26,
    "matched": 26,
    "class": "automatic"
@@ -2265,30 +2269,47 @@
      "loop": "River Campground (sites 1-30)"
     }
    ],
+   "sharedPoint": 0,
    "units": 25,
    "matched": 24,
    "class": "automatic"
   },
   {
-   "key": "el-capitan-lower-section",
-   "name": "El Capitan: Lower Section (sites 1-28); Hike/Bike Campsite",
-   "park": "El Capitan SB",
-   "unit": 519,
+   "key": "russian-gulch",
+   "name": "Russian Gulch: Campground (sites 1-30)",
+   "park": "Russian Gulch SP",
+   "unit": 141,
    "campgrounds": [
-    "Lower Section (sites 1-28, CH)"
+    "Russian Gulch Campground."
    ],
    "facilities": [
     {
-     "id": 376,
-     "loop": "Lower Section (sites 1-28)"
-    },
-    {
-     "id": 2176,
-     "loop": "Hike/Bike Campsite"
+     "id": 646,
+     "loop": "Campground (sites 1-30)"
     }
    ],
-   "units": 24,
-   "matched": 24,
+   "sharedPoint": 0,
+   "units": 25,
+   "matched": 25,
+   "class": "automatic"
+  },
+  {
+   "key": "salt-point-gerstle-cove",
+   "name": "Salt Point: Gerstle Cove Campground (sites 1-30)",
+   "park": "Salt Point SP",
+   "unit": 248,
+   "campgrounds": [
+    "Gerstle Cove Campground"
+   ],
+   "facilities": [
+    {
+     "id": 648,
+     "loop": "Gerstle Cove Campground (sites 1-30)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 25,
+   "matched": 25,
    "class": "automatic"
   },
   {
@@ -2305,8 +2326,29 @@
      "loop": "Wright's Beach (sites 1-27)"
     }
    ],
+   "sharedPoint": 0,
    "units": 24,
    "matched": 24,
+   "class": "automatic"
+  },
+  {
+   "key": "anza-borrego-desert-borrego-palm-canyon-2",
+   "name": "Anza-Borrego Desert: Borrego Palm Canyon (sites 90-120)",
+   "park": "Anza-Borrego Desert SP",
+   "unit": 622,
+   "campgrounds": [
+    "Borrego Palm Canyon CG"
+   ],
+   "facilities": [
+    {
+     "id": 777,
+     "loop": "Borrego Palm Canyon (sites 90-120)"
+    }
+   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
+   "units": 24,
+   "matched": 23,
    "class": "automatic"
   },
   {
@@ -2323,6 +2365,7 @@
      "loop": "Tamarisk Grove Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 23,
    "matched": 23,
    "class": "automatic"
@@ -2341,8 +2384,28 @@
      "loop": "Rolling M. Ranch Campground"
     }
    ],
+   "sharedPoint": 8,
    "units": 23,
-   "matched": 23,
+   "matched": 15,
+   "class": "review"
+  },
+  {
+   "key": "el-capitan-lower-section",
+   "name": "El Capitan: Lower Section (sites 1-28)",
+   "park": "El Capitan SB",
+   "unit": 519,
+   "campgrounds": [
+    "Lower Section (sites 1-28, CH)"
+   ],
+   "facilities": [
+    {
+     "id": 376,
+     "loop": "Lower Section (sites 1-28)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 22,
+   "matched": 22,
    "class": "automatic"
   },
   {
@@ -2359,6 +2422,7 @@
      "loop": "Cole Creek (sites 1-26)"
     }
    ],
+   "sharedPoint": 0,
    "units": 22,
    "matched": 22,
    "class": "automatic"
@@ -2378,8 +2442,51 @@
      "loop": "New Camp (sites 26-50)"
     }
    ],
+   "sharedPoint": 0,
    "units": 22,
    "matched": 21,
+   "class": "automatic"
+  },
+  {
+   "key": "samuel-p-taylor-creekside-loop",
+   "name": "Samuel P. Taylor: Creekside Loop (sites 1-25)",
+   "park": "Samuel P. Taylor SP",
+   "unit": 233,
+   "campgrounds": [
+    "Creekside Campground ",
+    "Creekside  Campground",
+    "Creekside Campground Group  ",
+    "Madrone Group Camping"
+   ],
+   "facilities": [
+    {
+     "id": 653,
+     "loop": "Creekside Loop (sites 1-25)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 22,
+   "matched": 22,
+   "class": "automatic"
+  },
+  {
+   "key": "san-clemente-tent-west-section",
+   "name": "San Clemente: Tent Campground West Section (sites 73-99)",
+   "park": "San Clemente SB",
+   "unit": 663,
+   "campgrounds": [
+    "San Mateo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 664,
+     "loop": "Tent Campground West Section (sites 73-99)"
+    }
+   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
+   "units": 22,
+   "matched": 22,
    "class": "automatic"
   },
   {
@@ -2396,6 +2503,7 @@
      "loop": "Tahoe Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 22,
    "matched": 22,
    "class": "automatic"
@@ -2414,6 +2522,7 @@
      "loop": "Memorial Cabin Area"
     }
    ],
+   "sharedPoint": 0,
    "units": 22,
    "matched": 22,
    "class": "automatic"
@@ -2432,6 +2541,7 @@
      "loop": "Beach Camp (sites 141-165)"
     }
    ],
+   "sharedPoint": 0,
    "units": 21,
    "matched": 21,
    "class": "automatic"
@@ -2450,6 +2560,7 @@
      "loop": "Indian Grinding Rock Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 20,
    "matched": 20,
    "class": "automatic"
@@ -2468,26 +2579,9 @@
      "loop": "Lower Bay View (sites 92-112)"
     }
    ],
+   "sharedPoint": 0,
    "units": 18,
    "matched": 18,
-   "class": "automatic"
-  },
-  {
-   "key": "westport-union-landing-westport-union-landing-sb-howard-creek-south",
-   "name": "Westport-Union Landing: Westport Union Landing SB Howard Creek South",
-   "park": "Westport-Union Landing SB",
-   "unit": 150,
-   "campgrounds": [
-    "Westport Union Landing Howard creek Campground."
-   ],
-   "facilities": [
-    {
-     "id": 2069,
-     "loop": "Westport Union Landing SB Howard Creek South"
-    }
-   ],
-   "units": 18,
-   "matched": 17,
    "class": "automatic"
   },
   {
@@ -2504,6 +2598,28 @@
      "loop": "East Ridge Campground (sites 91-112)"
     }
    ],
+   "sharedPoint": 0,
+   "units": 18,
+   "matched": 18,
+   "class": "automatic"
+  },
+  {
+   "key": "mcarthur-burney-falls-memorial-lottery-campsites",
+   "name": "Mcarthur-Burney Falls Memorial: Lottery Campsites",
+   "park": "Mcarthur-Burney Falls Memorial SP",
+   "unit": 125,
+   "campgrounds": [
+    "Rim Campground",
+    "Cabin loop campground"
+   ],
+   "facilities": [
+    {
+     "id": 2186,
+     "loop": "Lottery Campsites"
+    }
+   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 18,
    "matched": 18,
    "class": "automatic"
@@ -2522,6 +2638,7 @@
      "loop": "Mcconnell Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 17,
    "matched": 17,
    "class": "automatic"
@@ -2540,6 +2657,7 @@
      "loop": "John L. Whitehead Jr. Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 16,
    "matched": 14,
    "class": "review"
@@ -2558,9 +2676,10 @@
      "loop": "River Campground (sites 2-14)"
     }
    ],
+   "sharedPoint": 2,
    "units": 15,
-   "matched": 14,
-   "class": "automatic"
+   "matched": 12,
+   "class": "review"
   },
   {
    "key": "henry-w-coe",
@@ -2576,6 +2695,7 @@
      "loop": "Coe Ranch Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 15,
    "matched": 15,
    "class": "automatic"
@@ -2596,34 +2716,9 @@
      "loop": "Penn Creek Campground (sites 1-15)"
     }
    ],
+   "sharedPoint": 0,
    "units": 15,
    "matched": 14,
-   "class": "automatic"
-  },
-  {
-   "key": "van-damme-lower-loop",
-   "name": "Van Damme: Lower Loop (sites 1-13); Group Camping Area; Hike/Bike Campsite",
-   "park": "Van Damme SP",
-   "unit": 142,
-   "campgrounds": [
-    "Lower Loop CG (sites 1-13)"
-   ],
-   "facilities": [
-    {
-     "id": 741,
-     "loop": "Lower Loop (sites 1-13)"
-    },
-    {
-     "id": 744,
-     "loop": "Group Camping Area"
-    },
-    {
-     "id": 2170,
-     "loop": "Hike/Bike Campsite"
-    }
-   ],
-   "units": 15,
-   "matched": 15,
    "class": "automatic"
   },
   {
@@ -2640,26 +2735,29 @@
      "loop": "Mineral Bar"
     }
    ],
+   "sharedPoint": 0,
    "units": 15,
    "matched": 15,
    "class": "automatic"
   },
   {
-   "key": "salton-sea-headquarters-hookup",
-   "name": "Salton Sea: Headquarters Hookup (sites 2-15)",
-   "park": "Salton Sea SRA",
-   "unit": 573,
+   "key": "morro-bay-morro-lottery",
+   "name": "Morro Bay: Morro Lottery sites",
+   "park": "Morro Bay SP",
+   "unit": 443,
    "campgrounds": [
-    "Thornhill Broome Campground"
+    "Morro bay CG "
    ],
    "facilities": [
     {
-     "id": 2043,
-     "loop": "Headquarters Hookup (sites 2-15)"
+     "id": 2185,
+     "loop": "Morro Lottery sites"
     }
    ],
-   "units": 14,
-   "matched": 14,
+   "sharedPoint": 0,
+   "exactOnly": true,
+   "units": 15,
+   "matched": 15,
    "class": "automatic"
   },
   {
@@ -2677,6 +2775,7 @@
      "loop": "Walk In Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 13,
    "matched": 13,
    "class": "automatic"
@@ -2695,6 +2794,45 @@
      "loop": "West Ridge Campground (sites 113 - 130)"
     }
    ],
+   "sharedPoint": 0,
+   "units": 13,
+   "matched": 13,
+   "class": "automatic"
+  },
+  {
+   "key": "van-damme-lower-loop",
+   "name": "Van Damme: Lower Loop (sites 1-13)",
+   "park": "Van Damme SP",
+   "unit": 142,
+   "campgrounds": [
+    "Lower Loop CG (sites 1-13)"
+   ],
+   "facilities": [
+    {
+     "id": 741,
+     "loop": "Lower Loop (sites 1-13)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 13,
+   "matched": 13,
+   "class": "automatic"
+  },
+  {
+   "key": "westport-union-landing",
+   "name": "Westport-Union Landing SB",
+   "park": "Westport-Union Landing SB",
+   "unit": 150,
+   "campgrounds": [
+    "Westport UnionLanding Campground."
+   ],
+   "facilities": [
+    {
+     "id": 1103,
+     "loop": "Westport-Union Landing SB"
+    }
+   ],
+   "sharedPoint": 0,
    "units": 13,
    "matched": 13,
    "class": "automatic"
@@ -2713,6 +2851,7 @@
      "loop": "Beals Point Campground (sites 50-69)"
     }
    ],
+   "sharedPoint": 0,
    "units": 13,
    "matched": 13,
    "class": "automatic"
@@ -2731,6 +2870,7 @@
      "loop": "Green Valley Horse Camp (sites 1-15)"
     }
    ],
+   "sharedPoint": 0,
    "units": 12,
    "matched": 12,
    "class": "automatic"
@@ -2749,6 +2889,7 @@
      "loop": "Little River Spur (sites 14-30)"
     }
    ],
+   "sharedPoint": 0,
    "units": 12,
    "matched": 12,
    "class": "automatic"
@@ -2767,6 +2908,7 @@
      "loop": "Vern Whitaker Horse Camp"
     }
    ],
+   "sharedPoint": 0,
    "units": 11,
    "matched": 11,
    "class": "automatic"
@@ -2786,6 +2928,7 @@
      "loop": "Redwood Camp (sites 13-29)"
     }
    ],
+   "sharedPoint": 0,
    "units": 11,
    "matched": 11,
    "class": "automatic"
@@ -2804,6 +2947,7 @@
      "loop": "Olympic Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 10,
    "matched": 10,
    "class": "automatic"
@@ -2822,26 +2966,9 @@
      "loop": "Valley View Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 10,
    "matched": 10,
-   "class": "automatic"
-  },
-  {
-   "key": "lake-oroville-floating-camping",
-   "name": "Lake Oroville: Floating Camping Area",
-   "park": "Lake Oroville SRA",
-   "unit": 151,
-   "campgrounds": [
-    "Gold Flat Campground "
-   ],
-   "facilities": [
-    {
-     "id": 522,
-     "loop": "Floating Camping Area"
-    }
-   ],
-   "units": 9,
-   "matched": 9,
    "class": "automatic"
   },
   {
@@ -2858,6 +2985,7 @@
      "loop": "S Rav Cabin Area"
     }
    ],
+   "sharedPoint": 0,
    "units": 9,
    "matched": 9,
    "class": "automatic"
@@ -2876,6 +3004,7 @@
      "loop": "Ocean Camp (sites 1-12)"
     }
    ],
+   "sharedPoint": 0,
    "units": 7,
    "matched": 7,
    "class": "automatic"
@@ -2894,6 +3023,7 @@
      "loop": "Oak Point Campground"
     }
    ],
+   "sharedPoint": 0,
    "units": 7,
    "matched": 7,
    "class": "automatic"
@@ -2912,6 +3042,26 @@
      "loop": "Sacramento Group Camping"
     }
    ],
+   "sharedPoint": 0,
+   "units": 6,
+   "matched": 6,
+   "class": "automatic"
+  },
+  {
+   "key": "lake-perris-group",
+   "name": "Lake Perris: Group Camp",
+   "park": "Lake Perris SRA",
+   "unit": 665,
+   "campgrounds": [
+    "Quail (a) Campground"
+   ],
+   "facilities": [
+    {
+     "id": 532,
+     "loop": "Group Camp"
+    }
+   ],
+   "sharedPoint": 0,
    "units": 6,
    "matched": 6,
    "class": "automatic"
@@ -2930,6 +3080,7 @@
      "loop": "Horse Camps"
     }
    ],
+   "sharedPoint": 0,
    "units": 6,
    "matched": 1,
    "class": "manual"
@@ -2948,6 +3099,8 @@
      "loop": "Cabin Colony"
     }
    ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 6,
    "matched": 6,
    "class": "automatic"
@@ -2966,24 +3119,7 @@
      "loop": "Valley Oak Loop (sites 85-90)"
     }
    ],
-   "units": 6,
-   "matched": 6,
-   "class": "automatic"
-  },
-  {
-   "key": "westport-union-landing-westport-union-landing-sb-howard-creek-north",
-   "name": "Westport-Union Landing: Westport Union Landing SB Howard Creek North",
-   "park": "Westport-Union Landing SB",
-   "unit": 150,
-   "campgrounds": [
-    "Westport Union Landing Howard Creek Campground"
-   ],
-   "facilities": [
-    {
-     "id": 2068,
-     "loop": "Westport Union Landing SB Howard Creek North"
-    }
-   ],
+   "sharedPoint": 0,
    "units": 6,
    "matched": 6,
    "class": "automatic"
@@ -3002,6 +3138,8 @@
      "loop": "Park Campground"
     }
    ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 5,
    "matched": 5,
    "class": "automatic"
@@ -3023,6 +3161,7 @@
      "loop": "Redwoods Group Camping Area"
     }
    ],
+   "sharedPoint": 0,
    "units": 4,
    "matched": 4,
    "class": "automatic"
@@ -3041,6 +3180,7 @@
      "loop": "Madrone Cabin Area"
     }
    ],
+   "sharedPoint": 0,
    "units": 4,
    "matched": 4,
    "class": "automatic"
@@ -3059,6 +3199,7 @@
      "loop": "Meadow Cabin Colony"
     }
    ],
+   "sharedPoint": 0,
    "units": 4,
    "matched": 4,
    "class": "automatic"
@@ -3077,6 +3218,7 @@
      "loop": "Loafer Creek Glamping"
     }
    ],
+   "sharedPoint": 0,
    "units": 4,
    "matched": 2,
    "class": "review"
@@ -3095,6 +3237,7 @@
      "loop": "Sunrise (sites 7-9)"
     }
    ],
+   "sharedPoint": 0,
    "units": 3,
    "matched": 3,
    "class": "automatic"
@@ -3114,6 +3257,7 @@
      "loop": "Group Camping Area"
     }
    ],
+   "sharedPoint": 0,
    "units": 3,
    "matched": 2,
    "class": "review"
@@ -3134,6 +3278,7 @@
      "loop": "Group Camping Area"
     }
    ],
+   "sharedPoint": 0,
    "units": 3,
    "matched": 3,
    "class": "automatic"
@@ -3152,6 +3297,7 @@
      "loop": "Cleone Group Area"
     }
    ],
+   "sharedPoint": 0,
    "units": 2,
    "matched": 1,
    "class": "review"
@@ -3171,8 +3317,86 @@
      "loop": "Group Sites"
     }
    ],
+   "sharedPoint": 0,
    "units": 2,
    "matched": 2,
+   "class": "automatic"
+  },
+  {
+   "key": "gaviota-hike-bike-campsite",
+   "name": "Gaviota: Hike/Bike Campsite",
+   "park": "Gaviota SP",
+   "unit": 542,
+   "campgrounds": [
+    "Gaviota Campground 1-39"
+   ],
+   "facilities": [
+    {
+     "id": 2175,
+     "loop": "Hike/Bike Campsite"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 2,
+   "matched": 2,
+   "class": "automatic"
+  },
+  {
+   "key": "el-capitan-hike-bike-campsite",
+   "name": "El Capitan: Hike/Bike Campsite",
+   "park": "El Capitan SB",
+   "unit": 527,
+   "campgrounds": [
+    "El Capitan SB Campground"
+   ],
+   "facilities": [
+    {
+     "id": 2176,
+     "loop": "Hike/Bike Campsite"
+    }
+   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
+   "units": 2,
+   "matched": 2,
+   "class": "automatic"
+  },
+  {
+   "key": "mcarthur-burney-falls-memorial-lottery-mini-group",
+   "name": "Mcarthur-Burney Falls Memorial: Lottery Mini Group sites",
+   "park": "Mcarthur-Burney Falls Memorial SP",
+   "unit": 125,
+   "campgrounds": [
+    "Cabin loop campground"
+   ],
+   "facilities": [
+    {
+     "id": 2187,
+     "loop": "Lottery Mini Group sites"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 2,
+   "matched": 2,
+   "class": "automatic"
+  },
+  {
+   "key": "d-l-bliss-group",
+   "name": "D.L. Bliss: Group Camp",
+   "park": "D.L. Bliss SP",
+   "unit": 303,
+   "campgrounds": [
+    "Lower Pine Campground"
+   ],
+   "facilities": [
+    {
+     "id": 451,
+     "loop": "Group Camp"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 1,
+   "matched": 1,
    "class": "automatic"
   },
   {
@@ -3189,6 +3413,64 @@
      "loop": "Doheny Group"
     }
    ],
+   "sharedPoint": 0,
+   "units": 1,
+   "matched": 1,
+   "class": "automatic"
+  },
+  {
+   "key": "salt-point-warren-group",
+   "name": "Salt Point: Warren Group Camp Area",
+   "park": "Salt Point SP",
+   "unit": 248,
+   "campgrounds": [
+    "Gerstle Cove Campground"
+   ],
+   "facilities": [
+    {
+     "id": 613,
+     "loop": "Warren Group Camp Area"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 1,
+   "matched": 1,
+   "class": "automatic"
+  },
+  {
+   "key": "russian-gulch-group-camping",
+   "name": "Russian Gulch: Group Camping Area",
+   "park": "Russian Gulch SP",
+   "unit": 141,
+   "campgrounds": [
+    "Russian Gulch Campground."
+   ],
+   "facilities": [
+    {
+     "id": 645,
+     "loop": "Group Camping Area"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 1,
+   "matched": 1,
+   "class": "automatic"
+  },
+  {
+   "key": "van-damme-group-camping",
+   "name": "Van Damme: Group Camping Area",
+   "park": "Van Damme SP",
+   "unit": 142,
+   "campgrounds": [
+    "Lower Loop CG (sites 1-13)"
+   ],
+   "facilities": [
+    {
+     "id": 744,
+     "loop": "Group Camping Area"
+    }
+   ],
+   "sharedPoint": 0,
    "units": 1,
    "matched": 1,
    "class": "automatic"
@@ -3207,24 +3489,46 @@
      "loop": "Cabin Colony"
     }
    ],
+   "sharedPoint": 0,
    "units": 1,
    "matched": 1,
    "class": "automatic"
   },
   {
-   "key": "mackerricher-hike-bike-campsite",
-   "name": "Mackerricher: Hike/Bike Campsite",
-   "park": "Mackerricher SP",
-   "unit": 146,
+   "key": "van-damme-hike-bike-campsite",
+   "name": "Van Damme: Hike/Bike Campsite",
+   "park": "Van Damme SP",
+   "unit": 142,
    "campgrounds": [
-    "Cleone CG 1-20 Kids Science School camps."
+    "Van Damme SP"
    ],
    "facilities": [
     {
-     "id": 2173,
+     "id": 2170,
      "loop": "Hike/Bike Campsite"
     }
    ],
+   "sharedPoint": 0,
+   "units": 1,
+   "matched": 1,
+   "class": "automatic"
+  },
+  {
+   "key": "russian-gulch-hike-bike-campsite",
+   "name": "Russian Gulch: Hike/Bike Campsite",
+   "park": "Russian Gulch SP",
+   "unit": 141,
+   "campgrounds": [
+    "Russian Gulch CG"
+   ],
+   "facilities": [
+    {
+     "id": 2174,
+     "loop": "Hike/Bike Campsite"
+    }
+   ],
+   "sharedPoint": 0,
+   "exactOnly": true,
    "units": 1,
    "matched": 1,
    "class": "automatic"
@@ -3336,6 +3640,19 @@
    "unitsAll": 2
   },
   {
+   "id": 348,
+   "name": "North Grove (sites 60-74)",
+   "park": "Calaveras Big Trees SP",
+   "placeId": 5,
+   "at": [
+    -120.2906697,
+    38.28190401
+   ],
+   "image": "California/Facilities/CBT_5_North_Grove_Sites_60_74.jpg",
+   "units": 13,
+   "unitsAll": 13
+  },
+  {
    "id": 369,
    "name": "Los Vaqueros Group Horse Camp",
    "park": "Cuyamaca Rancho SP",
@@ -3397,6 +3714,32 @@
     38.548687
    ],
    "image": "California/Facilities/BNV_620_Group_Camp.jpg",
+   "units": 1,
+   "unitsAll": 1
+  },
+  {
+   "id": 432,
+   "name": "Riverside Campground",
+   "park": "Castle Crags SP",
+   "placeId": 624,
+   "at": [
+    -122.3183636,
+    41.14999521
+   ],
+   "image": "California/Facilities/CC_624_Riverside_Campground.jpg",
+   "units": 13,
+   "unitsAll": 13
+  },
+  {
+   "id": 436,
+   "name": "China Camp Group Camping Area",
+   "park": "China Camp SP",
+   "placeId": 626,
+   "at": [
+    -122.4626132,
+    38.00171496
+   ],
+   "image": "California/Facilities/CC_626_China_Camp_Group_Camping_Area.jpg",
    "units": 1,
    "unitsAll": 1
   },
@@ -3583,6 +3926,19 @@
    "unitsAll": 9
   },
   {
+   "id": 522,
+   "name": "Floating Camping Area",
+   "park": "Lake Oroville SRA",
+   "placeId": 662,
+   "at": [
+    -121.476078,
+    39.546744
+   ],
+   "image": "California/Facilities/LO_662_Floating_Camping_Area.jpg",
+   "units": 9,
+   "unitsAll": 9
+  },
+  {
    "id": 527,
    "name": "Lime Saddle Group Camps",
    "park": "Lake Oroville SRA",
@@ -3640,8 +3996,8 @@
    "park": "Lake Oroville SRA",
    "placeId": 662,
    "at": [
-    121.445556,
-    39.524167
+    -121.4670133,
+    39.53430516
    ],
    "image": "California/Facilities/LO_662_Loafer_Creek_Camp_Sites_1_43.jpg",
    "units": 40,
@@ -3869,19 +4225,6 @@
    "unitsAll": 1
   },
   {
-   "id": 664,
-   "name": "Tent Campground West Section (sites 73-99)",
-   "park": "San Clemente SB",
-   "placeId": 707,
-   "at": [
-    117.602801,
-    33.401896
-   ],
-   "image": "California/Facilities/SC_707_Tent_Campground_West.jpg",
-   "units": 22,
-   "unitsAll": 22
-  },
-  {
    "id": 668,
    "name": "Bluffs Group Camp",
    "park": "San Onofre SB",
@@ -3908,6 +4251,32 @@
    "unitsAll": 2
   },
   {
+   "id": 674,
+   "name": "Bluff Camp (sites 1-23)",
+   "park": "San Onofre SB",
+   "placeId": 712,
+   "at": [
+    -117.576815,
+    33.381095
+   ],
+   "image": "California/Facilities/SO_712_Bluff_Camp_1_23.jpg",
+   "units": 21,
+   "unitsAll": 21
+  },
+  {
+   "id": 675,
+   "name": "Bluff Camp (sites 120-145)",
+   "park": "San Onofre SB",
+   "placeId": 712,
+   "at": [
+    -117.572033,
+    33.379103
+   ],
+   "image": "California/Facilities/SO_712_Bluff_Camp_146_163.jpg",
+   "units": 20,
+   "unitsAll": 20
+  },
+  {
    "id": 676,
    "name": "Bluff Camp (sites 146-156)",
    "park": "San Onofre SB",
@@ -3932,6 +4301,45 @@
    "image": "California/Facilities/SO_712_Bluff_Camp_164_175.jpg",
    "units": 18,
    "unitsAll": 18
+  },
+  {
+   "id": 678,
+   "name": "Bluff Camp (sites 24-45)",
+   "park": "San Onofre SB",
+   "placeId": 712,
+   "at": [
+    -117.574713,
+    33.380585
+   ],
+   "image": "California/Facilities/SO_712_Bluff_Camp_24_45.jpg",
+   "units": 18,
+   "unitsAll": 18
+  },
+  {
+   "id": 680,
+   "name": "Bluff Camp (sites 46-66)",
+   "park": "San Onofre SB",
+   "placeId": 712,
+   "at": [
+    -117.573567,
+    33.380138
+   ],
+   "image": "California/Facilities/SO_712_Bluff_Camp_46_66.jpg",
+   "units": 18,
+   "unitsAll": 18
+  },
+  {
+   "id": 681,
+   "name": "Bluff Camp (sites 67-93)",
+   "park": "San Onofre SB",
+   "placeId": 712,
+   "at": [
+    -117.57169,
+    33.378915
+   ],
+   "image": "California/Facilities/SO_712_Bluff_Camp_67_93.jpg",
+   "units": 24,
+   "unitsAll": 24
   },
   {
    "id": 682,
@@ -4142,6 +4550,19 @@
    "unitsAll": 499
   },
   {
+   "id": 2043,
+   "name": "Headquarters Hookup (sites 2-15)",
+   "park": "Salton Sea SRA",
+   "placeId": 704,
+   "at": [
+    -115.9172477,
+    33.50988892
+   ],
+   "image": "California/Facilities/SS_704_Headquarters_Hookup.jpg",
+   "units": 14,
+   "unitsAll": 14
+  },
+  {
    "id": 2045,
    "name": "Grunion Run Group Camp",
    "park": "San Elijo SB",
@@ -4155,6 +4576,71 @@
    "unitsAll": 1
   },
   {
+   "id": 2046,
+   "name": "Los Banos Creek  Campground",
+   "park": "San Luis Reservoir SRA",
+   "placeId": 711,
+   "at": [
+    -121.0917829,
+    37.03626598
+   ],
+   "image": "California/Facilities/NoMapImage.jpg",
+   "units": 14,
+   "unitsAll": 14
+  },
+  {
+   "id": 2047,
+   "name": "Medeiros Campground",
+   "park": "San Luis Reservoir SRA",
+   "placeId": 711,
+   "at": [
+    -121.0917829,
+    37.03626598
+   ],
+   "image": "California/Facilities/NoMapImage.jpg",
+   "units": 125,
+   "unitsAll": 125
+  },
+  {
+   "id": 2068,
+   "name": "Westport Union Landing SB Howard Creek North",
+   "park": "Westport-Union Landing SB",
+   "placeId": 1235,
+   "at": [
+    -123.7905037,
+    39.67610498
+   ],
+   "image": "California/Facilities/NoMapImage.jpg",
+   "units": 6,
+   "unitsAll": 6
+  },
+  {
+   "id": 2069,
+   "name": "Westport Union Landing SB Howard Creek South",
+   "park": "Westport-Union Landing SB",
+   "placeId": 1235,
+   "at": [
+    -123.7905037,
+    39.67610498
+   ],
+   "image": "California/Facilities/NoMapImage.jpg",
+   "units": 18,
+   "unitsAll": 18
+  },
+  {
+   "id": 2070,
+   "name": "Westport-Union Landing SB – Abalone Point",
+   "park": "Westport-Union Landing SB",
+   "placeId": 1235,
+   "at": [
+    -123.7905037,
+    39.67610498
+   ],
+   "image": "California/Facilities/NoMapImage.jpg",
+   "units": 43,
+   "unitsAll": 43
+  },
+  {
    "id": 2100,
    "name": "North Loop (Group site)",
    "park": "South Carlsbad SB",
@@ -4162,6 +4648,19 @@
    "at": [
     -117.320353,
     33.105192
+   ],
+   "image": "California/Facilities/NoMapImage.jpg",
+   "units": 1,
+   "unitsAll": 1
+  },
+  {
+   "id": 2120,
+   "name": "Horse Camp",
+   "park": "Millerton Lake SRA",
+   "placeId": 678,
+   "at": [
+    -119.668622,
+    37.022509
    ],
    "image": "California/Facilities/NoMapImage.jpg",
    "units": 1,
@@ -4229,6 +4728,32 @@
     37.8625
    ],
    "image": "California/Facilities/A1_614_North_Garrison_Group_Camp.jpg",
+   "units": 1,
+   "unitsAll": 1
+  },
+  {
+   "id": 2173,
+   "name": "Hike/Bike Campsite",
+   "park": "Mackerricher SP",
+   "placeId": 668,
+   "at": [
+    -123.7900136,
+    39.48900497
+   ],
+   "image": "",
+   "units": 1,
+   "unitsAll": 1
+  },
+  {
+   "id": 2177,
+   "name": "Hike and Bike",
+   "park": "Refugio SB",
+   "placeId": 699,
+   "at": [
+    -120.0690825,
+    34.46512979
+   ],
+   "image": "",
    "units": 1,
    "unitsAll": 1
   },

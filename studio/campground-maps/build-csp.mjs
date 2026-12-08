@@ -60,7 +60,7 @@ export async function cspSites(spec) {
     for (const u of area.units) units.push({ ...u, loop: f.loop });
   }
   const points = specPoints(spec, await cspAllSites());
-  const m = matchUnits(units, points);
+  const m = matchUnits(units, points, { prefix: !spec.exactOnly });
   const pointOf = new Map(m.matched.map((x) => [x.unit, x.f]));
   const listed = units.filter((u) => !m.skipped.includes(u.name)).map((u) => {
     const f = pointOf.get(u), p = f?.properties ?? {};
@@ -73,10 +73,11 @@ export async function cspSites(spec) {
 
 /** The share of RC's drawable units matched to a State Parks point, with its 95% interval. */
 export function rcMatch(match) {
-  const drawable = match.matched.length + match.notFound.length + match.dupes.length;
+  const shared = match.shared ?? [];
+  const drawable = match.matched.length + match.notFound.length + match.dupes.length + shared.length;
   // wilson() answers in whole percent.
   const [lowPct, highPct] = wilson(match.matched.length, drawable);
-  return { units: drawable, matched: match.matched.length, share: drawable ? Math.round((match.matched.length / drawable) * 1000) / 1000 : 0, lowPct, highPct, notFound: match.notFound, duplicateNumbers: match.dupes, notDrawnKinds: match.skipped };
+  return { units: drawable, matched: match.matched.length, share: drawable ? Math.round((match.matched.length / drawable) * 1000) / 1000 : 0, lowPct, highPct, notFound: match.notFound, duplicateNumbers: match.dupes, sharedPoint: shared, notDrawnKinds: match.skipped };
 }
 
 const segmentsOf = (features, xy) => features.flatMap((f) => lines(f.geometry).flatMap((p) => { const m = p.map(xy); return m.slice(1).map((b, i) => [m[i], b]); }));
@@ -229,7 +230,7 @@ export async function buildCspMap(spec, meta = {}) {
       traced: { roads: traced.length, points: tracedPoints.length, ...(replaced ? { replace: true } : {}), ...(trace ? { by: trace.by ?? "", on: trace.traced ?? "", note: trace.note ?? "" } : {}) },
     },
     credits: credit.join(" "),
-    review: { duplicateNumbers: match.dupes, notInStateParksData: match.notFound, notDrawnKinds: match.skipped },
+    review: { duplicateNumbers: match.dupes, notInStateParksData: match.notFound, notDrawnKinds: match.skipped, sharedPoint: match.shared },
     frame,
     bbox: bboxArr.map((v) => Math.round(v * 1e6) / 1e6),
     labels,
