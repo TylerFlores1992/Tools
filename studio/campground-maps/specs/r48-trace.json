@@ -38,6 +38,19 @@
     "after": 1
    },
    "minutes": 20
+  },
+  "232596": {
+   "name": "HAWE CREEK",
+   "was": "hold",
+   "call": "hold",
+   "traced": "6 roads, replace (OpenStreetMap's set drew the west point loop up to 15 m off), over the 2025 lidar relief (GA_HurricaneHelene_3_D25, 3.05 ground points per m2; 223 MB from rockyweb in 10 minutes)",
+   "check": "Rebuilt and overlaid on the relief on 5 m grids: each road on its graded bed, within about 3-4 m (the beds are 8-12 m wide between their ditches).",
+   "note": "The relief shows the road beds plainly where the 2025 intensity was mottle: the road in and to the west point, its two loops (round the upper island past 04 and 05, round the lower past 06 to 08), the middle point road, and the east point road, its loop past 28, 32 and 33 and its branch to 29 and 30 are now drawn; sites more than 40 m from a road fell from 7 to 2 of 32. Still held for 26 and 27 (55 and 83 m from a road; no bed shows to them). If the owner's look at the agency map finds 26 and 27 are walk-ins, this could be usable.",
+   "farOver40m": {
+    "before": 7,
+    "after": 2
+   },
+   "minutes": 30
   }
  }
 }
