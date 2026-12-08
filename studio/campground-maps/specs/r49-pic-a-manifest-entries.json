@@ -650,6 +650,184 @@
       ]
      ]
     }
+   },
+   {
+    "id": "232910",
+    "name": "RECREATION POINT",
+    "agency": "Forest Service",
+    "state": "CA",
+    "recArea": "Sierra National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "3 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "4 of 4",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can\u2019t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "99 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 25 m; 9 in 10 within 36 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap\u2019s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap\u2019s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "3 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 4,
+     "placed": 4,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 4,
+     "outliers": [],
+     "spanM": 99,
+     "roads": {
+      "source": "traced",
+      "medianM": 25,
+      "p90M": 36.1
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 28.1,
+        "p90M": 33.8
+       },
+       "usfs": null,
+       "tiger": {
+        "medianM": 118.1,
+        "p90M": 161.1
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "replace": true,
+      "by": "Claude (fix fix-08)",
+      "on": "2026-10-09",
+      "note": "Replaced the coarse loop: retraced the road in, the lane round the lot's island and the dirt road east from the south lot on the photo. No lanes show to Scout, Knoll or Lagoon, which sit in open ground and under trees off the lot. Agreement check (2026-12-08): the lot loop, Scout, Lagoon, Acorn and Knoll sit as the hand-drawn map linked on Recreation.gov places them (open group areas off the lot, no lanes on the map either); positions approximate."
+     }
+    },
+    "layers": {
+     "roads": 3,
+     "trails": 1,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -92.4,
+      "y": -104.3,
+      "w": 184.8,
+      "h": 208.6
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M8 105L2 62"
+      },
+      {
+       "service": true,
+       "d": "M2 62L-12 45L-15 0L-13 -12L-6 -18L5 -18L12 -12L13 14L9 24L0 29L-13 30"
+      },
+      {
+       "service": true,
+       "d": "M2 62L45 47L90 38"
+      }
+     ],
+     "water": [
+      "M122 -134L8 -134L-5 -92L-22 -79L-41 -69L-46 -61L-45 -56L-41 -53L-18 -63L10 -67L26 -63L64 -23L96 -2L114 20L122 42L122 84Z"
+     ],
+     "dots": [
+      [
+       -18,
+       49
+      ],
+      [
+       37,
+       -21
+      ],
+      [
+       -37,
+       10
+      ],
+      [
+       -24,
+       -49
+      ]
+     ]
+    }
    }
   ],
   "wave-12.json": [

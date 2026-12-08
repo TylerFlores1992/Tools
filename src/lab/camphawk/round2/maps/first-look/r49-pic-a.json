@@ -4,6 +4,22 @@
  "by": "Claude (r49-pic-a)",
  "on": "2026-12-08",
  "looks": {
+  "122490": {
+   "call": "hold",
+   "note": "The linked map is Linn County's (the operator's), not a state or federal agency's, so it is not counted. It would explain the hold: 8 to 16 are walk-in tent sites south of the parking loop, reached on foot, so their missing lanes match it; 1 to 7 and 17 to 21 sit on the drawn lane on the sides it gives."
+  },
+  "231849": {
+   "call": "hold",
+   "note": "The Forest Service's sketch (low resolution) shows a lane round the east group 21 to 32, which is not drawn: those sites sit 30 to 80 m from any drawn road on open ground, and the photo shows no lane plain enough to trace."
+  },
+  "231864": {
+   "call": "hold",
+   "note": "023, 029 and 051 still share one point; the Forest Service's map puts 23 and 29 on the west loops and 51 on the north-east shore loop, but which pad on the photo is each can't be told from the map, so nothing was moved (stacked)."
+  },
+  "231957": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: the map puts group site 4 at the turnaround loop and 1 to 3 on short spurs east of the lane, but 004 sits 50 m east of the drawn loop and 001 and 002 30 to 45 m east of the lane in open forest."
+  },
   "231997": {
    "call": "usable",
    "note": "Agrees with the Forest Service's map: South Deer Lake's diagonal lane (024S, 023S, 022S, then 021S to 015S) and the lower lane (010S to 001S, odd and even on the sides the map gives), and North Deer Lake's shore lane (001N to 009N, 015N) are the map's lanes, each site in the map's order on the side it gives. Canopy; the 2012 lidar is too sparse to confirm, and nothing contradicts. Credited, approximate."
@@ -55,6 +71,18 @@
   "232857": {
    "call": "hold",
    "note": "Contradicts the Forest Service's map (north to the right): the map puts 14, 17 and 19 inside the south lane and 15 to 25 on it, but they sit 15 to 50 m south of the drawn loop, outside it."
+  },
+  "232859": {
+   "call": "hold",
+   "note": "All four group sites are numbered 1 in RIDB, so no map can tell them apart (listing problem)."
+  },
+  "232875": {
+   "call": "hold",
+   "note": "The Forest Service's map confirms a walk-in tent campground beside the parking lot with no lanes, but it gives no site numbers or positions, so 001 to 009 (7 of 9 more than 40 m from the lot, up to 200 m up the slope) can't be checked against it."
+  },
+  "232910": {
+   "call": "usable",
+   "note": "Agrees with the hand-drawn Recreation Point map linked on Recreation.gov (no agency or author named on it): the traced lot loop is the map's parking oval, with Scout at its north tip, Lagoon and Acorn along its west side and Knoll out to the east, each an open group area off the lot with no lane on the map either, as drawn (22 to 34 m out). Credited, approximate."
   },
   "233340": {
    "call": "usable",
