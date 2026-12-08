@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "about": "Round 49d: finishing traces and hand jobs (owner approved, 2026-12-08; branch maps/r49-hand). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r49-hand-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r49-hand.json.",
+ "ridbExport": "2026-12-07",
+ "on": "2026-12-08",
+ "by": "Claude (r49-hand)",
+ "sources": [
+  {"name": "U.S. Forest Service, South Fork Campground map (Recreation.gov Print Facility Map)", "url": "https://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf", "read": "2026-12-08", "use": "positions of tent sites 10-14 across the trail bridge (schematic; placed by number, approximate)"}
+ ],
+ "maps": {
+  "231833": {
+   "name": "SOUTH FORK (WYOMING)",
+   "was": "hold",
+   "call": "usable",
+   "action": "tent sites 010-014 moved by number (owner: yes, 2026-12-08)",
+   "how": "A similarity fit of the Forest Service's map to RIDB's 002-009 (which agree with it) and to the trail bridge, which shows on the NAIP photo south of the turnaround (residuals 3-15 m: the map is schematic). 010-014 put where the fit puts the map's tent pads, 013 moved 12 m south so it sits across the creek rather than in it. RIDB lists all five as WALK TO.",
+   "check": "Rebuilt and overlaid on the photo: the five sites now sit across the creek from the turnaround, south-east of the bridge, in the agency map's order (10 and 11 west of the stairs, 13 east, 12 and 14 at the far end); the photo can't confirm pads under the canopy, so positions are approximate (about 15 m). Sites 002-009 and the roads are unchanged.",
+   "note": "Walk-in tent sites across the bridge, reached by stairs and footpaths (written in the trace note; the credits name the Forest Service's map as the source of the five positions). The footpaths aren't drawn: no source has them and the canopy hides them. The distance check stays at review (median 19 m, 9 in 10 within 73 m), as it should for walk-ins.",
+   "minutes": 25
+  }
+ }
+}

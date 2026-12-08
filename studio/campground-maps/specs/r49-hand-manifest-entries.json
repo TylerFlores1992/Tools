@@ -1,0 +1,230 @@
+{
+ "about": "Refreshed manifest entries for the maps r49-hand rebuilt (rebuild-aside.mjs), by wave manifest file; the orchestrator replaces these entries in public/private/camphawk/maps/waves/<file>.",
+ "entries": {
+  "wave-08.json": [
+   {
+    "id": "231833",
+    "name": "SOUTH FORK (WYOMING)",
+    "agency": "Forest Service",
+    "state": "WY",
+    "recArea": "Bighorn National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "5 roads and 5 site positions traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "13 of 13",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can\u2019t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "242 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 19 m; 9 in 10 within 73 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap\u2019s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap\u2019s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "5 roads and 5 site positions",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 13,
+     "placed": 13,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 13,
+     "outliers": [],
+     "spanM": 242,
+     "roads": {
+      "source": "traced",
+      "medianM": 19.4,
+      "p90M": 73.1
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 5,
+      "points": 0,
+      "sites": 5
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 19.6,
+        "p90M": 79.4
+       },
+       "usfs": {
+        "medianM": 20.8,
+        "p90M": 73.5
+       },
+       "tiger": {
+        "medianM": 19,
+        "p90M": 76.4
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": false,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 5,
+      "points": 0,
+      "replace": true,
+      "by": "Claude (fix fix-05); Claude (r49-hand)",
+      "on": "2026-12-08",
+      "note": "Replaces OpenStreetMap's road: the turnaround loop is retraced on the visible gravel (OpenStreetMap's ran 5 to 8 m outside it on both sides), the road in is kept where it follows the photo, and the gravel road past the lot by 002 and the spurs to 008 and 002 are traced. Left out: the dirt track south to 010 to 014, which shows only by 014. Tent sites 010-014 moved by number to where the Forest Service's map puts them (owner: yes, 2026-12-08): across the South Fork on the trail bridge (the bridge shows on the photo south of the turnaround, about x 57, y -36), reached on foot by the stairs and hardened footpaths, not by car. The map is schematic (a similarity fit at sites 002-009 and the bridge leaves 3-15 m residuals), so their positions are approximate to about 15 m; 013 was set 12 m south of the fit so it sits across the creek, not in it. The footpaths aren't drawn (no source has them and the canopy hides them)."
+     }
+    },
+    "layers": {
+     "roads": 5,
+     "trails": 0,
+     "water": 0,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -175.8,
+      "y": -133.9,
+      "w": 351.6,
+      "h": 267.8
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-206 37L-187 52L-151 56L-126 39L-95 2L-54 -34L-14 -59L-2 -62"
+      },
+      {
+       "service": true,
+       "d": "M-151 56L-132 63L-123 61L-117 57L-115 50"
+      },
+      {
+       "service": true,
+       "d": "M-2 -62L-2 -62"
+      },
+      {
+       "service": true,
+       "d": "M-18 -55L-7 -41"
+      },
+      {
+       "service": true,
+       "d": "M-126 63L-123 77"
+      }
+     ],
+     "water": [],
+     "dots": [
+      [
+       -121,
+       79
+      ],
+      [
+       -100,
+       28
+      ],
+      [
+       -78,
+       -27
+      ],
+      [
+       -61,
+       -11
+      ],
+      [
+       -50,
+       -53
+      ],
+      [
+       -39,
+       -68
+      ],
+      [
+       -18,
+       -47
+      ],
+      [
+       -19,
+       -79
+      ],
+      [
+       19,
+       -7
+      ],
+      [
+       29,
+       0
+      ],
+      [
+       76,
+       13
+      ],
+      [
+       81,
+       -12
+      ],
+      [
+       121,
+       4
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}
