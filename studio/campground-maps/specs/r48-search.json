@@ -49,6 +49,36 @@
    "call": "usable",
    "minutes": 12,
    "note": "Was held only for the equestrian sites P35 to P44, packed in two staggered rows about 8 m apart along the north-west edge of the gravel lot, where the photo shows a strip of pads but not each pad. The Corps' own park map draws the stalls the same way: two staggered rows by the equestrian stall symbol, 36, 38, 40 and 42 in the outer (north-west) row and 35, 37, 39, 41 and 43 in the inner row, in the same order as RIDB's points (evens west, odds east, numbers rising north-east). Its labels are too big and offset (about 20 m) to place pads, so positions stay approximate. P44 isn't on the Corps' map; RIDB puts it at the north end of the outer row, which continues the pattern. P01 to P34 already sat on the pads along the shore roads. Under the agency-map rule: usable, positions approximate; credit the Corps' map."
+  },
+  "232709": {
+   "name": "REYNOLDS CREEK",
+   "map": "https://www.swf-wc.usace.army.mil/waco/maps/Reynolds%20Creek.pdf",
+   "mapKind": "USACE Fort Worth District park map with insets, no site text layer",
+   "read": "2026-12-08",
+   "action": "looked, not changed",
+   "call": "hold",
+   "minutes": 8,
+   "note": "The Corps' map answers part of the hold: E01 to E10 are stalls on the equestrian lot at the end of a short road, so standing on an open lot is right, and 44 to 49 are tent sites. But its insets draw lanes the map lacks, under canopy: a road north to the group site 24-28 and the lane past 44 to 49, and neither shows on the photo to trace. Tracing them from the insets (schematic, no scale) is the next step; not done this round. Still held."
+  },
+  "234628": {
+   "name": "MURRELL PARK",
+   "map": "https://www.swf-wc.usace.army.mil/grapevine/maps/GR%20Murrell%20Park.pdf",
+   "mapKind": "USACE Fort Worth District park map, Hippy Point inset (labels are outlines, no text layer)",
+   "read": "2026-12-08",
+   "action": "looked, not changed",
+   "call": "hold",
+   "minutes": 6,
+   "note": "Hidden by the owner (lanes can't be seen on the photo). The Corps' inset shows Hippy Point's 24 to 34 along one lane down the point, but the photo shows an open, mown point with no lane in it and the inset is too small and schematic to place one; the primitive sites 1, 2, 4 and 7 elsewhere in the park sit on their own. Nothing to agree against; still hidden."
+  },
+  "232752": {
+   "name": "YEGUA CREEK",
+   "map": "https://www.swf-wc.usace.army.mil/somerville/maps/SO%20YEGUA%20CREEK%20PARK.pdf",
+   "mapKind": "USACE Fort Worth District park map, near to scale, text layer (77 of 77 numbers matched; 70 within 12 m of RIDB's points after an affine fit, median 6.3 m)",
+   "read": "2026-12-08",
+   "action": "traced (replace), rebuilt",
+   "call": "usable",
+   "minutes": 45,
+   "note": "Replace trace, every road. The west ring round 001 to 013 and its return lane past 004 to 007 traced off the photo on a 5 m grid with the Corps' map laid over it (they agree), in place of OpenStreetMap's bubble over the field to the south; the park road from the entrance to the boat ramp moved 3 to 6 m onto its pavement; the diagonal road past 046 to 048 moved onto its pavement. Checked after the rebuild by measuring the paved band's centre across the photo at 20 points: within about 2 to 3 m (one reading by 001 to 002 disturbed by parked trailers). The middle loop (014 to 041) is under canopy: its loop and middle lane are OpenStreetMap's lines, which agree with the Corps' map (same loop, one-way lane down the east side, middle lane with 033 to 035 on its south side), so that part rests on the agency-map rule. The east loop, the lane past 051 to 056 and the 063/064 loop are kept as drawn (on the pavement). Sites to drawn roads: median 13.9 m to 14.3 m, 9 in 10 within 39.8 m to 28.6 m. Left out: the pull-in spurs, the dirt lane to the beach by 049 and 050, and the footpaths to the tent sites 042 to 050 (dashed on the Corps' map). Note: the credits now say the roads were traced from aerial photos, though the middle and east lanes keep OpenStreetMap's geometry (OpenStreetMap stays credited for the restrooms)."
   }
  }
 }
