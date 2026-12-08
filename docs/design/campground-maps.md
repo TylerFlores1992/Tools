@@ -1091,3 +1091,48 @@ first-come maps and given a first look as first-come maps by a separate reader (
 | **Total** | **3,211** | | |
 
 Of the hidden, 27 are now shown as areas and wait on the owner again (above).
+
+## Fix-up 41 and waves 41-42 (2026-12-08, owner: yes to a ~160-map wave and to trying hand-placed sites)
+
+**Selection, fixed before any result** (`studio/campground-maps/specs/fixup-41.json`): every
+hidden map in the seven auto-cart states (FL, AZ, IL, MO, NV, VA, WY: 68), then hidden maps
+elsewhere by Recreation.gov FY2025 overnight reservations, to 150. Five dispersed listings
+skipped (waiting on the dispersed design); no Alaska or Hawaii map without a photo came up.
+
+**Wave 41: the 9 campgrounds no wave had built** (RIDB 2026-12-07; the population is 3,209):
+Yellowstone's five concessioner campgrounds (Madison, Bridge Bay, Canyon, Fishing Bridge, Grant
+Village; new on Recreation.gov for 2027), Log Cabin Resort, two Plumas first-come camps, and
+Upper Pines (the lab's first hand-built map, never in a wave). Check: 4 ready, 5 review (5 to
+14 sites with no point; one first-come with no outline). First look over NAIP, the Yellowstone
+frames zoomed on a 20 m grid: **6 good, 3 usable.**
+
+**Fix-up 41: the 150 rebuilt** with the RIDB export and OpenStreetMap extracts of 2026-12-07.
+No verdict changed from the rebuild alone (4 site counts moved; Wheatland Park lists 41 sites,
+not 61). The first looks of October still hold for almost all of them: they were already worked
+over by trace-a/b, the lidar passes and the pin moves. What changed:
+- **Christopher Creek (231896, AZ): usable.** A replace trace of both loops over the 2024 lidar
+  intensity (5.1 ground points per m²), checked over it after the rebuild (within about 3 m).
+- **Spruces (232103, UT): usable.** OpenStreetMap now draws the canyon lane; checked over the
+  2020 lidar intensity because the photo is a winter one under snow.
+- Both were hidden by the owner in wave 2, so they're `reopened` in `fixup-41.json` and wait on
+  the owner (a test holds each reopened map to being owner-hidden and now good or usable).
+- Looked at again and still held: Clear Springs (stray point now left off; D and E rows under
+  forest), Hume Lake (west group on open ground with no lanes), Piney Grove (2016 lidar too sparse:
+  1.66 points per m²), Cave Spring (a third of the sites roadless over the 2019 lidar), Wheatland
+  Park and Highland Ridge.
+- **Where the rest of the yield is:** 40 of the 150 are canopy maps from waves 1 and 2 that were
+  decided before the lidar tools existed and were never checked over the point clouds
+  (`GROUND=intensity`). Christopher Creek was one; the others are the next fix-up's list.
+
+**Wave 42 and hand-placed sites (part 3).** The four watched campgrounds with no map:
+- Willow Creek Horse Camp (8 of 9 sites with a point) and Kelty Meadow (7 of 15) are only under
+  the population's 90% rule, so they were built as RIDB gives them (wave 42). Both held: Willow
+  Creek's sites sit off the visible pull-outs; Kelty Meadow's seven points sit at a storage yard
+  about 11 km from its own listed point.
+- Gull Lake (10039845) has no site points at all, and Smith Springs (233106) is a day-use group
+  shelter, not a campsite.
+- **No site was hand-placed.** The pipeline can place one honestly (a trace's `sites` entry with
+  `movedFrom: null`, "Positions are approximate" in the credits), but the photo shows pads, not
+  numbers, so which pad is which site would be a guess. It needs a source for the numbers: the
+  agency's own campground map (a federal work; the owner's call whether to read numbers from it),
+  or a whole-campground map with no site pins.

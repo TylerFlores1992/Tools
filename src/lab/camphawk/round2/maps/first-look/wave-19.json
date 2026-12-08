@@ -190,7 +190,7 @@
   },
   "233510": {
    "call": "hold",
-   "note": "The main area (01 to 38, A to G, GS1) sits under full forest with only a stub drawn past 28 to 38; no lane or pad shows on the photo, so nothing could be traced or moved there (the lidar relief shows lanes, but the photo gives no hold on them). Traced the trailer spurs off the equestrian loop to 39E to 48E, which follows its visible lane."
+   "note": "Fix-up 41 (2026-12-08): rebuilt; OpenStreetMap's new roads are elsewhere in the frame (the farm lanes and the north group), and the main area (01 to 38, A to G, GS1) still sits under full forest with only the stub past 28 to 38 drawn. Unchanged."
   },
   "233512": {
    "call": "good",
@@ -322,7 +322,7 @@
   },
   "233672": {
    "call": "hold",
-   "note": "The north loop, the central loops past 15 to 31 and the south-east lane past 68 to 82 follow the visible gravel, and the south-east sites sit at the heads of pull-ins off that lane. On the west edge the lane past 03 to 05 goes under full canopy below 01, and 06, 07, 10, 12 and 14 sit 15 to 30 m west of the drawn line by pale pads with no lane showing between them, so nothing could be traced there and those sites can't be checked."
+   "note": "Fix-up 41 (2026-12-08): rebuilt; RIDB now lists 41 sites (61 in October) and the check passes, but the photo still holds it: OpenStreetMap's loops round the north and middle areas are smooth bubbles, not the visible lanes (the east one crosses the trees past 51), 10, 12 and 14 sit 15 to 30 m west of the drawn loop, and the south-east lane runs about 8 m east of the pavement 75 to 79 sit on."
   },
   "233689": {
    "call": "usable",

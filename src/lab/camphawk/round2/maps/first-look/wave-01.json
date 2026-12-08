@@ -138,7 +138,7 @@
   },
   "232194": {
    "call": "hold",
-   "note": "Zoomed: the drawn roads cover the A and D loops only. The E and F loops (E04 to E11, F01 to F15) and D10 to D12 have no road at all, and none shows through the canopy to trace. The automatic check passed it because it reads the median distance to a road, and two thirds of the sites are near one."
+   "note": "Fix-up 41 (2026-12-08): rebuilt and checked over the 2019 lidar intensity (3.5 ground points per m²). The check passes now, but the E row (E04 to E11), the F rows (F01 to F15) and D10 to D12, about a third of the sites, still have no drawn road and no lane shows to them, and the A lane's drawn line may sit 5 to 8 m east of a smooth band the intensity shows. Not traced."
   },
   "232220": {
    "call": "usable",
