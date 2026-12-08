@@ -3745,6 +3745,30 @@
     "10357061",
     "261322"
    ]
+  },
+  {
+   "wave": 41,
+   "built": "2026-12-08",
+   "count": 9,
+   "summary": {
+    "ready": 4,
+    "review": 5,
+    "notDrawn": 0,
+    "failed": 0
+   },
+   "order": "Every campground in the population (RIDB 2026-12-07) that no wave had built: new on Recreation.gov since the 2026-10-07 export (Yellowstone's concessioner campgrounds, moving to Recreation.gov for 2027) plus Upper Pines, the lab's first hand-built map, never in a wave. Multi-site first, most-reserved first (Recreation.gov FY2025 overnight camping reservations).",
+   "export": "RIDB full export, 2026-12-07",
+   "ids": [
+    "232447",
+    "10391744",
+    "10399482",
+    "10399775",
+    "10400226",
+    "10400505",
+    "10400828",
+    "10192027",
+    "10192142"
+   ]
   }
  ]
 }

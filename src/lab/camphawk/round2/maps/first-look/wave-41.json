@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "wave": 41,
+ "by": "the session that built wave 41",
+ "on": "2026-12-08",
+ "looks": {
+  "232447": { "call": "good", "note": "The Park Service loops follow the lanes through the pines, and the sites sit on pads along them, as in the lab's first hand-built map." },
+  "10391744": { "call": "usable", "note": "The drawn ring follows the gravel loop and RV 1 to 5 sit on their lane. RV 20 to 36 sit in the packed rows inside the ring, whose short lanes aren't drawn." },
+  "10399482": { "call": "good", "note": "Each lettered loop (A to H) is drawn on its visible lane, with the sites on pads beside it. 14 sites have no point and aren't shown." },
+  "10399775": { "call": "good", "note": "Zoomed on a 20 m grid over the A to D loops, the drawn lanes follow the pavement and the sites sit on its pull-ins; the E to J loops in the overview match too. 5 sites have no point." },
+  "10400226": { "call": "good", "note": "Zoomed on a 20 m grid over the J, K and L loops, the drawn lanes follow the pale lanes through the trees and the sites sit at the end of their spurs. 5 sites have no point." },
+  "10400505": { "call": "good", "note": "The RV rows and the loops follow the paved lanes, and every site sits in its row." },
+  "10400828": { "call": "good", "note": "Zoomed on a 20 m grid over the G, H and I loops, the drawn loops follow the lanes under the pines and the sites sit on pull-ins along them; the south loops match in the overview. 6 sites have no point." },
+  "10192027": { "call": "usable", "as": "firstcome", "note": "No OpenStreetMap outline, so the map shows a pin; it sits on a small dirt loop in a clearing beside the creek that the photo plainly shows as the camp." },
+  "10192142": { "call": "usable", "as": "firstcome", "note": "OpenStreetMap's outline follows the small loop in the clearing, but the listed point sits on the road about 80 m east of it, not at its entrance." }
+ }
+}
