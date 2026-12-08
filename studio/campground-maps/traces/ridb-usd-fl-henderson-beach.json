@@ -3,7 +3,7 @@
  "map": "ridb-usd-fl-henderson-beach",
  "traced": "2026-12-08",
  "by": "Claude (CampHawk session)",
- "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
  "roads": [
   {
    "coords": [
@@ -272,8 +272,172 @@
      30.3857763
     ]
    ]
+  },
+  {
+   "coords": [
+    [
+     -86.4345287,
+     30.3856319
+    ],
+    [
+     -86.4346119,
+     30.3855778
+    ],
+    [
+     -86.4346743,
+     30.3855417
+    ],
+    [
+     -86.4347159,
+     30.3856048
+    ],
+    [
+     -86.43482,
+     30.385686
+    ],
+    [
+     -86.4349552,
+     30.3857943
+    ],
+    [
+     -86.4351321,
+     30.3858665
+    ],
+    [
+     -86.435309,
+     30.3859026
+    ],
+    [
+     -86.4354651,
+     30.3859116
+    ],
+    [
+     -86.4356003,
+     30.3858665
+    ],
+    [
+     -86.4356939,
+     30.3857853
+    ],
+    [
+     -86.4357044,
+     30.3856951
+    ],
+    [
+     -86.4356523,
+     30.3856319
+    ],
+    [
+     -86.4355795,
+     30.3855958
+    ],
+    [
+     -86.4354859,
+     30.3855236
+    ],
+    [
+     -86.4354442,
+     30.3854875
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -86.4354442,
+     30.3854875
+    ],
+    [
+     -86.4353818,
+     30.3854244
+    ],
+    [
+     -86.4352986,
+     30.3853522
+    ],
+    [
+     -86.4351737,
+     30.385271
+    ],
+    [
+     -86.4350281,
+     30.3851988
+    ],
+    [
+     -86.4348928,
+     30.3851718
+    ],
+    [
+     -86.4347784,
+     30.3852169
+    ],
+    [
+     -86.4347264,
+     30.3853342
+    ],
+    [
+     -86.4347264,
+     30.3854515
+    ],
+    [
+     -86.4346743,
+     30.3855417
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -86.4354442,
+     30.3854875
+    ],
+    [
+     -86.4352882,
+     30.3855236
+    ],
+    [
+     -86.4351321,
+     30.3855236
+    ],
+    [
+     -86.4349761,
+     30.3854966
+    ],
+    [
+     -86.43482,
+     30.3854785
+    ],
+    [
+     -86.4347264,
+     30.3854695
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -86.4356523,
+     30.3856319
+    ],
+    [
+     -86.4357252,
+     30.3855778
+    ],
+    [
+     -86.435798,
+     30.3854966
+    ],
+    [
+     -86.43585,
+     30.3854244
+    ],
+    [
+     -86.4358916,
+     30.3853432
+    ]
+   ]
   }
  ],
  "points": [],
- "note": "Traced over NAIP: the entrance off the park road, the west loop (sites 001-015), the loop past 016-030 and the east loops past 047-060. Left out: the web of lanes between the hub and sites 031-046 (several overlapping loops under canopy; not sure enough which lane joins which), and the short pull-in spurs."
+ "note": "Traced over NAIP: the entrance off the park road, the west loop (sites 001-015), the loop past 016-030 and the east loops past 047-060. Round 45: the web past 031-046 traced over the USGS 3DEP lidar point-cloud intensity (FL_2017EscambiaSantaRosa, 1.3 ground points per m2, but the lanes show plainly as pale bands): the north arc, the south arc round the pads by 032, the middle lane and the spur west toward 041. Left out: the spurs to 037/039 and to 044/045, and the short pull-ins."
 }

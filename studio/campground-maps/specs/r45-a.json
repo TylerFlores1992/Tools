@@ -1,0 +1,256 @@
+{
+ "version": 1,
+ "about": "Tracing round 45, worker a (2026-12-08, owner approved): traces over NAIP or the USGS 3DEP lidar point-cloud intensity for FL, IL and AZ state-park maps, rebuilt with build-usd.mjs (per-map files only) and checked over their source after the rebuild (within about 3 m); Rodman split into two areas; and Illinois' 26 parks usd-2 couldn't read, read once and built (specs/usd-4.json), with their first looks (overview, a few zoomed). Calls are against the one usable bar; the owner decides.",
+ "maps": [
+  {
+   "id": "usd-az-kartchner-caverns",
+   "was": "good sites; roads missing (trace)",
+   "call": "usable",
+   "traced": true,
+   "note": "Lanes traced over NAIP (crisp): the entrance, both loops, the cross lanes and the pull-in spurs (62 lanes; added to OSM's). Checked after the rebuild, within about 3 m (the middle diagonal and a few spurs moved once, 3-6 m). Left out: the cabins' gravel strip, the pull-throughs past 27, 35, 37, 40 and 42, the building's parking."
+  },
+  {
+   "id": "usd-il-starved-rock",
+   "was": "usable",
+   "call": "usable",
+   "traced": true,
+   "note": "Replace trace over the USGS 3DEP lidar point-cloud intensity (IL_19County_4_D24, flown 2024-25, 9.9 ground pts/m2): the west campground's outer loop, cross lane, west lane and entrance; the east campground's two long lanes (under full canopy, plain in the intensity), the cross arc and the south lane round the lot. TIGER's lanes across the lawn are gone. Checked after the rebuild, within about 3 m. Left out: the east lanes' north ends by 094-101, the lot lanes by 059 and 129-132."
+  },
+  {
+   "id": "usd-fl-henderson-beach",
+   "was": "usable",
+   "call": "usable",
+   "traced": true,
+   "note": "Added the web past 031-046 over the USGS 3DEP lidar point-cloud intensity (FL_2017EscambiaSantaRosa, 1.3 ground pts/m2; the lanes still show as pale bands): the north arc, the south arc round 032, the middle lane and the spur toward 041. Checked within about 3 m. Left out: the spurs to 037/039 and 044/045."
+  },
+  {
+   "id": "usd-fl-silver-springs",
+   "was": "hold",
+   "call": "usable",
+   "traced": true,
+   "note": "Traced over the USGS 3DEP lidar point-cloud intensity (FL_Peninsular_Marion_2018, 6.1 ground pts/m2; crisp under the pines): the north campground's entrance and its winding lanes (loops past 004-010, 014-015, 016-030), the south campground's loops past 037-044 and 045-056, and the park road south to that lane's entrance. Checked within about 3 m. Left out: the cabins' lanes (C01-C10), sites 024-036 between the campgrounds (no lane shows there)."
+  },
+  {
+   "id": "usd-fl-colt-creek",
+   "was": "usable",
+   "call": "usable",
+   "traced": true,
+   "note": "Replace trace over NAIP: the campground loop (OSM's west and south sides were 3-5 m off), the north lane past 023-026 and the entrance drive. Checked within about 3 m. Left out: pull-in pads, footpaths to walk-in sites 013-016, the gravel track west past 007."
+  },
+  {
+   "id": "usd-fl-collier-seminole",
+   "was": "usable",
+   "call": "usable",
+   "traced": true,
+   "note": "Loop B's west lane (075-097) and north lane round the building (028-045) traced over NAIP; Loop A's entrance lane (about 40 m) over the USGS 3DEP lidar point-cloud intensity (FL_Southwest_B_2018, 3.4 ground pts/m2). Checked within about 3 m (the Loop A stub moved once, 5 m). Still missing: Loop A's lanes past 001-019 (no layer shows them plainly); 7 units unplaced."
+  },
+  {
+   "id": "usd-fl-rodman",
+   "was": "usable",
+   "call": "unsure",
+   "traced": false,
+   "note": "Split call added (the campground's split in specs/usd-2.json, read by build-usd.mjs): now two areas, sites 1-39 and 40-68, about 1 km apart. Sites 1-39's lanes are still not drawn (median 89 m from a road in that area); not traced this round."
+  },
+  {
+   "id": "usd-il-lincolns-new-salem",
+   "was": "new (usd-4)",
+   "call": "usable",
+   "traced": false,
+   "note": "Sites stand in rows along the drawn lanes (Class A grid to the west, Class B/S rows to the east), in open grass and light woods; overview at 539 m."
+  },
+  {
+   "id": "usd-il-moraine-view",
+   "was": "new (usd-4)",
+   "call": "usable",
+   "traced": false,
+   "note": "Loops A, B, E, F and P and the numbered outer row sit along the drawn lanes; overview."
+  },
+  {
+   "id": "usd-il-morrison-rockwood",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Sites follow the TIGER lanes in the west loop and the east loop, but 013-025 sit 15-20 m off the east lane, 082-092 have no lane, and the youth group sites sit 300 m north-east; 2 units unplaced; full canopy."
+  },
+  {
+   "id": "usd-il-nauvoo",
+   "was": "new (usd-4)",
+   "call": "usable",
+   "traced": false,
+   "note": "Sites sit along the drawn loops in the woods; 029, 030 and the youth group site stand apart north and west."
+  },
+  {
+   "id": "usd-il-prophetstown",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "TIGER roads follow the gravel lanes north and south roughly; the sites sit in the grass and woods between them; the photo (zoomed, 5 m) is too soft under the trees to trace the inner lanes."
+  },
+  {
+   "id": "usd-il-ramsey-lake",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Sites sit near the drawn loops under canopy, but the west rows (052-068) and the north row (031-039) sit outside the drawn lanes."
+  },
+  {
+   "id": "usd-il-randolph-county",
+   "was": "new (usd-4)",
+   "call": "hold",
+   "traced": false,
+   "note": "Shown as three areas; sites 001-051 sit in a tight grid with no lane drawn (median 84 m from a road); 101-107 by a pond with no lane; one group site 1.7 km away."
+  },
+  {
+   "id": "usd-il-red-hills",
+   "was": "new (usd-4)",
+   "call": "hold",
+   "traced": false,
+   "note": "The campground's lanes aren't drawn (median 78 m from a road), sites in forest; the AGGC group site sits 1.2 km north; 5 units unplaced."
+  },
+  {
+   "id": "usd-il-rock-cut",
+   "was": "new (usd-4)",
+   "call": "usable",
+   "traced": false,
+   "note": "Sites sit along the drawn lanes of every loop (100s-500s and the lakeside 001-060); the youth cabins along the shore road."
+  },
+  {
+   "id": "usd-il-sam-dale-lake-state-fish-wildlife-area",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Four areas over 2.1 km; not zoomed; H Hollow and L View clusters show no lane in the overview."
+  },
+  {
+   "id": "usd-il-sam-parr-state-fish-wildlife-area",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Ten sites along one lane under full canopy; two pairs share a spot (006/007, 008/009)."
+  },
+  {
+   "id": "usd-il-sand-ridge-state-forest",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Three areas over 2 km; not zoomed."
+  },
+  {
+   "id": "usd-il-sangchris-lake",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Three areas over 2 km, dense labels; not zoomed."
+  },
+  {
+   "id": "usd-il-shabbona-lake",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Two areas over 2 km; the main campground follows the shore lanes in the overview; not zoomed."
+  },
+  {
+   "id": "usd-il-siloam-springs",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Four areas over 2.4 km; sites 001-030 show no lane in the overview; not zoomed."
+  },
+  {
+   "id": "usd-il-stephen-a-forbes-oak-ridge-south-sites-1-to-52",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "North and east sites (053-117) sit along the drawn lanes; the south block (001-052) sits west of its lane in forest, several 20-30 m off; the walk-in TENT sites sit 700 m south-east."
+  },
+  {
+   "id": "usd-il-stephen-a-forbes-equst",
+   "was": "new (usd-4)",
+   "call": "usable",
+   "traced": false,
+   "note": "Equestrian sites sit along the drawn lane and loop."
+  },
+  {
+   "id": "usd-il-trail-of-tears-state-forest",
+   "was": "new (usd-4)",
+   "call": "hold",
+   "traced": false,
+   "note": "Sites strung along forest roads over 3.4 km in six groups: dispersed camping (waits on the dispersed design)."
+  },
+  {
+   "id": "usd-il-walnut-point",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "001-034 sit along the TIGER lanes; the T (tent) sites sit in forest with no lane, B1-B6 off the road; GC across the lake."
+  },
+  {
+   "id": "usd-il-washington-county",
+   "was": "new (usd-4)",
+   "call": "usable",
+   "traced": false,
+   "note": "Sites sit between and along the two drawn lanes; the two cabins on their own loop."
+  },
+  {
+   "id": "usd-il-wayne-fitzgerrell",
+   "was": "new (usd-4)",
+   "call": "usable",
+   "traced": false,
+   "note": "Sites sit along the drawn lanes of all three areas."
+  },
+  {
+   "id": "usd-il-weinberg-king",
+   "was": "new (usd-4)",
+   "call": "usable",
+   "traced": false,
+   "note": "The Class B-E loop and the outer row sit along the drawn loop; the equestrian sites along their lanes; YGC1 apart to the north-east."
+  },
+  {
+   "id": "usd-il-weldon-springs",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "1.5 km frame: the main campground squeezed in the north-west corner, backpack sites 1 km east; should probably show as areas."
+  },
+  {
+   "id": "usd-il-white-pines-forest",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Sites 035-040 and 080-107 sit along drawn lanes; the west block (041-078) and north rows (001-029) sit off the drawn lanes, which partly show on the photo."
+  },
+  {
+   "id": "usd-il-wolf-creek",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "Three areas over 2.3 km; dense; not zoomed."
+  },
+  {
+   "id": "usd-il-world-shooting-recreation-complex",
+   "was": "new (usd-4)",
+   "call": "unsure",
+   "traced": false,
+   "note": "933 units in three areas over 2.4 km; rows follow the lanes in the overview; not zoomed."
+  }
+ ],
+ "skipped": [
+  {
+   "id": "usd-fl-gilchrist-blue-springs",
+   "why": "Lanes don't show plainly: the lidar intensity (FL_Peninsular_FDEM_Gilchrist_2018, 7.5 pts/m2) shows nothing, the relief only faint tracks that don't follow the site rows, the photo only scattered sand."
+  },
+  {
+   "id": "usd-fl-paynes-prairie",
+   "why": "The south and west rows' lanes (019-033) don't show plainly on the photo, the lidar intensity or the relief (FL_Peninsular_FDEM_Alachua_2018, 5.9 pts/m2)."
+  },
+  {
+   "id": "usd-fl-lake-griffin",
+   "why": "The west row's lane (004-016) isn't plain: sand patches on the photo and bright blobs in the lidar intensity (FL_Peninsular_Lake_2018, 4.5 pts/m2), no continuous lane."
+  },
+  {
+   "id": "usd-il-giant-city",
+   "why": "The family campground's lanes are under full canopy (photo shows nothing); the lidar for the 3.6 km frame is 28 rockyweb tiles (about 2 h at the measured rate), stopped. Needs a lidar run on the family campground alone (a smaller frame)."
+  }
+ ],
+ "portal": "Illinois' portal answered on 2026-12-08 (one probe, then 93 facility grids, all 200, cached). The reads went out about 60 ms apart, not the 2-3 s the brief asked: the script's pause only applied to answers slower than 150 ms and the portal answered in 25-50 ms. No 403; nothing further read (facility 427, Eldon Hazlet Cottages, is uncached and was not read). Spitler Woods (place 362) has no units: no map."
+}

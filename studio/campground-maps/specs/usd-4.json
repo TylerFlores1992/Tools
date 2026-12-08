@@ -1,0 +1,839 @@
+{
+ "version": 1,
+ "about": "usd-4: Illinois' parks the portal hadn't let usd-2 read (it answered 403 after about 130 reads, 2026-12-08). Re-tried in round 45 (owner approved): the portal answered; each facility's unit grid read once and cached (2026-12-08), planned with usd-plan.mjs planState, one map a park or a cluster of areas.",
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "il-lincolns-new-salem",
+   "state": "IL",
+   "route": "portal",
+   "name": "Lincoln's New Salem State Historic Site",
+   "place": 40,
+   "facilities": [
+    {
+     "id": 275,
+     "loop": "Class A"
+    },
+    {
+     "id": 425,
+     "loop": "Class B/S"
+    }
+   ],
+   "units": 171,
+   "spanM": 429
+  },
+  {
+   "key": "il-moraine-view",
+   "state": "IL",
+   "route": "portal",
+   "name": "Moraine View State Recreation Area",
+   "place": 45,
+   "facilities": [
+    {
+     "id": 290,
+     "loop": "A"
+    },
+    {
+     "id": 291,
+     "loop": "B"
+    },
+    {
+     "id": 294,
+     "loop": "E"
+    },
+    {
+     "id": 295,
+     "loop": "F"
+    },
+    {
+     "id": 296,
+     "loop": "P"
+    }
+   ],
+   "units": 102,
+   "spanM": 285
+  },
+  {
+   "key": "il-morrison-rockwood",
+   "state": "IL",
+   "route": "portal",
+   "name": "Morrison Rockwood State Park",
+   "place": 46,
+   "facilities": [
+    {
+     "id": 300,
+     "loop": "Morrison-Rockwood State Park"
+    }
+   ],
+   "units": 94,
+   "spanM": 858
+  },
+  {
+   "key": "il-nauvoo",
+   "state": "IL",
+   "route": "portal",
+   "name": "Nauvoo State Park",
+   "place": 47,
+   "facilities": [
+    {
+     "id": 301,
+     "loop": "Nauvoo State Park"
+    }
+   ],
+   "units": 31,
+   "spanM": 224
+  },
+  {
+   "key": "il-prophetstown",
+   "state": "IL",
+   "route": "portal",
+   "name": "Prophetstown State Park",
+   "place": 49,
+   "facilities": [
+    {
+     "id": 307,
+     "loop": "Walnut Grove"
+    }
+   ],
+   "units": 42,
+   "spanM": 207
+  },
+  {
+   "key": "il-ramsey-lake",
+   "state": "IL",
+   "route": "portal",
+   "name": "Ramsey Lake State Recreation Area",
+   "place": 50,
+   "facilities": [
+    {
+     "id": 308,
+     "loop": "Cabin"
+    },
+    {
+     "id": 310,
+     "loop": "White Oak"
+    }
+   ],
+   "units": 90,
+   "spanM": 398
+  },
+  {
+   "key": "il-randolph-county",
+   "state": "IL",
+   "route": "portal",
+   "name": "Randolph County State Recreation Area",
+   "place": 51,
+   "facilities": [
+    {
+     "id": 311,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 312,
+     "loop": "Pine Ridge"
+    },
+    {
+     "id": 313,
+     "loop": "Randolph County State Recreation Area"
+    }
+   ],
+   "units": 59,
+   "spanM": 1603
+  },
+  {
+   "key": "il-red-hills",
+   "state": "IL",
+   "route": "portal",
+   "name": "Red Hills State Park",
+   "place": 52,
+   "facilities": [
+    {
+     "id": 315,
+     "loop": "Lakeside"
+    },
+    {
+     "id": 316,
+     "loop": "North Park"
+    },
+    {
+     "id": 317,
+     "loop": "Shady Oak"
+    }
+   ],
+   "units": 105,
+   "spanM": 1327
+  },
+  {
+   "key": "il-rock-cut",
+   "state": "IL",
+   "route": "portal",
+   "name": "Rock Cut State Park",
+   "place": 53,
+   "facilities": [
+    {
+     "id": 319,
+     "loop": "Cabin"
+    },
+    {
+     "id": 321,
+     "loop": "Plum Grove"
+    },
+    {
+     "id": 322,
+     "loop": "Prairie View"
+    },
+    {
+     "id": 324,
+     "loop": "Staghorn"
+    },
+    {
+     "id": 325,
+     "loop": "Tent Only-Hickory Hills"
+    },
+    {
+     "id": 326,
+     "loop": "White Oak"
+    },
+    {
+     "id": 327,
+     "loop": "Youth Group"
+    }
+   ],
+   "units": 258,
+   "spanM": 972
+  },
+  {
+   "key": "il-sam-dale-lake-state-fish-wildlife-area",
+   "state": "IL",
+   "route": "portal",
+   "name": "Sam Dale Lake State Fish & Wildlife Area",
+   "place": 54,
+   "facilities": [
+    {
+     "id": 329,
+     "loop": "H Hollow"
+    },
+    {
+     "id": 330,
+     "loop": "L View"
+    },
+    {
+     "id": 331,
+     "loop": "Sam Dale Lake State Fish and Wildlife Area"
+    },
+    {
+     "id": 332,
+     "loop": "Sassafras Point"
+    }
+   ],
+   "units": 90,
+   "spanM": 2027
+  },
+  {
+   "key": "il-sam-parr-state-fish-wildlife-area",
+   "state": "IL",
+   "route": "portal",
+   "name": "Sam Parr State Fish & Wildlife Area",
+   "place": 55,
+   "facilities": [
+    {
+     "id": 334,
+     "loop": "Lakeview"
+    }
+   ],
+   "units": 10,
+   "spanM": 111
+  },
+  {
+   "key": "il-sand-ridge-state-forest",
+   "state": "IL",
+   "route": "portal",
+   "name": "Sand Ridge State Forest",
+   "place": 56,
+   "facilities": [
+    {
+     "id": 337,
+     "loop": "Horseman's Park"
+    },
+    {
+     "id": 338,
+     "loop": "Oak"
+    },
+    {
+     "id": 339,
+     "loop": "Pine"
+    }
+   ],
+   "units": 45,
+   "spanM": 1875
+  },
+  {
+   "key": "il-sangchris-lake",
+   "state": "IL",
+   "route": "portal",
+   "name": "Sangchris Lake State Park",
+   "place": 57,
+   "facilities": [
+    {
+     "id": 341,
+     "loop": "Deer Run - A Loop"
+    },
+    {
+     "id": 342,
+     "loop": "Deer Run - B Loop"
+    },
+    {
+     "id": 343,
+     "loop": "Deer Run - C Loop"
+    },
+    {
+     "id": 344,
+     "loop": "Deer Run - Equestrian Camping"
+    },
+    {
+     "id": 345,
+     "loop": "Deer Run - Primitive Camping"
+    },
+    {
+     "id": 346,
+     "loop": "Hickory Point"
+    },
+    {
+     "id": 347,
+     "loop": "Hickory Point - Primitive Camping"
+    },
+    {
+     "id": 348,
+     "loop": "Sangchris Lake State Park"
+    }
+   ],
+   "units": 185,
+   "spanM": 1901
+  },
+  {
+   "key": "il-shabbona-lake",
+   "state": "IL",
+   "route": "portal",
+   "name": "Shabbona Lake State Park",
+   "place": 58,
+   "facilities": [
+    {
+     "id": 350,
+     "loop": "Canvasback Cove"
+    },
+    {
+     "id": 351,
+     "loop": "Merganser"
+    },
+    {
+     "id": 353,
+     "loop": "Teal Bay"
+    },
+    {
+     "id": 354,
+     "loop": "Youth Group Camp"
+    }
+   ],
+   "units": 147,
+   "spanM": 1910
+  },
+  {
+   "key": "il-siloam-springs",
+   "state": "IL",
+   "route": "portal",
+   "name": "Siloam Springs State Park",
+   "place": 59,
+   "facilities": [
+    {
+     "id": 355,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 356,
+     "loop": "Hickory Hill"
+    },
+    {
+     "id": 357,
+     "loop": "Oak Ridge"
+    },
+    {
+     "id": 358,
+     "loop": "Pine Grove"
+    },
+    {
+     "id": 360,
+     "loop": "Whispering Pines"
+    },
+    {
+     "id": 423,
+     "loop": "Cabin"
+    }
+   ],
+   "units": 94,
+   "spanM": 2305
+  },
+  {
+   "key": "il-stephen-a-forbes-oak-ridge-south-sites-1-to-52",
+   "state": "IL",
+   "route": "portal",
+   "name": "Stephen A Forbes State Recreation Area: Oak Ridge East 92 to 117, Oak Ridge North Sites 53 to 91, Oak Ridge South Sites 1 to 52, TENT",
+   "place": 62,
+   "facilities": [
+    {
+     "id": 367,
+     "loop": "Oak Ridge East 92 to 117"
+    },
+    {
+     "id": 368,
+     "loop": "Oak Ridge North Sites 53 to 91"
+    },
+    {
+     "id": 369,
+     "loop": "Oak Ridge South Sites 1 to 52"
+    },
+    {
+     "id": 372,
+     "loop": "TENT"
+    }
+   ],
+   "units": 123,
+   "spanM": 826
+  },
+  {
+   "key": "il-stephen-a-forbes-equst",
+   "state": "IL",
+   "route": "portal",
+   "name": "Stephen A Forbes State Recreation Area: EQUST",
+   "place": 62,
+   "facilities": [
+    {
+     "id": 366,
+     "loop": "EQUST"
+    }
+   ],
+   "units": 20,
+   "spanM": 131
+  },
+  {
+   "key": "il-trail-of-tears-state-forest",
+   "state": "IL",
+   "route": "portal",
+   "name": "Trail of Tears State Forest",
+   "place": 63,
+   "facilities": [
+    {
+     "id": 374,
+     "loop": "Trail of Tears State Forest"
+    }
+   ],
+   "units": 14,
+   "spanM": 3244
+  },
+  {
+   "key": "il-walnut-point",
+   "state": "IL",
+   "route": "portal",
+   "name": "Walnut Point State Park",
+   "place": 64,
+   "facilities": [
+    {
+     "id": 375,
+     "loop": "Fox Squirrel"
+    },
+    {
+     "id": 376,
+     "loop": "Fox Tent"
+    },
+    {
+     "id": 377,
+     "loop": "Grey Squirrel"
+    },
+    {
+     "id": 378,
+     "loop": "Grey Tent"
+    },
+    {
+     "id": 379,
+     "loop": "Group Camp"
+    }
+   ],
+   "units": 60,
+   "spanM": 565
+  },
+  {
+   "key": "il-washington-county",
+   "state": "IL",
+   "route": "portal",
+   "name": "Washington County State Recreation Area",
+   "place": 65,
+   "facilities": [
+    {
+     "id": 381,
+     "loop": "Shady Rest"
+    }
+   ],
+   "units": 36,
+   "spanM": 361
+  },
+  {
+   "key": "il-wayne-fitzgerrell",
+   "state": "IL",
+   "route": "portal",
+   "name": "Wayne Fitzgerrell State Recreation Area",
+   "place": 66,
+   "facilities": [
+    {
+     "id": 383,
+     "loop": "Bay Area"
+    },
+    {
+     "id": 384,
+     "loop": "Hickman's Point"
+    },
+    {
+     "id": 385,
+     "loop": "Lakeview"
+    }
+   ],
+   "units": 107,
+   "spanM": 873
+  },
+  {
+   "key": "il-weinberg-king",
+   "state": "IL",
+   "route": "portal",
+   "name": "Weinberg-King State Park",
+   "place": 67,
+   "facilities": [
+    {
+     "id": 389,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 391,
+     "loop": "Weinberg-King State Park"
+    }
+   ],
+   "units": 49,
+   "spanM": 760
+  },
+  {
+   "key": "il-weldon-springs",
+   "state": "IL",
+   "route": "portal",
+   "name": "Weldon Springs State Park",
+   "place": 68,
+   "facilities": [
+    {
+     "id": 392,
+     "loop": "Backpack"
+    },
+    {
+     "id": 393,
+     "loop": "Group"
+    },
+    {
+     "id": 395,
+     "loop": "Standard"
+    },
+    {
+     "id": 396,
+     "loop": "Tent"
+    }
+   ],
+   "units": 97,
+   "spanM": 1395
+  },
+  {
+   "key": "il-white-pines-forest",
+   "state": "IL",
+   "route": "portal",
+   "name": "White Pines Forest State Park",
+   "place": 69,
+   "facilities": [
+    {
+     "id": 397,
+     "loop": "Cedar Ridge"
+    },
+    {
+     "id": 398,
+     "loop": "Fox Canyon"
+    },
+    {
+     "id": 401,
+     "loop": "Sunny Crest"
+    }
+   ],
+   "units": 110,
+   "spanM": 573
+  },
+  {
+   "key": "il-wolf-creek",
+   "state": "IL",
+   "route": "portal",
+   "name": "Wolf Creek State Park",
+   "place": 71,
+   "facilities": [
+    {
+     "id": 403,
+     "loop": "Bent Oak"
+    },
+    {
+     "id": 404,
+     "loop": "Black Oak Walk-in Tent"
+    },
+    {
+     "id": 405,
+     "loop": "Equestrian"
+    },
+    {
+     "id": 406,
+     "loop": "Fisherman Drive"
+    },
+    {
+     "id": 407,
+     "loop": "Group"
+    },
+    {
+     "id": 408,
+     "loop": "Lick Creek Circle"
+    },
+    {
+     "id": 409,
+     "loop": "Lick Creek Walk-in Tent"
+    },
+    {
+     "id": 410,
+     "loop": "Red Fox Lane"
+    },
+    {
+     "id": 411,
+     "loop": "Sand Creek Drive"
+    },
+    {
+     "id": 412,
+     "loop": "Shriver Circle"
+    }
+   ],
+   "units": 347,
+   "spanM": 2143
+  },
+  {
+   "key": "il-world-shooting-recreation-complex",
+   "state": "IL",
+   "route": "portal",
+   "name": "World Shooting & Recreation Complex",
+   "place": 72,
+   "facilities": [
+    {
+     "id": 413,
+     "loop": "Ash"
+    },
+    {
+     "id": 415,
+     "loop": "Hickory"
+    },
+    {
+     "id": 416,
+     "loop": "Indigo"
+    },
+    {
+     "id": 417,
+     "loop": "Massasauga A"
+    },
+    {
+     "id": 418,
+     "loop": "Massasauga B"
+    },
+    {
+     "id": 419,
+     "loop": "Massasauga C"
+    },
+    {
+     "id": 420,
+     "loop": "North Loop"
+    },
+    {
+     "id": 421,
+     "loop": "South Loop"
+    },
+    {
+     "id": 422,
+     "loop": "White Oak"
+    }
+   ],
+   "units": 933,
+   "spanM": 2282
+  }
+ ],
+ "notBuilt": {
+  "IL": [
+   {
+    "id": 424,
+    "park": "Lincoln's New Salem State Historic Site",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 297,
+    "park": "Moraine View State Recreation Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 298,
+    "park": "Moraine View State Recreation Area",
+    "name": "Timber Ridge",
+    "why": "no unit with its own point (3 units)"
+   },
+   {
+    "id": 299,
+    "park": "Morrison Rockwood State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 302,
+    "park": "Nauvoo State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 306,
+    "park": "Prophetstown State Park",
+    "name": "Picnic Area",
+    "why": "not overnight"
+   },
+   {
+    "id": 309,
+    "park": "Ramsey Lake State Recreation Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 314,
+    "park": "Randolph County State Recreation Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 318,
+    "park": "Red Hills State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 323,
+    "park": "Rock Cut State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 333,
+    "park": "Sam Dale Lake State Fish & Wildlife Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 335,
+    "park": "Sam Parr State Fish & Wildlife Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 336,
+    "park": "Sand Ridge State Forest",
+    "name": "Back Country Camp Sites",
+    "why": "not overnight"
+   },
+   {
+    "id": 340,
+    "park": "Sand Ridge State Forest",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 349,
+    "park": "Sangchris Lake State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 352,
+    "park": "Shabbona Lake State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 359,
+    "park": "Siloam Springs State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 361,
+    "park": "Spitler Woods State Natural Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 362,
+    "park": "Spitler Woods State Natural Area",
+    "name": "Spitler Woods State Natural Area",
+    "why": "no units"
+   },
+   {
+    "id": 370,
+    "park": "Stephen A Forbes State Recreation Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 373,
+    "park": "Trail of Tears State Forest",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 380,
+    "park": "Walnut Point State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 382,
+    "park": "Washington County State Recreation Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 388,
+    "park": "Wayne Fitzgerrell State Recreation Area",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 394,
+    "park": "Weldon Springs State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   },
+   {
+    "id": 399,
+    "park": "White Pines Forest State Park",
+    "name": "Shelter",
+    "why": "not overnight"
+   }
+  ],
+  "parksWithNoMap": [
+   {
+    "state": "IL",
+    "place": 60,
+    "park": "Spitler Woods State Natural Area",
+    "facilities": [
+     362
+    ]
+   }
+  ]
+ }
+}
