@@ -10,7 +10,8 @@
 //              "replace": false, "note": "what was left out and why",
 //              "sitesFrom": "the agency's campground map the site numbers came from (title, URL, date)" (RIDB);
 //              (ReserveCalifornia: "sitesFrom": how the sites were placed,) "sitesMap": "the park map, as credited",
-//              "sources": [{ "name", "url", "read" }] }   (the last three: sites from a park's own map)
+//              "sources": [{ "name", "url", "read" }],   (the last three: sites from a park's own map)
+//              "agreesWith": "the agency's campground map the roads and sites agree with (title, URL, date)" }
 // A map with no sites yet (a park-map placement): give it a blank frame (georef.mjs frame) whose
 // facilityId is the map's key (csp-<key>) and whose `sites` list the names to place.
 // Traced over the lidar relief (aerial-grid.mjs with LIDAR=1)? Run this with LIDAR=1 too, so the
@@ -49,6 +50,8 @@ const out = {
   ...(t.sitesFrom ? { sitesFrom: t.sitesFrom } : {}),
   ...(t.sitesMap ? { sitesMap: t.sitesMap } : {}),
   ...(t.sources ? { sources: t.sources } : {}),
+  // The agency's campground map the roads and sites were checked against (trace.mjs agreesWith).
+  ...(t.agreesWith ? { agreesWith: t.agreesWith } : {}),
   note: t.note ?? "",
 };
 // APPEND=1 keeps the earlier trace whole and adds this spec to it: its roads, points and site moves
@@ -63,6 +66,7 @@ if (process.env.APPEND && before) {
   out.note = [before.note, out.note].filter(Boolean).join(" ");
   if (before.replace) out.replace = true;
   if (before.sitesFrom && !out.sitesFrom) out.sitesFrom = before.sitesFrom;
+  if (before.agreesWith && !out.agreesWith) out.agreesWith = before.agreesWith;
 }
 const problems = traceProblems(out, out.map, map.bbox);
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }

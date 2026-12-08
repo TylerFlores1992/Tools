@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "wave": "r48-agree",
+ "by": "Claude (agency-map agreement, r48-agree)",
+ "on": "2026-12-08",
+ "looks": {
+  "233284": {
+   "call": "usable",
+   "note": "Agrees with the Park Service's campground map: the drawn outer loop (1 to 19) and narrow inner loop (20 to 27) are the park map's lanes, and every site sits on the lane, on the side and in the order the park map gives (27 labels fit at a 4.6 m median; 1 to 7 up to 22 m east of their labels, order kept). Full canopy; 2017 lidar (6.7 pts/m2) shows no lane plainly and nothing contradicts. Credited, approximate."
+  },
+  "10040047": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the drawn north lane runs north of 37, 34, 33 and 31, where the forest's map puts the lane south of them; the inner lanes past 36/38, 52/53 and 27/28 to 55 aren't drawn. The 2022 lidar (3.05 pts/m2) is too mottled to place them, and the photo shows them only in pieces."
+  },
+  "10132176": {
+   "call": "usable",
+   "note": "Every campground lane retraced: the Corps of Engineers' map is to scale (its 24 labels fit RIDB's points at a 0.5 m median), its lanes were taken off it and checked over the Oregon DOGAMI lidar relief, where the outer loop's ditches, both cross lanes and the south loop show as bands; checked after the rebuild. Every site now sits on the lane the Corps map puts it on, in its order. Spurs not drawn. Credited, approximate."
+  }
+ }
+}

@@ -91,6 +91,19 @@ test("sitesFrom names the agency map the moved sites' numbers came from, and onl
   assert.match(traceProblems({ ...ok(), sites, sitesFrom: "x".repeat(301) }, "ridb-274721", bbox).join(), /300 characters/);
 });
 
+test("agreesWith names the agency map the roads and sites were checked against, and the credits say so", async () => {
+  const map = "Corps of Engineers, Print Facility Map, https://cdn.recreation.gov/x.pdf (read 2026-12-08)";
+  assert.deepEqual(traceProblems({ ...ok(), agreesWith: map }, "ridb-274721", bbox), []);
+  assert.deepEqual(traceProblems({ ...ok(), roads: [], agreesWith: map }, "ridb-274721", bbox), []);
+  assert.match(traceProblems({ ...ok(), agreesWith: " " }, "ridb-274721", bbox).join(), /agreesWith must name/);
+  assert.match(traceProblems({ ...ok(), agreesWith: 7 }, "ridb-274721", bbox).join(), /agreesWith must name/);
+  assert.match(traceProblems({ ...ok(), agreesWith: "x".repeat(301) }, "ridb-274721", bbox).join(), /300 characters/);
+  const { agreementCredit } = await import("../studio/campground-maps/build.mjs");
+  assert.equal(agreementCredit({ agreesWith: `${map}.` }), `Lanes and site order checked against ${map} (approximate).`);
+  assert.equal(agreementCredit({}), "");
+  assert.equal(agreementCredit(null), "");
+});
+
 test("the build moves a traced site and keeps where the listing had it; an unknown name stops the build", () => {
   const sites = [{ name: "A09", lat: 44.5, lon: -122.3 }, { name: "A10", lat: 44.6, lon: -122.4 }, { name: "A11", lat: 0, lon: 0 }];
   const moved = applySiteMoves(sites, [{ name: "A09", at: [-122.31, 44.51] }, { name: "A11", at: [-122.32, 44.52] }]);

@@ -10,7 +10,8 @@
 //     "points": [{ "type": "Restroom" | "Water", "at": [lon, lat] }],
 //     "sites":  [{ "name": "A09", "at": [lon, lat] }]?,
 //     "replace": true?, "note": "…",
-//     "sitesFrom": "…"? }   (the agency's own campground map the moved sites' numbers were read from)
+//     "sitesFrom": "…"?,   (the agency's own campground map the moved sites' numbers were read from)
+//     "agreesWith": "…"? }  (the agency's own campground map the roads and sites were checked against)
 //
 // Coordinates are degrees (WGS84), so a trace survives a rebuild that moves the frame. The photo
 // is public domain; tracing from it is our own work, with nothing to license.
@@ -28,6 +29,11 @@
 // `sitesFrom` names the agency's own published campground map (title, agency, URL, date read) when
 // the moved sites were placed by their numbers on it and checked over the photo or lidar (owner,
 // 2026-12-08: park maps allowed). The credits then say so and call those positions approximate.
+//
+// `agreesWith` names the agency's own published campground map (title, agency, URL, date read) that
+// the map's roads and sites were compared with and agree with: same lanes and loops, every site on
+// the lane the agency map puts it on, in the same order (owner, 2026-12-08: under canopy that may
+// make a map usable, labelled approximate and credited). The credits then name that map.
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -83,6 +89,8 @@ export function traceProblems(trace, mapKey, bbox) {
     if (typeof trace.sitesFrom !== "string" || !trace.sitesFrom.trim() || trace.sitesFrom.length > 300) out.push("sitesFrom must name the map the numbers came from, in up to 300 characters");
     else if (!trace.sites?.length) out.push("sitesFrom needs sites placed from that map");
   }
+  if (trace.agreesWith !== undefined && (typeof trace.agreesWith !== "string" || !trace.agreesWith.trim() || trace.agreesWith.length > 300))
+    out.push("agreesWith must name the agency map the roads and sites were checked against, in up to 300 characters");
   if (trace.replace === true && !trace.roads.length) out.push("a trace that replaces the roads needs at least one road");
   return out;
 }

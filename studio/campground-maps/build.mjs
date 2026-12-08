@@ -147,6 +147,12 @@ export function tracedOver(photo = "") {
   return [photos && "aerial photos", who && `${points ? "lidar" : "lidar elevation"} (${who})`].filter(Boolean).join(" and ");
 }
 
+/** The credit for a map whose roads and sites were checked against the agency's own campground map
+    (a trace's `agreesWith`; owner, 2026-12-08): names that map and says approximate. "" without one. */
+export function agreementCredit(trace) {
+  return trace?.agreesWith ? `Lanes and site order checked against ${trace.agreesWith.replace(/[.\s]+$/, "")} (approximate).` : "";
+}
+
 /** The outlines as the map keeps them: one path of every ring, and each ring's OpenStreetMap
     name in the same order (a ring the frame clips away drops out of both). */
 export function outlineEvidence(outlines, pathOf) {
@@ -327,6 +333,7 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
   const credit = [
     `Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0)${moved ? `; ${moved === 1 ? "one" : moved} ${trace?.sitesFrom ? `placed by CampHawk by number from ${trace.sitesFrom.replace(/[.\s]+$/, "")}, checked over ${over} (approximate)` : `moved by CampHawk to where aerial photos show ${moved === 1 ? "it" : "them"}`}` : ""}.`,
     roadCredit && `Roads: ${roadCredit}.`,
+    agreementCredit(trace),
     poiSrc.length && `Restrooms and water: ${poiSrc.map((k) => SRC[k]).join(" and ")}.`,
     (waterParts.length || flowlines.length) && `Lakes and rivers: ${SRC[waterSource]}.`,
   ].filter(Boolean);

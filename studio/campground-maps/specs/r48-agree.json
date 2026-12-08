@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "about": "Round 48b, agency-map agreement sweep (owner approved, 2026-12-08; branch maps/r48-agree). The hidden RIDB maps whose park map was fetched in pm-ridb (specs/pm-ridb.json), Cataloochee and Schoolhouse first, then those held for lanes under trees (text-layer park maps first, so parkmap_fit.py can lay the map over the photo and lidar). A map is proposed usable only when its roads and every site agree with the agency's own campground map: same lanes and loops, each site on the lane the agency map puts it on, in the same order. Where the agency map and the lidar or photo together placed a missing or wrong road, it was traced. Proposed calls only; the owner decides.",
+ "ridbExport": "2026-12-07",
+ "on": "2026-12-08",
+ "by": "Claude (r48-agree)",
+ "credit": "A map called usable on agreement carries a trace with agreesWith, so its credits say 'Lanes and site order checked against <the agency's map> (approximate)' (build.mjs agreementCredit).",
+ "manifests": "Maps rebuilt here were rebuilt with rebuild-aside.mjs: the committed waves/wave-NN.json manifests are untouched; the refreshed entries are in manifests/ next to this file (r48-agree-manifests/).",
+ "results": {
+  "233284": {
+   "name": "CATALOOCHEE CAMPGROUND",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Park Service's campground map: the drawn outer loop (1 to 19) and narrow inner loop (20 to 27) are the park map's lanes, and every site sits on the lane, on the side and in the order the park map gives (27 labels fit at a 4.6 m median; 1 to 7 up to 22 m east of their labels, order kept). Full canopy; 2017 lidar (6.7 pts/m2) shows no lane plainly and nothing contradicts. Credited, approximate.",
+   "map": "https://www.nps.gov/grsm/planyourvisit/upload/Cataloochee_Campground_Map-2.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10040047": {
+   "name": "Schoolhouse Campground (CA)",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked over photo and 2022 lidar, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the drawn north lane runs north of 37, 34, 33 and 31, where the forest's map puts the lane south of them; the inner lanes past 36/38, 52/53 and 27/28 to 55 aren't drawn. The 2022 lidar (3.05 pts/m2) is too mottled to place them, and the photo shows them only in pieces.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/22/58/10040047_fc7b4f82-2df6-4a28-9317-9226635467e8.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10132176": {
+   "name": "Ivan Oakes Campground",
+   "was": "unsure",
+   "call": "usable",
+   "action": "traced (replace) from the agency map and lidar",
+   "reason": "Every campground lane retraced: the Corps of Engineers' map is to scale (its 24 labels fit RIDB's points at a 0.5 m median), its lanes were taken off it and checked over the Oregon DOGAMI lidar relief, where the outer loop's ditches, both cross lanes and the south loop show as bands; checked after the rebuild. Every site now sits on the lane the Corps map puts it on, in its order. Spurs not drawn. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2021/05/05/21/33/10132176_a3481861-3136-40f5-be4c-27940937347d.pdf",
+   "mapRead": "2026-12-08"
+  }
+ }
+}
