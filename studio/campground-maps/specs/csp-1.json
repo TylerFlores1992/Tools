@@ -1,0 +1,892 @@
+{
+ "drawn": {
+  "wave": 1,
+  "provider": "reservecalifornia",
+  "count": 40,
+  "planned": "2026-12-08",
+  "export": "RC public lists (RDR fd/places, fd/facilities, search/grid) and State Parks CampsiteSpur, read 2026-12-08",
+  "order": "The campgrounds the brief names as most watched on CampHawk (Carpinteria, its three maps; Jedediah Smith; Doheny; San Elijo; Moro at Crystal Cove; Pfeiffer Big Sur; Leo Carrillo), then the largest maps by RC units. Watch counts per campground are not in this repository (campsite-finder production, not read), so the rest is by size, not demand."
+ },
+ "population": {
+  "measured": "2026-12-08",
+  "rcAreasRead": 395,
+  "maps": 157,
+  "rcAreasWithPoints": 237,
+  "rcAreasNoPoints": 79,
+  "rcAreasSkipped": 79,
+  "drawableUnits": 8471,
+  "matchedUnits": 7111,
+  "automatic": {
+   "maps": 143,
+   "units": 6772,
+   "matched": 6735
+  },
+  "review": {
+   "maps": 13,
+   "units": 516,
+   "matched": 375
+  },
+  "manual": {
+   "maps": 1,
+   "units": 6,
+   "matched": 1
+  },
+  "noPoints": {
+   "areas": 79,
+   "units": 1177
+  }
+ },
+ "picked": [
+  {
+   "key": "carpinteria-santa-rosa",
+   "name": "Carpinteria: San Miguel (sites 401-460); Santa Rosa (sites 301-380)",
+   "park": "Carpinteria SB",
+   "unit": 514,
+   "campgrounds": [
+    "San Miguel 401-456 Campground",
+    "Santa Rosa backrow 306-338 Campground",
+    "Sanmiguel 401-456 Campground",
+    "SanMiguel 401-456 Campground",
+    "San Miguel 401-456  Campground",
+    "SAN MIGUEL 401-456 Campground"
+   ],
+   "facilities": [
+    {
+     "id": 359,
+     "loop": "San Miguel (sites 401-460)"
+    },
+    {
+     "id": 360,
+     "loop": "Santa Rosa (sites 301-380)"
+    }
+   ]
+  },
+  {
+   "key": "carpinteria-santa-cruz",
+   "name": "Carpinteria: Santa Cruz (sites 201-244 & group sites)",
+   "park": "Carpinteria SB",
+   "unit": 514,
+   "campgrounds": [
+    "Santa Cruz 201-244Campground"
+   ],
+   "facilities": [
+    {
+     "id": 358,
+     "loop": "Santa Cruz (sites 201-244 & group sites)"
+    }
+   ]
+  },
+  {
+   "key": "carpinteria-anacapa",
+   "name": "Carpinteria: Anacapa (sites 101-127 & group sites)",
+   "park": "Carpinteria SB",
+   "unit": 514,
+   "campgrounds": [
+    "Anacapa Campground",
+    "Anacapa  Campground",
+    "Anacapa Loop Campground"
+   ],
+   "facilities": [
+    {
+     "id": 357,
+     "loop": "Anacapa (sites 101-127 & group sites)"
+    }
+   ]
+  },
+  {
+   "key": "jedediah-smith",
+   "name": "Jedediah Smith Redwoods SP",
+   "park": "Jedediah Smith Redwoods SP",
+   "unit": 102,
+   "campgrounds": [
+    "Jedediah Smith CG",
+    "Jedediah Smith Campground",
+    "Jedidiah Smith CG"
+   ],
+   "facilities": [
+    {
+     "id": 517,
+     "loop": "Main Loop (sites 1-44, 92-106)"
+    },
+    {
+     "id": 791,
+     "loop": "Outer Loop (sites 45-60, 76-91)"
+    },
+    {
+     "id": 903,
+     "loop": "Redwoods Cabin Area"
+    }
+   ]
+  },
+  {
+   "key": "doheny-south-loop",
+   "name": "Doheny: North Loop (sites 1-59, 120, 122); South Loop (sites 60-119, 121)",
+   "park": "Doheny SB",
+   "unit": 610,
+   "campgrounds": [
+    "Doheny Beach Campground"
+   ],
+   "facilities": [
+    {
+     "id": 462,
+     "loop": "North Loop (sites 1-59, 120, 122)"
+    },
+    {
+     "id": 464,
+     "loop": "South Loop (sites 60-119, 121)"
+    }
+   ]
+  },
+  {
+   "key": "san-elijo",
+   "name": "San Elijo SB",
+   "park": "San Elijo SB",
+   "unit": 654,
+   "campgrounds": [
+    "San Elijo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 665,
+     "loop": "Middle Section (sites 1-39, 93-128)"
+    },
+    {
+     "id": 666,
+     "loop": "Northern Section (sites 130-171)"
+    },
+    {
+     "id": 670,
+     "loop": "Southern Section (sites 40-92)"
+    }
+   ]
+  },
+  {
+   "key": "crystal-cove",
+   "name": "Crystal Cove SP Moro Campground",
+   "park": "Crystal Cove SP Moro Campground",
+   "unit": 594,
+   "campgrounds": [
+    "Moro Campground",
+    "Morro Campground"
+   ],
+   "facilities": [
+    {
+     "id": 447,
+     "loop": "Moro Campground"
+    }
+   ]
+  },
+  {
+   "key": "pfeiffer-big-sur",
+   "name": "Pfeiffer Big Sur SP",
+   "park": "Pfeiffer Big Sur SP",
+   "unit": 448,
+   "campgrounds": [
+    "Pfeiffer big sur CG/south camp",
+    "Pfeiffer big sur CG"
+   ],
+   "facilities": [
+    {
+     "id": 611,
+     "loop": "South Camp (sites 1-78)"
+    },
+    {
+     "id": 612,
+     "loop": "Weyland Camp (sites 79-130)"
+    },
+    {
+     "id": 767,
+     "loop": "Main Camp (sites 131-188)"
+    }
+   ]
+  },
+  {
+   "key": "leo-carrillo",
+   "name": "Leo Carrillo SP",
+   "park": "Leo Carrillo SP",
+   "unit": 540,
+   "campgrounds": [
+    "Leo Carrillo canyon Campground"
+   ],
+   "facilities": [
+    {
+     "id": 539,
+     "loop": "Canyon Campground (sites 1-24, 78-133)"
+    },
+    {
+     "id": 542,
+     "loop": "Canyon Campground (sites 25-77, 134-139)"
+    }
+   ]
+  },
+  {
+   "key": "san-onofre",
+   "name": "San Onofre SB",
+   "park": "San Onofre SB",
+   "unit": 663,
+   "campgrounds": [
+    "San Mateo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 674,
+     "loop": "Bluff Camp (sites 1-23)"
+    },
+    {
+     "id": 675,
+     "loop": "Bluff Camp (sites 120-145)"
+    },
+    {
+     "id": 678,
+     "loop": "Bluff Camp (sites 24-45)"
+    },
+    {
+     "id": 680,
+     "loop": "Bluff Camp (sites 46-66)"
+    },
+    {
+     "id": 681,
+     "loop": "Bluff Camp (sites 67-93)"
+    },
+    {
+     "id": 683,
+     "loop": "San Mateo Camp (sites 101-140)"
+    },
+    {
+     "id": 684,
+     "loop": "San Mateo Camp (sites 141-157)"
+    },
+    {
+     "id": 685,
+     "loop": "San Mateo Camp (sites 1-67)"
+    },
+    {
+     "id": 686,
+     "loop": "San Mateo Camp (sites 68-100)"
+    }
+   ]
+  },
+  {
+   "key": "lake-perris-deer-loop",
+   "name": "Lake Perris: Bobcat Loop (sites 354-390); Deer Loop (sites 192-202, 271-351); Roadrunner Loop (sites 391-432); Deer Loop (sites 221-270); Deer Loop (sites 203-220, 283-317); Deer Loop (sites 318-353)",
+   "park": "Lake Perris SRA",
+   "unit": 665,
+   "campgrounds": [
+    "Luiseno Campground. Deer loop. Campground",
+    "Road Runner Campground"
+   ],
+   "facilities": [
+    {
+     "id": 529,
+     "loop": "Bobcat Loop (sites 354-390)"
+    },
+    {
+     "id": 531,
+     "loop": "Deer Loop (sites 192-202, 271-351)"
+    },
+    {
+     "id": 537,
+     "loop": "Roadrunner Loop (sites 391-432)"
+    },
+    {
+     "id": 795,
+     "loop": "Deer Loop (sites 221-270)"
+    },
+    {
+     "id": 1122,
+     "loop": "Deer Loop (sites 203-220, 283-317)"
+    },
+    {
+     "id": 2001,
+     "loop": "Deer Loop (sites 318-353)"
+    }
+   ]
+  },
+  {
+   "key": "south-carlsbad",
+   "name": "South Carlsbad SB",
+   "park": "South Carlsbad SB",
+   "unit": 652,
+   "campgrounds": [
+    "South Carlsbad Campground",
+    "South Carlsbad CG"
+   ],
+   "facilities": [
+    {
+     "id": 708,
+     "loop": "Northern End (sites 1-34, 103-130)"
+    },
+    {
+     "id": 712,
+     "loop": "Southern End (sites 153-187)"
+    },
+    {
+     "id": 714,
+     "loop": "Southern End (sites 131-152, 188-223)"
+    },
+    {
+     "id": 715,
+     "loop": "Northern End (sites 35-102)"
+    }
+   ]
+  },
+  {
+   "key": "lake-oroville-loafer-creek",
+   "name": "Lake Oroville: Bidwell Canyon (sites 40-75); Loafer Creek Horse Campground; Bidwell Canyon (sites 1-39); Loafer Creek Camp (sites 44-81); Loafer Creek Camp (sites 82-137)",
+   "park": "Lake Oroville SRA",
+   "unit": 151,
+   "campgrounds": [
+    "Loafer Creek Campground"
+   ],
+   "facilities": [
+    {
+     "id": 544,
+     "loop": "Bidwell Canyon (sites 40-75)"
+    },
+    {
+     "id": 575,
+     "loop": "Loafer Creek Horse Campground"
+    },
+    {
+     "id": 797,
+     "loop": "Bidwell Canyon (sites 1-39)"
+    },
+    {
+     "id": 798,
+     "loop": "Loafer Creek Camp (sites 44-81)"
+    },
+    {
+     "id": 799,
+     "loop": "Loafer Creek Camp (sites 82-137)"
+    }
+   ]
+  },
+  {
+   "key": "san-luis-reservoir-medeiros",
+   "name": "San Luis Reservoir: Los Banos Creek  Campground; Medeiros Campground",
+   "park": "San Luis Reservoir SRA",
+   "unit": 333,
+   "campgrounds": [
+    "Basalt CG"
+   ],
+   "facilities": [
+    {
+     "id": 2046,
+     "loop": "Los Banos Creek  Campground"
+    },
+    {
+     "id": 2047,
+     "loop": "Medeiros Campground"
+    }
+   ]
+  },
+  {
+   "key": "pismo-north-beach",
+   "name": "Pismo: North Beach Campground; Oceano Camp (sites 1-42)",
+   "park": "Pismo SB",
+   "unit": 446,
+   "campgrounds": [
+    "North Beach Campground"
+   ],
+   "facilities": [
+    {
+     "id": 615,
+     "loop": "North Beach Campground"
+    },
+    {
+     "id": 616,
+     "loop": "Oceano Camp (sites 1-42)"
+    }
+   ]
+  },
+  {
+   "key": "hearst-san-simeon-creek-lower-section",
+   "name": "Hearst San Simeon: Creek Campground Lower Section (sites 36-115); Creek Tent Campground (sites 116-134); Creek Campground Upper Section (sites 1-35)",
+   "park": "Hearst San Simeon SP",
+   "unit": 487,
+   "campgrounds": [
+    "San Simeon Cr CG"
+   ],
+   "facilities": [
+    {
+     "id": 687,
+     "loop": "Creek Campground Lower Section (sites 36-115)"
+    },
+    {
+     "id": 788,
+     "loop": "Creek Tent Campground (sites 116-134)"
+    },
+    {
+     "id": 789,
+     "loop": "Creek Campground Upper Section (sites 1-35)"
+    }
+   ]
+  },
+  {
+   "key": "silverwood-lake-old-mesa",
+   "name": "Silverwood Lake: New Mesa Campground (sites 96-136); Old Mesa Campground (sites 1-65); Old Mesa Campground (sites 66-95)",
+   "park": "Silverwood Lake SRA",
+   "unit": 592,
+   "campgrounds": [
+    "Mesa Campground"
+   ],
+   "facilities": [
+    {
+     "id": 700,
+     "loop": "New Mesa Campground (sites 96-136)"
+    },
+    {
+     "id": 701,
+     "loop": "Old Mesa Campground (sites 1-65)"
+    },
+    {
+     "id": 703,
+     "loop": "Old Mesa Campground (sites 66-95)"
+    }
+   ]
+  },
+  {
+   "key": "silver-strand",
+   "name": "Silver Strand SB",
+   "park": "Silver Strand SB",
+   "unit": 614,
+   "campgrounds": [
+    "Silver Strand SB  Campground"
+   ],
+   "facilities": [
+    {
+     "id": 694,
+     "loop": "Silver Strand Northern Section"
+    },
+    {
+     "id": 696,
+     "loop": "Silver Strand Southern Section"
+    }
+   ]
+  },
+  {
+   "key": "morro-bay-lower-section",
+   "name": "Morro Bay: Lower Section (sites 1-85); Upper Section (sites 86-140); Morro Lottery sites",
+   "park": "Morro Bay SP",
+   "unit": 443,
+   "campgrounds": [
+    "Morro bay CG "
+   ],
+   "facilities": [
+    {
+     "id": 582,
+     "loop": "Lower Section (sites 1-85)"
+    },
+    {
+     "id": 583,
+     "loop": "Upper Section (sites 86-140)"
+    },
+    {
+     "id": 2185,
+     "loop": "Morro Lottery sites"
+    }
+   ]
+  },
+  {
+   "key": "sugar-pine-point",
+   "name": "Sugar Pine Point SP",
+   "park": "Sugar Pine Point SP",
+   "unit": 339,
+   "campgrounds": [
+    "dukMéʔem wáťa Campground"
+   ],
+   "facilities": [
+    {
+     "id": 720,
+     "loop": "dukMéʔem wáťa Group Camping"
+    },
+    {
+     "id": 723,
+     "loop": "dukMéʔem wáťa Western Loop (sites 126-175)"
+    },
+    {
+     "id": 725,
+     "loop": "dukMéʔem wáťa Eastern Loop (sites 33-59)"
+    },
+    {
+     "id": 726,
+     "loop": "dukMéʔem wáťa Middle Loop (sites 76-125)"
+    }
+   ]
+  },
+  {
+   "key": "anza-borrego-desert-borrego-palm-canyon",
+   "name": "Anza-Borrego Desert: Borrego Palm Canyon (sites 53-89); Borrego Palm Canyon (sites 1-52); Borrego Palm Canyon (sites 90-120)",
+   "park": "Anza-Borrego Desert SP",
+   "unit": 622,
+   "campgrounds": [
+    "Borrego Palm Canyon CG"
+   ],
+   "facilities": [
+    {
+     "id": 327,
+     "loop": "Borrego Palm Canyon (sites 53-89)"
+    },
+    {
+     "id": 776,
+     "loop": "Borrego Palm Canyon (sites 1-52)"
+    },
+    {
+     "id": 777,
+     "loop": "Borrego Palm Canyon (sites 90-120)"
+    }
+   ]
+  },
+  {
+   "key": "new-brighton",
+   "name": "New Brighton SB",
+   "park": "New Brighton SB",
+   "unit": 408,
+   "campgrounds": [
+    "New Brighton",
+    "New Brighton SB"
+   ],
+   "facilities": [
+    {
+     "id": 596,
+     "loop": "Group Camping Area"
+    },
+    {
+     "id": 597,
+     "loop": "Campground Southern End (sites 1-43)"
+    },
+    {
+     "id": 598,
+     "loop": "Campground Northern End (sites 44-111)"
+    }
+   ]
+  },
+  {
+   "key": "henry-cowell-redwoods",
+   "name": "Henry Cowell Redwoods SP",
+   "park": "Henry Cowell Redwoods SP",
+   "unit": 418,
+   "campgrounds": [
+    "Henry Cowell Redwoods SP Campground"
+   ],
+   "facilities": [
+    {
+     "id": 504,
+     "loop": "Cowell Campground  South (sites 1-51)"
+    },
+    {
+     "id": 505,
+     "loop": "Cowell Campground North (sites 52-113)"
+    }
+   ]
+  },
+  {
+   "key": "lake-perris-coyote-loop",
+   "name": "Lake Perris: Coyote Loop (sites 89-136); Coyote Loop (sites 137-190)",
+   "park": "Lake Perris SRA",
+   "unit": 665,
+   "campgrounds": [
+    "Luiseno Campground. Coyote Campground"
+   ],
+   "facilities": [
+    {
+     "id": 530,
+     "loop": "Coyote Loop (sites 89-136)"
+    },
+    {
+     "id": 794,
+     "loop": "Coyote Loop (sites 137-190)"
+    }
+   ]
+  },
+  {
+   "key": "brannan-island-cottonwood",
+   "name": "Brannan Island: Cottonwood Campground; Willow Campground",
+   "park": "Brannan Island SRA",
+   "unit": 314,
+   "campgrounds": [
+    "Cottonwood Campground",
+    "Willow Campground"
+   ],
+   "facilities": [
+    {
+     "id": 423,
+     "loop": "Cottonwood Campground"
+    },
+    {
+     "id": 428,
+     "loop": "Willow Campground"
+    }
+   ]
+  },
+  {
+   "key": "sunset",
+   "name": "Sunset SB",
+   "park": "Sunset SB",
+   "unit": 410,
+   "campgrounds": [
+    "Pine Hollow and Dunes Campground",
+    "Sunset State Beach 1-37"
+   ],
+   "facilities": [
+    {
+     "id": 734,
+     "loop": "Pines Hollow and Dunes Camp (Sites 38 – 90)"
+    },
+    {
+     "id": 737,
+     "loop": "South Camp (sites 1-37)"
+    }
+   ]
+  },
+  {
+   "key": "folsom-lake-peninsula",
+   "name": "Folsom Lake: Peninsula Campground (sites 1-86)",
+   "park": "Folsom Lake SRA",
+   "unit": 318,
+   "campgrounds": [
+    "Peninsula Campground"
+   ],
+   "facilities": [
+    {
+     "id": 487,
+     "loop": "Peninsula Campground (sites 1-86)"
+    }
+   ]
+  },
+  {
+   "key": "sonoma-coast-bodega-dunes",
+   "name": "Sonoma Coast: Bodega Dunes",
+   "park": "Sonoma Coast State Park",
+   "unit": 209,
+   "campgrounds": [
+    "Bodega Dunes Campground"
+   ],
+   "facilities": [
+    {
+     "id": 2061,
+     "loop": "Bodega Dunes"
+    }
+   ]
+  },
+  {
+   "key": "cuyamaca-rancho-paso-picacho-cabins",
+   "name": "Cuyamaca Rancho: Paso Picacho Campground & Cabins",
+   "park": "Cuyamaca Rancho SP",
+   "unit": 618,
+   "campgrounds": [
+    "Paso Picacho Campground and Cabins"
+   ],
+   "facilities": [
+    {
+     "id": 370,
+     "loop": "Paso Picacho Campground & Cabins"
+    }
+   ]
+  },
+  {
+   "key": "emma-wood",
+   "name": "Emma Wood SB",
+   "park": "Emma Wood SB",
+   "unit": 530,
+   "campgrounds": [
+    "Emma Woods Campground"
+   ],
+   "facilities": [
+    {
+     "id": 475,
+     "loop": "North Beach Upper (sites 1-23)"
+    },
+    {
+     "id": 478,
+     "loop": "North Beach Lower (sites 24-90)"
+    }
+   ]
+  },
+  {
+   "key": "morro-strand",
+   "name": "Morro Strand SB",
+   "park": "Morro Strand SB",
+   "unit": 442,
+   "campgrounds": [
+    "Morro Strand SB Campground "
+   ],
+   "facilities": [
+    {
+     "id": 584,
+     "loop": "Morro Strand Campground (sites 19-66)"
+    },
+    {
+     "id": 587,
+     "loop": "Morro Strand Campground (sites 1-18, 67-81)"
+    }
+   ]
+  },
+  {
+   "key": "benbow",
+   "name": "Benbow SRA",
+   "park": "Benbow SRA",
+   "unit": 123,
+   "campgrounds": [
+    "Benbow Lake Campground ",
+    "Benbow Lake Campground",
+    "Benbow West Campground Loop Road"
+   ],
+   "facilities": [
+    {
+     "id": 779,
+     "loop": "Lower Loop (sites 1-21)"
+    },
+    {
+     "id": 780,
+     "loop": "Middle Loop (sites 22-47)"
+    },
+    {
+     "id": 781,
+     "loop": "Upper Loop (sites 48-75)"
+    }
+   ]
+  },
+  {
+   "key": "castle-crags",
+   "name": "Castle Crags SP",
+   "park": "Castle Crags SP",
+   "unit": 316,
+   "campgrounds": [
+    "Salmon bend CG"
+   ],
+   "facilities": [
+    {
+     "id": 431,
+     "loop": "Castle Crags Campground"
+    },
+    {
+     "id": 432,
+     "loop": "Riverside Campground"
+    }
+   ]
+  },
+  {
+   "key": "grover-hot-springs",
+   "name": "Grover Hot Springs SP",
+   "park": "Grover Hot Springs SP",
+   "unit": 322,
+   "campgrounds": [
+    "Grover Campground"
+   ],
+   "facilities": [
+    {
+     "id": 494,
+     "loop": "Hot Springs Campground (sites 1-36)"
+    },
+    {
+     "id": 495,
+     "loop": "Hot Springs Campground (sites 37-76)"
+    }
+   ]
+  },
+  {
+   "key": "hearst-san-simeon-washburn",
+   "name": "Hearst San Simeon: Washburn Campground (sites 201-268)",
+   "park": "Hearst San Simeon SP",
+   "unit": 487,
+   "campgrounds": [
+    "Washburn Campground "
+   ],
+   "facilities": [
+    {
+     "id": 787,
+     "loop": "Washburn Campground (sites 201-268)"
+    }
+   ]
+  },
+  {
+   "key": "san-clemente-rv",
+   "name": "San Clemente: Tent Group Camp; RV Campground (sites 1-72)",
+   "park": "San Clemente SB",
+   "unit": 663,
+   "campgrounds": [
+    "San Mateo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 659,
+     "loop": "Tent Group Camp"
+    },
+    {
+     "id": 661,
+     "loop": "RV Campground (sites 1-72)"
+    }
+   ]
+  },
+  {
+   "key": "prairie-creek-redwoods-elk-prairie",
+   "name": "Prairie Creek Redwoods: Elk Prairie Campground (sites 1-75)",
+   "park": "Prairie Creek Redwoods SP Elk Prairie Campground",
+   "unit": 104,
+   "campgrounds": [
+    "Elk Prairie CG",
+    "Elk Prarie CG"
+   ],
+   "facilities": [
+    {
+     "id": 631,
+     "loop": "Elk Prairie Campground (sites 1-75)"
+    }
+   ]
+  },
+  {
+   "key": "calaveras-big-trees-north-grove",
+   "name": "Calaveras Big Trees: North Grove (sites 1-26); North Grove (sites 27-59); North Grove (sites 60-74)",
+   "park": "Calaveras Big Trees SP",
+   "unit": 306,
+   "campgrounds": [
+    "North Grove Campground"
+   ],
+   "facilities": [
+    {
+     "id": 344,
+     "loop": "North Grove (sites 1-26)"
+    },
+    {
+     "id": 346,
+     "loop": "North Grove (sites 27-59)"
+    },
+    {
+     "id": 348,
+     "loop": "North Grove (sites 60-74)"
+    }
+   ]
+  },
+  {
+   "key": "del-norte-coast-redwood-mill-creek-southern-loop",
+   "name": "Del Norte Coast Redwood: Mill Creek Southern Loop (sites 1-74)",
+   "park": "Del Norte Coast Redwood SP Mill Creek Campground",
+   "unit": 103,
+   "campgrounds": [
+    "Mill Creek Southern Loop (sites 1-74)"
+   ],
+   "facilities": [
+    {
+     "id": 460,
+     "loop": "Mill Creek Southern Loop (sites 1-74)"
+    }
+   ]
+  },
+  {
+   "key": "sue-meg-abalone",
+   "name": "Sue-meg: Abalone Campground (sites 16-85)",
+   "park": "Sue-meg SP",
+   "unit": 106,
+   "campgrounds": [
+    "Abalone CG"
+   ],
+   "facilities": [
+    {
+     "id": 602,
+     "loop": "Abalone Campground (sites 16-85)"
+    }
+   ]
+  }
+ ]
+}

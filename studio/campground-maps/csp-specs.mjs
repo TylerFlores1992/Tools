@@ -86,19 +86,25 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (g) { g.areas.push(a); for (const c of a.campgrounds) if (!g.campgrounds.includes(c)) g.campgrounds.push(c); }
     else groups.push({ placeId: a.placeId, unit: a.unit, park: a.park, campgrounds: [...a.campgrounds], areas: [a] });
   }
-  const used = new Set(["jedediah-smith"]);
+  // The key and name: the park's (RC's ShortName without "SP", "SB" and the like) when the park
+  // is one map; with several maps, the park's plus the first RC area's name ("carpinteria-anacapa").
+  const used = new Set();
+  const parkStem = (p) => String(p).replace(/\b(SP|SB|SRA|SHP|SVRA|SNR|State (Park|Beach|Recreation Area|Historic Park))\b.*$/i, "").trim();
+  const areaStem = (n) => String(n).replace(/\(.*?\)/g, "").replace(/\b(campground|camp|area|sites?|cg)\b/gi, "").trim();
+  const perPark = new Map();
+  for (const g of groups) perPark.set(g.placeId, (perPark.get(g.placeId) ?? 0) + 1);
   const specs = groups.map((g) => {
     const units = g.areas.reduce((s, a) => s + a.units, 0), matched = g.areas.reduce((s, a) => s + a.matched, 0);
-    // The key: the State Parks campground's own name, its park's when that's taken.
-    const main = g.campgrounds.slice().sort((a, b) => names.find((n) => n.k === `${g.unit}|${b}`).pts.length - names.find((n) => n.k === `${g.unit}|${a}`).pts.length)[0];
-    let key = slug(stem(main) || stem(g.park));
-    if (g.unit === 102 && /jed/i.test(main)) key = "jedediah-smith";
-    else if (!key || used.has(key)) key = slug(`${stem(g.park)} ${stem(main)}`);
+    const several = perPark.get(g.placeId) > 1;
+    const first = g.areas.slice().sort((a, b) => b.units - a.units)[0];
+    let key = slug(several ? `${parkStem(g.park)} ${areaStem(first.name)}` : parkStem(g.park));
+    if (g.unit === 102 && g.campgrounds.some((c) => /jed/i.test(c))) key = "jedediah-smith";
     for (let n = 2; used.has(key); n++) key = `${key.replace(/-\d+$/, "")}-${n}`;
     used.add(key);
+    const name = several ? `${parkStem(g.park)}: ${g.areas.map((a) => a.name).join("; ")}` : g.park;
     const share = units ? matched / units : 0;
     return {
-      key, park: g.park, unit: g.unit, campgrounds: g.campgrounds,
+      key, name, park: g.park, unit: g.unit, campgrounds: g.campgrounds,
       facilities: g.areas.map((a) => ({ id: a.id, loop: a.name })),
       units, matched, class: share >= 0.9 ? "automatic" : share >= 0.5 ? "review" : "manual",
     };

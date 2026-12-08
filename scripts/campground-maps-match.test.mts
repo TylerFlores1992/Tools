@@ -54,3 +54,10 @@ test("State Parks' site types read as the lab's type labels", () => {
   assert.equal(typeOf("RV, Elect, std"), "RV ELECTRIC");
   assert.equal(typeOf("Cabin"), "CABIN");
 });
+
+test("a cottage or yurt is a roofed unit, never matched to a campsite of the same number", () => {
+  const pts = [{ properties: { SITE_NBR: "12", SITE_TYPE: "Tent, Non-elect, std", CampgroundName: "Moro Campground" } }];
+  const r = matchUnits([{ name: "Cottage #12", code: "12", loop: "Beach Cottages" }, { name: "Yurt #12", code: "12", loop: "Y" }], pts as never);
+  assert.equal(r.matched.length, 0);
+  assert.deepEqual(r.notFound, ["Cottage #12", "Yurt #12"]);
+});

@@ -3,7 +3,9 @@
 
 /** "007" → "7", "L006" → "L6": leading zeros go, after a letter prefix too. */
 const norm = (s) => String(s ?? "").trim().toUpperCase().replace(/^([A-Z]*)0+(?=\d)/, "$1");
-const isCabin = (t) => /cabin/i.test(t ?? "");
+// A roofed unit (cabin, cottage, yurt) is never a campsite: Crystal Cove's beach cottages share
+// numbers with Moro's campsites, and matched them until cottages counted as cabins (2026-12-08).
+const isCabin = (t) => /cabin|cottage|yurt/i.test(t ?? "");
 
 /**
  * units: [{ name: "Cabin (6 People) #J24", code: "J24", loop }]
