@@ -71,6 +71,74 @@
   "234135": {
    "call": "hold",
    "note": "The Forest Service's map shows tent sites reached on foot paths from loading zones, so sites off the road are expected there. But its camp road isn't all drawn: the lake-side road past the picnic units and the turnaround the walk-ins 9 to 16 start from are missing (012 to 016 sit out on the bare lake bed with no road or lot near), and the paved loop south of the highway is not on the map's camp road. Only the inner road past 17 to 24 agrees."
+  },
+  "233281": {
+   "call": "hold",
+   "note": "The Forest Service's map (San Juan NF) has a branching interior: a lane south from the north side past 10, 20 and 22 to 24, and spurs to 14, 16, 23 and 25 off the west lane. The drawn roads are OpenStreetMap's angular outline, with no lane past 010, 020 and 022 (20 to 30 m from any drawn line) and the west side cutting through the trees between the map's lanes. The map also ends at 30, where RIDB lists 031 and 032."
+  },
+  "231998": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (Chippewa NF, with a scale bar): the north loop with 35, 37 and 24 to 34's even side outside (24, 26, 28, 30, 32 to 34) and 36, 38, 39, 25, 27, 29 and 31 inside, the cross lane at its foot with 40 west, the west lane south with 43, 44 and 47 west and 41, 42, 45, 46 and 48 east, the middle lane with 23, 21 and 20 west of it, and the south loop with 6 and 7 at its foot, 8, 10, 11, 12, 14, 15 and 18 outside its east side and 9, 13, 16, 17 and 19 inside, 1 to 5 along its west side, in the same order. No site is over 24 m from a drawn lane; the drawn lanes are OpenStreetMap's, straight between bends (the lidar can't place them under canopy). Credited, approximate."
+  },
+  "233671": {
+   "call": "hold",
+   "note": "The Corps of Engineers' linked map is the whole Dam Complex on one page (West Overlook a thumbnail, no site numbers readable), so it can't settle the W01 to W15 loop, which is drawn through the forest west of the sites and the W34 to W38 ring, neither on any lane the photo shows."
+  },
+  "233815": {
+   "call": "hold",
+   "note": "The Forest Service's to-scale plan (Ashley NF) has the inner lane run from the hub by the host north-east past 18, 19 and 20 to the restroom loop by 21 and 22; the drawn inner lane instead runs straight north-south between 20 and 21, leaving 018 to 020 off it, and the drawn loops cut diagonally through the trees where the plan's lanes bend (as the first look found). Order round the north and south loops agrees; the lanes don't."
+  },
+  "233885": {
+   "call": "hold",
+   "note": "Loops A, B and D broadly agree with the Forest Service's map (Siuslaw NF), but loop C doesn't: the map has one ring with 7, 8 and 10 inside it and 6 and 9 outside, while the drawn C area is a ring cut by a north-south lane, with C07 and C08 20 to 30 m outside its west side. Under coastal canopy the lidar can't settle it."
+  },
+  "233911": {
+   "call": "hold",
+   "note": "The Forest Service's hand-drawn map has no site numbers, so order can't be checked, and it shows lanes that aren't drawn: a cross lane through the middle of the west area (by the picnic pavilion) and spurs off the road to the host site. The drawn lines are OpenStreetMap's outline round the campground, not its lanes; 031 to 033 sit 38 to 42 m from them."
+  },
+  "234020": {
+   "call": "hold",
+   "note": "The Forest Service's map has no site numbers: one lane from the highway south-east with spurs off both sides to a loop at the east end, and a short lane west to a lot by the restrooms. The drawn Census lines run a lane on west past 001 to 003, where the map shows only that short lane, and order can't be checked without numbers."
+  },
+  "234151": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (not to scale): the lane in from the bridge past the parking and group area (1) to two loops, 2, 3 and 4 outside the south loop's south and east sides and 5 and 6 outside the north loop's east side, in the same order. 002 sits 27 m south-west of the south loop, where the map has it on a short spur by the restroom; the rest are within 15 m. Credited, approximate."
+  },
+  "10165435": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (San Juan NF; north is to the left on the page): loop B at the north end with 7, 8 and 9 round its west side and 6 inside its east, 5 north-east, the river-side lane with 4, 3 and 2 east of it, the inner lane with 10 and 11 west of it, and loop C at the south with 12 west, 13 south-west and 14 and 15 south, in the same order. No site is over 24 m from a drawn lane. Credited, approximate."
+  },
+  "232855": {
+   "call": "hold",
+   "note": "The Forest Service's map (Cowlitz Valley RD) draws one long loop with sites 1 to 11 down the river side, 12 and 13 at the far end and 14 to 22 back up the other side, but its long axis and north arrow don't line up with the drawn ring (sites 001 to 003 run east to west across the north where the map runs them along the loop's side), 019 sits inside the drawn east side where the map has it outside, and the lidar's lane bands (first look) don't follow the drawn loop either."
+  },
+  "232839": {
+   "call": "hold",
+   "note": "The Forest Service's map (north to the right) runs the lane along the river side of the flat, 1 to 16 on short spurs off its river side and 22 to 25 on its inland side; the drawn lane runs through the middle of the flat, 20 to 33 m inland of the river row, so 022 to 025 fall on its river side, the opposite side from the map."
+  },
+  "232812": {
+   "call": "hold",
+   "note": "The Forest Service's hand-drawn map has one loop between the road and the lake: 8, 9 and 10 on its road side, 1 to 3 round its west end and 4 to 7 along its lake side. The drawn roads are a diagonal through-road and pieces, with no lake-side lane, so 002 to 006 sit 19 to 25 m from any drawn line and the loop's shape isn't there."
+  },
+  "232651": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map (to a scale bar) has a middle lane in the south loop, between the west lane (17 to 25) and the east lane (1 to 7), with 10 to 16 on its spurs; it isn't drawn, so those sites sit 16 to 30 m from either drawn lane under the oaks. The north part (28 to 48) agrees with the drawn lanes."
+  },
+  "234593": {
+   "call": "hold",
+   "note": "The Forest Service's sketch map labels the four group sites A to D round a central parking loop inside a big loop; RIDB names them Aldo Leopold, Vivian West, Gifford Pinchot and Albert F. Potter, with no letter, so which is which can't be checked, and the drawn Census lines don't trace the sketch's two loops."
+  },
+  "234751": {
+   "call": "usable",
+   "note": "Agrees with the Park Service's map (Dinosaur National Monument): one long loop south from the boater parking, Group Site A inside it by the west lane, C by the east lane, D east of the east lane toward the river and B inside its south end, in the same order. The map's braided lanes (pull-offs round picnic sites) are drawn as two straight sides through the open dirt flat; A and B sit 21 to 23 m off them. Credited, approximate."
+  },
+  "232779": {
+   "call": "hold",
+   "note": "The Forest Service's map (not to scale) shows three group-site symbols with no letters, one north of the toilet, one inside the south loop and one below it, where RIDB lists Groups A to D; which is which can't be checked, and the drawn south loop's west side and middle lane disagree with the photo (first look)."
+  },
+  "234040": {
+   "call": "hold",
+   "note": "The Park Service's map (Lassen) has the E loop's spur lane out to 17 to 20 and the E loop's outer row (12, 14, 16) on spurs off it; the spur isn't drawn and the drawn E ring sits inside the map's, so E17 to E20 are 29 to 58 m from any drawn lane, and D07 to D10 sit past the drawn D lane's end where the map's D loop closes round them."
   }
  }
 }

@@ -1832,6 +1832,380 @@
     }
    }
   ],
+  "wave-09.json": [
+   {
+    "id": "234751",
+    "name": "SPLIT MOUNTAIN GROUP CAMPGROUND",
+    "agency": "National Park Service",
+    "state": "UT",
+    "recArea": "Dinosaur National Monument",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "4 of 4",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "99 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 18 m; 9 in 10 within 23 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 4,
+     "placed": 4,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 4,
+     "outliers": [],
+     "spanM": 99,
+     "roads": {
+      "source": "nps",
+      "medianM": 17.6,
+      "p90M": 23
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "nps",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": {
+        "medianM": 17.6,
+        "p90M": 23
+       },
+       "osm": {
+        "medianM": 18.4,
+        "p90M": 26.5
+       },
+       "usfs": null,
+       "tiger": {
+        "medianM": 12.9,
+        "p90M": 22.7
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": false,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced: agreement credit only (r50-pic). Agrees with the Park Service's map (Dinosaur National Monument): one long loop south from the boater parking, Group Site A inside it by the west lane, C by the east lane, D east of the east lane toward the river and B inside its south end, in the same order. The map's braided lanes (pull-offs round picnic sites) are drawn as two straight sides through the open dirt flat; A and B sit 21 to 23 m off them. Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/110134_F134.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 2,
+     "trails": 0,
+     "water": 1,
+     "buildings": 1,
+     "pois": 1
+    },
+    "thumb": {
+     "frame": {
+      "x": -81.6,
+      "y": -104.6,
+      "w": 163.2,
+      "h": 209.2
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M0 88L16 117L18 135"
+      },
+      {
+       "service": false,
+       "d": "M-59 -135L-58 -103L-43 34L-26 70L0 88L10 89L19 84L27 65L-9 -135"
+      }
+     ],
+     "water": [
+      "M47 -135L50 -123L73 53L67 135L112 135L112 -135Z"
+     ],
+     "dots": [
+      [
+       -27,
+       -9
+      ],
+      [
+       -11,
+       50
+      ],
+      [
+       6,
+       -50
+      ],
+      [
+       27,
+       -15
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-11.json": [
+   {
+    "id": "234151",
+    "name": "FRIENDSHIP CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "UT",
+    "recArea": "Uinta-Wasatch-Cache National Forest",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "6 of 6",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "79 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 9 m; 9 in 10 within 27 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "100%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 6,
+     "placed": 6,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 6,
+     "outliers": [],
+     "spanM": 79,
+     "roads": {
+      "source": "osm",
+      "medianM": 9.3,
+      "p90M": 27.2
+     },
+     "outline": {
+      "insideShare": 1
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 9.3,
+        "p90M": 27.2
+       },
+       "usfs": {
+        "medianM": 6.9,
+        "p90M": 27.9
+       },
+       "tiger": {
+        "medianM": 28.2,
+        "p90M": 56.6
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (not to scale): the lane in from the bridge past the parking and group area (1) to two loops, 2, 3 and 4 outside the south loop's south and east sides and 5 and 6 outside the north loop's east side, in the same order. 002 sits 27 m south-west of the south loop, where the map has it on a short spur by the restroom; the rest are within 15 m. Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/74180_FRIE.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 7,
+     "trails": 4,
+     "water": 0,
+     "buildings": 1,
+     "pois": 1
+    },
+    "thumb": {
+     "frame": {
+      "x": -92,
+      "y": -94.7,
+      "w": 184,
+      "h": 189.4
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M49 -88L99 -125"
+      },
+      {
+       "service": true,
+       "d": "M-62 -23L-51 -17"
+      },
+      {
+       "service": true,
+       "d": "M71 -125L71 -120L63 -113L57 -102L57 -94"
+      },
+      {
+       "service": true,
+       "d": "M-51 -17L-33 -9L-34 5L-27 14L-13 16L-4 13L10 -1L10 -29L23 -37L33 -31L33 -20L26 -10L10 -6"
+      },
+      {
+       "service": true,
+       "d": "M-67 -32L-62 -23"
+      },
+      {
+       "service": false,
+       "d": "M-122 0L-103 -18L17 -67L49 -88"
+      },
+      {
+       "service": true,
+       "d": "M49 -88L44 -102L45 -115L50 -125"
+      }
+     ],
+     "water": [],
+     "dots": [
+      [
+       -6,
+       -21
+      ],
+      [
+       -37,
+       40
+      ],
+      [
+       5,
+       16
+      ],
+      [
+       15,
+       8
+      ],
+      [
+       37,
+       -14
+      ],
+      [
+       36,
+       -40
+      ]
+     ]
+    }
+   }
+  ],
   "wave-13.json": [
    {
     "id": "267077",
@@ -2095,6 +2469,591 @@
       [
        41,
        -139
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-20.json": [
+   {
+    "id": "231998",
+    "name": "ONEGUME",
+    "agency": "Forest Service",
+    "state": "MN",
+    "recArea": "Chippewa National Forest",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "47 of 47",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "496 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 13 m; 9 in 10 within 18 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 47,
+     "placed": 47,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 47,
+     "outliers": [],
+     "spanM": 496,
+     "roads": {
+      "source": "osm",
+      "medianM": 13.3,
+      "p90M": 17.9
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 13.3,
+        "p90M": 17.9
+       },
+       "usfs": {
+        "medianM": 13.1,
+        "p90M": 17.3
+       },
+       "tiger": {
+        "medianM": 12,
+        "p90M": 23.4
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-midwest"
+      ],
+      "asOf": "2026-12-07T01:22:27Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (Chippewa NF, with a scale bar): the north loop with 35, 37 and 24 to 34's even side outside (24, 26, 28, 30, 32 to 34) and 36, 38, 39, 25, 27, 29 and 31 inside, the cross lane at its foot with 40 west, the west lane south with 43, 44 and 47 west and 41, 42, 45, 46 and 48 east, the middle lane with 23, 21 and 20 west of it, and the south loop with 6 and 7 at its foot, 8, 10, 11, 12, 14, 15 and 18 outside its east side and 9, 13, 16, 17 and 19 inside, 1 to 5 along its west side, in the same order. No site is over 24 m from a drawn lane; the drawn lanes are OpenStreetMap's, straight between bends (the lidar can't place them under canopy). Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/70210_ONEG.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 5,
+     "trails": 1,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -147.2,
+      "y": -302.9,
+      "w": 294.4,
+      "h": 605.8
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-12 43L-13 -48L-5 -82L7 -112L70 -189L76 -213L70 -229L47 -239L72 -281L87 -320L85 -327L45 -328"
+      },
+      {
+       "service": true,
+       "d": "M-162 79L-137 71L-97 76L-68 74L-12 43"
+      },
+      {
+       "service": true,
+       "d": "M-5 -82L-65 -114"
+      },
+      {
+       "service": true,
+       "d": "M-68 74L-83 39L-90 -1L-82 -67L-65 -114L-37 -166L14 -232L32 -239L47 -239"
+      },
+      {
+       "service": true,
+       "d": "M-12 43L16 92L54 143L60 162L52 186L35 207L6 226L-16 230L-38 224L-62 188L-68 74"
+      }
+     ],
+     "water": [
+      "M165 -333L175 -319L177 -307L177 -219L144 -169L100 -126L99 -120L86 -110L51 -66L45 -48L44 -17L52 22L59 37L72 58L98 80L119 112L129 156L148 202L153 254L177 295L177 333L177 -333Z"
+     ],
+     "dots": [
+      [
+       -69,
+       97
+      ],
+      [
+       -52,
+       139
+      ],
+      [
+       -48,
+       167
+      ],
+      [
+       -39,
+       201
+      ],
+      [
+       -29,
+       218
+      ],
+      [
+       -16,
+       248
+      ],
+      [
+       7,
+       245
+      ],
+      [
+       37,
+       222
+      ],
+      [
+       30,
+       194
+      ],
+      [
+       56,
+       202
+      ],
+      [
+       73,
+       175
+      ],
+      [
+       62,
+       138
+      ],
+      [
+       36,
+       144
+      ],
+      [
+       50,
+       117
+      ],
+      [
+       30,
+       91
+      ],
+      [
+       15,
+       114
+      ],
+      [
+       4,
+       96
+      ],
+      [
+       11,
+       61
+      ],
+      [
+       -12,
+       70
+      ],
+      [
+       -25,
+       25
+      ],
+      [
+       -25,
+       0
+      ],
+      [
+       -29,
+       -40
+      ],
+      [
+       21,
+       -91
+      ],
+      [
+       0,
+       -120
+      ],
+      [
+       28,
+       -117
+      ],
+      [
+       19,
+       -149
+      ],
+      [
+       51,
+       -147
+      ],
+      [
+       41,
+       -173
+      ],
+      [
+       70,
+       -166
+      ],
+      [
+       59,
+       -201
+      ],
+      [
+       92,
+       -204
+      ],
+      [
+       85,
+       -230
+      ],
+      [
+       69,
+       -248
+      ],
+      [
+       3,
+       -236
+      ],
+      [
+       16,
+       -207
+      ],
+      [
+       -19,
+       -219
+      ],
+      [
+       -11,
+       -177
+      ],
+      [
+       -34,
+       -145
+      ],
+      [
+       -85,
+       -128
+      ],
+      [
+       -60,
+       -83
+      ],
+      [
+       -67,
+       -58
+      ],
+      [
+       -92,
+       -60
+      ],
+      [
+       -92,
+       -38
+      ],
+      [
+       -73,
+       -30
+      ],
+      [
+       -72,
+       6
+      ],
+      [
+       -92,
+       40
+      ],
+      [
+       -66,
+       37
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-23.json": [
+   {
+    "id": "10165435",
+    "name": "Lower Piedra",
+    "agency": "Forest Service",
+    "state": "",
+    "recArea": "San Juan National Forest",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "15 of 15",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "229 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 15 m; 9 in 10 within 21 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "87%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 15,
+     "placed": 15,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 15,
+     "outliers": [],
+     "spanM": 229,
+     "roads": {
+      "source": "osm",
+      "medianM": 15.2,
+      "p90M": 20.5
+     },
+     "outline": {
+      "insideShare": 0.87
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 15.2,
+        "p90M": 20.5
+       },
+       "usfs": {
+        "medianM": 12.4,
+        "p90M": 25.9
+       },
+       "tiger": {
+        "medianM": 21.2,
+        "p90M": 57
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (San Juan NF; north is to the left on the page): loop B at the north end with 7, 8 and 9 round its west side and 6 inside its east, 5 north-east, the river-side lane with 4, 3 and 2 east of it, the inner lane with 10 and 11 west of it, and loop C at the south with 12 west, 13 south-west and 14 and 15 south, in the same order. No site is over 24 m from a drawn lane. Credited, approximate. Map: https://cdn.recreation.gov/public/2026/06/15/17/57/10165435_e372436c-1b5e-41fe-834f-a95aea423075.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 4,
+     "trails": 0,
+     "water": 2,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -101.8,
+      "y": -169.5,
+      "w": 203.6,
+      "h": 339
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-12 -67L0 -79L13 -101"
+      },
+      {
+       "service": false,
+       "d": "M56 200L53 136L48 110L32 80L26 50L-12 -67L-33 -72L-35 -89L-13 -106L13 -101"
+      },
+      {
+       "service": true,
+       "d": "M13 -101L18 -185L17 -199"
+      },
+      {
+       "service": true,
+       "d": "M34 83L16 95L5 96L-13 76L-15 52L40 28L35 -82L23 -99L13 -101"
+      }
+     ],
+     "water": [
+      "M39 -199L54 -114L72 -52L83 25L83 121L65 200L91 200L93 179L112 87L106 5L65 -199Z",
+      "M0 200L-6 169L0 144L-4 133L-8 133L-16 140L-41 142L-48 146L-58 178L-53 200Z"
+     ],
+     "dots": [
+      [
+       37,
+       22
+      ],
+      [
+       47,
+       -6
+      ],
+      [
+       45,
+       -42
+      ],
+      [
+       41,
+       -100
+      ],
+      [
+       11,
+       -87
+      ],
+      [
+       -27,
+       -114
+      ],
+      [
+       -47,
+       -81
+      ],
+      [
+       -35,
+       -63
+      ],
+      [
+       -25,
+       -42
+      ],
+      [
+       -4,
+       31
+      ],
+      [
+       -34,
+       58
+      ],
+      [
+       -28,
+       95
+      ],
+      [
+       -6,
+       108
+      ],
+      [
+       23,
+       115
+      ],
+      [
+       -11,
+       -45
       ]
      ]
     }

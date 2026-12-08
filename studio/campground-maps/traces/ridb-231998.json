@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-231998",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's O-ne-gum-e Campground map (Chippewa National Forest)",
+ "note": "No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (Chippewa NF, with a scale bar): the north loop with 35, 37 and 24 to 34's even side outside (24, 26, 28, 30, 32 to 34) and 36, 38, 39, 25, 27, 29 and 31 inside, the cross lane at its foot with 40 west, the west lane south with 43, 44 and 47 west and 41, 42, 45, 46 and 48 east, the middle lane with 23, 21 and 20 west of it, and the south loop with 6 and 7 at its foot, 8, 10, 11, 12, 14, 15 and 18 outside its east side and 9, 13, 16, 17 and 19 inside, 1 to 5 along its west side, in the same order. No site is over 24 m from a drawn lane; the drawn lanes are OpenStreetMap's, straight between bends (the lidar can't place them under canopy). Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/70210_ONEG.pdf, read 2026-12-08."
+}

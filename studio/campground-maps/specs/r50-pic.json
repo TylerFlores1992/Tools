@@ -8,11 +8,11 @@
  "provenance": "Every park map is the agency's own, linked from the RIDB export (cdn.recreation.gov), read 2026-12-08; URL per result. Maps carry no credits but the license lines (credits.mjs); the agreement line is in each map's provenance.",
  "counts": {
   "pool": 108,
-  "looked": 17,
-  "usable": 8,
-  "held": 9,
+  "looked": 34,
+  "usable": 12,
+  "held": 22,
   "skippedQuickly": 0,
-  "notReached": 91
+  "notReached": 74
  },
  "results": {
   "232849": {
@@ -150,12 +150,147 @@
    "reason": "The Forest Service's map shows tent sites reached on foot paths from loading zones, so sites off the road are expected there. But its camp road isn't all drawn: the lake-side road past the picnic units and the turnaround the walk-ins 9 to 16 start from are missing (012 to 016 sit out on the bare lake bed with no road or lot near), and the paved loop south of the highway is not on the map's camp road. Only the inner road past 17 to 24 agrees.",
    "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74162_FASH.pdf",
    "mapRead": "2026-12-08"
+  },
+  "233281": {
+   "name": "Pine Point (Vallecito Reservoir, CO)",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map (San Juan NF) has a branching interior: a lane south from the north side past 10, 20 and 22 to 24, and spurs to 14, 16, 23 and 25 off the west lane. The drawn roads are OpenStreetMap's angular outline, with no lane past 010, 020 and 022 (20 to 30 m from any drawn line) and the west side cutting through the trees between the map's lanes. The map also ends at 30, where RIDB lists 031 and 032.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/72290_PIPT.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "231998": {
+   "name": "ONEGUME",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map (Chippewa NF, with a scale bar): the north loop with 35, 37 and 24 to 34's even side outside (24, 26, 28, 30, 32 to 34) and 36, 38, 39, 25, 27, 29 and 31 inside, the cross lane at its foot with 40 west, the west lane south with 43, 44 and 47 west and 41, 42, 45, 46 and 48 east, the middle lane with 23, 21 and 20 west of it, and the south loop with 6 and 7 at its foot, 8, 10, 11, 12, 14, 15 and 18 outside its east side and 9, 13, 16, 17 and 19 inside, 1 to 5 along its west side, in the same order. No site is over 24 m from a drawn lane; the drawn lanes are OpenStreetMap's, straight between bends (the lidar can't place them under canopy). Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/70210_ONEG.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233671": {
+   "name": "West Overlook Campground",
+   "call": "hold",
+   "action": "park map read, nothing changed",
+   "reason": "The Corps of Engineers' linked map is the whole Dam Complex on one page (West Overlook a thumbnail, no site numbers readable), so it can't settle the W01 to W15 loop, which is drawn through the forest west of the sites and the W34 to W38 ring, neither on any lane the photo shows.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73473_WEST.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233815": {
+   "name": "MOON LAKE CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's to-scale plan (Ashley NF) has the inner lane run from the hub by the host north-east past 18, 19 and 20 to the restroom loop by 21 and 22; the drawn inner lane instead runs straight north-south between 20 and 21, leaving 018 to 020 off it, and the drawn loops cut diagonally through the trees where the plan's lanes bend (as the first look found). Order round the north and south loops agrees; the lanes don't.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73715_MONL.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233885": {
+   "name": "SUTTON CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "Loops A, B and D broadly agree with the Forest Service's map (Siuslaw NF), but loop C doesn't: the map has one ring with 7, 8 and 10 inside it and 6 and 9 outside, while the drawn C area is a ring cut by a north-south lane, with C07 and C08 20 to 30 m outside its west side. Under coastal canopy the lidar can't settle it.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73813_SUTT.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233911": {
+   "name": "BADIN LAKE CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's hand-drawn map has no site numbers, so order can't be checked, and it shows lanes that aren't drawn: a cross lane through the middle of the west area (by the picnic pavilion) and spurs off the road to the host site. The drawn lines are OpenStreetMap's outline round the campground, not its lanes; 031 to 033 sit 38 to 42 m from them.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73840_BADL.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234020": {
+   "name": "COUGAR FLAT",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map has no site numbers: one lane from the highway south-east with spurs off both sides to a loop at the east end, and a short lane west to a lot by the restrooms. The drawn Census lines run a lane on west past 001 to 003, where the map shows only that short lane, and order can't be checked without numbers.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74021_COUG.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234151": {
+   "name": "FRIENDSHIP CAMPGROUND",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map (not to scale): the lane in from the bridge past the parking and group area (1) to two loops, 2, 3 and 4 outside the south loop's south and east sides and 5 and 6 outside the north loop's east side, in the same order. 002 sits 27 m south-west of the south loop, where the map has it on a short spur by the restroom; the rest are within 15 m. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74180_FRIE.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10165435": {
+   "name": "Lower Piedra",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map (San Juan NF; north is to the left on the page): loop B at the north end with 7, 8 and 9 round its west side and 6 inside its east, 5 north-east, the river-side lane with 4, 3 and 2 east of it, the inner lane with 10 and 11 west of it, and loop C at the south with 12 west, 13 south-west and 14 and 15 south, in the same order. No site is over 24 m from a drawn lane. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2026/06/15/17/57/10165435_e372436c-1b5e-41fe-834f-a95aea423075.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232855": {
+   "name": "Tower Rock Campground",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map (Cowlitz Valley RD) draws one long loop with sites 1 to 11 down the river side, 12 and 13 at the far end and 14 to 22 back up the other side, but its long axis and north arrow don't line up with the drawn ring (sites 001 to 003 run east to west across the north where the map runs them along the loop's side), 019 sits inside the drawn east side where the map has it outside, and the lidar's lane bands (first look) don't follow the drawn loop either.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71640_TOWR.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232839": {
+   "name": "FISH CREEK (OR)",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map (north to the right) runs the lane along the river side of the flat, 1 to 16 on short spurs off its river side and 22 to 25 on its inland side; the drawn lane runs through the middle of the flat, 20 to 33 m inland of the river row, so 022 to 025 fall on its river side, the opposite side from the map.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71622_FLI1.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232812": {
+   "name": "COLLEGE",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's hand-drawn map has one loop between the road and the lake: 8, 9 and 10 on its road side, 1 to 3 round its west end and 4 to 7 along its lake side. The drawn roads are a diagonal through-road and pieces, with no lake-side lane, so 002 to 006 sit 19 to 25 m from any drawn line and the loop's shape isn't there.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71590_COLL.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232651": {
+   "name": "OAK (Navarro Mills Lake)",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Corps of Engineers' map (to a scale bar) has a middle lane in the south loop, between the west lane (17 to 25) and the east lane (1 to 7), with 10 to 16 on its spurs; it isn't drawn, so those sites sit 16 to 30 m from either drawn lane under the oaks. The north part (28 to 48) agrees with the drawn lanes.",
+   "map": "https://www.swf-wc.usace.army.mil/navarro/maps/02_NM%20Oak%20Park.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234593": {
+   "name": "ROCK CANYON",
+   "call": "hold",
+   "action": "park map read, nothing changed",
+   "reason": "The Forest Service's sketch map labels the four group sites A to D round a central parking loop inside a big loop; RIDB names them Aldo Leopold, Vivian West, Gifford Pinchot and Albert F. Potter, with no letter, so which is which can't be checked, and the drawn Census lines don't trace the sketch's two loops.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75487_ROCA.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234751": {
+   "name": "SPLIT MOUNTAIN GROUP CAMPGROUND",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Park Service's map (Dinosaur National Monument): one long loop south from the boater parking, Group Site A inside it by the west lane, C by the east lane, D east of the east lane toward the river and B inside its south end, in the same order. The map's braided lanes (pull-offs round picnic sites) are drawn as two straight sides through the open dirt flat; A and B sit 21 to 23 m off them. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/110134_F134.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232779": {
+   "name": "Simax Group Camp",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map (not to scale) shows three group-site symbols with no letters, one north of the toilet, one inside the south loop and one below it, where RIDB lists Groups A to D; which is which can't be checked, and the drawn south loop's west side and middle lane disagree with the photo (first look).",
+   "map": "https://cdn.recreation.gov/public/2020/04/20/17/21/232779_3029b17d-a9ec-4f54-8940-87fab4b50f3c.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234040": {
+   "name": "SUMMIT LAKE SOUTH",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Park Service's map (Lassen) has the E loop's spur lane out to 17 to 20 and the E loop's outer row (12, 14, 16) on spurs off it; the spur isn't drawn and the drawn E ring sits inside the map's, so E17 to E20 are 29 to 58 m from any drawn lane, and D07 to D10 sit past the drawn D lane's end where the map's D loop closes round them.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74046_SULS.pdf",
+   "mapRead": "2026-12-08"
   }
  },
  "skipped": {},
  "notReached": [
   "231905",
-  "231998",
   "232009",
   "232037",
   "232048",
@@ -166,16 +301,11 @@
   "232366",
   "232513",
   "232606",
-  "232651",
   "232663",
   "232735",
-  "232779",
   "232781",
   "232803",
-  "232812",
   "232823",
-  "232839",
-  "232855",
   "232864",
   "232879",
   "232891",
@@ -183,34 +313,26 @@
   "233102",
   "233176",
   "233198",
-  "233281",
   "233342",
   "233464",
   "233467",
   "233489",
   "233581",
   "233596",
-  "233671",
   "233775",
   "233804",
   "233805",
-  "233815",
   "233820",
   "233830",
   "233850",
-  "233885",
-  "233911",
   "233916",
   "233933",
   "233949",
   "233990",
-  "234020",
   "234039",
-  "234040",
   "234114",
   "234116",
   "234133",
-  "234151",
   "234167",
   "234208",
   "234216",
@@ -224,11 +346,9 @@
   "234524",
   "234554",
   "234590",
-  "234593",
   "234632",
   "234732",
   "234743",
-  "234751",
   "234756",
   "234760",
   "234780",
@@ -243,8 +363,7 @@
   "274471",
   "10008944",
   "10040012",
-  "10110742",
-  "10165435"
+  "10110742"
  ],
  "rebuilt": [
   "267073",
@@ -254,6 +373,41 @@
   "251008",
   "233788",
   "267077",
-  "232755"
- ]
+  "232755",
+  "231998",
+  "234151",
+  "10165435",
+  "234751"
+ ],
+ "notReachedNote": "Stopped for usage after 34 looks. Of the 74 not reached, 22 are single-unit group sites, cabins and lookouts (left for last by the brief), and most of the multi-site ones have sites 40 to 400 m from any drawn lane (measured from the map files: 232271, 232295, 232366, 232513, 232606, 232735, 232803, 232823, 232864, 233342, 233464, 233467, 233830, 233850, 233949, 234116, 234167, 234208, 234590, 234794, 251580, 267553, 10008944, 10040012, 10110742), so agreement alone can't make them usable: their lanes need tracing first. Closest to the bar by distance and worth a look next: 233489 (no park map: its link is an HTML page), 232009, 232892, 233198, 233596, 234756, 251365, 250031, 234114, 233102, 232891.",
+ "heldReasons": {
+  "lanes on the agency map not drawn (sites on them)": [
+   "232849",
+   "232528",
+   "234575",
+   "10114427",
+   "10114392",
+   "232801",
+   "234135",
+   "233281",
+   "232651",
+   "232812",
+   "234040"
+  ],
+  "drawn lanes or sites contradict the agency map": [
+   "234739",
+   "233815",
+   "233885",
+   "232855",
+   "232839"
+  ],
+  "agency map can't settle it (no site numbers, unlettered group sites, overview only)": [
+   "234485",
+   "233671",
+   "233911",
+   "234020",
+   "234593",
+   "232779"
+  ]
+ }
 }

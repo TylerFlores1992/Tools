@@ -1632,3 +1632,22 @@ Results per id: `studio/campground-maps/specs/r49-hand.json`; first looks `src/l
 - **San Onofre Bluffs (CA): not built.** The park map (`https://www.parks.ca.gov/pages/647/files/SanOnofreBluffs_CampMap_100625_FINAL.pdf`,
   read 2026-12-08) read: number ranges between restrooms #1-#16 in order (in the spec). Placing them is the next step.
 - **Lucerne (231907): not reached.**
+
+## Agency-map agreement, round 50a: the picture maps not reached (2026-12-08, branch `maps/r50-pic`, owner approved "keep going")
+Results per id (call, one-line reason, map URL, date read 2026-12-08): `studio/campground-maps/specs/r50-pic.json`;
+first looks in `src/lab/camphawk/round2/maps/first-look/r50-pic.json` (not wired into `first-look/index.ts`); refreshed manifest
+entries in `specs/r50-pic-manifest-entries.json` (rebuild-aside.mjs, private manifest copies). Pool: the 108 ids r49-pic-a and
+r49-pic-b left not reached, multi-site holds first. Same method and rule as r49-pic; every park map is the agency's own, linked in
+the RIDB export (`cdn.recreation.gov`).
+- **Looked at: 34. Proposed usable: 12 (35%); held: 22.** Usable on agreement alone (no road traced, no site moved; roads and
+  points checked unchanged after each rebuild): Fall River (267073), Little Lava Lake (233215), Crab Flats (232386), Blackberry
+  (233964), Crystal Springs group sites (251008, NPS), Quinn Meadow (233788), Reservoir (267077), Goose Meadows (232755),
+  Onegume (231998), Friendship (234151), Lower Piedra (10165435), Split Mountain group (234751, NPS).
+- **Why the holds hold:** lanes on the agency map that aren't drawn, with sites on them (11: Clear Lake OR, Blue Bluff, Stony Fork,
+  Queen Lily, Mill Creek, Spring Cove, Fashoda, Pine Point, Oak, College, Summit Lake South); drawn lanes or sites that contradict the
+  map (5: Kit Carson, Moon Lake, Sutton loop C, Tower Rock, Fish Creek); a map that can't settle it (6: no site numbers, unlettered
+  group sites, or a whole-lake overview).
+- **Accepted offsets:** sites 20 to 32 m off a drawn lane where the agency map puts them on short spurs off that lane, on the same
+  side and in the same order (said per map); r49 accepted 15 to 20 m.
+- **Not reached: 74** (22 single units; most multi-site ones have sites 40 to 400 m from any drawn lane, which need traces first).
+  Next candidates by distance are listed in the spec.
