@@ -112,14 +112,15 @@ def nominal_density(unit):
     return None
 
 
-def rank_units(units):
+def rank_units(units, full_cover=FULL_COVER):
     """Work units in the order to try them: the ones covering the whole map first; among those the
     NEWEST survey with good density; surveys of unknown or poor density after every good one (densest
-    first). Each unit: {name, end (ISO date or ''), ql, bytesPerM2, cover (0..1)}."""
+    first). Each unit: {name, end (ISO date or ''), ql, bytesPerM2, cover (0..1)}. `full_cover` is the
+    share that counts as the whole map (ground.py --cover=0.9 where the rest is open water)."""
     def key(u):
         dens = nominal_density(u)
         good = dens is not None and dens >= GOOD_DENSITY
-        return (u.get("cover", 0) < FULL_COVER, not good, _neg(u.get("end")) if good else "", -(dens or 0), _neg(u.get("end")))
+        return (u.get("cover", 0) < full_cover, not good, _neg(u.get("end")) if good else "", -(dens or 0), _neg(u.get("end")))
     return sorted(units, key=key)
 
 

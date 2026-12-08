@@ -110,6 +110,16 @@ class Choice(unittest.TestCase):
         self.assertEqual(order[4], "newest-sparse")
         self.assertEqual(order[-1], "newest-partial")
 
+    def test_cover_threshold_is_a_parameter(self):
+        # First Landing (VA): the 2024 QL1 survey covers 94% of the frame (the rest is open bay).
+        units = [
+            {"name": "old-full", "end": "2013-04-05", "ql": "QL 2", "cover": 1.0},
+            {"name": "new-94", "end": "2024-03-01", "ql": "QL 1", "cover": 0.94},
+        ]
+        self.assertEqual(FR.rank_units(units)[0]["name"], "old-full")
+        self.assertEqual(FR.rank_units(units, full_cover=0.9)[0]["name"], "new-94")
+        self.assertEqual(FR.rank_units(units, full_cover=0.95)[0]["name"], "old-full")
+
     def test_cover_share(self):
         bbox = [0, 0, 1, 1]
         self.assertEqual(FR.cover_share([[-1, -1, 2, 2]], bbox), 1.0)
