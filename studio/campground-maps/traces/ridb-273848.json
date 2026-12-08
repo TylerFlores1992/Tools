@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "map": "ridb-273848",
+ "traced": "2026-12-08",
+ "by": "Claude (fix-up 43, batch 6)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -83.174119,
+     35.5648435
+    ],
+    [
+     -83.1740418,
+     35.564839
+    ],
+    [
+     -83.1738874,
+     35.56482
+    ],
+    [
+     -83.1736998,
+     35.5648011
+    ],
+    [
+     -83.1734792,
+     35.564811
+    ],
+    [
+     -83.173402,
+     35.5648164
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "The lane east from the end of the loop past 26 to 31, traced over the USGS 3DEP point-cloud intensity (2017, 7.8 ground points per m2), where it shows as a plain light gravel strip with the pads beside it under the autumn canopy. Left out: the pads west of the road by 33 to 43 (each a short pull-in 10 to 20 m from the drawn road, not a lane)."
+}
