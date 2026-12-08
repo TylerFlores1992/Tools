@@ -49,8 +49,6 @@ next-env.d.ts
 /studio/hero-wilderness/ref/
 /studio/*/node_modules/
 
-# State Parks campsite data, pending their permission: built locally, never committed
-/public/lab-local/
 /studio/campground-maps/.cache/
 /studio/campground-maps/pointcloud/__pycache__/
 

@@ -812,13 +812,14 @@ function Checks({ checks: raw }: { checks: QaCheck[] }) {
 
 const ROAD_SOURCE: Record<WaveEntry["sources"]["roads"], string> = {
   nps: "National Park Service GIS",
+  csp: "California State Parks GIS",
   osm: "OpenStreetMap",
   usfs: "Forest Service system roads",
   tiger: "US Census Bureau TIGER roads",
   none: "None: no source had roads here",
 };
-const SOURCE_WORD: Partial<Record<WaveEntry["sources"]["roads"], string>> = { nps: "the Park Service", osm: "OpenStreetMap", usfs: "the Forest Service", tiger: "the Census Bureau" };
-const SOURCE_SHORT: Record<Exclude<WaveEntry["sources"]["roads"], "none">, string> = { nps: "Park Service", osm: "OpenStreetMap", usfs: "Forest Service", tiger: "Census TIGER" };
+const SOURCE_WORD: Partial<Record<WaveEntry["sources"]["roads"], string>> = { nps: "the Park Service", csp: "California State Parks", osm: "OpenStreetMap", usfs: "the Forest Service", tiger: "the Census Bureau" };
+const SOURCE_SHORT: Record<Exclude<WaveEntry["sources"]["roads"], "none">, string> = { nps: "Park Service", csp: "State Parks", osm: "OpenStreetMap", usfs: "Forest Service", tiger: "Census TIGER" };
 const WATER_SOURCE: Record<WaveEntry["sources"]["water"], string> = {
   usgs: "USGS hydrography",
   osm: "OpenStreetMap (USGS didn’t answer)",
