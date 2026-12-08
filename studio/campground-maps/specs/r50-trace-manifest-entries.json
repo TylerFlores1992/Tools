@@ -234,6 +234,287 @@
       ]
      ]
     }
+   },
+   {
+    "id": "251616",
+    "name": "SANTIAM FLATS CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "",
+    "recArea": "Willamette National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "3 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "29 of 29",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "223 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 7 m; 9 in 10 within 17 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "3 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 29,
+     "placed": 29,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 29,
+     "outliers": [],
+     "spanM": 223,
+     "roads": {
+      "source": "osm",
+      "medianM": 7,
+      "p90M": 17.3
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 80.4,
+        "p90M": 100.7
+       },
+       "usfs": null,
+       "tiger": {
+        "medianM": 81.5,
+        "p90M": 102
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Traced over the 2022 lidar ground intensity (USGS 3DEP OR_WWildfires_1_A22, 1.4 ground points per m2), where the gravel lanes show as dark bands under the firs, and checked over the NAIP photo where they are open (the north lane past 2 to 4, the middle lane by 21 to 23 and past 29 to 31): the north lane from the west lot past 11 to 14 and 2 to 7, the lane down the west end by 15 to 19, and the middle lane past 21, 23, 26 and 28 to 31. Snapped every 4 m to the centre of each band and checked at 3.6 to 5 px per m (within about 3 m). Both lanes run off the frame to the east, where Linn County's map shows them joining OR 22 (a trace can't widen the frame). Left out: the lower arm of the middle loop round the trees by 20, 22 and 24, the south lane by the river with the camp host (no RIDB site on it), and the pads."
+     }
+    },
+    "layers": {
+     "roads": 4,
+     "trails": 0,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -166.4,
+      "y": -107.8,
+      "w": 332.8,
+      "h": 215.6
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M-141 -138L-48 -88L196 28"
+      },
+      {
+       "service": true,
+       "d": "M-121 -38L-96 -33L-74 -20L-64 -23L-56 -20L-41 -9L-16 -8L8 -1L25 -4L41 -1L63 9L115 24L129 32L152 34L159 39"
+      },
+      {
+       "service": true,
+       "d": "M-64 -23L-68 -10L-63 20"
+      },
+      {
+       "service": true,
+       "d": "M-63 20L-3 29L2 39L18 46L59 38L92 38L100 40L108 38L160 50"
+      }
+     ],
+     "water": [
+      "M-196 124L-166 132L-129 138L196 138L196 90L175 82L155 84L110 66L54 55L-68 63L-85 59L-106 35L-128 2L-148 -46L-162 -67L-188 -120L-196 -129ZM194 119L194 119ZM53 77L53 77Z"
+     ],
+     "dots": [
+      [
+       69,
+       4
+      ],
+      [
+       53,
+       -2
+      ],
+      [
+       39,
+       8
+      ],
+      [
+       23,
+       2
+      ],
+      [
+       7,
+       -4
+      ],
+      [
+       -11,
+       -10
+      ],
+      [
+       -79,
+       -49
+      ],
+      [
+       -92,
+       -53
+      ],
+      [
+       -111,
+       -52
+      ],
+      [
+       -111,
+       -34
+      ],
+      [
+       -103,
+       -26
+      ],
+      [
+       -93,
+       -20
+      ],
+      [
+       -83,
+       -13
+      ],
+      [
+       -77,
+       -1
+      ],
+      [
+       -62,
+       0
+      ],
+      [
+       -72,
+       12
+      ],
+      [
+       -64,
+       26
+      ],
+      [
+       -58,
+       14
+      ],
+      [
+       -49,
+       30
+      ],
+      [
+       -40,
+       18
+      ],
+      [
+       -30,
+       31
+      ],
+      [
+       -11,
+       25
+      ],
+      [
+       -12,
+       41
+      ],
+      [
+       14,
+       53
+      ],
+      [
+       20,
+       38
+      ],
+      [
+       45,
+       48
+      ],
+      [
+       72,
+       34
+      ],
+      [
+       94,
+       37
+      ],
+      [
+       111,
+       42
+      ]
+     ]
+    }
    }
   ],
   "wave-15.json": [

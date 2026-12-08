@@ -15,6 +15,10 @@
   "232547": {
    "call": "hold",
    "note": "Improved: the north gravel lane east of 36 to the park road traced off the photo (it shows plainly). Still held: the spur to 45 and the loop west to 50 (bare dirt, no edge to 3 m) and the middle loop's diagonal, about 8 m off, aren't fixed."
+  },
+  "251616": {
+   "call": "hold",
+   "note": "Improved: the north lane, the west-end lane and the middle lane traced from the 2022 lidar intensity and checked over the photo; 27 sites that had no road now sit by one. Held for a look: the north lane's west end by 12-14 runs 5-7 m north of the gravel the photo shows, and both lanes run off the east edge toward OR 22."
   }
  }
 }

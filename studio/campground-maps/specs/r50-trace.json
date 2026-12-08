@@ -6,10 +6,10 @@
  "about": "Round 50b: tracing candidates (owner approved \"keep going\", 2026-12-08; branch maps/r50-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r50-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r50-trace.json (not wired into first-look/index.ts).",
  "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them, and over the NAIP photo where it doesn't. A rough centreline read off 10 m grids was snapped every 4 m to the centre of the lane's band (dark paved band on the intensity, or a crowned bed between ditches on the relief) by a scratch helper, then each lane was checked over the layer at 4 to 6 px per m and any kink fixed by hand. The agency's campground map gave the layout only. Every trace was rebuilt (rebuild-aside.mjs) and checked again over the layer with aerial-grid.mjs.",
  "counts": {
-  "looked": 3,
+  "looked": 4,
   "usable": 1,
-  "hold": 2,
-  "notReached": 4
+  "hold": 3,
+  "notReached": 15
  },
  "sources": [
   {
@@ -41,6 +41,18 @@
    "url": "https://www.swf-wc.usace.army.mil/whitney/maps/cedron26.pdf",
    "read": "2026-12-08",
    "use": "layout (the north lane east of 36 to the park road)"
+  },
+  {
+   "name": "Linn County (operator), Santiam Flats Campground map (Recreation.gov facility map)",
+   "url": "https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf",
+   "read": "2026-12-08",
+   "use": "layout only (a county's map, not a state or federal agency's: not counted for agreement)"
+  },
+  {
+   "name": "USGS 3D Elevation Program lidar point cloud, OR_WWildfires_1_A22 (EPT bucket)",
+   "url": "s3://usgs-lidar-public/OR_WWildfires_1_A22",
+   "read": "2026-12-08",
+   "use": "ground intensity for Santiam Flats' lanes (public domain)"
   }
  ],
  "results": {
@@ -91,13 +103,40 @@
     "medianM": 18.5,
     "p90M": 30.4
    }
+  },
+  "251616": {
+   "name": "SANTIAM FLATS CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "rebuilt": true,
+   "traced": "3 roads over the 2022 lidar ground intensity, checked over the NAIP photo where open: the north lane from the west lot past 11-14 and 2-7, the lane down the west end by 15-19, and the middle lane past 21, 23, 26 and 28-31.",
+   "check": "Rebuilt and overlaid on the intensity and the photo: the middle lane and the north lane's east half sit on the gravel the photo shows (within about 3 m); the north lane's west end by 12-14 runs on the intensity's dark band, about 5-7 m north of the gravel the photo shows through 12, 13 and 14.",
+   "reason": "Improved (27 of 29 sites had no road; distance to roads now median 7 m, 9 in 10 within 17 m), but held for the owner's look: the west end by 12-14 is 5-7 m off the photo's gravel, Linn County's map may have a second lane from the lot along the north edge past 8 that isn't drawn, and the operator's map isn't a state or federal agency's, so agreement can't carry it. Both lanes run off the frame's east edge toward OR 22 (a trace can't widen the frame; the brief's ~200 m widening needs a builder change). The lidar is sparse (1.4 ground points per m2).",
+   "look": "Improved: the north lane, the west-end lane and the middle lane traced from the 2022 lidar intensity and checked over the photo; 27 sites that had no road now sit by one. Held for a look: the north lane's west end by 12-14 runs 5-7 m north of the gravel the photo shows, and both lanes run off the east edge toward OR 22.",
+   "map": "https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf",
+   "mapRead": "2026-12-08",
+   "farFromRoads": {
+    "medianM": 7,
+    "p90M": 17.3
+   }
   }
  },
  "notReached": {
   "251454": "Whispering Pines Horse Camp: checked over the 2013 lidar intensity and relief (OR_PoleCreek_2013, 3.4 ground points per m2). The loop shows plainly (as drawn), but the long spurs east and north-east to 1-5 don't show on either layer, so nothing was traced; still held (every site 30-60 m off the loop).",
   "232321": "White Cloud: checked over the 2022 lidar intensity and relief (CA_SierraNevada_4_2022, 5.4 ground points per m2). The drawn lanes and loops agree with the dark bands; the Forest Service map's branch past 42-46 shows only as broken mottle and the pull-in spurs to 20-34 don't show as lanes, so nothing was traced; still held.",
   "232781": "Hume Lake: looked over the photo (10 m grid). The dirt road east from 22 and 23 toward 26 and 28, and a dirt road from 65 north-east past 67, show plainly, but where they join the drawn lanes (between 20, 24 and 23, under pines) doesn't; tracing them would leave roads joined to nothing, so nothing was traced. Next: lidar (none fetched).",
-  "10377563": "South Umpqua Falls: no USGS point cloud covers it (ground.py); not traced. Next: Oregon DOGAMI's relief (LIDAR=1, but scale its feet to metres first; see oddities)."
+  "10377563": "South Umpqua Falls: no USGS point cloud covers it (ground.py); not traced. Next: Oregon DOGAMI's relief (LIDAR=1, but scale its feet to metres first; see oddities).",
+  "232735": "Watsadler: lidar ground fetched (GA_Central_1_2019, 1.7 ground points per m2); the 20 m overview of the relief and intensity shows the entry road and the big loop's south side 6-15 m off the drawn ones and lanes to 8-17 and 26-45 not drawn, a replace of about ten lanes. Not traced (usage); the cache is ready (.cache/pointcloud/ridb-232735).",
+  "232606": "Holiday (GA): only a sparse point cloud (GA_SW_Georgia_B1b_2017, 0.6 ground points per m2: lanes may not show); the 3DEP relief (LIDAR=1) is the better layer. Not traced (usage).",
+  "249982": "Buckeye Flat: not reached.",
+  "251438": "Parksville Lake: not reached.",
+  "232849": "Clear Lake (OR): not reached.",
+  "231864": "Big Creek Lakes: not reached (placing 23/29/51 by number still needs the pads told apart).",
+  "267076": "Monty: not reached.",
+  "119240": "Doe Point: not reached (no lidar fetched).",
+  "232088": "Red Bridge: not reached.",
+  "232749": "Winfield: not reached (lidar cached from r48).",
+  "231907": "Lucerne: not reached."
  },
  "oddities": [
   "The repo's LIDAR=1 relief for Oregon (DOGAMI) treats the DTM's elevations as metres; DOGAMI's mosaic answers in feet (Santiam Flats: mean 1575 at about 480 m), so the relief's contrast is about 3.3 times too strong and saturates. Scaling by 0.3048 gives a normal relief. Not fixed here (shared code; lidar.ts)."
