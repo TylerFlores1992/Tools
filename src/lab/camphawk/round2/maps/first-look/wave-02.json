@@ -33,8 +33,8 @@
    "note": "The loops follow the visible roads along the reservoir, and the sites sit on pads beside them."
   },
   "231896": {
-   "call": "hold",
-   "note": "Only the east loop (001 to 016) is drawn. The west two thirds of the campground (0017 to 0043) have no road at all, and under the pines no lane shows clearly enough to trace."
+   "call": "usable",
+   "note": "Fix-up 41 (2026-12-08): every lane traced over the 2024 lidar intensity (5.1 ground points per m²), where the gravel lanes show as plain bands under the pines; a replace trace, since OpenStreetMap's two paths round the east loop ran 5 to 15 m inside its lanes. Checked over the intensity after the rebuild: the traced lanes sit on the bands within about 3 m. The west loop (0017 to 0043) and the east loop (001 to 0016) now line their lanes; the short spurs to single pads and the highway past the campground aren't drawn."
   },
   "231975": {
    "call": "usable",
