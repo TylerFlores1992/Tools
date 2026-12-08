@@ -80,6 +80,24 @@ export function rcMatch(match) {
   return { units: drawable, matched: match.matched.length, share: drawable ? Math.round((match.matched.length / drawable) * 1000) / 1000 : 0, lowPct, highPct, notFound: match.notFound, duplicateNumbers: match.dupes, sharedPoint: shared, notDrawnKinds: match.skipped };
 }
 
+/**
+ * The credits' first line: whose sites. A trace with `sitesFrom` placed its sites from a map picture,
+ * approximate, and says so: `sitesMap` names the park's own published campground map (California State
+ * Parks' PDFs, the owner's rule of 2026-12-08: "use the park maps for all missing maps"), else it was
+ * ReserveCalifornia's picture (csp-georef.mjs). Pure, tested.
+ */
+export function cspSitesCredit(trace, matched, moved) {
+  if (trace?.sitesFrom && trace.sitesMap) {
+    const placed = `site positions read off ${trace.sitesMap} and placed by hand by CampHawk over USDA aerial photos (approximate)`;
+    return matched
+      ? `Drawn by CampHawk. Sites: ${CSP_CREDIT}; site numbers and loops: ReserveCalifornia; ${moved === 1 ? "one site's position" : `${moved} sites' positions`} read off ${trace.sitesMap} and placed by hand by CampHawk over USDA aerial photos (approximate).`
+      : `Drawn by CampHawk. Site numbers and loops: ReserveCalifornia; ${placed}.`;
+  }
+  if (trace?.sitesFrom && !matched)
+    return `Drawn by CampHawk. Site numbers and loops: ReserveCalifornia; site positions read off ReserveCalifornia's campground map and fitted to aerial photos by CampHawk, approximate.`;
+  return `Drawn by CampHawk. Sites: ${CSP_CREDIT}; site numbers and loops: ReserveCalifornia${moved ? `; ${moved === 1 ? "one" : moved} placed by CampHawk ${trace?.sitesFrom ? "from ReserveCalifornia's campground map, approximate" : `where aerial photos show ${moved === 1 ? "it" : "them"}`}` : ""}.`;
+}
+
 const segmentsOf = (features, xy) => features.flatMap((f) => lines(f.geometry).flatMap((p) => { const m = p.map(xy); return m.slice(1).map((b, i) => [m[i], b]); }));
 
 /** The frame's box in degrees, for cutting the OpenStreetMap extract first. */
@@ -199,11 +217,7 @@ export async function buildCspMap(spec, meta = {}) {
   const roadCredit = replaced ? SRC.traced
     : [roadSource !== "none" && SRC[roadSource], traced.length && (roadSource === "none" ? SRC.traced : `campground roads CampHawk traced from ${over}`)].filter(Boolean).join(", and ");
   const credit = [
-    // A trace with `sitesFrom` placed its sites from RC's own map picture (csp-georef.mjs): those
-    // positions are approximate, and said so.
-    trace?.sitesFrom && !match.matched.length
-      ? `Drawn by CampHawk. Site numbers and loops: ReserveCalifornia; site positions read off ReserveCalifornia's campground map and fitted to aerial photos by CampHawk, approximate.`
-      : `Drawn by CampHawk. Sites: ${CSP_CREDIT}; site numbers and loops: ReserveCalifornia${moved ? `; ${moved === 1 ? "one" : moved} placed by CampHawk ${trace?.sitesFrom ? "from ReserveCalifornia's campground map, approximate" : `where aerial photos show ${moved === 1 ? "it" : "them"}`}` : ""}.`,
+    cspSitesCredit(trace, match.matched.length, moved),
     roadCredit && `Roads: ${roadCredit}.`,
     poiSrc.length && `Restrooms and water: ${poiSrc.map((k) => SRC[k]).join(" and ")}.`,
     (waterParts.length || flowlines.length) && `Lakes and rivers: ${SRC[waterSource]}.`,
