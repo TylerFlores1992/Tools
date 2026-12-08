@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "wave": "r48-agree-2",
+ "by": "Claude (agency-map agreement, r48-agree)",
+ "on": "2026-12-08",
+ "looks": {
+  "234542": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map: its only lane is the parking strip along Highway 49 (the drawn lane), and it draws no lane to the sites, which sit between the strip and the river in the same order (15 west to 1 east) as RIDB's points: walked to from the strip. Credited, approximate."
+  },
+  "232840": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map's lane runs straight between 7 to 14 (west) and 8 and 12 (east) to a turnaround loop by 15 and 16, while the drawn ring runs round the west side of 7 to 14 through the trees; 1 to 6 are walk-ins by the river off a path. Full canopy, nothing to retrace from."
+  },
+  "232847": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: the loop (on the gravel the photo shows) with 4 to 10 round its outside and 11 inside, and the lane south-east past 3, 12, 2, 13, 1 and 14 to the highway; the map puts 5 to 10 on spurs off the loop, not on lanes of their own, same order. A retrace onto the map's larger ring was tried and undone: the photo shows the gravel where the loop was drawn. Credited, approximate."
+  },
+  "233814": {
+   "call": "hold",
+   "note": "Disagrees with the Corps of Engineers' map: the map's C loop (C01 to C16, a lane up the east side with spurs) and the B spine's spurs aren't drawn; only one line runs down the B side. The lidar shows the C loop at whole-map scale but not to 3 m, and the park map's labels fit at only 9 m, so a retrace wasn't safe."
+  },
+  "232703": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map puts loop E's outer road along the shore past E05 to E12 and loop C's east end past C07 to C14; neither is drawn. The 2025 lidar intensity is crisp, but along the shore it shows a 20 m wide paved band (road and lot) whose lane line can't be placed to 3 m, and E07 to E12 sit 25 to 35 m from its middle."
+  },
+  "232851": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: the map's C loop is a ring past C2 to C19 just north-east of the B loop, but RIDB's C005 to C012 sit 40 to 100 m east of it and the drawn C loop sits by the river where the map has none. B loop's lanes also differ (the map has a ring with an inner lane; one line is drawn)."
+  },
+  "10377584": {
+   "call": "hold",
+   "note": "Close to the Forest Service's map in order (1-2 and 3 west, 4 and 5 north-east, 6 and 7 east, 8 and 9 south), but the map's loop runs about 10 m north of the drawn one by 2 and 3, as the photo's gravel does, and its south side about 15 m south of the drawn one; a road the photo shows elsewhere holds it. Trace candidate: the map is near to scale (2.9 m)."
+  },
+  "232596": {
+   "call": "hold",
+   "note": "Contradicts the Corps of Engineers' map, which is schematic and badly out of scale here: on the west point RIDB's 01 to 06 sit 40 to 80 m west of the map's 1 to 6 and the map has a central spine with pull-offs the drawn loop doesn't follow; on the east points the map's lanes differ from the drawn ones too."
+  },
+  "232713": {
+   "call": "hold",
+   "note": "Disagrees with the Corps of Engineers' map: its B loop (a ring with a spine past B01 to B07 and a branch to B21 to B26) and C loop (a lane from the east past C01 to C15) aren't drawn, and the map is schematic here (A loop's RIDB points sit 20 to 40 m inside the map's ring), so it can't place them to 3 m; the lidar shows the bands only faintly."
+  },
+  "233343": {
+   "call": "hold",
+   "note": "Partly agrees with the Forest Service's map (the outer road past 1 and 2, the lane past 3 to 13, the north loop past 14 to 18), but the map also has a middle lane past 19 to 24 and the host site, which isn't drawn, and the first look found the gravel lane past 3 to 12 east of the drawn one, which is where the map puts it: a road the photo shows elsewhere holds it."
+  },
+  "231833": {
+   "call": "hold",
+   "note": "Contradicts RIDB: the Forest Service's map puts the tent sites 10 to 14 north-east across the trail bridge, reached by stairs and footpaths, while RIDB's 010 to 014 sit 60 to 150 m south in the trees. 1 to 9 and the turnaround agree with the map. Moving 10 to 14 by number is possible (approximate), but they'd still sit 40 to 80 m from a drawn road on footpaths, so it stays held: the owner's call."
+  }
+ }
+}

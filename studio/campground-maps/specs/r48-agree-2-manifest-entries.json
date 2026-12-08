@@ -1,0 +1,450 @@
+{
+ "about": "Refreshed manifest entries for the maps r48-agree-2 rebuilt (rebuild-aside.mjs), by wave manifest file; the orchestrator replaces these entries in public/private/camphawk/maps/waves/<file>.",
+ "entries": {
+  "wave-08.json": [
+   {
+    "id": "234542",
+    "name": "FIDDLE CREEK",
+    "agency": "Forest Service",
+    "state": "CA",
+    "recArea": "Tahoe National Forest",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "15 of 15",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can\u2019t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "198 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 24 m; 9 in 10 within 37 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap\u2019s campground outline",
+      "value": "100%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap\u2019s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 15,
+     "placed": 15,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 15,
+     "outliers": [],
+     "spanM": 198,
+     "roads": {
+      "source": "usfs",
+      "medianM": 23.9,
+      "p90M": 37.1
+     },
+     "outline": {
+      "insideShare": 1
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "usfs",
+     "roadPick": {
+      "why": "Its roads fit the sites better: 9 in 10 within 37 m, against 49 m",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 37.6,
+        "p90M": 48.5
+       },
+       "usfs": {
+        "medianM": 23.9,
+        "p90M": 37.1
+       },
+       "tiger": {
+        "medianM": 38,
+        "p90M": 49.6
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": false,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced. Checked against the Tahoe National Forest's campground map: the only lane is the parking strip along Highway 49, which is the drawn lane, and the map draws no lane to the sites, which lie between it and the river in the same order (15 at the west to 1 at the east) as RIDB's points; they are walked to from the strip. Under the oaks nothing in the photo contradicts."
+     }
+    },
+    "layers": {
+     "roads": 1,
+     "trails": 0,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -153.9,
+      "y": -103.1,
+      "w": 307.8,
+      "h": 206.2
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M127 14L122 31L104 36L56 -7L-16 -33L-54 -52"
+      }
+     ],
+     "water": [
+      "M-184 12L-165 15L-90 40L67 108L132 133L183 133L119 113L87 90L10 64L-103 17L-184 -4Z"
+     ],
+     "dots": [
+      [
+       99,
+       48
+      ],
+      [
+       79,
+       38
+      ],
+      [
+       61,
+       26
+      ],
+      [
+       40,
+       15
+      ],
+      [
+       17,
+       4
+      ],
+      [
+       15,
+       17
+      ],
+      [
+       1,
+       -2
+      ],
+      [
+       -2,
+       10
+      ],
+      [
+       -20,
+       0
+      ],
+      [
+       -31,
+       -14
+      ],
+      [
+       -51,
+       -24
+      ],
+      [
+       -63,
+       -31
+      ],
+      [
+       -76,
+       -34
+      ],
+      [
+       -79,
+       -48
+      ],
+      [
+       -99,
+       -42
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-13.json": [
+   {
+    "id": "232847",
+    "name": "ROARING RIVER",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Mt. Hood National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "1 road traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "14 of 14",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can\u2019t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "163 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 16 m; 9 in 10 within 30 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap\u2019s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap\u2019s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "1 road",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 14,
+     "placed": 14,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 14,
+     "outliers": [],
+     "spanM": 163,
+     "roads": {
+      "source": "osm",
+      "medianM": 15.6,
+      "p90M": 30
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 1,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 15.6,
+        "p90M": 30
+       },
+       "usfs": {
+        "medianM": 69.7,
+        "p90M": 123.9
+       },
+       "tiger": {
+        "medianM": 14,
+        "p90M": 31
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 1,
+      "points": 0,
+      "by": "Claude (rollout west-d); Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "The gravel lane northeast past Site 002, traced from the photo from where it leaves the drawn road. The lanes west of the loop to the lot by 007 to 010, and to 005, 006 and 008, are too vague under the snags to place. Checked against the Mt. Hood National Forest's campground map (schematic, its loop drawn larger): the loop with 4 to 10 round its outside and 11 inside, and the lane south-east past 3, 12, 2, 13, 1 and 14 to Highway 224, are the drawn lanes (the loop on the gravel the photo shows), and the map draws 5 to 10 on spurs off the loop, not on lanes of their own, in the same order as RIDB's points."
+     }
+    },
+    "layers": {
+     "roads": 5,
+     "trails": 2,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -127.4,
+      "y": -136.6,
+      "w": 254.8,
+      "h": 273.2
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M94 139L101 129L103 120L97 108L79 89L54 74L44 63L32 25L2 -20L-24 -43L-36 -46L-46 -44L-51 -35L-54 -23L-50 -16L-42 -13L-16 -18L13 -4"
+      },
+      {
+       "service": false,
+       "d": "M-96 -24L-130 -46"
+      },
+      {
+       "service": false,
+       "d": "M42 93L-70 -5L-96 -24"
+      },
+      {
+       "service": false,
+       "d": "M94 139L42 93"
+      },
+      {
+       "service": true,
+       "d": "M38 37L46 25L54 -16"
+      }
+     ],
+     "water": [
+      "M80 167L59 150L-18 71L-95 19L-116 -12L-157 -49L-157 11L-122 43L-36 107L32 167Z"
+     ],
+     "dots": [
+      [
+       72,
+       64
+      ],
+      [
+       49,
+       36
+      ],
+      [
+       24,
+       7
+      ],
+      [
+       3,
+       -42
+      ],
+      [
+       -18,
+       -58
+      ],
+      [
+       -42,
+       -82
+      ],
+      [
+       -72,
+       -53
+      ],
+      [
+       -59,
+       -71
+      ],
+      [
+       -68,
+       -43
+      ],
+      [
+       -57,
+       -31
+      ],
+      [
+       -34,
+       -31
+      ],
+      [
+       11,
+       21
+      ],
+      [
+       31,
+       49
+      ],
+      [
+       60,
+       82
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

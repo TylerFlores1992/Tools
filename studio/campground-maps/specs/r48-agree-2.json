@@ -1,0 +1,110 @@
+{
+ "version": 1,
+ "about": "Round 48b part 2, agency-map agreement sweep (the 40 text-layer maps part 1 did not reach, its four trace candidates, then picture-only park maps) (owner approved, 2026-12-08; branch maps/r48-agree-2). The hidden RIDB maps whose park map was fetched in pm-ridb (specs/pm-ridb.json), Cataloochee and Schoolhouse first, then those held for lanes under trees (text-layer park maps first, so parkmap_fit.py can lay the map over the photo and lidar). A map is proposed usable only when its roads and every site agree with the agency's own campground map: same lanes and loops, each site on the lane the agency map puts it on, in the same order. Where the agency map and the lidar or photo together placed a missing or wrong road, it was traced. Proposed calls only; the owner decides.",
+ "ridbExport": "2026-12-07",
+ "on": "2026-12-08",
+ "by": "Claude (r48-agree-2)",
+ "credit": "A map called usable on agreement carries a trace with agreesWith, so its credits say 'Lanes and site order checked against <the agency's map> (approximate)' (build.mjs agreementCredit).",
+ "manifests": "Maps rebuilt here were rebuilt with rebuild-aside.mjs: the committed waves/wave-NN.json manifests are untouched; the refreshed entries are in r48-agree-2-manifest-entries.json next to this file.",
+ "results": {
+  "234542": {
+   "name": "FIDDLE CREEK",
+   "was": "hold",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map: its only lane is the parking strip along Highway 49 (the drawn lane), and it draws no lane to the sites, which sit between the strip and the river in the same order (15 west to 1 east) as RIDB's points: walked to from the strip. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/18/48/234542_e9d54109-e80f-4c1e-a7b8-3855f31e5776.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232840": {
+   "name": "Riverside (Mt. Hood National Forest, OR)",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map's lane runs straight between 7 to 14 (west) and 8 and 12 (east) to a turnaround loop by 15 and 16, while the drawn ring runs round the west side of 7 to 14 through the trees; 1 to 6 are walk-ins by the river off a path. Full canopy, nothing to retrace from.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71623_RIVX.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232847": {
+   "name": "ROARING RIVER",
+   "was": "hold",
+   "call": "usable",
+   "action": "checked over the photo, agreement trace (no new road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: the loop (on the gravel the photo shows) with 4 to 10 round its outside and 11 inside, and the lane south-east past 3, 12, 2, 13, 1 and 14 to the highway; the map puts 5 to 10 on spurs off the loop, not on lanes of their own, same order. A retrace onto the map's larger ring was tried and undone: the photo shows the gravel where the loop was drawn. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71631_ROA1.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233814": {
+   "name": "NOTREBES BEND PARK",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "Disagrees with the Corps of Engineers' map: the map's C loop (C01 to C16, a lane up the east side with spurs) and the B spine's spurs aren't drawn; only one line runs down the B side. The lidar shows the C loop at whole-map scale but not to 3 m, and the park map's labels fit at only 9 m, so a retrace wasn't safe.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73714_NOBP.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232703": {
+   "name": "SHILOH",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked over the 2025 lidar intensity, not traced",
+   "reason": "The Corps of Engineers' map puts loop E's outer road along the shore past E05 to E12 and loop C's east end past C07 to C14; neither is drawn. The 2025 lidar intensity is crisp, but along the shore it shows a 20 m wide paved band (road and lot) whose lane line can't be placed to 3 m, and E07 to E12 sit 25 to 35 m from its middle.",
+   "map": "https://cdn.recreation.gov/public/2021/06/17/19/59/232703_c79623a4-0607-4172-92af-1d7446260404.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232851": {
+   "name": "INDIAN HENRY",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Contradicts the Forest Service's map: the map's C loop is a ring past C2 to C19 just north-east of the B loop, but RIDB's C005 to C012 sit 40 to 100 m east of it and the drawn C loop sits by the river where the map has none. B loop's lanes also differ (the map has a ring with an inner lane; one line is drawn).",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71636_INDH.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10377584": {
+   "name": "Steamboat Falls Campground",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "Close to the Forest Service's map in order (1-2 and 3 west, 4 and 5 north-east, 6 and 7 east, 8 and 9 south), but the map's loop runs about 10 m north of the drawn one by 2 and 3, as the photo's gravel does, and its south side about 15 m south of the drawn one; a road the photo shows elsewhere holds it. Trace candidate: the map is near to scale (2.9 m).",
+   "map": "https://cdn.recreation.gov/public/2026/01/20/20/27/10377584_68a0ae49-4284-446e-91ad-87e7d8aa0e2e.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232596": {
+   "name": "HAWE CREEK",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Contradicts the Corps of Engineers' map, which is schematic and badly out of scale here: on the west point RIDB's 01 to 06 sit 40 to 80 m west of the map's 1 to 6 and the map has a central spine with pull-offs the drawn loop doesn't follow; on the east points the map's lanes differ from the drawn ones too.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232713": {
+   "name": "SUGAR LOAF",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Corps of Engineers' map: its B loop (a ring with a spine past B01 to B07 and a branch to B21 to B26) and C loop (a lane from the east past C01 to C15) aren't drawn, and the map is schematic here (A loop's RIDB points sit 20 to 40 m inside the map's ring), so it can't place them to 3 m; the lidar shows the bands only faintly.",
+   "map": "https://cdn.recreation.gov/public/2021/01/14/15/18/232713_8550bcd9-e7f3-4fe5-aba1-39ea559247ed.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233343": {
+   "name": "CHERRY HILL CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Partly agrees with the Forest Service's map (the outer road past 1 and 2, the lane past 3 to 13, the north loop past 14 to 18), but the map also has a middle lane past 19 to 24 and the host site, which isn't drawn, and the first look found the gravel lane past 3 to 12 east of the drawn one, which is where the map puts it: a road the photo shows elsewhere holds it.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/72374_CHCG.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "231833": {
+   "name": "SOUTH FORK (WYOMING)",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing moved",
+   "reason": "Contradicts RIDB: the Forest Service's map puts the tent sites 10 to 14 north-east across the trail bridge, reached by stairs and footpaths, while RIDB's 010 to 014 sit 60 to 150 m south in the trees. 1 to 9 and the turnaround agree with the map. Moving 10 to 14 by number is possible (approximate), but they'd still sit 40 to 80 m from a drawn road on footpaths, so it stays held: the owner's call.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf",
+   "mapRead": "2026-12-08"
+  }
+ }
+}
