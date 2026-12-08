@@ -1585,3 +1585,22 @@ page tried with its answer, and the maps worked: `studio/campground-maps/specs/r
   agency map (`agreesWith`); Yegua Creek's replace trace marks the roads it kept from OpenStreetMap
   (`kept: "osm"` on a road, trace.mjs; `keptSources` in build.mjs), so its roads credit names both.
   Not reached: 29 text-layer maps and the 249 picture-only park maps.
+
+## Finishing traces and hand jobs: round 49d (2026-12-08, branch `maps/r49-hand`, owner approved)
+Results per id: `studio/campground-maps/specs/r49-hand.json`; first looks `src/lab/camphawk/round2/maps/first-look/r49-hand.json`
+(not wired into `first-look/index.ts`); refreshed manifest entries `specs/r49-hand-manifest-entries.json` (rebuild-aside).
+- **South Fork (231833): proposed usable.** Tent sites 010-014 moved by number (owner: yes) to where the Forest Service's
+  map (`https://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf`, read 2026-12-08) puts them, across the
+  trail bridge (it shows on the photo); walk-ins by footpath (RIDB: WALK TO), approximate to about 15 m (schematic map).
+- **Winfield (232749): held, improved.** The road between the points along the causeway's bed, the lane north of 061-063
+  and the north spur, from the cached 2025 lidar; sites over 40 m from a road 69 → 50 of 79. A first reading off 10 m grids
+  put the causeway road 10-15 m off its bed: lanes on these relief grids are now checked by profiles across them.
+- **Hawe Creek (232596): held.** The Corps' map (`https://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf`, read
+  2026-12-08) shows 26 and 27 are drive-in sites (30-amp) on a lane west from the east road, not walk-ins; that lane can't be
+  placed within 3 m on the relief.
+- **Giant City (usd-il-giant-city): improved (approved map changed).** The campground road retraced on the centre of its
+  pavement in the 2025 lidar intensity (TIGER's ran along its edge, 4-9 m off); a replace trace keeping every other TIGER
+  line as drawn (`kept: "tiger"`), lane ends moved onto the new road.
+- **San Onofre Bluffs (CA): not built.** The park map (`https://www.parks.ca.gov/pages/647/files/SanOnofreBluffs_CampMap_100625_FINAL.pdf`,
+  read 2026-12-08) read: number ranges between restrooms #1-#16 in order (in the spec). Placing them is the next step.
+- **Lucerne (231907): not reached.**

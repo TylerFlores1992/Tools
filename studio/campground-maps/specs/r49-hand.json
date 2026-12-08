@@ -16,6 +16,12 @@
    "url": "https://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf",
    "read": "2026-12-08",
    "use": "checked whether 26 and 27 are walk-ins (they aren't)"
+  },
+  {
+   "name": "California State Parks' San Onofre Bluffs Campground map (2010, rev. 2024; page 2)",
+   "url": "https://www.parks.ca.gov/pages/647/files/SanOnofreBluffs_CampMap_100625_FINAL.pdf",
+   "read": "2026-12-08",
+   "use": "number ranges between restrooms, in order along the road (read; not placed yet)"
   }
  ],
  "maps": {
@@ -62,6 +68,21 @@
    "check": "Rebuilt; the road sampled across its band at 4 rows and overlaid on the intensity: on the band's centre (TIGER's line ran along its west edge for most of the way and crossed it near Beaver Lane); the lanes now end on the road instead of crossing the pavement to TIGER's line.",
    "note": "An approved map changed, so it goes back to the owner as improved. The 068-085 loop's east side (r48's lane) is unchanged; the tent area (T-01 to T-14) still has no lanes; the other areas are outside the lidar frame and unchanged.",
    "minutes": 40
+  },
+  "csp-san-onofre-bluffs": {
+   "name": "San Onofre Bluffs Campground (San Onofre SB; RC areas 674-682, 149 units + 2 group)",
+   "was": "no map (no State Parks point)",
+   "call": "not built (not reached)",
+   "parkMapOrder": "North (entrance) to south along Old Highway 101's bluff side, as the map lists them: restroom #1, #2, Trail 1, #3, Trail 2, #4, sites 1-23 (RV), #5, G1 (group), parking, Trail 3 North, sites 24-34 (RV), #6, 35-45 (RV), #7, Trail 3 South, 46-66 (tent), #8, G2 (group), #9, 67-93 (tent), #10, 94-104 (RV), Trail 4, #11, 105-119 (RV), #12, 120-124 (RV), #13, Trail 5, 125-145 (RV), #14, 146-163 (RV), #15, 164-175 (RV), #16, Trail 6, South Day-Use Area. Not to scale ('Campground is 3.5 miles long'); sanitation stations at Trail 1 and Trail 3 North.",
+   "note": "Looked at only: the map's text layer has no site numbers (the strip is drawn), so the ranges above were read off a 220 dpi render. On the NAIP overview the campground starts just south-east of the San Onofre power plant and runs about 5.6 km south-east along the old highway (well outside RC's area points, which sit by Camp Pendleton's beach camp, about 1 km north-west). Building it means finding restrooms #1-#16 on the photo (or OpenStreetMap's toilets, which would need crediting) and spreading each range's numbers between its two restrooms: positions good to the restroom spacing at best, so it would be called unsure until a person checks the stalls. Not reached this round (estimate 2 hours).",
+   "minutes": 15
+  },
+  "231907": {
+   "name": "LUCERNE CAMPGROUND",
+   "was": "hold",
+   "call": "hold (not reached)",
+   "traced": "nothing",
+   "note": "Not reached this round: Winfield, Giant City and the South Fork and Hawe Creek checks took the time. The job is unchanged from r48: a replace of six dense pull-through webs read by hand off NAIP 5 m grids, loop by loop. The session helpers written this round (scratchpad: lane tracking on lidar intensity/relief) don't apply: Lucerne has no lidar cached and r48 found the photo's colour gives no clean lanes."
   }
  }
 }
