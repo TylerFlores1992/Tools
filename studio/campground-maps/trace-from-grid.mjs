@@ -44,6 +44,19 @@ const out = {
   ...(t.sitesFrom ? { sitesFrom: t.sitesFrom } : {}),
   note: t.note ?? "",
 };
+// APPEND=1 keeps the earlier trace whole and adds this spec to it: its roads, points and site moves
+// (a site moved again takes the new place), both photo credits and both notes. Without it the spec
+// replaces the earlier trace, as it always has.
+if (process.env.APPEND && before) {
+  out.roads = [...before.roads, ...out.roads];
+  out.points = [...before.points, ...out.points];
+  const moves = new Map([...(before.sites ?? []), ...(out.sites ?? [])].map((m) => [m.name, m]));
+  if (moves.size) out.sites = [...moves.values()];
+  out.photo = [...new Set([before.photo, out.photo].flatMap((p) => (p ?? "").split("; ")).filter((p) => p && p !== "none"))].join("; ") || "none";
+  out.note = [before.note, out.note].filter(Boolean).join(" ");
+  if (before.replace) out.replace = true;
+  if (before.sitesFrom && !out.sitesFrom) out.sitesFrom = before.sitesFrom;
+}
 const problems = traceProblems(out, out.map, map.bbox);
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
 const dest = join(TRACES, `${out.map}.json`);
