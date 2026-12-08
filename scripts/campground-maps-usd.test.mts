@@ -1,15 +1,15 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { placedUnits } from "../studio/campground-maps/usd.mjs";
-import { ridbRowsOf, usdCredits } from "../studio/campground-maps/build-usd.mjs";
+import { handCredits, handUnits, ridbRowsOf, usdCredits } from "../studio/campground-maps/build-usd.mjs";
 import { loopAwareNames as loopNames } from "../studio/campground-maps/usd-names.mjs";
+import { clusterAreas, loopName, mergeWhileFits } from "../studio/campground-maps/usd-plan.mjs";
 /** The names in order, for units given as { code, loop }. */
 const loopAwareNames = (list: { code: string; loop: string }[]) => {
   const units = list.map((u, i) => ({ id: i, code: u.code }));
   const names = loopNames(units, new Map(list.map((u, i) => [i, u.loop])));
   return units.map((u) => names.get(u.id));
 };
-import { clusterAreas, loopName, mergeWhileFits } from "../studio/campground-maps/usd-plan.mjs";
 import { fitReport, fitTransform } from "../studio/campground-maps/georef.mjs";
 
 // Unit shapes as usd.mjs reads them from a UseDirect portal's grid (Missouri, Arizona, 2026-12-08).
@@ -59,6 +59,24 @@ test("the credits name the state's booking site for the sites, not Recreation.go
   const c = usdCredits("Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0). Roads: OpenStreetMap.", "Missouri State Parks", "icampmo1.usedirect.com");
   assert.equal(c, "Drawn by CampHawk. Sites: Missouri State Parks (icampmo1.usedirect.com). Roads: OpenStreetMap.");
   assert.doesNotMatch(c, /Recreation\.gov/);
+});
+
+// Hand-placed sites (Arizona, Virginia: hand/<key>.json), laid onto the units by number.
+const hand = (sites: { code: string; at: number[] }[]) => ({ key: "az-x", sites, sources: [{ name: "Arizona State Parks' X State Park map (PDF)" }, { name: "Arizona State Parks booking site, unit list" }] });
+
+test("a hand-placed number gives its unit that point; the rest stay unplaced", () => {
+  const r = handUnits([u(1, "01", [0, 0]), u(2, "02", [0, 0])], hand([{ code: "01", at: [-111.48, 33.45] }]));
+  assert.deepEqual(r.map((x: { at: number[] }) => x.at), [[-111.48, 33.45], [0, 0]]);
+  assert.deepEqual(placedUnits(r).placed.map((x: { code: string }) => x.code), ["01"]);
+});
+
+test("a hand-placed number no unit carries stops the build", () => {
+  assert.throws(() => handUnits([u(1, "01", [0, 0])], hand([{ code: "1", at: [-111.48, 33.45] }])), /no unit carries: 1/);
+});
+
+test("a hand-placed map credits the state's map for the numbers and says approximate", () => {
+  const c = handCredits("Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0). Roads: OpenStreetMap.", "Arizona State Parks", "azstateparks.com", hand([]));
+  assert.equal(c, "Drawn by CampHawk. Sites: Arizona State Parks (azstateparks.com); numbers from Arizona State Parks' X State Park map, placed by hand by CampHawk over USDA aerial photos (approximate). Roads: OpenStreetMap.");
 });
 
 // A known transform: 0.5 m a pixel, rotated 10 degrees, shifted.

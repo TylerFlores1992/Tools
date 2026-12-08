@@ -1,0 +1,2269 @@
+{
+ "version": 1,
+ "key": "az-catalina",
+ "state": "AZ",
+ "name": "Catalina State Park",
+ "place": 3,
+ "facilities": [
+  {
+   "id": 17,
+   "loop": "A Loop"
+  },
+  {
+   "id": 18,
+   "loop": "B Loop"
+  },
+  {
+   "id": 19,
+   "loop": "Ringtail Loop"
+  }
+ ],
+ "placed": "2026-12-08",
+ "by": "CampHawk (Claude session, usd-hand)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "sources": [
+  {
+   "name": "Arizona State Parks' Catalina State Park map (park map PDF, page 2, Campgrounds A & B inset)",
+   "url": "https://arizona-content.usedirect.com/storage/20260807073250cata_parkmap_2026.pdf",
+   "read": "2026-12-08",
+   "use": "which pad is which number"
+  },
+  {
+   "name": "Arizona State Parks booking site (azstateparks.com), unit list",
+   "url": "https://azrdr.usedirect.com/azrdr/rdr/search/grid",
+   "read": "2026-12-08",
+   "use": "which units exist, their type"
+  }
+ ],
+ "method": "Each number's label on the park map (its PDF text layer) was carried to the ground through a fit of the map's drawn roads onto the photo's pavement (hand/register.py), set on the nearest pad, and every one was checked over the photo; a pad the check found wrong was moved by hand (`how`).",
+ "fit": "Affine fit of the inset roads onto the photo pavement (chamfer, 5 rough control points to start): 89% of the inset road pixels within 2 m of pavement. A28: the label nearest a road was a stray 28 by the entrance; moved by hand to the north side of the pull-through eye the map draws as its circle.",
+ "frame": {
+  "bbox": [
+   -110.928235,
+   32.422347,
+   -110.920765,
+   32.428653
+  ],
+  "frame": {
+   "x": -351.3,
+   "y": -349.7,
+   "w": 702.6,
+   "h": 699.4
+  }
+ },
+ "sites": [
+  {
+   "code": "A01",
+   "facility": 17,
+   "at": [
+    -110.925085,
+    32.423972
+   ],
+   "m": [
+    -55.0,
+    169.5
+   ],
+   "how": "label",
+   "labelPx": [
+    672.4,
+    1432.0
+   ]
+  },
+  {
+   "code": "A02",
+   "facility": 17,
+   "at": [
+    -110.924271,
+    32.424179
+   ],
+   "m": [
+    21.5,
+    146.5
+   ],
+   "how": "label",
+   "labelPx": [
+    863.2,
+    1353.8
+   ]
+  },
+  {
+   "code": "A03",
+   "facility": 17,
+   "at": [
+    -110.923979,
+    32.424157
+   ],
+   "m": [
+    49.0,
+    149.0
+   ],
+   "how": "label",
+   "labelPx": [
+    926.8,
+    1373.3
+   ]
+  },
+  {
+   "code": "A04",
+   "facility": 17,
+   "at": [
+    -110.923761,
+    32.424274
+   ],
+   "m": [
+    69.5,
+    136.0
+   ],
+   "how": "label",
+   "labelPx": [
+    982.2,
+    1343.1
+   ]
+  },
+  {
+   "code": "A05",
+   "facility": 17,
+   "at": [
+    -110.923437,
+    32.424594
+   ],
+   "m": [
+    100.0,
+    100.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1066.4,
+    1256.2
+   ]
+  },
+  {
+   "code": "A06",
+   "facility": 17,
+   "at": [
+    -110.923128,
+    32.424905
+   ],
+   "m": [
+    129.0,
+    66.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1131.5,
+    1138.3
+   ]
+  },
+  {
+   "code": "A07",
+   "facility": 17,
+   "at": [
+    -110.92299,
+    32.424612
+   ],
+   "m": [
+    142.0,
+    98.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1158.2,
+    1238.3
+   ]
+  },
+  {
+   "code": "A08",
+   "facility": 17,
+   "at": [
+    -110.922698,
+    32.424689
+   ],
+   "m": [
+    169.5,
+    90.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1241.7,
+    1206.0
+   ]
+  },
+  {
+   "code": "A09",
+   "facility": 17,
+   "at": [
+    -110.9229,
+    32.424441
+   ],
+   "m": [
+    150.5,
+    117.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1161.6,
+    1283.4
+   ]
+  },
+  {
+   "code": "A10",
+   "facility": 17,
+   "at": [
+    -110.922538,
+    32.424436
+   ],
+   "m": [
+    184.5,
+    118.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1281.7,
+    1270.0
+   ]
+  },
+  {
+   "code": "A11",
+   "facility": 17,
+   "at": [
+    -110.922581,
+    32.424179
+   ],
+   "m": [
+    180.5,
+    146.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1268.3,
+    1338.0
+   ]
+  },
+  {
+   "code": "A12",
+   "facility": 17,
+   "at": [
+    -110.923027,
+    32.424134
+   ],
+   "m": [
+    138.5,
+    151.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1151.8,
+    1346.3
+   ]
+  },
+  {
+   "code": "A13",
+   "facility": 17,
+   "at": [
+    -110.922762,
+    32.423904
+   ],
+   "m": [
+    163.5,
+    177.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1228.6,
+    1427.6
+   ]
+  },
+  {
+   "code": "A14",
+   "facility": 17,
+   "at": [
+    -110.92324,
+    32.423958
+   ],
+   "m": [
+    118.5,
+    171.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1105.9,
+    1393.8
+   ]
+  },
+  {
+   "code": "A15",
+   "facility": 17,
+   "at": [
+    -110.922932,
+    32.4238
+   ],
+   "m": [
+    147.5,
+    188.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1189.1,
+    1462.5
+   ]
+  },
+  {
+   "code": "A16",
+   "facility": 17,
+   "at": [
+    -110.923203,
+    32.423616
+   ],
+   "m": [
+    122.0,
+    209.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1134.5,
+    1520.6
+   ]
+  },
+  {
+   "code": "A17",
+   "facility": 17,
+   "at": [
+    -110.92374,
+    32.423557
+   ],
+   "m": [
+    71.5,
+    215.5
+   ],
+   "how": "label",
+   "labelPx": [
+    991.7,
+    1543.1
+   ]
+  },
+  {
+   "code": "A18",
+   "facility": 17,
+   "at": [
+    -110.923766,
+    32.423782
+   ],
+   "m": [
+    69.0,
+    190.5
+   ],
+   "how": "label",
+   "labelPx": [
+    978.2,
+    1459.0
+   ]
+  },
+  {
+   "code": "A19",
+   "facility": 17,
+   "at": [
+    -110.923974,
+    32.423444
+   ],
+   "m": [
+    49.5,
+    228.0
+   ],
+   "how": "label",
+   "labelPx": [
+    933.6,
+    1576.3
+   ]
+  },
+  {
+   "code": "A20",
+   "facility": 17,
+   "at": [
+    -110.924064,
+    32.423823
+   ],
+   "m": [
+    41.0,
+    186.0
+   ],
+   "how": "label",
+   "labelPx": [
+    930.3,
+    1426.1
+   ]
+  },
+  {
+   "code": "A21",
+   "facility": 17,
+   "at": [
+    -110.924412,
+    32.423495
+   ],
+   "m": [
+    8.3,
+    222.4
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    832.8,
+    1559.3
+   ]
+  },
+  {
+   "code": "A22",
+   "facility": 17,
+   "at": [
+    -110.924325,
+    32.4238
+   ],
+   "m": [
+    16.5,
+    188.5
+   ],
+   "how": "label",
+   "labelPx": [
+    850.4,
+    1451.9
+   ]
+  },
+  {
+   "code": "A23",
+   "facility": 17,
+   "at": [
+    -110.924659,
+    32.42371
+   ],
+   "m": [
+    -15.0,
+    198.5
+   ],
+   "how": "label",
+   "labelPx": [
+    755.6,
+    1501.1
+   ]
+  },
+  {
+   "code": "A24",
+   "facility": 17,
+   "at": [
+    -110.924553,
+    32.424048
+   ],
+   "m": [
+    -5.0,
+    161.0
+   ],
+   "how": "label",
+   "labelPx": [
+    819.0,
+    1392.9
+   ]
+  },
+  {
+   "code": "A25",
+   "facility": 17,
+   "at": [
+    -110.924824,
+    32.4239
+   ],
+   "m": [
+    -30.5,
+    177.5
+   ],
+   "how": "label",
+   "labelPx": [
+    724.5,
+    1452.1
+   ]
+  },
+  {
+   "code": "A26",
+   "facility": 17,
+   "at": [
+    -110.924059,
+    32.42445
+   ],
+   "m": [
+    41.5,
+    116.5
+   ],
+   "how": "label",
+   "labelPx": [
+    913.4,
+    1277.1
+   ]
+  },
+  {
+   "code": "A27",
+   "facility": 17,
+   "at": [
+    -110.923931,
+    32.424585
+   ],
+   "m": [
+    53.5,
+    101.5
+   ],
+   "how": "label",
+   "labelPx": [
+    921.5,
+    1237.8
+   ]
+  },
+  {
+   "code": "A28",
+   "facility": 17,
+   "at": [
+    -110.923556,
+    32.424772
+   ],
+   "m": [
+    88.8,
+    80.7
+   ],
+   "how": "moved by hand to the pad the photo shows",
+   "labelPx": [
+    580.3,
+    1362.1
+   ]
+  },
+  {
+   "code": "A29",
+   "facility": 17,
+   "at": [
+    -110.923373,
+    32.424964
+   ],
+   "m": [
+    106.0,
+    59.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1047.4,
+    1135.5
+   ]
+  },
+  {
+   "code": "A30",
+   "facility": 17,
+   "at": [
+    -110.923447,
+    32.425239
+   ],
+   "m": [
+    99.0,
+    29.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1049.4,
+    1061.5
+   ]
+  },
+  {
+   "code": "A31",
+   "facility": 17,
+   "at": [
+    -110.923251,
+    32.425464
+   ],
+   "m": [
+    117.5,
+    4.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1108.7,
+    985.8
+   ]
+  },
+  {
+   "code": "A32",
+   "facility": 17,
+   "at": [
+    -110.923458,
+    32.425626
+   ],
+   "m": [
+    98.0,
+    -14.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1054.6,
+    937.6
+   ]
+  },
+  {
+   "code": "A33",
+   "facility": 17,
+   "at": [
+    -110.923766,
+    32.425495
+   ],
+   "m": [
+    69.0,
+    0.5
+   ],
+   "how": "label",
+   "labelPx": [
+    984.2,
+    970.6
+   ]
+  },
+  {
+   "code": "A34",
+   "facility": 17,
+   "at": [
+    -110.923761,
+    32.425153
+   ],
+   "m": [
+    69.5,
+    38.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1007.6,
+    1101.2
+   ]
+  },
+  {
+   "code": "A35",
+   "facility": 17,
+   "at": [
+    -110.924016,
+    32.425446
+   ],
+   "m": [
+    45.5,
+    6.0
+   ],
+   "how": "label",
+   "labelPx": [
+    922.7,
+    988.2
+   ]
+  },
+  {
+   "code": "A36",
+   "facility": 17,
+   "at": [
+    -110.923991,
+    32.425035
+   ],
+   "m": [
+    47.9,
+    51.6
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    952.1,
+    1134.6
+   ]
+  },
+  {
+   "code": "A37",
+   "facility": 17,
+   "at": [
+    -110.92425,
+    32.425333
+   ],
+   "m": [
+    23.5,
+    18.5
+   ],
+   "how": "label",
+   "labelPx": [
+    872.6,
+    1023.7
+   ]
+  },
+  {
+   "code": "A38",
+   "facility": 17,
+   "at": [
+    -110.924282,
+    32.425054
+   ],
+   "m": [
+    20.5,
+    49.5
+   ],
+   "how": "label",
+   "labelPx": [
+    879.5,
+    1144.0
+   ]
+  },
+  {
+   "code": "A39",
+   "facility": 17,
+   "at": [
+    -110.924596,
+    32.425338
+   ],
+   "m": [
+    -9.0,
+    18.0
+   ],
+   "how": "label",
+   "labelPx": [
+    798.2,
+    1018.3
+   ]
+  },
+  {
+   "code": "A40",
+   "facility": 17,
+   "at": [
+    -110.924537,
+    32.42495
+   ],
+   "m": [
+    -3.5,
+    61.0
+   ],
+   "how": "label",
+   "labelPx": [
+    816.9,
+    1160.9
+   ]
+  },
+  {
+   "code": "A41",
+   "facility": 17,
+   "at": [
+    -110.924925,
+    32.425302
+   ],
+   "m": [
+    -40.0,
+    22.0
+   ],
+   "how": "label",
+   "labelPx": [
+    734.6,
+    1039.8
+   ]
+  },
+  {
+   "code": "A42",
+   "facility": 17,
+   "at": [
+    -110.924925,
+    32.424938
+   ],
+   "m": [
+    -40.0,
+    62.3
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    723.4,
+    1156.8
+   ]
+  },
+  {
+   "code": "A43",
+   "facility": 17,
+   "at": [
+    -110.925117,
+    32.425198
+   ],
+   "m": [
+    -58.0,
+    33.5
+   ],
+   "how": "label",
+   "labelPx": [
+    638.3,
+    1068.0
+   ]
+  },
+  {
+   "code": "A44",
+   "facility": 17,
+   "at": [
+    -110.925164,
+    32.424698
+   ],
+   "m": [
+    -62.5,
+    89.0
+   ],
+   "how": "label",
+   "labelPx": [
+    673.1,
+    1215.0
+   ]
+  },
+  {
+   "code": "A45",
+   "facility": 17,
+   "at": [
+    -110.925335,
+    32.424973
+   ],
+   "m": [
+    -78.5,
+    58.5
+   ],
+   "how": "label",
+   "labelPx": [
+    611.2,
+    1114.6
+   ]
+  },
+  {
+   "code": "A46",
+   "facility": 17,
+   "at": [
+    -110.925457,
+    32.424698
+   ],
+   "m": [
+    -90.0,
+    89.0
+   ],
+   "how": "label",
+   "labelPx": [
+    574.8,
+    1186.1
+   ]
+  },
+  {
+   "code": "A47",
+   "facility": 17,
+   "at": [
+    -110.925228,
+    32.424477
+   ],
+   "m": [
+    -68.5,
+    113.5
+   ],
+   "how": "label",
+   "labelPx": [
+    642.5,
+    1254.3
+   ]
+  },
+  {
+   "code": "A48",
+   "facility": 17,
+   "at": [
+    -110.925473,
+    32.424332
+   ],
+   "m": [
+    -91.5,
+    129.5
+   ],
+   "how": "label",
+   "labelPx": [
+    557.1,
+    1311.6
+   ]
+  },
+  {
+   "code": "A49",
+   "facility": 17,
+   "at": [
+    -110.924994,
+    32.424391
+   ],
+   "m": [
+    -46.5,
+    123.0
+   ],
+   "how": "label",
+   "labelPx": [
+    683.1,
+    1280.3
+   ]
+  },
+  {
+   "code": "B01",
+   "facility": 18,
+   "at": [
+    -110.925893,
+    32.425266
+   ],
+   "m": [
+    -131.0,
+    26.0
+   ],
+   "how": "label",
+   "labelPx": [
+    472.0,
+    1069.6
+   ]
+  },
+  {
+   "code": "B02",
+   "facility": 18,
+   "at": [
+    -110.925541,
+    32.425376
+   ],
+   "m": [
+    -97.9,
+    13.8
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    556.8,
+    1046.2
+   ]
+  },
+  {
+   "code": "B03",
+   "facility": 18,
+   "at": [
+    -110.925287,
+    32.42545
+   ],
+   "m": [
+    -74.0,
+    5.5
+   ],
+   "how": "label",
+   "labelPx": [
+    618.5,
+    1026.9
+   ]
+  },
+  {
+   "code": "B04",
+   "facility": 18,
+   "at": [
+    -110.925023,
+    32.425492
+   ],
+   "m": [
+    -49.2,
+    0.9
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    674.2,
+    1009.5
+   ]
+  },
+  {
+   "code": "B05",
+   "facility": 18,
+   "at": [
+    -110.924819,
+    32.425545
+   ],
+   "m": [
+    -30.0,
+    -5.0
+   ],
+   "how": "label",
+   "labelPx": [
+    727.6,
+    995.6
+   ]
+  },
+  {
+   "code": "B06",
+   "facility": 18,
+   "at": [
+    -110.924521,
+    32.425626
+   ],
+   "m": [
+    -2.0,
+    -14.0
+   ],
+   "how": "label",
+   "labelPx": [
+    800.3,
+    975.5
+   ]
+  },
+  {
+   "code": "B07",
+   "facility": 18,
+   "at": [
+    -110.924277,
+    32.425685
+   ],
+   "m": [
+    21.0,
+    -20.5
+   ],
+   "how": "label",
+   "labelPx": [
+    855.7,
+    962.8
+   ]
+  },
+  {
+   "code": "B08",
+   "facility": 18,
+   "at": [
+    -110.923995,
+    32.425748
+   ],
+   "m": [
+    47.5,
+    -27.5
+   ],
+   "how": "label",
+   "labelPx": [
+    920.5,
+    941.5
+   ]
+  },
+  {
+   "code": "B09",
+   "facility": 18,
+   "at": [
+    -110.923745,
+    32.425798
+   ],
+   "m": [
+    71.0,
+    -33.0
+   ],
+   "how": "label",
+   "labelPx": [
+    981.0,
+    920.9
+   ]
+  },
+  {
+   "code": "B10",
+   "facility": 18,
+   "at": [
+    -110.923463,
+    32.425933
+   ],
+   "m": [
+    97.5,
+    -48.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1048.2,
+    893.3
+   ]
+  },
+  {
+   "code": "B11",
+   "facility": 18,
+   "at": [
+    -110.923245,
+    32.426068
+   ],
+   "m": [
+    118.0,
+    -63.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1108.9,
+    860.0
+   ]
+  },
+  {
+   "code": "B12",
+   "facility": 18,
+   "at": [
+    -110.923081,
+    32.426248
+   ],
+   "m": [
+    133.5,
+    -83.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1158.9,
+    792.1
+   ]
+  },
+  {
+   "code": "B13",
+   "facility": 18,
+   "at": [
+    -110.923554,
+    32.426257
+   ],
+   "m": [
+    89.0,
+    -84.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1027.4,
+    786.0
+   ]
+  },
+  {
+   "code": "B14",
+   "facility": 18,
+   "at": [
+    -110.924006,
+    32.426068
+   ],
+   "m": [
+    46.5,
+    -63.0
+   ],
+   "how": "label",
+   "labelPx": [
+    926.1,
+    839.1
+   ]
+  },
+  {
+   "code": "B15",
+   "facility": 18,
+   "at": [
+    -110.924282,
+    32.425996
+   ],
+   "m": [
+    20.5,
+    -55.0
+   ],
+   "how": "label",
+   "labelPx": [
+    860.5,
+    857.3
+   ]
+  },
+  {
+   "code": "B16",
+   "facility": 18,
+   "at": [
+    -110.924601,
+    32.425951
+   ],
+   "m": [
+    -9.5,
+    -50.0
+   ],
+   "how": "label",
+   "labelPx": [
+    786.6,
+    876.1
+   ]
+  },
+  {
+   "code": "B17",
+   "facility": 18,
+   "at": [
+    -110.924808,
+    32.425874
+   ],
+   "m": [
+    -29.0,
+    -41.5
+   ],
+   "how": "label",
+   "labelPx": [
+    735.5,
+    892.0
+   ]
+  },
+  {
+   "code": "B18",
+   "facility": 18,
+   "at": [
+    -110.925101,
+    32.425816
+   ],
+   "m": [
+    -56.5,
+    -35.0
+   ],
+   "how": "label",
+   "labelPx": [
+    669.1,
+    907.5
+   ]
+  },
+  {
+   "code": "B19",
+   "facility": 18,
+   "at": [
+    -110.925377,
+    32.425752
+   ],
+   "m": [
+    -82.5,
+    -28.0
+   ],
+   "how": "label",
+   "labelPx": [
+    609.4,
+    923.7
+   ]
+  },
+  {
+   "code": "B20",
+   "facility": 18,
+   "at": [
+    -110.925558,
+    32.425685
+   ],
+   "m": [
+    -99.5,
+    -20.5
+   ],
+   "how": "label",
+   "labelPx": [
+    555.1,
+    938.7
+   ]
+  },
+  {
+   "code": "B21",
+   "facility": 18,
+   "at": [
+    -110.925632,
+    32.425919
+   ],
+   "m": [
+    -106.5,
+    -46.5
+   ],
+   "how": "label",
+   "labelPx": [
+    543.4,
+    878.2
+   ]
+  },
+  {
+   "code": "B22",
+   "facility": 18,
+   "at": [
+    -110.925372,
+    32.425982
+   ],
+   "m": [
+    -82.0,
+    -53.5
+   ],
+   "how": "label",
+   "labelPx": [
+    605.7,
+    861.6
+   ]
+  },
+  {
+   "code": "B23",
+   "facility": 18,
+   "at": [
+    -110.925111,
+    32.426041
+   ],
+   "m": [
+    -57.5,
+    -60.0
+   ],
+   "how": "label",
+   "labelPx": [
+    665.8,
+    845.4
+   ]
+  },
+  {
+   "code": "B24",
+   "facility": 18,
+   "at": [
+    -110.92475,
+    32.426131
+   ],
+   "m": [
+    -23.5,
+    -70.0
+   ],
+   "how": "label",
+   "labelPx": [
+    747.1,
+    824.2
+   ]
+  },
+  {
+   "code": "B25",
+   "facility": 18,
+   "at": [
+    -110.924516,
+    32.426167
+   ],
+   "m": [
+    -1.5,
+    -74.0
+   ],
+   "how": "label",
+   "labelPx": [
+    805.4,
+    809.3
+   ]
+  },
+  {
+   "code": "B26",
+   "facility": 18,
+   "at": [
+    -110.924059,
+    32.426293
+   ],
+   "m": [
+    41.5,
+    -88.0
+   ],
+   "how": "label",
+   "labelPx": [
+    921.2,
+    776.9
+   ]
+  },
+  {
+   "code": "B27",
+   "facility": 18,
+   "at": [
+    -110.924011,
+    32.426591
+   ],
+   "m": [
+    46.0,
+    -121.0
+   ],
+   "how": "label",
+   "labelPx": [
+    920.6,
+    694.5
+   ]
+  },
+  {
+   "code": "B28",
+   "facility": 18,
+   "at": [
+    -110.924314,
+    32.42655
+   ],
+   "m": [
+    17.5,
+    -116.5
+   ],
+   "how": "label",
+   "labelPx": [
+    856.7,
+    706.9
+   ]
+  },
+  {
+   "code": "B29",
+   "facility": 18,
+   "at": [
+    -110.924473,
+    32.426465
+   ],
+   "m": [
+    2.5,
+    -107.0
+   ],
+   "how": "label",
+   "labelPx": [
+    813.5,
+    726.4
+   ]
+  },
+  {
+   "code": "B30",
+   "facility": 18,
+   "at": [
+    -110.924628,
+    32.426388
+   ],
+   "m": [
+    -12.0,
+    -98.5
+   ],
+   "how": "label",
+   "labelPx": [
+    769.2,
+    751.3
+   ]
+  },
+  {
+   "code": "B32",
+   "facility": 18,
+   "at": [
+    -110.925218,
+    32.426239
+   ],
+   "m": [
+    -67.5,
+    -82.0
+   ],
+   "how": "label",
+   "labelPx": [
+    641.3,
+    789.2
+   ]
+  },
+  {
+   "code": "B33",
+   "facility": 18,
+   "at": [
+    -110.925584,
+    32.426221
+   ],
+   "m": [
+    -102.0,
+    -80.0
+   ],
+   "how": "label",
+   "labelPx": [
+    532.9,
+    781.8
+   ]
+  },
+  {
+   "code": "B34",
+   "facility": 18,
+   "at": [
+    -110.92593,
+    32.42614
+   ],
+   "m": [
+    -134.5,
+    -71.0
+   ],
+   "how": "label",
+   "labelPx": [
+    464.5,
+    794.4
+   ]
+  },
+  {
+   "code": "B35",
+   "facility": 18,
+   "at": [
+    -110.926121,
+    32.426091
+   ],
+   "m": [
+    -152.5,
+    -65.5
+   ],
+   "how": "label",
+   "labelPx": [
+    408.7,
+    819.1
+   ]
+  },
+  {
+   "code": "B36",
+   "facility": 18,
+   "at": [
+    -110.926244,
+    32.426609
+   ],
+   "m": [
+    -164.0,
+    -123.0
+   ],
+   "how": "label",
+   "labelPx": [
+    410.2,
+    700.8
+   ]
+  },
+  {
+   "code": "B37",
+   "facility": 18,
+   "at": [
+    -110.926004,
+    32.426654
+   ],
+   "m": [
+    -141.5,
+    -128.0
+   ],
+   "how": "label",
+   "labelPx": [
+    471.3,
+    699.9
+   ]
+  },
+  {
+   "code": "B38",
+   "facility": 18,
+   "at": [
+    -110.925739,
+    32.426717
+   ],
+   "m": [
+    -116.5,
+    -135.0
+   ],
+   "how": "label",
+   "labelPx": [
+    536.3,
+    681.6
+   ]
+  },
+  {
+   "code": "B39",
+   "facility": 18,
+   "at": [
+    -110.925483,
+    32.426762
+   ],
+   "m": [
+    -92.5,
+    -140.0
+   ],
+   "how": "label",
+   "labelPx": [
+    598.0,
+    666.5
+   ]
+  },
+  {
+   "code": "B40",
+   "facility": 18,
+   "at": [
+    -110.925212,
+    32.426812
+   ],
+   "m": [
+    -67.0,
+    -145.5
+   ],
+   "how": "label",
+   "labelPx": [
+    659.4,
+    648.6
+   ]
+  },
+  {
+   "code": "B41",
+   "facility": 18,
+   "at": [
+    -110.924915,
+    32.426857
+   ],
+   "m": [
+    -39.0,
+    -150.5
+   ],
+   "how": "label",
+   "labelPx": [
+    729.9,
+    630.0
+   ]
+  },
+  {
+   "code": "B42",
+   "facility": 18,
+   "at": [
+    -110.924341,
+    32.426961
+   ],
+   "m": [
+    15.0,
+    -162.0
+   ],
+   "how": "label",
+   "labelPx": [
+    865.1,
+    607.2
+   ]
+  },
+  {
+   "code": "B43",
+   "facility": 18,
+   "at": [
+    -110.92399,
+    32.426988
+   ],
+   "m": [
+    48.0,
+    -165.0
+   ],
+   "how": "label",
+   "labelPx": [
+    933.2,
+    596.2
+   ]
+  },
+  {
+   "code": "B44",
+   "facility": 18,
+   "at": [
+    -110.923772,
+    32.427055
+   ],
+   "m": [
+    68.5,
+    -172.5
+   ],
+   "how": "label",
+   "labelPx": [
+    990.8,
+    582.7
+   ]
+  },
+  {
+   "code": "B45",
+   "facility": 18,
+   "at": [
+    -110.923224,
+    32.426695
+   ],
+   "m": [
+    120.0,
+    -132.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1118.8,
+    673.5
+   ]
+  },
+  {
+   "code": "B46",
+   "facility": 18,
+   "at": [
+    -110.923288,
+    32.426965
+   ],
+   "m": [
+    114.0,
+    -162.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1105.8,
+    609.8
+   ]
+  },
+  {
+   "code": "B47",
+   "facility": 18,
+   "at": [
+    -110.92333,
+    32.427227
+   ],
+   "m": [
+    110.0,
+    -191.5
+   ],
+   "how": "label",
+   "labelPx": [
+    1099.7,
+    530.0
+   ]
+  },
+  {
+   "code": "B48",
+   "facility": 18,
+   "at": [
+    -110.92366,
+    32.427718
+   ],
+   "m": [
+    79.0,
+    -246.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1027.1,
+    379.4
+   ]
+  },
+  {
+   "code": "B49",
+   "facility": 18,
+   "at": [
+    -110.923958,
+    32.427321
+   ],
+   "m": [
+    51.0,
+    -202.0
+   ],
+   "how": "label",
+   "labelPx": [
+    925.0,
+    499.6
+   ]
+  },
+  {
+   "code": "B50",
+   "facility": 18,
+   "at": [
+    -110.924351,
+    32.427276
+   ],
+   "m": [
+    14.0,
+    -197.0
+   ],
+   "how": "label",
+   "labelPx": [
+    845.3,
+    512.8
+   ]
+  },
+  {
+   "code": "B51",
+   "facility": 18,
+   "at": [
+    -110.924574,
+    32.427222
+   ],
+   "m": [
+    -7.0,
+    -191.0
+   ],
+   "how": "label",
+   "labelPx": [
+    789.5,
+    525.4
+   ]
+  },
+  {
+   "code": "B52",
+   "facility": 18,
+   "at": [
+    -110.924861,
+    32.427168
+   ],
+   "m": [
+    -34.0,
+    -185.0
+   ],
+   "how": "label",
+   "labelPx": [
+    725.0,
+    538.5
+   ]
+  },
+  {
+   "code": "B53",
+   "facility": 18,
+   "at": [
+    -110.925069,
+    32.427136
+   ],
+   "m": [
+    -53.5,
+    -181.5
+   ],
+   "how": "label",
+   "labelPx": [
+    676.1,
+    546.8
+   ]
+  },
+  {
+   "code": "B54",
+   "facility": 18,
+   "at": [
+    -110.925409,
+    32.427078
+   ],
+   "m": [
+    -85.5,
+    -175.0
+   ],
+   "how": "label",
+   "labelPx": [
+    597.1,
+    562.9
+   ]
+  },
+  {
+   "code": "B55",
+   "facility": 18,
+   "at": [
+    -110.925643,
+    32.42706
+   ],
+   "m": [
+    -107.5,
+    -173.0
+   ],
+   "how": "label",
+   "labelPx": [
+    543.7,
+    568.9
+   ]
+  },
+  {
+   "code": "B56",
+   "facility": 18,
+   "at": [
+    -110.925861,
+    32.42697
+   ],
+   "m": [
+    -128.0,
+    -163.0
+   ],
+   "how": "label",
+   "labelPx": [
+    492.0,
+    581.4
+   ]
+  },
+  {
+   "code": "B57",
+   "facility": 18,
+   "at": [
+    -110.926159,
+    32.426952
+   ],
+   "m": [
+    -156.0,
+    -161.0
+   ],
+   "how": "label",
+   "labelPx": [
+    423.4,
+    594.9
+   ]
+  },
+  {
+   "code": "B58",
+   "facility": 18,
+   "at": [
+    -110.926435,
+    32.426879
+   ],
+   "m": [
+    -182.0,
+    -153.0
+   ],
+   "how": "label",
+   "labelPx": [
+    359.0,
+    606.0
+   ]
+  },
+  {
+   "code": "B59",
+   "facility": 18,
+   "at": [
+    -110.926568,
+    32.427123
+   ],
+   "m": [
+    -194.5,
+    -180.0
+   ],
+   "how": "label",
+   "labelPx": [
+    327.7,
+    554.1
+   ]
+  },
+  {
+   "code": "B60",
+   "facility": 18,
+   "at": [
+    -110.926265,
+    32.427145
+   ],
+   "m": [
+    -166.0,
+    -182.5
+   ],
+   "how": "label",
+   "labelPx": [
+    390.3,
+    543.9
+   ]
+  },
+  {
+   "code": "B61",
+   "facility": 18,
+   "at": [
+    -110.926058,
+    32.427191
+   ],
+   "m": [
+    -146.5,
+    -187.5
+   ],
+   "how": "label",
+   "labelPx": [
+    445.0,
+    532.7
+   ]
+  },
+  {
+   "code": "B62",
+   "facility": 18,
+   "at": [
+    -110.925781,
+    32.42724
+   ],
+   "m": [
+    -120.5,
+    -193.0
+   ],
+   "how": "label",
+   "labelPx": [
+    511.2,
+    517.6
+   ]
+  },
+  {
+   "code": "B63",
+   "facility": 18,
+   "at": [
+    -110.925462,
+    32.42729
+   ],
+   "m": [
+    -90.5,
+    -198.5
+   ],
+   "how": "label",
+   "labelPx": [
+    581.8,
+    506.0
+   ]
+  },
+  {
+   "code": "B64",
+   "facility": 18,
+   "at": [
+    -110.925149,
+    32.427357
+   ],
+   "m": [
+    -61.0,
+    -206.0
+   ],
+   "how": "label",
+   "labelPx": [
+    660.2,
+    489.5
+   ]
+  },
+  {
+   "code": "B65",
+   "facility": 18,
+   "at": [
+    -110.924659,
+    32.427434
+   ],
+   "m": [
+    -15.0,
+    -214.5
+   ],
+   "how": "label",
+   "labelPx": [
+    776.6,
+    467.2
+   ]
+  },
+  {
+   "code": "B66",
+   "facility": 18,
+   "at": [
+    -110.924293,
+    32.427461
+   ],
+   "m": [
+    19.5,
+    -217.5
+   ],
+   "how": "label",
+   "labelPx": [
+    846.9,
+    452.2
+   ]
+  },
+  {
+   "code": "B67",
+   "facility": 18,
+   "at": [
+    -110.924059,
+    32.427515
+   ],
+   "m": [
+    41.5,
+    -223.5
+   ],
+   "how": "label",
+   "labelPx": [
+    909.1,
+    442.4
+   ]
+  },
+  {
+   "code": "B68",
+   "facility": 18,
+   "at": [
+    -110.924224,
+    32.427808
+   ],
+   "m": [
+    26.0,
+    -256.0
+   ],
+   "how": "label",
+   "labelPx": [
+    879.6,
+    343.5
+   ]
+  },
+  {
+   "code": "B69",
+   "facility": 18,
+   "at": [
+    -110.924468,
+    32.427763
+   ],
+   "m": [
+    3.0,
+    -251.0
+   ],
+   "how": "label",
+   "labelPx": [
+    821.0,
+    355.9
+   ]
+  },
+  {
+   "code": "B70",
+   "facility": 18,
+   "at": [
+    -110.924948,
+    32.427716
+   ],
+   "m": [
+    -42.1,
+    -245.8
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    709.2,
+    374.4
+   ]
+  },
+  {
+   "code": "B71",
+   "facility": 18,
+   "at": [
+    -110.925404,
+    32.427601
+   ],
+   "m": [
+    -85.0,
+    -233.0
+   ],
+   "how": "label",
+   "labelPx": [
+    601.0,
+    407.4
+   ]
+  },
+  {
+   "code": "B72",
+   "facility": 18,
+   "at": [
+    -110.925696,
+    32.427529
+   ],
+   "m": [
+    -112.5,
+    -225.0
+   ],
+   "how": "label",
+   "labelPx": [
+    537.6,
+    419.6
+   ]
+  },
+  {
+   "code": "B73",
+   "facility": 18,
+   "at": [
+    -110.925962,
+    32.427556
+   ],
+   "m": [
+    -137.5,
+    -228.0
+   ],
+   "how": "label",
+   "labelPx": [
+    483.6,
+    420.9
+   ]
+  },
+  {
+   "code": "B74",
+   "facility": 18,
+   "at": [
+    -110.926196,
+    32.427479
+   ],
+   "m": [
+    -159.5,
+    -219.5
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    423.3,
+    435.6
+   ]
+  },
+  {
+   "code": "B75",
+   "facility": 18,
+   "at": [
+    -110.926435,
+    32.427452
+   ],
+   "m": [
+    -182.0,
+    -216.5
+   ],
+   "how": "label",
+   "labelPx": [
+    362.1,
+    447.4
+   ]
+  }
+ ],
+ "left": [
+  {
+   "code": "01",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "02",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "03",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "04",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "05",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "06",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "07",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "08",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "09",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "10",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "11",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "12",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "13",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "14",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "15",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "16",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "17",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "18",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "19",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "20",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "21",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "22",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "23",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "24",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "25",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "26",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "27",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "28",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "29",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  },
+  {
+   "code": "30",
+   "why": "Ringtail Loop (overflow) is one bare dirt lot: the park map draws its 30 stalls schematically, and the photo shows no stall markings to tell them apart"
+  }
+ ]
+}

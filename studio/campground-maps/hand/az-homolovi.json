@@ -1,0 +1,878 @@
+{
+ "version": 1,
+ "key": "az-homolovi",
+ "state": "AZ",
+ "name": "Homolovi State Park",
+ "place": 9,
+ "facilities": [
+  {
+   "id": 46,
+   "loop": "East Loop"
+  },
+  {
+   "id": 48,
+   "loop": "West Loop"
+  }
+ ],
+ "placed": "2026-12-08",
+ "by": "CampHawk (Claude session, usd-hand)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "sources": [
+  {
+   "name": "Arizona State Parks' Homolovi State Park map (park map PDF, August 2023, page 2, Campground inset)",
+   "url": "https://arizona-content.usedirect.com/storage/HORU_Park%20Map_8-2023.pdf",
+   "read": "2026-12-08",
+   "use": "which pad is which number"
+  },
+  {
+   "name": "Arizona State Parks booking site (azstateparks.com), unit list",
+   "url": "https://azrdr.usedirect.com/azrdr/rdr/search/grid",
+   "read": "2026-12-08",
+   "use": "which units exist, their type"
+  }
+ ],
+ "method": "Each number's label on the park map (its PDF text layer) was carried to the ground through a fit of the map's drawn roads onto the photo's pavement (hand/register.py), set on the nearest pad, and every one was checked over the photo; a pad the check found wrong was moved by hand (`how`).",
+ "fit": "The inset is to scale: an affine fit of its roads onto the photo asphalt put 90% of road pixels within 2 m. Every number checked over the photo; 46 and 48 (labels not read from the PDF text) placed by hand on the two north spurs between 44 and 49.",
+ "frame": {
+  "bbox": [
+   -110.652641,
+   35.028838,
+   -110.647359,
+   35.033162
+  ],
+  "frame": {
+   "x": -241,
+   "y": -239.9,
+   "w": 482,
+   "h": 479.8
+  }
+ },
+ "sites": [
+  {
+   "code": "04",
+   "facility": 46,
+   "at": [
+    -110.648838,
+    35.031317
+   ],
+   "m": [
+    106.0,
+    -35.2
+   ],
+   "how": "label",
+   "labelPx": [
+    1711.8,
+    2485.0
+   ]
+  },
+  {
+   "code": "05",
+   "facility": 46,
+   "at": [
+    -110.649373,
+    35.031303
+   ],
+   "m": [
+    57.2,
+    -33.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1721.1,
+    2607.9
+   ]
+  },
+  {
+   "code": "33",
+   "facility": 46,
+   "at": [
+    -110.648917,
+    35.030968
+   ],
+   "m": [
+    98.8,
+    3.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1873.3,
+    2489.4
+   ]
+  },
+  {
+   "code": "34",
+   "facility": 46,
+   "at": [
+    -110.648575,
+    35.031058
+   ],
+   "m": [
+    130.0,
+    -6.4
+   ],
+   "how": "label",
+   "labelPx": [
+    1847.2,
+    2436.7
+   ]
+  },
+  {
+   "code": "35",
+   "facility": 46,
+   "at": [
+    -110.648102,
+    35.031234
+   ],
+   "m": [
+    173.2,
+    -26.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1793.8,
+    2312.5
+   ]
+  },
+  {
+   "code": "36",
+   "facility": 46,
+   "at": [
+    -110.647804,
+    35.031245
+   ],
+   "m": [
+    200.4,
+    -27.2
+   ],
+   "how": "label",
+   "labelPx": [
+    1788.5,
+    2245.8
+   ]
+  },
+  {
+   "code": "37",
+   "facility": 46,
+   "at": [
+    -110.649623,
+    35.031418
+   ],
+   "m": [
+    34.4,
+    -46.4
+   ],
+   "how": "label",
+   "labelPx": [
+    1701.1,
+    2645.6
+   ]
+  },
+  {
+   "code": "38",
+   "facility": 46,
+   "at": [
+    -110.650127,
+    35.031681
+   ],
+   "m": [
+    -11.6,
+    -75.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1656.3,
+    2821.9
+   ]
+  },
+  {
+   "code": "39",
+   "facility": 46,
+   "at": [
+    -110.649812,
+    35.031613
+   ],
+   "m": [
+    17.2,
+    -68.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1679.0,
+    2714.4
+   ]
+  },
+  {
+   "code": "40",
+   "facility": 46,
+   "at": [
+    -110.65,
+    35.031999
+   ],
+   "m": [
+    0.0,
+    -110.8
+   ],
+   "how": "label",
+   "labelPx": [
+    1532.2,
+    2800.5
+   ]
+  },
+  {
+   "code": "41",
+   "facility": 46,
+   "at": [
+    -110.649746,
+    35.031854
+   ],
+   "m": [
+    23.2,
+    -94.8
+   ],
+   "how": "label",
+   "labelPx": [
+    1605.6,
+    2710.3
+   ]
+  },
+  {
+   "code": "42",
+   "facility": 46,
+   "at": [
+    -110.649702,
+    35.032186
+   ],
+   "m": [
+    27.2,
+    -131.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1466.8,
+    2729.7
+   ]
+  },
+  {
+   "code": "43",
+   "facility": 46,
+   "at": [
+    -110.649395,
+    35.032027
+   ],
+   "m": [
+    55.2,
+    -114.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1555.5,
+    2622.8
+   ]
+  },
+  {
+   "code": "44",
+   "facility": 46,
+   "at": [
+    -110.649307,
+    35.032298
+   ],
+   "m": [
+    63.2,
+    -144.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1438.0,
+    2627.5
+   ]
+  },
+  {
+   "code": "45",
+   "facility": 46,
+   "at": [
+    -110.649064,
+    35.032025
+   ],
+   "m": [
+    85.4,
+    -113.7
+   ],
+   "how": "label (not on pavement)",
+   "labelPx": [
+    1560.2,
+    2558.0
+   ]
+  },
+  {
+   "code": "46",
+   "facility": 46,
+   "at": [
+    -110.648979,
+    35.032327
+   ],
+   "m": [
+    93.2,
+    -147.3
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "47",
+   "facility": 46,
+   "at": [
+    -110.648571,
+    35.032078
+   ],
+   "m": [
+    130.4,
+    -119.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1550.2,
+    2445.9
+   ]
+  },
+  {
+   "code": "48",
+   "facility": 46,
+   "at": [
+    -110.648638,
+    35.03231
+   ],
+   "m": [
+    124.3,
+    -145.4
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "49",
+   "facility": 46,
+   "at": [
+    -110.64826,
+    35.032265
+   ],
+   "m": [
+    158.8,
+    -140.4
+   ],
+   "how": "label",
+   "labelPx": [
+    1437.4,
+    2365.1
+   ]
+  },
+  {
+   "code": "50",
+   "facility": 46,
+   "at": [
+    -110.648347,
+    35.031981
+   ],
+   "m": [
+    150.8,
+    -108.8
+   ],
+   "how": "label",
+   "labelPx": [
+    1564.9,
+    2392.5
+   ]
+  },
+  {
+   "code": "51",
+   "facility": 46,
+   "at": [
+    -110.647944,
+    35.032136
+   ],
+   "m": [
+    187.6,
+    -126.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1473.4,
+    2277.6
+   ]
+  },
+  {
+   "code": "52",
+   "facility": 46,
+   "at": [
+    -110.647848,
+    35.0318
+   ],
+   "m": [
+    196.4,
+    -88.8
+   ],
+   "how": "label",
+   "labelPx": [
+    1622.3,
+    2281.0
+   ]
+  },
+  {
+   "code": "53",
+   "facility": 46,
+   "at": [
+    -110.647633,
+    35.031952
+   ],
+   "m": [
+    216.0,
+    -105.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1528.8,
+    2200.9
+   ]
+  },
+  {
+   "code": "06",
+   "facility": 48,
+   "at": [
+    -110.649531,
+    35.031087
+   ],
+   "m": [
+    42.8,
+    -9.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1823.9,
+    2646.6
+   ]
+  },
+  {
+   "code": "07",
+   "facility": 48,
+   "at": [
+    -110.649842,
+    35.031187
+   ],
+   "m": [
+    14.4,
+    -20.8
+   ],
+   "how": "label",
+   "labelPx": [
+    1799.2,
+    2725.4
+   ]
+  },
+  {
+   "code": "09",
+   "facility": 48,
+   "at": [
+    -110.650495,
+    35.03131
+   ],
+   "m": [
+    -45.2,
+    -34.4
+   ],
+   "how": "label",
+   "labelPx": [
+    1748.5,
+    2872.9
+   ]
+  },
+  {
+   "code": "10",
+   "facility": 48,
+   "at": [
+    -110.650636,
+    35.031591
+   ],
+   "m": [
+    -58.0,
+    -65.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1638.3,
+    2918.0
+   ]
+  },
+  {
+   "code": "11",
+   "facility": 48,
+   "at": [
+    -110.650785,
+    35.031256
+   ],
+   "m": [
+    -71.6,
+    -28.4
+   ],
+   "how": "label",
+   "labelPx": [
+    1763.8,
+    2937.3
+   ]
+  },
+  {
+   "code": "12",
+   "facility": 48,
+   "at": [
+    -110.651144,
+    35.031353
+   ],
+   "m": [
+    -104.4,
+    -39.2
+   ],
+   "how": "label",
+   "labelPx": [
+    1705.1,
+    3059.5
+   ]
+  },
+  {
+   "code": "13",
+   "facility": 48,
+   "at": [
+    -110.651078,
+    35.031108
+   ],
+   "m": [
+    -98.4,
+    -12.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1797.2,
+    3002.8
+   ]
+  },
+  {
+   "code": "14",
+   "facility": 48,
+   "at": [
+    -110.651416,
+    35.031195
+   ],
+   "m": [
+    -129.2,
+    -21.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1754.5,
+    3120.3
+   ]
+  },
+  {
+   "code": "15",
+   "facility": 48,
+   "at": [
+    -110.651227,
+    35.030924
+   ],
+   "m": [
+    -112.0,
+    8.4
+   ],
+   "how": "label",
+   "labelPx": [
+    1839.9,
+    3038.2
+   ]
+  },
+  {
+   "code": "16",
+   "facility": 48,
+   "at": [
+    -110.651613,
+    35.030795
+   ],
+   "m": [
+    -147.2,
+    22.8
+   ],
+   "how": "label",
+   "labelPx": [
+    1873.9,
+    3177.1
+   ]
+  },
+  {
+   "code": "17",
+   "facility": 48,
+   "at": [
+    -110.651302,
+    35.030683
+   ],
+   "m": [
+    -118.8,
+    35.2
+   ],
+   "how": "label",
+   "labelPx": [
+    1900.0,
+    3065.6
+   ]
+  },
+  {
+   "code": "18",
+   "facility": 48,
+   "at": [
+    -110.651569,
+    35.03042
+   ],
+   "m": [
+    -143.2,
+    64.4
+   ],
+   "how": "label",
+   "labelPx": [
+    2001.4,
+    3169.8
+   ]
+  },
+  {
+   "code": "19",
+   "facility": 48,
+   "at": [
+    -110.651184,
+    35.030456
+   ],
+   "m": [
+    -108.0,
+    60.4
+   ],
+   "how": "label",
+   "labelPx": [
+    1964.1,
+    3048.3
+   ]
+  },
+  {
+   "code": "20",
+   "facility": 48,
+   "at": [
+    -110.651153,
+    35.030074
+   ],
+   "m": [
+    -105.2,
+    102.8
+   ],
+   "how": "label",
+   "labelPx": [
+    2120.9,
+    3057.6
+   ]
+  },
+  {
+   "code": "21",
+   "facility": 48,
+   "at": [
+    -110.650982,
+    35.030286
+   ],
+   "m": [
+    -89.6,
+    79.2
+   ],
+   "how": "label",
+   "labelPx": [
+    2015.5,
+    3011.5
+   ]
+  },
+  {
+   "code": "22",
+   "facility": 48,
+   "at": [
+    -110.65082,
+    35.029915
+   ],
+   "m": [
+    -74.8,
+    120.4
+   ],
+   "how": "label",
+   "labelPx": [
+    2172.4,
+    2981.5
+   ]
+  },
+  {
+   "code": "23",
+   "facility": 48,
+   "at": [
+    -110.650701,
+    35.030218
+   ],
+   "m": [
+    -64.0,
+    86.8
+   ],
+   "how": "label",
+   "labelPx": [
+    2036.2,
+    2954.8
+   ]
+  },
+  {
+   "code": "24",
+   "facility": 48,
+   "at": [
+    -110.650245,
+    35.030059
+   ],
+   "m": [
+    -22.4,
+    104.4
+   ],
+   "how": "label",
+   "labelPx": [
+    2137.0,
+    2819.3
+   ]
+  },
+  {
+   "code": "25",
+   "facility": 48,
+   "at": [
+    -110.650377,
+    35.030272
+   ],
+   "m": [
+    -34.4,
+    80.8
+   ],
+   "how": "label",
+   "labelPx": [
+    2026.2,
+    2878.7
+   ]
+  },
+  {
+   "code": "26",
+   "facility": 48,
+   "at": [
+    -110.649912,
+    35.030099
+   ],
+   "m": [
+    8.0,
+    100.0
+   ],
+   "how": "label",
+   "labelPx": [
+    2124.3,
+    2744.5
+   ]
+  },
+  {
+   "code": "27",
+   "facility": 48,
+   "at": [
+    -110.650035,
+    35.030362
+   ],
+   "m": [
+    -3.2,
+    70.8
+   ],
+   "how": "label",
+   "labelPx": [
+    2006.8,
+    2801.2
+   ]
+  },
+  {
+   "code": "28",
+   "facility": 48,
+   "at": [
+    -110.64936,
+    35.030409
+   ],
+   "m": [
+    58.4,
+    65.6
+   ],
+   "how": "label",
+   "labelPx": [
+    2029.5,
+    2592.3
+   ]
+  },
+  {
+   "code": "29",
+   "facility": 48,
+   "at": [
+    -110.64975,
+    35.030488
+   ],
+   "m": [
+    22.8,
+    56.8
+   ],
+   "how": "label",
+   "labelPx": [
+    1974.1,
+    2741.8
+   ]
+  },
+  {
+   "code": "30",
+   "facility": 48,
+   "at": [
+    -110.649518,
+    35.030603
+   ],
+   "m": [
+    44.0,
+    44.0
+   ],
+   "how": "label",
+   "labelPx": [
+    1948.7,
+    2681.1
+   ]
+  },
+  {
+   "code": "31",
+   "facility": 48,
+   "at": [
+    -110.64915,
+    35.030553
+   ],
+   "m": [
+    77.6,
+    49.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1982.7,
+    2550.8
+   ]
+  },
+  {
+   "code": "32",
+   "facility": 48,
+   "at": [
+    -110.64936,
+    35.030805
+   ],
+   "m": [
+    58.4,
+    21.6
+   ],
+   "how": "label",
+   "labelPx": [
+    1902.7,
+    2623.6
+   ]
+  }
+ ],
+ "left": []
+}

@@ -1368,3 +1368,66 @@ Loop-aware names (owner): a number two loops sell shows as "Arch Rock 05" (`numb
   Lake Boutin, Roaring River, Graham Cave, Watkins Mill (MO).
 - **Minutes:** builds about 1 s a map (cached grids, OSM from the API); first looks 2-4 minutes a
   map, 10 where zoomed; ~94 maps in one session.
+
+## Arizona and Virginia by hand: usd-hand (2026-12-08, owner approved)
+Arizona's portal gives every unit 0.0 and Virginia's unit list answers 403 from here (not worked
+around), so each site is placed by hand over NAIP. A site is placed only where the photo shows a
+pad and the state's own park map says unambiguously which number it is. Positions are labelled
+approximate in the credits ("numbers from Arizona State Parks' … map, placed by hand by CampHawk
+over USDA aerial photos (approximate)"). A map under about 70% placed stays held. Spec and results:
+`studio/campground-maps/specs/usd-hand.json`. Placements, one committed file per campground, each
+site checkable: `studio/campground-maps/hand/<key>.json`. Method and tools: `hand/README.md`. Build:
+`build-usd.mjs` route `hand`, tested in `scripts/campground-maps-usd.test.mts` (the guard that stops
+on a placed number no unit carries was mutation-tested).
+
+**What made it fast:** Arizona's park maps are PDFs whose site numbers sit in the text layer, so
+each label's exact position is read, not guessed. Where the map is drawn to scale, a chamfer fit
+of its grey roads onto the photo's pavement carries every label to its pad. Each pin is then
+checked over the photo, and a wrong pad is moved by hand.
+
+**Sources (read 2026-12-08):**
+- Arizona State Parks' Lost Dutchman State Park map (2024):
+  `https://arizona-content.usedirect.com/storage/20241107094817lodu_park-map.pdf`
+- Arizona State Parks' Catalina State Park map (2026):
+  `https://arizona-content.usedirect.com/storage/20260807073250cata_parkmap_2026.pdf`
+- Arizona State Parks' Dead Horse Ranch State Park map (spring 2024):
+  `https://arizona-content.usedirect.com/storage/DEHO_ParkMap_Spring_2024.pdf`
+- Arizona State Parks' Kartchner Caverns map (2024): `https://arizona-content.usedirect.com/storage/20241107101706kaca_park-map.pdf`
+- Arizona State Parks' Picacho Peak map (2024): `https://arizona-content.usedirect.com/storage/20240129091436park-map-pipe-2024.pdf`
+- Arizona State Parks' Homolovi map (August 2023): `https://arizona-content.usedirect.com/storage/HORU_Park%20Map_8-2023.pdf`
+- Tried, not usable: Patagonia Lake (`…/20241107090533pala_park-map.pdf`), Lake Havasu (`…/20261014134940parkmap-laha.pdf`).
+- Virginia: First Landing site-specific list `https://www.dcr.virginia.gov/state-parks/document/site-spec-fl.pdf` and
+  campground map `https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf`.
+- Which units exist and their type: the portal's unit list (`azrdr.usedirect.com/azrdr/rdr/search/grid`).
+
+**Results (minutes include the first look):**
+
+| Campground | Placed | Fit of the map's roads to the photo | Call | Minutes |
+|---|---|---|---|---|
+| Lost Dutchman | 126 of 126 | 63% of road pixels within 2 m (one affine) | good; 3 pins moved by hand | 75 (incl. building the tools) |
+| Catalina | 123 of 153 (80%) | 89% within 2 m | good; Ringtail's 30 overflow stalls (one unmarked dirt lot) unplaced | 25 |
+| Dead Horse Ranch | 34 of 121 (28%) | schematic insets, 10-30 m off per loop | hold | 40 |
+| Kartchner Caverns | 58 of 58 | 78% within 2 m | hold: sites good, OSM has no lanes (trace) | 25 |
+| Picacho Peak | 57 of 77 (74%) | schematic; per-loop fits 2-10 m at control points | unsure (order-matched) | 45 |
+| Homolovi | 49 of 49 | 90% within 2 m | good | 25 |
+| Patagonia Lake | 0 of 103 | schematic, 5-21 m | not built | 30 |
+| Lake Havasu | 0 of 45 | schematic | not built | 20 |
+
+- **Dead Horse Ranch is held.** Its insets are schematic. Cooper's Hawk's single diagonal spine
+  doesn't match the photo's inner oval. Quail's spur count and spacing don't match. Red-Tailed
+  Hawk's west spine has 7 spurs a side on the inset and 6 on the photo. Placed: Blackhawk (read off
+  the photo by hand), and Red-Tailed Hawk's east spine plus 74.
+- **Kartchner Caverns** has all 58 sites on their pads, but OpenStreetMap has none of its lanes (the check
+  holds it: sites a median 102 m from the drawn roads). Its lanes are crisp asphalt on the photo, ready to trace.
+- **Picacho Peak** is order-matched: its inset is schematic, so I fitted each loop on its own and read
+  each site off the photo by its order around the ring. I left out 20 numbers where the order was
+  ambiguous. First look "unsure": a person should confirm before review.
+- **Could not be placed from the state's map:** Patagonia Lake (schematic, gravel pads under oak) and
+  Lake Havasu (Windsor Beach inset doesn't match the photo's layout). Buckskin Mountain was started
+  but its campground wasn't located on the photo with confidence.
+- **Virginia, First Landing (started, nothing placed):** the unit list comes from Virginia's own
+  site-specific PDF (202 sites) and the facility list's loop ranges, with no workaround for the 403.
+  Its campground map is an illustrated cartoon, and the campground is under pine canopy and dune
+  scrub, so it needs the lidar point cloud and site-by-site reading (estimate 1.5-2 hours).
+- **Measured rate:** a map drawn to scale takes 20-30 minutes (Catalina, Kartchner, Homolovi). A
+  schematic one takes 40+ minutes and often can't reach 70%. Of 9 Arizona maps tried, 4 were to scale.

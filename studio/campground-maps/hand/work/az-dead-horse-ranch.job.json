@@ -1,0 +1,197 @@
+{
+ "outs": [
+  "dehb",
+  "dehr"
+ ],
+ "key": "az-dead-horse-ranch",
+ "state": "AZ",
+ "name": "Dead Horse Ranch State Park",
+ "place": 5,
+ "facilities": [
+  {
+   "id": 27,
+   "loop": "Blackhawk Loop"
+  },
+  {
+   "id": 29,
+   "loop": "Cooper's Hawk Loop"
+  },
+  {
+   "id": 34,
+   "loop": "Quail Loop"
+  },
+  {
+   "id": 36,
+   "loop": "Red-Tailed Hawk Loop"
+  }
+ ],
+ "placed": "2026-12-08",
+ "by": "CampHawk (Claude session, usd-hand)",
+ "sources": [
+  {
+   "name": "Arizona State Parks' Dead Horse Ranch State Park map (park map PDF, spring 2024, page 2, Upper and Lower Campgrounds insets)",
+   "url": "https://arizona-content.usedirect.com/storage/DEHO_ParkMap_Spring_2024.pdf",
+   "read": "2026-12-08",
+   "use": "which pad is which number"
+  },
+  {
+   "name": "Arizona State Parks booking site (azstateparks.com), unit list",
+   "url": "https://azrdr.usedirect.com/azrdr/rdr/search/grid",
+   "read": "2026-12-08",
+   "use": "which units exist, their type"
+  }
+ ],
+ "pdf": {
+  "page": 2,
+  "dpi": 400
+ },
+ "fitNote": "The insets are schematic: per-loop affine fits of the inset roads onto the photo's pavement left 10-30 m errors, so every kept site was read off the photo by hand (Blackhawk) or kept only where the pin sat on a spur end whose count matched the inset (Red-Tailed Hawk's east spine).",
+ "moves": {
+  "111": [
+   -138.75,
+   -208.75
+  ],
+  "112": [
+   -147.5,
+   -190
+  ],
+  "113": [
+   -152.5,
+   -171.25
+  ],
+  "114": [
+   -159.4,
+   -151.25
+  ],
+  "115": [
+   -164.4,
+   -115
+  ],
+  "118": [
+   -115,
+   -194.4
+  ],
+  "119": [
+   -117.5,
+   -178.75
+  ],
+  "120": [
+   -123.75,
+   -161.9
+  ],
+  "122": [
+   -135.6,
+   -118.75
+  ],
+  "127": [
+   -91.25,
+   -187.5
+  ],
+  "126": [
+   -98.75,
+   -171.25
+  ],
+  "125": [
+   -106.25,
+   -152.5
+  ],
+  "124": [
+   -112.5,
+   -135
+  ],
+  "123": [
+   -118.75,
+   -115
+  ]
+ },
+ "leave": {
+  "85": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "86": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "87": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "88": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "89": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "90": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "91": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "92": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "93": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "94": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "95": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "96": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "97": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "98": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "99": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "100": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "101": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "102": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "103": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "104": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "105": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "106": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "107": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "108": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "109": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "110": "Cooper's Hawk Loop: the park map's inset is drawn schematically (one diagonal spine) and the photo shows an inner oval with different pads, so no number matches a pad unambiguously",
+  "01": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "02": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "03": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "04": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "05": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "06": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "07": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "08": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "09": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "10": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "11": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "12": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "13": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "14": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "15": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "16": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "17": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "18": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "19": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "20": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "21": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "22": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "23": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "24": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "25": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "26": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "27": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "28": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "29": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "30": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "31": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "32": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "33": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "34": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "35": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "36": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "37": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "38": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "39": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "40": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "41": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "42": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "43": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "44": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "45": "Quail Loop: the inset is schematic and its spur count and spacing do not match the photo's pads, so no number is placed",
+  "56": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "57": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "58": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "59": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "60": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "61": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "62": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "63": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "64": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "75": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "76": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "77": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "78": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "79": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "80": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "81": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads",
+  "82": "Red-Tailed Hawk west spine: the inset draws 7 spurs a side where the photo shows 6, so the numbers cannot be matched to pads"
+ }
+}

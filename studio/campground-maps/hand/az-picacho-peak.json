@@ -1,0 +1,879 @@
+{
+ "version": 1,
+ "key": "az-picacho-peak",
+ "state": "AZ",
+ "name": "Picacho Peak State Park",
+ "place": 17,
+ "facilities": [
+  {
+   "id": 82,
+   "loop": "A Loop"
+  },
+  {
+   "id": 83,
+   "loop": "B Loop"
+  },
+  {
+   "id": 84,
+   "loop": "C Loop"
+  }
+ ],
+ "placed": "2026-12-08",
+ "by": "CampHawk (Claude session, usd-hand)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "sources": [
+  {
+   "name": "Arizona State Parks' Picacho Peak State Park map (park map PDF, 2024, page 2, Campgrounds inset)",
+   "url": "https://arizona-content.usedirect.com/storage/20240129091436park-map-pipe-2024.pdf",
+   "read": "2026-12-08",
+   "use": "which pad is which number"
+  },
+  {
+   "name": "Arizona State Parks booking site (azstateparks.com), unit list",
+   "url": "https://azrdr.usedirect.com/azrdr/rdr/search/grid",
+   "read": "2026-12-08",
+   "use": "which units exist, their type"
+  }
+ ],
+ "method": "Each number's label on the park map (its PDF text layer) was carried to the ground through a fit of the map's drawn roads onto the photo's pavement (hand/register.py), set on the nearest pad, and every one was checked over the photo; a pad the check found wrong was moved by hand (`how`).",
+ "fit": "The inset is schematic (one global fit left 15-30 m errors), so each loop was fitted on its own from control points read by hand (residuals 2-10 m), and every placed site was read off the photo: the pad at the end of the spur whose order around the ring matches the inset. Numbers whose pad was ambiguous are left out.",
+ "frame": {
+  "bbox": [
+   -111.421461,
+   32.651928,
+   -111.416539,
+   32.656072
+  ],
+  "frame": {
+   "x": -230.9,
+   "y": -229.8,
+   "w": 461.8,
+   "h": 459.6
+  }
+ },
+ "sites": [
+  {
+   "code": "A02",
+   "facility": 82,
+   "at": [
+    -111.418206,
+    32.652418
+   ],
+   "m": [
+    74.5,
+    175.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A03",
+   "facility": 82,
+   "at": [
+    -111.41805,
+    32.652082
+   ],
+   "m": [
+    89.1,
+    212.7
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A04",
+   "facility": 82,
+   "at": [
+    -111.417905,
+    32.652303
+   ],
+   "m": [
+    102.7,
+    188.2
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A05",
+   "facility": 82,
+   "at": [
+    -111.417759,
+    32.65191
+   ],
+   "m": [
+    116.4,
+    231.8
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A06",
+   "facility": 82,
+   "at": [
+    -111.417692,
+    32.652164
+   ],
+   "m": [
+    122.7,
+    203.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A07",
+   "facility": 82,
+   "at": [
+    -111.417236,
+    32.651967
+   ],
+   "m": [
+    165.5,
+    225.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A08",
+   "facility": 82,
+   "at": [
+    -111.417343,
+    32.652336
+   ],
+   "m": [
+    155.5,
+    184.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A09",
+   "facility": 82,
+   "at": [
+    -111.417101,
+    32.652319
+   ],
+   "m": [
+    178.2,
+    186.4
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A10",
+   "facility": 82,
+   "at": [
+    -111.417363,
+    32.652631
+   ],
+   "m": [
+    153.6,
+    151.8
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A11",
+   "facility": 82,
+   "at": [
+    -111.416975,
+    32.652812
+   ],
+   "m": [
+    190.0,
+    131.8
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A12",
+   "facility": 82,
+   "at": [
+    -111.417363,
+    32.652886
+   ],
+   "m": [
+    153.6,
+    123.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A13",
+   "facility": 82,
+   "at": [
+    -111.417013,
+    32.653066
+   ],
+   "m": [
+    186.4,
+    103.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A14",
+   "facility": 82,
+   "at": [
+    -111.417333,
+    32.653123
+   ],
+   "m": [
+    156.4,
+    97.3
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A15",
+   "facility": 82,
+   "at": [
+    -111.41715,
+    32.653615
+   ],
+   "m": [
+    173.6,
+    42.7
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A18",
+   "facility": 82,
+   "at": [
+    -111.417731,
+    32.653427
+   ],
+   "m": [
+    119.1,
+    63.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A19",
+   "facility": 82,
+   "at": [
+    -111.417925,
+    32.65368
+   ],
+   "m": [
+    100.9,
+    35.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A20",
+   "facility": 82,
+   "at": [
+    -111.417915,
+    32.653172
+   ],
+   "m": [
+    101.8,
+    91.8
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A21",
+   "facility": 82,
+   "at": [
+    -111.418206,
+    32.653262
+   ],
+   "m": [
+    74.5,
+    81.8
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A22",
+   "facility": 82,
+   "at": [
+    -111.417993,
+    32.65291
+   ],
+   "m": [
+    94.5,
+    120.9
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A23",
+   "facility": 82,
+   "at": [
+    -111.418302,
+    32.652886
+   ],
+   "m": [
+    65.5,
+    123.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A24",
+   "facility": 82,
+   "at": [
+    -111.418079,
+    32.652672
+   ],
+   "m": [
+    86.4,
+    147.3
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "A25",
+   "facility": 82,
+   "at": [
+    -111.418438,
+    32.652688
+   ],
+   "m": [
+    52.7,
+    145.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B01",
+   "facility": 83,
+   "at": [
+    -111.418709,
+    32.652942
+   ],
+   "m": [
+    27.3,
+    117.3
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B02",
+   "facility": 83,
+   "at": [
+    -111.418477,
+    32.653164
+   ],
+   "m": [
+    49.1,
+    92.7
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B03",
+   "facility": 83,
+   "at": [
+    -111.418292,
+    32.653549
+   ],
+   "m": [
+    66.4,
+    50.0
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B04",
+   "facility": 83,
+   "at": [
+    -111.418796,
+    32.653491
+   ],
+   "m": [
+    19.1,
+    56.4
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B05",
+   "facility": 83,
+   "at": [
+    -111.418186,
+    32.653836
+   ],
+   "m": [
+    76.4,
+    18.2
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B06",
+   "facility": 83,
+   "at": [
+    -111.41869,
+    32.653705
+   ],
+   "m": [
+    29.1,
+    32.7
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B07",
+   "facility": 83,
+   "at": [
+    -111.418593,
+    32.65395
+   ],
+   "m": [
+    38.2,
+    5.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B11",
+   "facility": 83,
+   "at": [
+    -111.418399,
+    32.654435
+   ],
+   "m": [
+    56.4,
+    -48.2
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B12",
+   "facility": 83,
+   "at": [
+    -111.418283,
+    32.65491
+   ],
+   "m": [
+    67.3,
+    -100.9
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B13",
+   "facility": 83,
+   "at": [
+    -111.418699,
+    32.654623
+   ],
+   "m": [
+    28.2,
+    -69.1
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B14",
+   "facility": 83,
+   "at": [
+    -111.418768,
+    32.655016
+   ],
+   "m": [
+    21.8,
+    -112.7
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B15",
+   "facility": 83,
+   "at": [
+    -111.419184,
+    32.654984
+   ],
+   "m": [
+    -17.3,
+    -109.1
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B18",
+   "facility": 83,
+   "at": [
+    -111.419562,
+    32.654664
+   ],
+   "m": [
+    -52.7,
+    -73.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B19",
+   "facility": 83,
+   "at": [
+    -111.419687,
+    32.65423
+   ],
+   "m": [
+    -64.5,
+    -25.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "B22",
+   "facility": 83,
+   "at": [
+    -111.419301,
+    32.654098
+   ],
+   "m": [
+    -28.2,
+    -10.9
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C01",
+   "facility": 84,
+   "at": [
+    -111.420179,
+    32.65406
+   ],
+   "m": [
+    -110.6,
+    -6.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C03",
+   "facility": 84,
+   "at": [
+    -111.419966,
+    32.65435
+   ],
+   "m": [
+    -90.6,
+    -38.8
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C04",
+   "facility": 84,
+   "at": [
+    -111.420457,
+    32.654601
+   ],
+   "m": [
+    -136.7,
+    -66.7
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C05",
+   "facility": 84,
+   "at": [
+    -111.419863,
+    32.65475
+   ],
+   "m": [
+    -81.0,
+    -83.2
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C06",
+   "facility": 84,
+   "at": [
+    -111.420225,
+    32.654852
+   ],
+   "m": [
+    -114.9,
+    -94.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C07",
+   "facility": 84,
+   "at": [
+    -111.419678,
+    32.654884
+   ],
+   "m": [
+    -63.6,
+    -98.0
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C08",
+   "facility": 84,
+   "at": [
+    -111.420039,
+    32.655166
+   ],
+   "m": [
+    -97.5,
+    -129.3
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C10",
+   "facility": 84,
+   "at": [
+    -111.419938,
+    32.655393
+   ],
+   "m": [
+    -88.0,
+    -154.5
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C11",
+   "facility": 84,
+   "at": [
+    -111.419567,
+    32.65577
+   ],
+   "m": [
+    -53.2,
+    -196.3
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C13",
+   "facility": 84,
+   "at": [
+    -111.420039,
+    32.655605
+   ],
+   "m": [
+    -97.5,
+    -178.0
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C14",
+   "facility": 84,
+   "at": [
+    -111.42016,
+    32.655793
+   ],
+   "m": [
+    -108.8,
+    -198.9
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C16",
+   "facility": 84,
+   "at": [
+    -111.420475,
+    32.655582
+   ],
+   "m": [
+    -138.4,
+    -175.4
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C18",
+   "facility": 84,
+   "at": [
+    -111.42067,
+    32.655448
+   ],
+   "m": [
+    -156.7,
+    -160.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C20",
+   "facility": 84,
+   "at": [
+    -111.420809,
+    32.655009
+   ],
+   "m": [
+    -169.7,
+    -111.9
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C21",
+   "facility": 84,
+   "at": [
+    -111.421365,
+    32.654742
+   ],
+   "m": [
+    -221.9,
+    -82.3
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C22",
+   "facility": 84,
+   "at": [
+    -111.420865,
+    32.654821
+   ],
+   "m": [
+    -175.0,
+    -91.0
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C24",
+   "facility": 84,
+   "at": [
+    -111.420911,
+    32.654538
+   ],
+   "m": [
+    -179.3,
+    -59.7
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C25",
+   "facility": 84,
+   "at": [
+    -111.420772,
+    32.654436
+   ],
+   "m": [
+    -166.3,
+    -48.4
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C26",
+   "facility": 84,
+   "at": [
+    -111.421199,
+    32.654123
+   ],
+   "m": [
+    -206.3,
+    -13.6
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  },
+  {
+   "code": "C27",
+   "facility": 84,
+   "at": [
+    -111.421087,
+    32.653911
+   ],
+   "m": [
+    -195.8,
+    9.9
+   ],
+   "how": "moved by hand to the pad the photo shows"
+  }
+ ],
+ "left": [
+  {
+   "code": "A16",
+   "why": "its spur on the photo is unclear (a car on the ring), so the number is not matched to a pad"
+  },
+  {
+   "code": "A17",
+   "why": "no pad the photo shows matches the inset unambiguously"
+  },
+  {
+   "code": "B08",
+   "why": "east of the ring the photo shows more pads than the inset numbers; not matched"
+  },
+  {
+   "code": "B09",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B10",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B16",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B17",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B20",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B21",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B23",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B24",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B25",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "B26",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "C02",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "C09",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "C12",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "C15",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "C17",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "C19",
+   "why": "not matched unambiguously"
+  },
+  {
+   "code": "C23",
+   "why": "not matched unambiguously"
+  }
+ ]
+}

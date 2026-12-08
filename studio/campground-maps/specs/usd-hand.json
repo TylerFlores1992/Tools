@@ -1,0 +1,199 @@
+{
+ "version": 1,
+ "about": "usd-hand: Arizona and Virginia state-park campgrounds whose sites are placed by hand over the NAIP photo from the state's own campground map (owner approved, 2026-12-08). Order fixed before any result: Arizona most-booked first (Lost Dutchman, Catalina, Dead Horse Ranch, Patagonia Lake, Kartchner Caverns, then the rest), then Virginia (First Landing first). A map with under ~70% of its sites placed stays held. route hand = build-usd.mjs reads hand/<key>.json (method: hand/README.md). Facility ids are the portal's own. Cabins facilities are not included (their numbers are markers, not pads).",
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "az-lost-dutchman",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Lost Dutchman State Park",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 64,
+     "loop": "Main Campground"
+    },
+    {
+     "id": 66,
+     "loop": "Sites 105-134"
+    },
+    {
+     "id": 67,
+     "loop": "Sites 75-104"
+    }
+   ],
+   "result": {
+    "placed": 126,
+    "of": 126,
+    "minutes": 75,
+    "firstLook": "good",
+    "note": "The park map (2024) is to scale: its roads fit the photo's pavement with one affine (63% of road pixels within 2 m; 105-134 about 5 m off, corrected per site). Every number checked over the photo; 42, 115 and 117 moved by hand to their pads. Tent sites 1-15 are faint gravel spurs (pins at their ends). Minutes include building the tools. QA ready."
+   }
+  },
+  {
+   "key": "az-catalina",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Catalina State Park",
+   "place": 3,
+   "facilities": [
+    {
+     "id": 17,
+     "loop": "A Loop"
+    },
+    {
+     "id": 18,
+     "loop": "B Loop"
+    },
+    {
+     "id": 19,
+     "loop": "Ringtail Loop"
+    }
+   ],
+   "result": {
+    "placed": 123,
+    "of": 153,
+    "minutes": 25,
+    "firstLook": "good sites; Ringtail not drawn",
+    "note": "The A and B inset (2026 map) fits the photo closely (89% of road pixels within 2 m); pins sit on the spur ends. A28 moved by hand (the nearest 28 label was a stray by the entrance). Ringtail Loop's 30 overflow stalls are one bare dirt lot with no markings: left unplaced (80% placed). QA review: the 30 unplaced."
+   }
+  },
+  {
+   "key": "az-dead-horse-ranch",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Dead Horse Ranch State Park",
+   "place": 5,
+   "facilities": [
+    {
+     "id": 27,
+     "loop": "Blackhawk Loop"
+    },
+    {
+     "id": 29,
+     "loop": "Cooper's Hawk Loop"
+    },
+    {
+     "id": 34,
+     "loop": "Quail Loop"
+    },
+    {
+     "id": 36,
+     "loop": "Red-Tailed Hawk Loop"
+    }
+   ],
+   "result": {
+    "placed": 34,
+    "of": 121,
+    "minutes": 40,
+    "firstLook": "held: under 70% placed",
+    "note": "The insets (spring 2024) are schematic: per-loop fits left 10-30 m errors. Placed: Blackhawk 17 (read off the photo by hand, spur counts match the inset), Red-Tailed Hawk east spine 46-51, 53, 65-73 and 74. Left: Cooper's Hawk (inset spine doesn't match the photo's inner oval), Quail (spur count and spacing don't match), Red-Tailed Hawk west spine (7 spurs a side on the inset, 6 on the photo). Needs a better map (or the park's word) before it can be finished."
+   }
+  },
+  {
+   "key": "az-kartchner-caverns",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Kartchner Caverns State Park",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 50,
+     "loop": "Lower Loop"
+    },
+    {
+     "id": 51,
+     "loop": "Upper Loop"
+    }
+   ],
+   "result": {
+    "placed": 58,
+    "of": 58,
+    "minutes": 25,
+    "firstLook": "good sites; roads missing (trace)",
+    "note": "The inset is close to scale (78% of road pixels within 2 m after the fit). Every number checked over the photo; 43 moved by hand to its spur end. The map's 8, 10, 61 and 62 aren't sold on the portal; circled 1-4 are cabins (excluded). OSM has no campground lanes here (QA review: sites a median 102 m from roads): trace them before review."
+   }
+  },
+  {
+   "key": "az-picacho-peak",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Picacho Peak State Park",
+   "place": 17,
+   "facilities": [
+    {
+     "id": 82,
+     "loop": "A Loop"
+    },
+    {
+     "id": 83,
+     "loop": "B Loop"
+    },
+    {
+     "id": 84,
+     "loop": "C Loop"
+    }
+   ],
+   "result": {
+    "placed": 57,
+    "of": 77,
+    "minutes": 45,
+    "firstLook": "unsure (order-matched)",
+    "note": "Schematic inset: each loop fitted on its own, then every placed site read off the photo by hand as the pad at the end of the spur whose order around the ring matches the inset (74% placed). 20 numbers left where the order was ambiguous (B east side, parts of C). Bobcat Rustic (6 units) is not on the inset and not included."
+   }
+  },
+  {
+   "key": "az-lake-havasu",
+   "state": "AZ",
+   "route": "none",
+   "name": "Lake Havasu State Park",
+   "place": 12,
+   "facilities": [
+    {
+     "id": 58,
+     "loop": "Windsor Beach Campground"
+    }
+   ],
+   "result": {
+    "placed": 0,
+    "of": 45,
+    "minutes": 20,
+    "firstLook": "not built",
+    "note": "The Windsor Beach inset (2026 map) is schematic: its spurs and loops do not line up with the photo (control-point fit 2-6 m at the control points but the spur pattern differs, and the photo shows unmarked desert pads with shade ramadas). No number could be matched to a pad unambiguously. Not built."
+   }
+  },
+  {
+   "key": "az-homolovi",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Homolovi State Park",
+   "place": 9,
+   "facilities": [
+    {
+     "id": 46,
+     "loop": "East Loop"
+    },
+    {
+     "id": 48,
+     "loop": "West Loop"
+    }
+   ],
+   "result": {
+    "placed": 49,
+    "of": 49,
+    "minutes": 25,
+    "firstLook": "good",
+    "note": "To-scale inset (90% of road pixels within 2 m). Every pin at its spur end on the photo; 46 and 48 placed by hand."
+   }
+  }
+ ],
+ "notPlaced": {
+  "az-patagonia-lake": "Nothing placed, no map built (2026-12-08, 30 minutes). The park map (2024) has every number in its text layer (West W39-W108, East E-1 to E-37; circled 1-16 are cabins), but it is schematic: six control points on the West campground left 5-21 m residuals, its inner loops are laid out differently from the photo's, and most pads are gravel under oak canopy. No number could be matched to a pad unambiguously. Needs a to-scale map from the park."
+ },
+ "notReached": {
+  "az-buckskin-mountain": "Started, nothing placed (15 min). The 2022 park map's Main Campground is a detailed herringbone (numbers 1-84 in the text layer) but its layout didn't match the photo around the portal's facility point (-114.1625, 34.2576), and I couldn't confirm which pads on the photo it draws. Needs the campground located first. Map: https://arizona-content.usedirect.com/storage1/gallery/22BC07C5D7DA4C17A54BEAEEF5F036DE/BUMO_Park%20Map_2022_01.pdf",
+  "other Arizona (not started)": "Alamo Lake (5 loops, insets with numbers), Fool Hollow Lake (insets), Lyman Lake (Main Campground inset) and Roper Lake: map PDFs downloaded, not started. Cattail Cove and River Island: their maps' numbers are not in the PDF text layer (17 number words a page), so they would be read by eye. Oracle's RV loop has no units on the portal; Slide Rock has no campground.",
+  "va-first-landing": "Started, nothing placed (20 min). Units: Virginia's own site-specific list (https://www.dcr.virginia.gov/state-parks/document/site-spec-fl.pdf, 202 sites, 96 tent-only) plus the facility list's loop ranges (A Read 103-136, B Collier 66-102, C Wingfield 137-154, D Percy 155-165, E/F Gosnold 32-65, G Archer 166-205, H Kendall 1-31). Map: the campground map (https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf) is an illustrated cartoon, not to scale, and the campground is under pine canopy and dune scrub where the photo shows almost no pads. It needs the USGS lidar point cloud (ground.py) and site-by-site reading. Estimate 1.5-2 hours. Virginia's unit list (/search/grid) still answers 403 from here and wasn't worked around."
+ }
+}
