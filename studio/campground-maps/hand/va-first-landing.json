@@ -1,0 +1,4070 @@
+{
+ "version": 1,
+ "key": "va-first-landing",
+ "state": "VA",
+ "name": "First Landing State Park",
+ "place": 10,
+ "facilities": [
+  {
+   "id": 58,
+   "loop": "A - Read Loop"
+  },
+  {
+   "id": 59,
+   "loop": "B - Collier Loop"
+  },
+  {
+   "id": 60,
+   "loop": "C - Wingfield Loop"
+  },
+  {
+   "id": 62,
+   "loop": "D - Percy Loop"
+  },
+  {
+   "id": 63,
+   "loop": "E - Gosnold Loop Group"
+  },
+  {
+   "id": 64,
+   "loop": "F - Gosnold Loop"
+  },
+  {
+   "id": 65,
+   "loop": "G - Archer Loop"
+  },
+  {
+   "id": 66,
+   "loop": "H - Kendall Loop"
+  }
+ ],
+ "placed": "2026-12-08",
+ "by": "CampHawk (Claude session, round 47a)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "credit": "Sites: Virginia State Parks (reservevaparks.com); positions from OpenStreetMap contributors (ODbL), each checked against Virginia DCR's First Landing campground map and the lanes in USGS 3DEP lidar (approximate).",
+ "sources": [
+  {
+   "name": "Virginia State Parks' First Landing site-specific site list (PDF)",
+   "url": "https://www.dcr.virginia.gov/state-parks/document/site-spec-fl.pdf",
+   "read": "2026-12-08",
+   "use": "which sites exist, their type (202 listed; 150 is in no bookable range)"
+  },
+  {
+   "name": "Virginia State Parks' First Landing campground map (PDF, modified 2025-10-31)",
+   "url": "https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf",
+   "read": "2026-12-08",
+   "use": "which number is which: each OpenStreetMap point kept only where the map's label, carried through a fit, lands nearest it (an illustration, not to scale; labels for 3, 4, 7, 8, 16, 22, 29, 172, 181, 189, 194, 201, 202, 205 read by eye off the 300 dpi render, the rest from the text layer)"
+  },
+  {
+   "name": "Virginia State Parks booking site (reservevaparks.com), facility list (cached)",
+   "url": "https://prod-va-rdr.recreation-management.tylerapp.com/virginiardr/rdr/fd/facilities",
+   "read": "2026-12-08 (cache)",
+   "use": "loop ranges"
+  },
+  {
+   "name": "USGS 3DEP lidar VA_HamptonRoads_1_B23 (QL1, 2024-01-17..2024-03-21), 8 LAZ tiles via rockyweb.usgs.gov",
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/VA_HamptonRoads_B23/VA_HamptonRoads_1_B23/LAZ/",
+   "read": "2026-12-08",
+   "use": "the lanes: every OpenStreetMap lane carrying a kept site checked by eye over the relief (a smooth band); each kept site is within 20 m of one"
+  },
+  {
+   "name": "OpenStreetMap contributors' campsite points (ODbL)",
+   "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-76.066,36.910,-76.028,36.934",
+   "read": "2026-12-08",
+   "use": "positions: 198 tourism=camp_pitch points with ref numbers (node ids in each site's `osm`); the map shows OSM's points, not pads the photo or lidar shows"
+  },
+  {
+   "name": "USDA NAIP via USGS The National Map (public domain)",
+   "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+   "read": "2026-12-08",
+   "use": "the photo under the map; sites 9 and 10 (west of the lidar) checked over it"
+  }
+ ],
+ "method": "Owner approved (round 47a, 2026-12-08): First Landing drawn from OpenStreetMap's numbered campsite points instead of pads (under the pines the lidar doesn't show pads). A point is kept only when (1) Virginia's map agrees on its number: the map's label, carried to the ground through a fit of the map's labels onto OSM's points, lands nearest that point and within 25 m for at least 2 of 3 fits (the loop's one robust affine; a leave-one-out local affine from its 8 nearest labels in the loop; the same from any loop), and at least one of them unambiguously (the next point is 1.25x as far, or it is within 5 m); and (2) it is within 20 m of a lane: an OSM lane checked by eye over the lidar relief. Rules fixed before results. Every loop was then checked over the lidar and photo.",
+ "fit": "Per loop the map's labels fit OSM's points with a median of 3.5-10 m in six loops, 17 m Collier and 29 m Kendall (an illustration, not to scale); local fits: median 5-13 m.",
+ "frame": {
+  "bbox": [
+   -76.056865,
+   36.914834,
+   -76.042215,
+   36.926546
+  ],
+  "frame": {
+   "x": -652.7,
+   "y": -649.9,
+   "w": 1305.4,
+   "h": 1299.8
+  }
+ },
+ "units": [
+  {
+   "facility": 66,
+   "code": "1",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "2",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "3",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "4",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "5",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "7",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "8",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "9",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "10",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "11",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "12",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "13",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "14",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "15",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "16",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "17",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "18",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "19",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "20",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "21",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "22",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "23",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "24",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "25",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "26",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "27",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "28",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "29",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "30",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "31",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 64,
+   "code": "32",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "33",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "34",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "35",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "36",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "37",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "38",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "39",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "40",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "41",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "42",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "43",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "44",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "45",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "46",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "47",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "48",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "49",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "50",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "51",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "52",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "53",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "54",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "55",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "56",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "57",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "58",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "59",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "60",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "61",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "62",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "63",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "64",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "65",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "66",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "67",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "68",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "69",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "70",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "71",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "72",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "73",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "74",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "75",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "76",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "77",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "78",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "79",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "80",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "81",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "82",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "83",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "84",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "85",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "86",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "87",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "88",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "89",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "90",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "91",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "92",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "93",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "94",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "95",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "96",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "97",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "98",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "99",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "101",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "102",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 58,
+   "code": "103",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "104",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "105",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "106",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "107",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "108",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "109",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "110",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "111",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "112",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "113",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "114",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "115",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "116",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "117",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "118",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "119",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "120",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "121",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "122",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "123",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "124",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "125",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "126",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "127",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "128",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "129",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "130",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "131",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "132",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "133",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "134",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "135",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "136",
+   "type": "Tent"
+  },
+  {
+   "facility": 60,
+   "code": "137",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "138",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "139",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "140",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "141",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "142",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "143",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "144",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "145",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "146",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "147",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "148",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "149",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "151",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "152",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "153",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "154",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "155",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "156",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "157",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "158",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "159",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "160",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "161",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "162",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "163",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "164",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "165",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "166",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "167",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "168",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "169",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "170",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "171",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "172",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "173",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "174",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "175",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "176",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "177",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "178",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "179",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "180",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "181",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "182",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "183",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "184",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "185",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "186",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "188",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "189",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "190",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "191",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "192",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "193",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "194",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "195",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "196",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "197",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "198",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "199",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "200",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "201",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "202",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "203",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "204",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "205",
+   "type": "Electric & Water"
+  }
+ ],
+ "sites": [
+  {
+   "code": "2",
+   "facility": 66,
+   "at": [
+    -76.0556944,
+    36.9174875
+   ],
+   "m": [
+    -548.4,
+    355.4
+   ],
+   "how": "OpenStreetMap's point 2; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 7 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    196.4,
+    324.9
+   ],
+   "osm": "node/12997839739"
+  },
+  {
+   "code": "3",
+   "facility": 66,
+   "at": [
+    -76.0559132,
+    36.9173228
+   ],
+   "m": [
+    -567.9,
+    373.7
+   ],
+   "how": "OpenStreetMap's point 3; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 1 m, label read by eye: not in the map's text layer); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    178.1,
+    340.0
+   ],
+   "osm": "node/12997839740"
+  },
+  {
+   "code": "9",
+   "facility": 66,
+   "at": [
+    -76.0572265,
+    36.9163758
+   ],
+   "m": [
+    -684.9,
+    478.8
+   ],
+   "how": "OpenStreetMap's point 9; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 9 m); 13 m from a lane the NAIP photo shows (west of the lidar) (approximate)",
+   "labelPx": [
+    50.3,
+    373.0
+   ],
+   "osm": "node/12997839746"
+  },
+  {
+   "code": "10",
+   "facility": 66,
+   "at": [
+    -76.0569346,
+    36.9160928
+   ],
+   "m": [
+    -658.9,
+    510.2
+   ],
+   "how": "OpenStreetMap's point 10; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 11 m from a lane the NAIP photo shows (west of the lidar) (approximate)",
+   "labelPx": [
+    49.1,
+    423.8
+   ],
+   "osm": "node/12997839747"
+  },
+  {
+   "code": "12",
+   "facility": 66,
+   "at": [
+    -76.0564604,
+    36.9161339
+   ],
+   "m": [
+    -616.6,
+    505.6
+   ],
+   "how": "OpenStreetMap's point 12; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 6 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    85.7,
+    455.1
+   ],
+   "osm": "node/12997839749"
+  },
+  {
+   "code": "13",
+   "facility": 66,
+   "at": [
+    -76.0563553,
+    36.9162952
+   ],
+   "m": [
+    -607.3,
+    487.7
+   ],
+   "how": "OpenStreetMap's point 13; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    105.0,
+    448.6
+   ],
+   "osm": "node/12997839753"
+  },
+  {
+   "code": "16",
+   "facility": 66,
+   "at": [
+    -76.0564776,
+    36.9164582
+   ],
+   "m": [
+    -618.2,
+    469.6
+   ],
+   "how": "OpenStreetMap's point 16; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m, label read by eye: not in the map's text layer); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    109.9,
+    416.8
+   ],
+   "osm": "node/12997839752"
+  },
+  {
+   "code": "17",
+   "facility": 66,
+   "at": [
+    -76.0560621,
+    36.9164703
+   ],
+   "m": [
+    -581.2,
+    468.3
+   ],
+   "how": "OpenStreetMap's point 17; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    126.2,
+    452.6
+   ],
+   "osm": "node/12997839760"
+  },
+  {
+   "code": "18",
+   "facility": 66,
+   "at": [
+    -76.0562494,
+    36.9165945
+   ],
+   "m": [
+    -597.8,
+    454.5
+   ],
+   "how": "OpenStreetMap's point 18; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 2 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    128.5,
+    418.3
+   ],
+   "osm": "node/12997839755"
+  },
+  {
+   "code": "19",
+   "facility": 66,
+   "at": [
+    -76.0560005,
+    36.9166891
+   ],
+   "m": [
+    -575.7,
+    444.0
+   ],
+   "how": "OpenStreetMap's point 19; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 2 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    141.9,
+    426.8
+   ],
+   "osm": "node/12997839756"
+  },
+  {
+   "code": "20",
+   "facility": 66,
+   "at": [
+    -76.0557762,
+    36.9165629
+   ],
+   "m": [
+    -555.7,
+    458.0
+   ],
+   "how": "OpenStreetMap's point 20; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 6 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    144.2,
+    456.7
+   ],
+   "osm": "node/12997839759"
+  },
+  {
+   "code": "21",
+   "facility": 66,
+   "at": [
+    -76.0557811,
+    36.9167639
+   ],
+   "m": [
+    -556.1,
+    435.7
+   ],
+   "how": "OpenStreetMap's point 21; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    156.9,
+    435.2
+   ],
+   "osm": "node/12997839757"
+  },
+  {
+   "code": "22",
+   "facility": 66,
+   "at": [
+    -76.055542,
+    36.9168322
+   ],
+   "m": [
+    -534.8,
+    428.1
+   ],
+   "how": "OpenStreetMap's point 22; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 5 m, label read by eye: not in the map's text layer); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    177.8,
+    447.3
+   ],
+   "osm": "node/12997839754"
+  },
+  {
+   "code": "23",
+   "facility": 66,
+   "at": [
+    -76.0554829,
+    36.9166516
+   ],
+   "m": [
+    -529.5,
+    448.2
+   ],
+   "how": "OpenStreetMap's point 23; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 7 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    166.2,
+    477.1
+   ],
+   "osm": "node/12997839758"
+  },
+  {
+   "code": "24",
+   "facility": 66,
+   "at": [
+    -76.0552462,
+    36.9169117
+   ],
+   "m": [
+    -508.5,
+    419.3
+   ],
+   "how": "OpenStreetMap's point 24; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    195.3,
+    456.1
+   ],
+   "osm": "node/12997839761"
+  },
+  {
+   "code": "25",
+   "facility": 66,
+   "at": [
+    -76.055123,
+    36.9167679
+   ],
+   "m": [
+    -497.5,
+    435.3
+   ],
+   "how": "OpenStreetMap's point 25; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    185.4,
+    482.6
+   ],
+   "osm": "node/12997839767"
+  },
+  {
+   "code": "27",
+   "facility": 66,
+   "at": [
+    -76.0547434,
+    36.9169157
+   ],
+   "m": [
+    -463.7,
+    418.9
+   ],
+   "how": "OpenStreetMap's point 27; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    210.9,
+    484.6
+   ],
+   "osm": "node/12997839768"
+  },
+  {
+   "code": "28",
+   "facility": 66,
+   "at": [
+    -76.0547804,
+    36.9171167
+   ],
+   "m": [
+    -467.0,
+    396.6
+   ],
+   "how": "OpenStreetMap's point 28; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 6 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    232.4,
+    446.1
+   ],
+   "osm": "node/12997839763"
+  },
+  {
+   "code": "29",
+   "facility": 66,
+   "at": [
+    -76.0543786,
+    36.9171265
+   ],
+   "m": [
+    -431.1,
+    395.5
+   ],
+   "how": "OpenStreetMap's point 29; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 11 m, label read by eye: not in the map's text layer); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    232.3,
+    483.5
+   ],
+   "osm": "node/12997839765"
+  },
+  {
+   "code": "31",
+   "facility": 66,
+   "at": [
+    -76.0542505,
+    36.9173256
+   ],
+   "m": [
+    -419.7,
+    373.4
+   ],
+   "how": "OpenStreetMap's point 31; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    263.3,
+    446.1
+   ],
+   "osm": "node/12997839766"
+  },
+  {
+   "code": "33",
+   "facility": 64,
+   "at": [
+    -76.0515617,
+    36.9190881
+   ],
+   "m": [
+    -180.1,
+    177.8
+   ],
+   "how": "OpenStreetMap's point 33; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 1 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    495.3,
+    374.8
+   ],
+   "osm": "node/12997728279"
+  },
+  {
+   "code": "34",
+   "facility": 64,
+   "at": [
+    -76.0512857,
+    36.9190941
+   ],
+   "m": [
+    -155.6,
+    177.1
+   ],
+   "how": "OpenStreetMap's point 34; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 6 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    506.1,
+    388.0
+   ],
+   "osm": "node/12997728280"
+  },
+  {
+   "code": "36",
+   "facility": 64,
+   "at": [
+    -76.0507863,
+    36.9190923
+   ],
+   "m": [
+    -111.1,
+    177.3
+   ],
+   "how": "OpenStreetMap's point 36; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    541.2,
+    443.5
+   ],
+   "osm": "node/12997728283"
+  },
+  {
+   "code": "37",
+   "facility": 64,
+   "at": [
+    -76.0506018,
+    36.9191196
+   ],
+   "m": [
+    -94.6,
+    174.3
+   ],
+   "how": "OpenStreetMap's point 37; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 17 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    551.1,
+    457.8
+   ],
+   "osm": "node/12997728284"
+  },
+  {
+   "code": "38",
+   "facility": 64,
+   "at": [
+    -76.0503937,
+    36.9191877
+   ],
+   "m": [
+    -76.1,
+    166.7
+   ],
+   "how": "OpenStreetMap's point 38; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 1 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    570.0,
+    467.5
+   ],
+   "osm": "node/12997728285"
+  },
+  {
+   "code": "39",
+   "facility": 64,
+   "at": [
+    -76.0502238,
+    36.9192642
+   ],
+   "m": [
+    -60.9,
+    158.2
+   ],
+   "how": "OpenStreetMap's point 39; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 1 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    586.2,
+    472.0
+   ],
+   "osm": "node/12997728287"
+  },
+  {
+   "code": "40",
+   "facility": 64,
+   "at": [
+    -76.0500088,
+    36.9193764
+   ],
+   "m": [
+    -41.8,
+    145.8
+   ],
+   "how": "OpenStreetMap's point 40; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    611.7,
+    471.6
+   ],
+   "osm": "node/12997728288"
+  },
+  {
+   "code": "41",
+   "facility": 64,
+   "at": [
+    -76.0498116,
+    36.9194749
+   ],
+   "m": [
+    -24.2,
+    134.9
+   ],
+   "how": "OpenStreetMap's point 41; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    628.1,
+    473.6
+   ],
+   "osm": "node/12997728289"
+  },
+  {
+   "code": "42",
+   "facility": 64,
+   "at": [
+    -76.049615,
+    36.9195789
+   ],
+   "m": [
+    -6.7,
+    123.3
+   ],
+   "how": "OpenStreetMap's point 42; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    644.6,
+    482.2
+   ],
+   "osm": "node/12997728286"
+  },
+  {
+   "code": "43",
+   "facility": 64,
+   "at": [
+    -76.0494079,
+    36.9196636
+   ],
+   "m": [
+    11.8,
+    113.9
+   ],
+   "how": "OpenStreetMap's point 43; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 14 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    679.1,
+    488.2
+   ],
+   "osm": "node/12997728290"
+  },
+  {
+   "code": "46",
+   "facility": 63,
+   "at": [
+    -76.0489795,
+    36.9203632
+   ],
+   "m": [
+    49.9,
+    36.3
+   ],
+   "how": "OpenStreetMap's point 46; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 10 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    699.2,
+    402.9
+   ],
+   "osm": "node/12997728310"
+  },
+  {
+   "code": "47",
+   "facility": 63,
+   "at": [
+    -76.0488721,
+    36.9202215
+   ],
+   "m": [
+    59.5,
+    52.0
+   ],
+   "how": "OpenStreetMap's point 47; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 6 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    696.9,
+    430.4
+   ],
+   "osm": "node/12997728299"
+  },
+  {
+   "code": "48",
+   "facility": 63,
+   "at": [
+    -76.0487973,
+    36.9203255
+   ],
+   "m": [
+    66.2,
+    40.5
+   ],
+   "how": "OpenStreetMap's point 48; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 20 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    710.9,
+    421.2
+   ],
+   "osm": "node/12997728300"
+  },
+  {
+   "code": "50",
+   "facility": 63,
+   "at": [
+    -76.0484379,
+    36.9201602
+   ],
+   "m": [
+    98.2,
+    58.8
+   ],
+   "how": "OpenStreetMap's point 50; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    715.7,
+    456.2
+   ],
+   "osm": "node/12997728292"
+  },
+  {
+   "code": "51",
+   "facility": 63,
+   "at": [
+    -76.0487128,
+    36.9204139
+   ],
+   "m": [
+    73.7,
+    30.6
+   ],
+   "how": "OpenStreetMap's point 51; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 19 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    726.8,
+    415.2
+   ],
+   "osm": "node/12997728301"
+  },
+  {
+   "code": "52",
+   "facility": 63,
+   "at": [
+    -76.0483202,
+    36.9202617
+   ],
+   "m": [
+    108.7,
+    47.5
+   ],
+   "how": "OpenStreetMap's point 52; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 6 m); 18 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    730.9,
+    450.2
+   ],
+   "osm": "node/12997728293"
+  },
+  {
+   "code": "53",
+   "facility": 63,
+   "at": [
+    -76.048625,
+    36.9205153
+   ],
+   "m": [
+    81.5,
+    19.4
+   ],
+   "how": "OpenStreetMap's point 53; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 20 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    743.4,
+    405.0
+   ],
+   "osm": "node/12997728302"
+  },
+  {
+   "code": "54",
+   "facility": 63,
+   "at": [
+    -76.0485046,
+    36.9205985
+   ],
+   "m": [
+    92.3,
+    10.2
+   ],
+   "how": "OpenStreetMap's point 54; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 18 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    759.7,
+    404.0
+   ],
+   "osm": "node/12997728303"
+  },
+  {
+   "code": "55",
+   "facility": 63,
+   "at": [
+    -76.0481895,
+    36.9203648
+   ],
+   "m": [
+    120.3,
+    36.1
+   ],
+   "how": "OpenStreetMap's point 55; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 20 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    747.8,
+    452.2
+   ],
+   "osm": "node/12997728294"
+  },
+  {
+   "code": "56",
+   "facility": 63,
+   "at": [
+    -76.0483973,
+    36.9206843
+   ],
+   "m": [
+    101.8,
+    0.6
+   ],
+   "how": "OpenStreetMap's point 56; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 18 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    777.1,
+    404.6
+   ],
+   "osm": "node/12997728304"
+  },
+  {
+   "code": "57",
+   "facility": 63,
+   "at": [
+    -76.0482509,
+    36.9207987
+   ],
+   "m": [
+    114.9,
+    -12.1
+   ],
+   "how": "OpenStreetMap's point 57; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 1 m); 18 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    793.7,
+    404.6
+   ],
+   "osm": "node/12997728305"
+  },
+  {
+   "code": "59",
+   "facility": 63,
+   "at": [
+    -76.0479784,
+    36.9205724
+   ],
+   "m": [
+    139.1,
+    13.1
+   ],
+   "how": "OpenStreetMap's point 59; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 7 m); 17 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    778.7,
+    441.4
+   ],
+   "osm": "node/12997728296"
+  },
+  {
+   "code": "60",
+   "facility": 63,
+   "at": [
+    -76.0480753,
+    36.9208871
+   ],
+   "m": [
+    130.5,
+    -21.9
+   ],
+   "how": "OpenStreetMap's point 60; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    810.1,
+    407.1
+   ],
+   "osm": "node/12997728306"
+  },
+  {
+   "code": "61",
+   "facility": 63,
+   "at": [
+    -76.0478551,
+    36.920659
+   ],
+   "m": [
+    150.1,
+    3.4
+   ],
+   "how": "OpenStreetMap's point 61; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 17 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    778.3,
+    457.2
+   ],
+   "osm": "node/12997728297"
+  },
+  {
+   "code": "62",
+   "facility": 63,
+   "at": [
+    -76.0478184,
+    36.9209625
+   ],
+   "m": [
+    153.4,
+    -30.2
+   ],
+   "how": "OpenStreetMap's point 62; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 6 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    817.1,
+    428.4
+   ],
+   "osm": "node/12997728307"
+  },
+  {
+   "code": "63",
+   "facility": 63,
+   "at": [
+    -76.0476232,
+    36.9209391
+   ],
+   "m": [
+    170.8,
+    -27.6
+   ],
+   "how": "OpenStreetMap's point 63; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    815.4,
+    444.9
+   ],
+   "osm": "node/12997728308"
+  },
+  {
+   "code": "64",
+   "facility": 63,
+   "at": [
+    -76.0477262,
+    36.9206754
+   ],
+   "m": [
+    161.6,
+    1.6
+   ],
+   "how": "OpenStreetMap's point 64; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    773.9,
+    476.7
+   ],
+   "osm": "node/12997728298"
+  },
+  {
+   "code": "65",
+   "facility": 63,
+   "at": [
+    -76.0474509,
+    36.9208559
+   ],
+   "m": [
+    186.2,
+    -18.4
+   ],
+   "how": "OpenStreetMap's point 65; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 10 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    813.2,
+    456.4
+   ],
+   "osm": "node/12997728309"
+  },
+  {
+   "code": "68",
+   "facility": 59,
+   "at": [
+    -76.046792,
+    36.9211022
+   ],
+   "m": [
+    244.9,
+    -45.7
+   ],
+   "how": "OpenStreetMap's point 68; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 15 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    822.9,
+    491.7
+   ],
+   "osm": "node/12997728313"
+  },
+  {
+   "code": "69",
+   "facility": 59,
+   "at": [
+    -76.0460663,
+    36.9215267
+   ],
+   "m": [
+    309.5,
+    -92.9
+   ],
+   "how": "OpenStreetMap's point 69; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 7 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    872.7,
+    481.0
+   ],
+   "osm": "node/12997728315"
+  },
+  {
+   "code": "70",
+   "facility": 59,
+   "at": [
+    -76.0458302,
+    36.9216656
+   ],
+   "m": [
+    330.6,
+    -108.3
+   ],
+   "how": "OpenStreetMap's point 70; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m); 18 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    889.1,
+    484.0
+   ],
+   "osm": "node/12997728316"
+  },
+  {
+   "code": "71",
+   "facility": 59,
+   "at": [
+    -76.0456006,
+    36.9218234
+   ],
+   "m": [
+    351.0,
+    -125.8
+   ],
+   "how": "OpenStreetMap's point 71; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 0 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    906.8,
+    486.1
+   ],
+   "osm": "node/12997728317"
+  },
+  {
+   "code": "72",
+   "facility": 59,
+   "at": [
+    -76.0453582,
+    36.9219864
+   ],
+   "m": [
+    372.6,
+    -143.9
+   ],
+   "how": "OpenStreetMap's point 72; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    923.7,
+    486.1
+   ],
+   "osm": "node/12997728318"
+  },
+  {
+   "code": "74",
+   "facility": 59,
+   "at": [
+    -76.0451844,
+    36.9221065
+   ],
+   "m": [
+    388.1,
+    -157.2
+   ],
+   "how": "OpenStreetMap's point 74; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 20 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    940.1,
+    483.1
+   ],
+   "osm": "node/12997728320"
+  },
+  {
+   "code": "75",
+   "facility": 59,
+   "at": [
+    -76.0450199,
+    36.9226523
+   ],
+   "m": [
+    402.8,
+    -217.8
+   ],
+   "how": "OpenStreetMap's point 75; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 1 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    993.3,
+    405.7
+   ],
+   "osm": "node/12997793003"
+  },
+  {
+   "code": "77",
+   "facility": 59,
+   "at": [
+    -76.044885,
+    36.922919
+   ],
+   "m": [
+    414.8,
+    -247.4
+   ],
+   "how": "OpenStreetMap's point 77; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 7 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1007.4,
+    391.5
+   ],
+   "osm": "node/12997793004"
+  },
+  {
+   "code": "81",
+   "facility": 59,
+   "at": [
+    -76.0445598,
+    36.9233884
+   ],
+   "m": [
+    443.8,
+    -299.5
+   ],
+   "how": "OpenStreetMap's point 81; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1058.0,
+    339.4
+   ],
+   "osm": "node/12997793006"
+  },
+  {
+   "code": "83",
+   "facility": 59,
+   "at": [
+    -76.0444004,
+    36.9235327
+   ],
+   "m": [
+    458.0,
+    -315.5
+   ],
+   "how": "OpenStreetMap's point 83; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1065.7,
+    323.2
+   ],
+   "osm": "node/12997793007"
+  },
+  {
+   "code": "85",
+   "facility": 59,
+   "at": [
+    -76.044311,
+    36.9236887
+   ],
+   "m": [
+    465.9,
+    -332.8
+   ],
+   "how": "OpenStreetMap's point 85; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 19 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1068.9,
+    302.2
+   ],
+   "osm": "node/12997793008"
+  },
+  {
+   "code": "90",
+   "facility": 59,
+   "at": [
+    -76.0447233,
+    36.9240669
+   ],
+   "m": [
+    429.2,
+    -374.8
+   ],
+   "how": "OpenStreetMap's point 90; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 13 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1087.1,
+    270.6
+   ],
+   "osm": "node/12997793021"
+  },
+  {
+   "code": "91",
+   "facility": 59,
+   "at": [
+    -76.0448801,
+    36.9239607
+   ],
+   "m": [
+    415.2,
+    -363.0
+   ],
+   "how": "OpenStreetMap's point 91; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 9 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1067.0,
+    261.4
+   ],
+   "osm": "node/12997793020"
+  },
+  {
+   "code": "92",
+   "facility": 59,
+   "at": [
+    -76.0451117,
+    36.9237462
+   ],
+   "m": [
+    394.6,
+    -339.2
+   ],
+   "how": "OpenStreetMap's point 92; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 6 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1043.1,
+    259.4
+   ],
+   "osm": "node/12997793019"
+  },
+  {
+   "code": "93",
+   "facility": 59,
+   "at": [
+    -76.0449013,
+    36.923664
+   ],
+   "m": [
+    413.3,
+    -330.1
+   ],
+   "how": "OpenStreetMap's point 93; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1041.2,
+    286.5
+   ],
+   "osm": "node/12997793010"
+  },
+  {
+   "code": "94",
+   "facility": 59,
+   "at": [
+    -76.0450216,
+    36.9235275
+   ],
+   "m": [
+    402.6,
+    -314.9
+   ],
+   "how": "OpenStreetMap's point 94; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 8 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1017.9,
+    295.2
+   ],
+   "osm": "node/12997793011"
+  },
+  {
+   "code": "95",
+   "facility": 59,
+   "at": [
+    -76.0453842,
+    36.9235523
+   ],
+   "m": [
+    370.3,
+    -317.7
+   ],
+   "how": "OpenStreetMap's point 95; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 11 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1023.0,
+    265.0
+   ],
+   "osm": "node/12997793018"
+  },
+  {
+   "code": "96",
+   "facility": 59,
+   "at": [
+    -76.0452509,
+    36.9233494
+   ],
+   "m": [
+    382.2,
+    -295.1
+   ],
+   "how": "OpenStreetMap's point 96; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 12 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    999.3,
+    303.2
+   ],
+   "osm": "node/12997793012"
+  },
+  {
+   "code": "97",
+   "facility": 59,
+   "at": [
+    -76.045745,
+    36.9232862
+   ],
+   "m": [
+    338.2,
+    -288.1
+   ],
+   "how": "OpenStreetMap's point 97; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    973.6,
+    281.6
+   ],
+   "osm": "node/12997754074"
+  },
+  {
+   "code": "99",
+   "facility": 59,
+   "at": [
+    -76.0456814,
+    36.922701
+   ],
+   "m": [
+    343.8,
+    -223.2
+   ],
+   "how": "OpenStreetMap's point 99; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 6 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    948.1,
+    366.6
+   ],
+   "osm": "node/12997754076"
+  },
+  {
+   "code": "101",
+   "facility": 59,
+   "at": [
+    -76.0456209,
+    36.9223432
+   ],
+   "m": [
+    349.2,
+    -183.5
+   ],
+   "how": "OpenStreetMap's point 101; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 7 m); 20 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    944.5,
+    405.2
+   ],
+   "osm": "node/12997754078"
+  },
+  {
+   "code": "102",
+   "facility": 59,
+   "at": [
+    -76.045301,
+    36.9224563
+   ],
+   "m": [
+    377.7,
+    -196.0
+   ],
+   "how": "OpenStreetMap's point 102; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    971.9,
+    421.3
+   ],
+   "osm": "node/12997754079"
+  },
+  {
+   "code": "103",
+   "facility": 58,
+   "at": [
+    -76.0447895,
+    36.9222955
+   ],
+   "m": [
+    423.3,
+    -178.2
+   ],
+   "how": "OpenStreetMap's point 103; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 18 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    975.6,
+    456.8
+   ],
+   "osm": "node/12997834933"
+  },
+  {
+   "code": "104",
+   "facility": 58,
+   "at": [
+    -76.044643,
+    36.9225683
+   ],
+   "m": [
+    436.4,
+    -208.5
+   ],
+   "how": "OpenStreetMap's point 104; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 9 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1005.5,
+    435.6
+   ],
+   "osm": "node/12997834934"
+  },
+  {
+   "code": "105",
+   "facility": 58,
+   "at": [
+    -76.0444873,
+    36.9223729
+   ],
+   "m": [
+    450.2,
+    -186.8
+   ],
+   "how": "OpenStreetMap's point 105; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    987.4,
+    471.9
+   ],
+   "osm": "node/12997834935"
+  },
+  {
+   "code": "106",
+   "facility": 58,
+   "at": [
+    -76.0443458,
+    36.9226451
+   ],
+   "m": [
+    462.8,
+    -217.0
+   ],
+   "how": "OpenStreetMap's point 106; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 2 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1013.3,
+    449.7
+   ],
+   "osm": "node/12997834936"
+  },
+  {
+   "code": "107",
+   "facility": 58,
+   "at": [
+    -76.0442602,
+    36.922445
+   ],
+   "m": [
+    470.5,
+    -194.8
+   ],
+   "how": "OpenStreetMap's point 107; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1000.5,
+    482.7
+   ],
+   "osm": "node/12997834937"
+  },
+  {
+   "code": "108",
+   "facility": 58,
+   "at": [
+    -76.0441172,
+    36.9227408
+   ],
+   "m": [
+    483.2,
+    -227.6
+   ],
+   "how": "OpenStreetMap's point 108; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1027.2,
+    457.5
+   ],
+   "osm": "node/12997834938"
+  },
+  {
+   "code": "109",
+   "facility": 58,
+   "at": [
+    -76.04405,
+    36.9225275
+   ],
+   "m": [
+    489.2,
+    -203.9
+   ],
+   "how": "OpenStreetMap's point 109; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1015.2,
+    489.2
+   ],
+   "osm": "node/12997834939"
+  },
+  {
+   "code": "110",
+   "facility": 58,
+   "at": [
+    -76.0439118,
+    36.9228593
+   ],
+   "m": [
+    501.5,
+    -240.7
+   ],
+   "how": "OpenStreetMap's point 110; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1044.7,
+    456.0
+   ],
+   "osm": "node/12997834940"
+  },
+  {
+   "code": "111",
+   "facility": 58,
+   "at": [
+    -76.0438158,
+    36.9226747
+   ],
+   "m": [
+    510.1,
+    -220.3
+   ],
+   "how": "OpenStreetMap's point 111; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 4 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1031.5,
+    491.5
+   ],
+   "osm": "node/12997834941"
+  },
+  {
+   "code": "112",
+   "facility": 58,
+   "at": [
+    -76.0435833,
+    36.9227722
+   ],
+   "m": [
+    530.8,
+    -231.1
+   ],
+   "how": "OpenStreetMap's point 112; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 7 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1048.5,
+    489.9
+   ],
+   "osm": "node/12997834942"
+  },
+  {
+   "code": "113",
+   "facility": 58,
+   "at": [
+    -76.0433426,
+    36.9229347
+   ],
+   "m": [
+    552.2,
+    -249.1
+   ],
+   "how": "OpenStreetMap's point 113; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 7 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1064.3,
+    496.3
+   ],
+   "osm": "node/12997834943"
+  },
+  {
+   "code": "116",
+   "facility": 58,
+   "at": [
+    -76.0430929,
+    36.923094
+   ],
+   "m": [
+    574.5,
+    -266.8
+   ],
+   "how": "OpenStreetMap's point 116; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1082.4,
+    505.5
+   ],
+   "osm": "node/12997834946"
+  },
+  {
+   "code": "118",
+   "facility": 58,
+   "at": [
+    -76.042832,
+    36.9234261
+   ],
+   "m": [
+    597.7,
+    -303.7
+   ],
+   "how": "OpenStreetMap's point 118; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1139.8,
+    474.7
+   ],
+   "osm": "node/12997834948"
+  },
+  {
+   "code": "119",
+   "facility": 58,
+   "at": [
+    -76.0426504,
+    36.9233091
+   ],
+   "m": [
+    613.9,
+    -290.7
+   ],
+   "how": "OpenStreetMap's point 119; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 4 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1162.9,
+    498.6
+   ],
+   "osm": "node/12997834949"
+  },
+  {
+   "code": "120",
+   "facility": 58,
+   "at": [
+    -76.0424817,
+    36.9234454
+   ],
+   "m": [
+    628.9,
+    -305.8
+   ],
+   "how": "OpenStreetMap's point 120; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 2 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1170.9,
+    480.2
+   ],
+   "osm": "node/12997834950"
+  },
+  {
+   "code": "121",
+   "facility": 58,
+   "at": [
+    -76.0426499,
+    36.9235704
+   ],
+   "m": [
+    613.9,
+    -319.7
+   ],
+   "how": "OpenStreetMap's point 121; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 10 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1144.9,
+    456.3
+   ],
+   "osm": "node/12997834951"
+  },
+  {
+   "code": "122",
+   "facility": 58,
+   "at": [
+    -76.0424284,
+    36.9236017
+   ],
+   "m": [
+    633.7,
+    -323.1
+   ],
+   "how": "OpenStreetMap's point 122; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1171.3,
+    456.6
+   ],
+   "osm": "node/12997834952"
+  },
+  {
+   "code": "124",
+   "facility": 58,
+   "at": [
+    -76.0424424,
+    36.9237105
+   ],
+   "m": [
+    632.4,
+    -335.2
+   ],
+   "how": "OpenStreetMap's point 124; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 6 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1173.6,
+    438.1
+   ],
+   "osm": "node/12997834954"
+  },
+  {
+   "code": "125",
+   "facility": 58,
+   "at": [
+    -76.0427128,
+    36.9238134
+   ],
+   "m": [
+    608.3,
+    -346.6
+   ],
+   "how": "OpenStreetMap's point 125; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 9 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1147.4,
+    425.2
+   ],
+   "osm": "node/12997834955"
+  },
+  {
+   "code": "126",
+   "facility": 58,
+   "at": [
+    -76.0429195,
+    36.9239276
+   ],
+   "m": [
+    589.9,
+    -359.3
+   ],
+   "how": "OpenStreetMap's point 126; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1145.8,
+    402.9
+   ],
+   "osm": "node/12997834956"
+  },
+  {
+   "code": "127",
+   "facility": 58,
+   "at": [
+    -76.0430823,
+    36.923973
+   ],
+   "m": [
+    575.4,
+    -364.3
+   ],
+   "how": "OpenStreetMap's point 127; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1135.1,
+    388.3
+   ],
+   "osm": "node/12997834957"
+  },
+  {
+   "code": "128",
+   "facility": 58,
+   "at": [
+    -76.0433258,
+    36.9239289
+   ],
+   "m": [
+    553.7,
+    -359.5
+   ],
+   "how": "OpenStreetMap's point 128; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 3 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1113.0,
+    377.0
+   ],
+   "osm": "node/12997834958"
+  },
+  {
+   "code": "129",
+   "facility": 58,
+   "at": [
+    -76.043633,
+    36.9237025
+   ],
+   "m": [
+    526.3,
+    -334.3
+   ],
+   "how": "OpenStreetMap's point 129; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1090.3,
+    388.8
+   ],
+   "osm": "node/12997834959"
+  },
+  {
+   "code": "131",
+   "facility": 58,
+   "at": [
+    -76.0437024,
+    36.923492
+   ],
+   "m": [
+    520.2,
+    -311.0
+   ],
+   "how": "OpenStreetMap's point 131; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 5 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1078.5,
+    404.4
+   ],
+   "osm": "node/12997834960"
+  },
+  {
+   "code": "133",
+   "facility": 58,
+   "at": [
+    -76.0439613,
+    36.9234221
+   ],
+   "m": [
+    497.1,
+    -303.2
+   ],
+   "how": "OpenStreetMap's point 133; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1053.4,
+    403.9
+   ],
+   "osm": "node/12997834963"
+  },
+  {
+   "code": "134",
+   "facility": 58,
+   "at": [
+    -76.0439483,
+    36.9232778
+   ],
+   "m": [
+    498.3,
+    -287.2
+   ],
+   "how": "OpenStreetMap's point 134; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 7 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1050.1,
+    423.6
+   ],
+   "osm": "node/12997834964"
+  },
+  {
+   "code": "135",
+   "facility": 58,
+   "at": [
+    -76.0436613,
+    36.9232747
+   ],
+   "m": [
+    523.8,
+    -286.9
+   ],
+   "how": "OpenStreetMap's point 135; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1074.3,
+    437.4
+   ],
+   "osm": "node/12997834961"
+  },
+  {
+   "code": "136",
+   "facility": 58,
+   "at": [
+    -76.0438914,
+    36.923062
+   ],
+   "m": [
+    503.3,
+    -263.2
+   ],
+   "how": "OpenStreetMap's point 136; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 1 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1047.9,
+    440.4
+   ],
+   "osm": "node/12997834965"
+  },
+  {
+   "code": "137",
+   "facility": 60,
+   "at": [
+    -76.0428671,
+    36.9241899
+   ],
+   "m": [
+    594.6,
+    -388.4
+   ],
+   "how": "OpenStreetMap's point 137; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 7 m); 7 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1143.9,
+    313.2
+   ],
+   "osm": "node/12997763707"
+  },
+  {
+   "code": "138",
+   "facility": 60,
+   "at": [
+    -76.0430795,
+    36.9243291
+   ],
+   "m": [
+    575.7,
+    -403.9
+   ],
+   "how": "OpenStreetMap's point 138; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 0 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1140.0,
+    279.4
+   ],
+   "osm": "node/12997763708"
+  },
+  {
+   "code": "139",
+   "facility": 60,
+   "at": [
+    -76.0432819,
+    36.924483
+   ],
+   "m": [
+    557.6,
+    -420.9
+   ],
+   "how": "OpenStreetMap's point 139; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 7 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1134.5,
+    241.8
+   ],
+   "osm": "node/12997763709"
+  },
+  {
+   "code": "141",
+   "facility": 60,
+   "at": [
+    -76.0439281,
+    36.924822
+   ],
+   "m": [
+    500.1,
+    -458.6
+   ],
+   "how": "OpenStreetMap's point 141; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 17 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1126.3,
+    176.8
+   ],
+   "osm": "node/12997763706"
+  },
+  {
+   "code": "142",
+   "facility": 60,
+   "at": [
+    -76.0443615,
+    36.9250072
+   ],
+   "m": [
+    461.4,
+    -479.1
+   ],
+   "how": "OpenStreetMap's point 142; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 18 m); 18 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1122.1,
+    149.7
+   ],
+   "osm": "node/12997763703"
+  },
+  {
+   "code": "144",
+   "facility": 60,
+   "at": [
+    -76.0445117,
+    36.9251016
+   ],
+   "m": [
+    448.1,
+    -489.6
+   ],
+   "how": "OpenStreetMap's point 144; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 5 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1113.7,
+    125.2
+   ],
+   "osm": "node/12997763704"
+  },
+  {
+   "code": "145",
+   "facility": 60,
+   "at": [
+    -76.0447134,
+    36.9250501
+   ],
+   "m": [
+    430.1,
+    -483.9
+   ],
+   "how": "OpenStreetMap's point 145; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1094.6,
+    120.9
+   ],
+   "osm": "node/12997763702"
+  },
+  {
+   "code": "146",
+   "facility": 60,
+   "at": [
+    -76.0449795,
+    36.9251273
+   ],
+   "m": [
+    406.4,
+    -492.5
+   ],
+   "how": "OpenStreetMap's point 146; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1092.8,
+    91.5
+   ],
+   "osm": "node/12997763701"
+  },
+  {
+   "code": "147",
+   "facility": 60,
+   "at": [
+    -76.0449065,
+    36.9248769
+   ],
+   "m": [
+    412.9,
+    -464.7
+   ],
+   "how": "OpenStreetMap's point 147; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1081.3,
+    130.8
+   ],
+   "osm": "node/12997763700"
+  },
+  {
+   "code": "148",
+   "facility": 60,
+   "at": [
+    -76.0452477,
+    36.92446
+   ],
+   "m": [
+    382.5,
+    -418.4
+   ],
+   "how": "OpenStreetMap's point 148; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 5 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1049.0,
+    153.0
+   ],
+   "osm": "node/12997763699"
+  },
+  {
+   "code": "149",
+   "facility": 60,
+   "at": [
+    -76.0454166,
+    36.9242899
+   ],
+   "m": [
+    367.4,
+    -399.5
+   ],
+   "how": "OpenStreetMap's point 149; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 17 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1028.9,
+    163.6
+   ],
+   "osm": "node/12997763641"
+  },
+  {
+   "code": "151",
+   "facility": 60,
+   "at": [
+    -76.0455901,
+    36.9241203
+   ],
+   "m": [
+    352.0,
+    -380.7
+   ],
+   "how": "OpenStreetMap's point 151; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1015.2,
+    181.9
+   ],
+   "osm": "node/12997763640"
+  },
+  {
+   "code": "152",
+   "facility": 60,
+   "at": [
+    -76.0456823,
+    36.9239168
+   ],
+   "m": [
+    343.7,
+    -358.1
+   ],
+   "how": "OpenStreetMap's point 152; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 5 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    996.6,
+    195.6
+   ],
+   "osm": "node/12997763639"
+  },
+  {
+   "code": "153",
+   "facility": 60,
+   "at": [
+    -76.0456091,
+    36.9237036
+   ],
+   "m": [
+    350.3,
+    -334.4
+   ],
+   "how": "OpenStreetMap's point 153; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 10 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    1008.4,
+    220.6
+   ],
+   "osm": "node/12997763638"
+  },
+  {
+   "code": "154",
+   "facility": 60,
+   "at": [
+    -76.0458528,
+    36.9235475
+   ],
+   "m": [
+    328.6,
+    -317.1
+   ],
+   "how": "OpenStreetMap's point 154; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    975.0,
+    234.8
+   ],
+   "osm": "node/12997763637"
+  },
+  {
+   "code": "156",
+   "facility": 62,
+   "at": [
+    -76.0464561,
+    36.9237495
+   ],
+   "m": [
+    274.8,
+    -339.5
+   ],
+   "how": "OpenStreetMap's point 156; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 1 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    959.5,
+    155.8
+   ],
+   "osm": "node/12997763614"
+  },
+  {
+   "code": "157",
+   "facility": 62,
+   "at": [
+    -76.0464946,
+    36.9235161
+   ],
+   "m": [
+    271.4,
+    -313.6
+   ],
+   "how": "OpenStreetMap's point 157; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 2 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    962.0,
+    198.4
+   ],
+   "osm": "node/12997763635"
+  },
+  {
+   "code": "158",
+   "facility": 62,
+   "at": [
+    -76.0466578,
+    36.9236809
+   ],
+   "m": [
+    256.8,
+    -331.9
+   ],
+   "how": "OpenStreetMap's point 158; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    938.2,
+    148.9
+   ],
+   "osm": "node/12997763613"
+  },
+  {
+   "code": "159",
+   "facility": 62,
+   "at": [
+    -76.0466745,
+    36.9234432
+   ],
+   "m": [
+    255.3,
+    -305.6
+   ],
+   "how": "OpenStreetMap's point 159; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 5 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    936.5,
+    178.2
+   ],
+   "osm": "node/12997763634"
+  },
+  {
+   "code": "160",
+   "facility": 62,
+   "at": [
+    -76.0470247,
+    36.9232109
+   ],
+   "m": [
+    224.1,
+    -279.8
+   ],
+   "how": "OpenStreetMap's point 160; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    895.0,
+    188.4
+   ],
+   "osm": "node/12997763610"
+  },
+  {
+   "code": "162",
+   "facility": 62,
+   "at": [
+    -76.0471942,
+    36.9230754
+   ],
+   "m": [
+    209.0,
+    -264.7
+   ],
+   "how": "OpenStreetMap's point 162; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    877.3,
+    197.2
+   ],
+   "osm": "node/12997763609"
+  },
+  {
+   "code": "163",
+   "facility": 62,
+   "at": [
+    -76.0473573,
+    36.9229484
+   ],
+   "m": [
+    194.5,
+    -250.6
+   ],
+   "how": "OpenStreetMap's point 163; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    868.9,
+    208.3
+   ],
+   "osm": "node/12997763608"
+  },
+  {
+   "code": "165",
+   "facility": 62,
+   "at": [
+    -76.0476684,
+    36.9227323
+   ],
+   "m": [
+    166.8,
+    -226.7
+   ],
+   "how": "OpenStreetMap's point 165; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 7 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    838.9,
+    207.8
+   ],
+   "osm": "node/12997763611"
+  },
+  {
+   "code": "166",
+   "facility": 65,
+   "at": [
+    -76.0473959,
+    36.9225779
+   ],
+   "m": [
+    191.1,
+    -209.5
+   ],
+   "how": "OpenStreetMap's point 166; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 19 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    871.8,
+    251.7
+   ],
+   "osm": "node/12997763606"
+  },
+  {
+   "code": "167",
+   "facility": 65,
+   "at": [
+    -76.0469658,
+    36.9221269
+   ],
+   "m": [
+    229.4,
+    -159.5
+   ],
+   "how": "OpenStreetMap's point 167; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    873.9,
+    309.8
+   ],
+   "osm": "node/12997763604"
+  },
+  {
+   "code": "168",
+   "facility": 65,
+   "at": [
+    -76.0468422,
+    36.9217798
+   ],
+   "m": [
+    240.4,
+    -120.9
+   ],
+   "how": "OpenStreetMap's point 168; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 7 m); 12 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    870.0,
+    344.4
+   ],
+   "osm": "node/12997763603"
+  },
+  {
+   "code": "169",
+   "facility": 65,
+   "at": [
+    -76.0472194,
+    36.9219358
+   ],
+   "m": [
+    206.8,
+    -138.3
+   ],
+   "how": "OpenStreetMap's point 169; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 6 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    847.7,
+    306.4
+   ],
+   "osm": "node/12997763605"
+  },
+  {
+   "code": "170",
+   "facility": 65,
+   "at": [
+    -76.0473203,
+    36.9221542
+   ],
+   "m": [
+    197.8,
+    -162.5
+   ],
+   "how": "OpenStreetMap's point 170; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 5 m); 16 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    844.1,
+    280.3
+   ],
+   "osm": "node/12997763602"
+  },
+  {
+   "code": "172",
+   "facility": 65,
+   "at": [
+    -76.047478,
+    36.9223076
+   ],
+   "m": [
+    183.7,
+    -179.5
+   ],
+   "how": "OpenStreetMap's point 172; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 7 m, label read by eye: not in the map's text layer); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    843.2,
+    257.2
+   ],
+   "osm": "node/12997763601"
+  },
+  {
+   "code": "174",
+   "facility": 65,
+   "at": [
+    -76.0480049,
+    36.9219124
+   ],
+   "m": [
+    136.8,
+    -135.7
+   ],
+   "how": "OpenStreetMap's point 174; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 5 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    806.0,
+    272.5
+   ],
+   "osm": "node/12997736498"
+  },
+  {
+   "code": "175",
+   "facility": 65,
+   "at": [
+    -76.0482553,
+    36.9220112
+   ],
+   "m": [
+    114.5,
+    -146.6
+   ],
+   "how": "OpenStreetMap's point 175; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    801.0,
+    242.5
+   ],
+   "osm": "node/12997736497"
+  },
+  {
+   "code": "176",
+   "facility": 65,
+   "at": [
+    -76.0482944,
+    36.9217096
+   ],
+   "m": [
+    111.0,
+    -113.2
+   ],
+   "how": "OpenStreetMap's point 176; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 9 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    785.2,
+    279.8
+   ],
+   "osm": "node/12997736496"
+  },
+  {
+   "code": "177",
+   "facility": 65,
+   "at": [
+    -76.0485041,
+    36.921772
+   ],
+   "m": [
+    92.3,
+    -120.1
+   ],
+   "how": "OpenStreetMap's point 177; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 8 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    774.5,
+    251.6
+   ],
+   "osm": "node/12997736495"
+  },
+  {
+   "code": "178",
+   "facility": 65,
+   "at": [
+    -76.0483692,
+    36.9215315
+   ],
+   "m": [
+    104.3,
+    -93.4
+   ],
+   "how": "OpenStreetMap's point 178; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 19 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    767.4,
+    281.4
+   ],
+   "osm": "node/12997736494"
+  },
+  {
+   "code": "179",
+   "facility": 65,
+   "at": [
+    -76.0488294,
+    36.9215055
+   ],
+   "m": [
+    63.3,
+    -90.5
+   ],
+   "how": "OpenStreetMap's point 179; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 6 m); 9 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    748.0,
+    262.3
+   ],
+   "osm": "node/12997736492"
+  },
+  {
+   "code": "180",
+   "facility": 65,
+   "at": [
+    -76.0486163,
+    36.9214223
+   ],
+   "m": [
+    82.3,
+    -81.3
+   ],
+   "how": "OpenStreetMap's point 180; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 9 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    749.3,
+    293.2
+   ],
+   "osm": "node/12997736493"
+  },
+  {
+   "code": "181",
+   "facility": 65,
+   "at": [
+    -76.049031,
+    36.9213508
+   ],
+   "m": [
+    45.4,
+    -73.3
+   ],
+   "how": "OpenStreetMap's point 181; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m, label read by eye: not in the map's text layer); 7 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    725.2,
+    255.2
+   ],
+   "osm": "node/12997736491"
+  },
+  {
+   "code": "183",
+   "facility": 65,
+   "at": [
+    -76.0491514,
+    36.9210895
+   ],
+   "m": [
+    34.6,
+    -44.3
+   ],
+   "how": "OpenStreetMap's point 183; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 5 m); 19 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    706.8,
+    280.4
+   ],
+   "osm": "node/12997736489"
+  },
+  {
+   "code": "184",
+   "facility": 65,
+   "at": [
+    -76.0492392,
+    36.9210011
+   ],
+   "m": [
+    26.8,
+    -34.5
+   ],
+   "how": "OpenStreetMap's point 184; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 16 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    710.7,
+    304.3
+   ],
+   "osm": "node/12997736488"
+  },
+  {
+   "code": "186",
+   "facility": 65,
+   "at": [
+    -76.0493311,
+    36.9204104
+   ],
+   "m": [
+    18.6,
+    31.0
+   ],
+   "how": "OpenStreetMap's point 186; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 16 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    679.9,
+    337.9
+   ],
+   "osm": "node/12997728277"
+  },
+  {
+   "code": "188",
+   "facility": 65,
+   "at": [
+    -76.049686,
+    36.9210213
+   ],
+   "m": [
+    -13.0,
+    -36.8
+   ],
+   "how": "OpenStreetMap's point 188; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    677.0,
+    264.4
+   ],
+   "osm": "node/12997728271"
+  },
+  {
+   "code": "189",
+   "facility": 65,
+   "at": [
+    -76.049723,
+    36.9207218
+   ],
+   "m": [
+    -16.3,
+    -3.5
+   ],
+   "how": "OpenStreetMap's point 189; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m, label read by eye: not in the map's text layer); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    657.6,
+    298.4
+   ],
+   "osm": "node/12997728275"
+  },
+  {
+   "code": "190",
+   "facility": 65,
+   "at": [
+    -76.0504353,
+    36.9205129
+   ],
+   "m": [
+    -79.8,
+    19.7
+   ],
+   "how": "OpenStreetMap's point 190; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 12 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    604.6,
+    273.8
+   ],
+   "osm": "node/12997728270"
+  },
+  {
+   "code": "192",
+   "facility": 65,
+   "at": [
+    -76.0503638,
+    36.9202232
+   ],
+   "m": [
+    -73.4,
+    51.8
+   ],
+   "how": "OpenStreetMap's point 192; Virginia's map numbering agrees (2 of 3 fits put its label nearest this point, best 12 m); 17 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    595.3,
+    301.6
+   ],
+   "osm": "node/12997728274"
+  },
+  {
+   "code": "193",
+   "facility": 65,
+   "at": [
+    -76.0506571,
+    36.9200931
+   ],
+   "m": [
+    -99.5,
+    66.2
+   ],
+   "how": "OpenStreetMap's point 193; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 18 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    578.1,
+    305.1
+   ],
+   "osm": "node/12997728273"
+  },
+  {
+   "code": "194",
+   "facility": 65,
+   "at": [
+    -76.0509283,
+    36.9199079
+   ],
+   "m": [
+    -123.7,
+    86.8
+   ],
+   "how": "OpenStreetMap's point 194; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 12 m, label read by eye: not in the map's text layer); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    560.0,
+    320.8
+   ],
+   "osm": "node/12997728272"
+  },
+  {
+   "code": "195",
+   "facility": 65,
+   "at": [
+    -76.0512142,
+    36.9199454
+   ],
+   "m": [
+    -149.2,
+    82.6
+   ],
+   "how": "OpenStreetMap's point 195; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 3 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    546.0,
+    281.8
+   ],
+   "osm": "node/12997728268"
+  },
+  {
+   "code": "197",
+   "facility": 65,
+   "at": [
+    -76.0514853,
+    36.9195828
+   ],
+   "m": [
+    -173.3,
+    122.9
+   ],
+   "how": "OpenStreetMap's point 197; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 9 m); 15 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    518.6,
+    296.5
+   ],
+   "osm": "node/12997728267"
+  },
+  {
+   "code": "198",
+   "facility": 65,
+   "at": [
+    -76.0518039,
+    36.9197742
+   ],
+   "m": [
+    -201.7,
+    101.6
+   ],
+   "how": "OpenStreetMap's point 198; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 9 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    516.2,
+    265.0
+   ],
+   "osm": "node/12997728261"
+  },
+  {
+   "code": "199",
+   "facility": 65,
+   "at": [
+    -76.0517934,
+    36.9195099
+   ],
+   "m": [
+    -200.8,
+    131.0
+   ],
+   "how": "OpenStreetMap's point 199; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 14 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    494.6,
+    291.2
+   ],
+   "osm": "node/12997728266"
+  },
+  {
+   "code": "200",
+   "facility": 65,
+   "at": [
+    -76.0520991,
+    36.9193601
+   ],
+   "m": [
+    -228.0,
+    147.6
+   ],
+   "how": "OpenStreetMap's point 200; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    473.7,
+    294.4
+   ],
+   "osm": "node/12997728265"
+  },
+  {
+   "code": "201",
+   "facility": 65,
+   "at": [
+    -76.0523801,
+    36.9191827
+   ],
+   "m": [
+    -253.1,
+    167.3
+   ],
+   "how": "OpenStreetMap's point 201; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 2 m, label read by eye: not in the map's text layer); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    451.2,
+    295.6
+   ],
+   "osm": "node/12997728264"
+  },
+  {
+   "code": "202",
+   "facility": 65,
+   "at": [
+    -76.0526663,
+    36.9192336
+   ],
+   "m": [
+    -278.6,
+    161.6
+   ],
+   "how": "OpenStreetMap's point 202; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 7 m, label read by eye: not in the map's text layer); 11 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    445.6,
+    268.0
+   ],
+   "osm": "node/12997728260"
+  },
+  {
+   "code": "203",
+   "facility": 65,
+   "at": [
+    -76.0526537,
+    36.9189916
+   ],
+   "m": [
+    -277.4,
+    188.5
+   ],
+   "how": "OpenStreetMap's point 203; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 4 m); 13 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    429.7,
+    295.3
+   ],
+   "osm": "node/12997728263"
+  },
+  {
+   "code": "204",
+   "facility": 65,
+   "at": [
+    -76.0529938,
+    36.9188596
+   ],
+   "m": [
+    -307.8,
+    203.1
+   ],
+   "how": "OpenStreetMap's point 204; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    409.8,
+    300.7
+   ],
+   "osm": "node/12997728262"
+  },
+  {
+   "code": "205",
+   "facility": 65,
+   "at": [
+    -76.0533281,
+    36.9188651
+   ],
+   "m": [
+    -337.5,
+    202.5
+   ],
+   "how": "OpenStreetMap's point 205; Virginia's map numbering agrees (3 of 3 fits put its label nearest this point, best 8 m, label read by eye: not in the map's text layer); 10 m from a lane the lidar shows (approximate)",
+   "labelPx": [
+    400.0,
+    272.8
+   ],
+   "osm": "node/12997728259"
+  }
+ ],
+ "left": [
+  {
+   "code": "1",
+   "why": "OpenStreetMap's point is 20.5 m from the nearest lane the lidar shows (over 20 m)"
+  },
+  {
+   "code": "4",
+   "why": "Virginia's map puts 4 nearer OpenStreetMap's 3, 5 than its 4 (numbering doesn't resolve)"
+  },
+  {
+   "code": "5",
+   "why": "Virginia's map puts 5 nearer OpenStreetMap's 7, 8 than its 5 (numbering doesn't resolve)"
+  },
+  {
+   "code": "7",
+   "why": "Virginia's map puts 7 nearer OpenStreetMap's 8 than its 7 (numbering doesn't resolve)"
+  },
+  {
+   "code": "8",
+   "why": "Virginia's map puts 8 nearer OpenStreetMap's 7 than its 8 (numbering doesn't resolve)"
+  },
+  {
+   "code": "11",
+   "why": "Virginia's map puts 11 nearer OpenStreetMap's 19 than its 11 (numbering doesn't resolve)"
+  },
+  {
+   "code": "14",
+   "why": "OpenStreetMap's point is 23.3 m from the nearest lane the lidar shows (over 20 m)"
+  },
+  {
+   "code": "15",
+   "why": "Virginia's map puts 15 nearer OpenStreetMap's 18 than its 15 (numbering doesn't resolve)"
+  },
+  {
+   "code": "26",
+   "why": "Virginia's map puts 26 nearer OpenStreetMap's 25, 28 than its 26 (numbering doesn't resolve)"
+  },
+  {
+   "code": "30",
+   "why": "Virginia's map puts 30 nearer OpenStreetMap's 22, 28 than its 30 (numbering doesn't resolve)"
+  },
+  {
+   "code": "32",
+   "why": "Virginia's map puts 32 nearer OpenStreetMap's 34 than its 32 (numbering doesn't resolve)"
+  },
+  {
+   "code": "35",
+   "why": "Virginia's map puts 35 nearer OpenStreetMap's 34 than its 35 (numbering doesn't resolve)"
+  },
+  {
+   "code": "44",
+   "why": "OpenStreetMap has no point for it"
+  },
+  {
+   "code": "45",
+   "why": "OpenStreetMap has no point for it"
+  },
+  {
+   "code": "49",
+   "why": "Virginia's map puts 49 nearer OpenStreetMap's 50 than its 49 (numbering doesn't resolve)"
+  },
+  {
+   "code": "58",
+   "why": "Virginia's map puts 58 nearer OpenStreetMap's 59 than its 58 (numbering doesn't resolve)"
+  },
+  {
+   "code": "66",
+   "why": "Virginia's map puts 66 nearer OpenStreetMap's 68 than its 66 (numbering doesn't resolve)"
+  },
+  {
+   "code": "67",
+   "why": "Virginia's map puts 67 nearer OpenStreetMap's 168 than its 67 (numbering doesn't resolve)"
+  },
+  {
+   "code": "73",
+   "why": "OpenStreetMap's point is 21.9 m from the nearest lane the lidar shows (over 20 m)"
+  },
+  {
+   "code": "76",
+   "why": "Virginia's map puts 76 nearer OpenStreetMap's 78, 79 than its 76 (numbering doesn't resolve)"
+  },
+  {
+   "code": "78",
+   "why": "Virginia's map puts 78 nearer OpenStreetMap's 79, 84 than its 78 (numbering doesn't resolve)"
+  },
+  {
+   "code": "79",
+   "why": "Virginia's map puts 79 nearer OpenStreetMap's 82, 84 than its 79 (numbering doesn't resolve)"
+  },
+  {
+   "code": "80",
+   "why": "Virginia's map puts 80 nearer OpenStreetMap's 77 than its 80 (numbering doesn't resolve)"
+  },
+  {
+   "code": "82",
+   "why": "Virginia's map puts 82 nearer OpenStreetMap's 84, 86 than its 82 (numbering doesn't resolve)"
+  },
+  {
+   "code": "84",
+   "why": "Virginia's map puts 84 nearer OpenStreetMap's 132, 86 than its 84 (numbering doesn't resolve)"
+  },
+  {
+   "code": "86",
+   "why": "Virginia's map puts 86 nearer OpenStreetMap's 132, 85 than its 86 (numbering doesn't resolve)"
+  },
+  {
+   "code": "87",
+   "why": "Virginia's map puts 87 nearer OpenStreetMap's 93 than its 87 (numbering doesn't resolve)"
+  },
+  {
+   "code": "88",
+   "why": "Virginia's map puts 88 nearer OpenStreetMap's 87 than its 88 (numbering doesn't resolve)"
+  },
+  {
+   "code": "89",
+   "why": "Virginia's map puts 89 nearer OpenStreetMap's 87, 88 than its 89 (numbering doesn't resolve)"
+  },
+  {
+   "code": "98",
+   "why": "Virginia's map puts 98 nearer OpenStreetMap's 96 than its 98 (numbering doesn't resolve)"
+  },
+  {
+   "code": "114",
+   "why": "Virginia's map puts 114 nearer OpenStreetMap's 113 than its 114 (numbering doesn't resolve)"
+  },
+  {
+   "code": "115",
+   "why": "Virginia's map puts 115 nearer OpenStreetMap's 116, 117 than its 115 (numbering doesn't resolve)"
+  },
+  {
+   "code": "117",
+   "why": "Virginia's map puts 117 nearer OpenStreetMap's 113, 116 than its 117 (numbering doesn't resolve)"
+  },
+  {
+   "code": "123",
+   "why": "Virginia's map puts 123 about as near a neighbouring OpenStreetMap point as its 123 (too close to call) (numbering doesn't resolve)"
+  },
+  {
+   "code": "130",
+   "why": "Virginia's map puts 130 nearer OpenStreetMap's 132, 84 than its 130 (numbering doesn't resolve)"
+  },
+  {
+   "code": "132",
+   "why": "Virginia's map puts 132 nearer OpenStreetMap's 133, 82 than its 132 (numbering doesn't resolve)"
+  },
+  {
+   "code": "140",
+   "why": "Virginia's map puts 140 nearer OpenStreetMap's 141 than its 140 (numbering doesn't resolve)"
+  },
+  {
+   "code": "143",
+   "why": "Virginia's map puts 143 32 m or more from OpenStreetMap's 143 (numbering doesn't resolve)"
+  },
+  {
+   "code": "155",
+   "why": "Virginia's map puts 155 nearer OpenStreetMap's 157 than its 155 (numbering doesn't resolve)"
+  },
+  {
+   "code": "161",
+   "why": "Virginia's map puts 161 nearer OpenStreetMap's 162 than its 161 (numbering doesn't resolve)"
+  },
+  {
+   "code": "164",
+   "why": "Virginia's map puts 164 nearer OpenStreetMap's 166 than its 164 (numbering doesn't resolve)"
+  },
+  {
+   "code": "171",
+   "why": "Virginia's map puts 171 about as near a neighbouring OpenStreetMap point as its 171 (too close to call) (numbering doesn't resolve)"
+  },
+  {
+   "code": "173",
+   "why": "OpenStreetMap's point is 24.6 m from the nearest lane the lidar shows (over 20 m)"
+  },
+  {
+   "code": "182",
+   "why": "Virginia's map puts 182 nearer OpenStreetMap's 181 than its 182 (numbering doesn't resolve)"
+  },
+  {
+   "code": "185",
+   "why": "OpenStreetMap has no point for it"
+  },
+  {
+   "code": "191",
+   "why": "Virginia's map puts 191 nearer OpenStreetMap's 193 than its 191 (numbering doesn't resolve)"
+  },
+  {
+   "code": "196",
+   "why": "Virginia's map puts 196 nearer OpenStreetMap's 195, 38 than its 196 (numbering doesn't resolve)"
+  }
+ ]
+}

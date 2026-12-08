@@ -61,11 +61,15 @@ export function handUnits(list, hand) {
   return list.map((u) => ({ ...u, at: at.get(u.code) ?? [0, 0] }));
 }
 
-/** The credits line for a hand-placed map: the state's map named for the numbers, positions approximate. Pure, tested. */
+/**
+ * The credits line for a hand-placed map: the state's map named for the numbers, positions approximate.
+ * A file whose positions came from elsewhere says so in its own `credit` ("Sites: ...": First Landing's
+ * OpenStreetMap points, round 47a), which then replaces the sites sentence whole. Pure, tested.
+ */
 export function handCredits(credits, portalName, site, hand) {
   const maps = hand.sources.filter((s) => /map/i.test(s.name)).map((s) => s.name.replace(/\s*\(.*\)$/, ""));
-  return credits.replace(/^Drawn by CampHawk\. Sites: Recreation\.gov \(RIDB, CC BY 4\.0\)[^.]*\./,
-    `Drawn by CampHawk. Sites: ${portalName} (${site}); numbers from ${maps.join(" and ") || "the state's campground map"}, placed by hand by CampHawk over USDA aerial photos (approximate).`);
+  const sites = hand.credit ?? `Sites: ${portalName} (${site}); numbers from ${maps.join(" and ") || "the state's campground map"}, placed by hand by CampHawk over USDA aerial photos (approximate).`;
+  return credits.replace(/^Drawn by CampHawk\. Sites: Recreation\.gov \(RIDB, CC BY 4\.0\)[^.]*\./, `Drawn by CampHawk. ${sites}`);
 }
 
 /**

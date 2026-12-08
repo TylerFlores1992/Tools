@@ -94,6 +94,12 @@ test("a hand-placed map credits the state's map for the numbers and says approxi
   assert.equal(c, "Drawn by CampHawk. Sites: Arizona State Parks (azstateparks.com); numbers from Arizona State Parks' X State Park map, placed by hand by CampHawk over USDA aerial photos (approximate). Roads: OpenStreetMap.");
 });
 
+test("a hand file with its own credit names its positions' source instead", () => {
+  const c = handCredits("Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0). Roads: OpenStreetMap.", "Virginia State Parks", "reservevaparks.com",
+    { ...hand([]), credit: "Sites: Virginia State Parks (reservevaparks.com); positions from OpenStreetMap contributors (ODbL) (approximate)." });
+  assert.equal(c, "Drawn by CampHawk. Sites: Virginia State Parks (reservevaparks.com); positions from OpenStreetMap contributors (ODbL) (approximate). Roads: OpenStreetMap.");
+});
+
 // A known transform: 0.5 m a pixel, rotated 10 degrees, shifted.
 const th = (10 * Math.PI) / 180;
 const truth = ([x, y]: number[]) => [0.5 * (Math.cos(th) * x - Math.sin(th) * y) + 30, 0.5 * (Math.sin(th) * x + Math.cos(th) * y) - 40];

@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "round": "47a",
+ "date": "2026-12-08",
+ "about": "Round 47a: First Landing (VA) drawn from OpenStreetMap numbered campsite points, each checked against Virginia DCR's campground map numbering and the lanes in the USGS 3DEP lidar (owner approved, \"Sure\", 2026-12-08). Build: node studio/campground-maps/build-usd.mjs studio/campground-maps/specs/r47-fl.json (route hand reads hand/va-first-landing.json). Results below.",
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "va-first-landing",
+   "state": "VA",
+   "route": "hand",
+   "name": "First Landing State Park",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 58,
+     "loop": "A - Read Loop"
+    },
+    {
+     "id": 59,
+     "loop": "B - Collier Loop"
+    },
+    {
+     "id": 60,
+     "loop": "C - Wingfield Loop"
+    },
+    {
+     "id": 62,
+     "loop": "D - Percy Loop"
+    },
+    {
+     "id": 63,
+     "loop": "E - Gosnold Loop Group"
+    },
+    {
+     "id": 64,
+     "loop": "F - Gosnold Loop"
+    },
+    {
+     "id": 65,
+     "loop": "G - Archer Loop"
+    },
+    {
+     "id": 66,
+     "loop": "H - Kendall Loop"
+    }
+   ]
+  }
+ ]
+}
