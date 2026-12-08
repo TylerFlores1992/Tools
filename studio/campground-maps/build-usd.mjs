@@ -8,7 +8,9 @@
 //
 // spec (studio/campground-maps/specs/usd-1.json):
 //   { "night": "2027-01-07", "campgrounds": [{ "key": "fl-anastasia", "state": "FL", "name": "Anastasia State Park",
-//       "facilities": [{ "id": 4, "loop": "Loop AWNG" }, …], "skip": "optional regex of unit names not drawn" }] }
+//       "facilities": [{ "id": 4, "loop": "Loop AWNG" }, …], "skip": "optional regex of unit names not drawn",
+//       "skipUnits": { "60": ["20", "21"] } }] }   ← optional: numbers not drawn in one facility only
+//   (Valley of Fire, owner 2026-12-08: Atlatl Rock 20 and 21 show no pad; Arch Rock sells 20 and 21 too)
 //
 // Source: the state's own data (the owner, 2026-12-08: state and federal agencies' data and maps
 // may be used; credited by name on the map).
@@ -66,6 +68,16 @@ export function handCredits(credits, portalName, site, hand) {
     `Drawn by CampHawk. Sites: ${portalName} (${site}); numbers from ${maps.join(" and ") || "the state's campground map"}, placed by hand by CampHawk over USDA aerial photos (approximate).`);
 }
 
+/**
+ * Is this unit one the spec leaves out? `skip` is a regex over unit names, across every facility;
+ * `skipUnits` lists numbers per facility id, so one loop's number can go while another loop that
+ * sells the same number keeps it. Pure, tested.
+ */
+export function skippedUnit(cg, facilityId, unit) {
+  if (cg.skip && new RegExp(cg.skip, "i").test(unit.name)) return true;
+  return (cg.skipUnits?.[String(facilityId)] ?? []).includes(unit.code);
+}
+
 const HAND = join(import.meta.dirname, "hand");
 
 export async function buildUsdMap(cg, night) {
@@ -73,8 +85,7 @@ export async function buildUsdMap(cg, night) {
   if (cg.route === "hand" && !existsSync(handFile)) throw new Error(`no hand-placed sites file ${handFile}`);
   const hand = cg.route === "hand" ? JSON.parse(readFileSync(handFile, "utf8")) : null;
   const p = PORTALS[cg.state];
-  const skip = cg.skip ? new RegExp(cg.skip, "i") : null;
-  const all = [], loops = new Map(), notDrawn = [];
+  const all = [], loops = new Map(), notDrawn = [], skippedSold = [];
   const place = (await places(cg.state)).find((x) => x.PlaceId === cg.place);
   // The park's own point only: a facility's point is sometimes its first unit's (Starved Rock East = #059).
   const refs = place ? [[place.Longitude, place.Latitude]] : [];
@@ -87,7 +98,14 @@ export async function buildUsdMap(cg, night) {
 
     if (!list.length) throw new Error(`${cg.state} facility ${f.id} has no units`);
     for (const u of list) {
-      if (NOT_DRAWN.test(u.name) || skip?.test(u.name)) { notDrawn.push(u.name); continue; }
+      if (NOT_DRAWN.test(u.name)) { notDrawn.push(u.name); continue; }
+      if (skippedUnit(cg, f.id, u)) {
+        const byNumber = cg.skipUnits?.[String(f.id)]?.includes(u.code);
+        notDrawn.push(byNumber ? `${loopLabel(f.loop)}: ${u.name}` : u.name);
+        // Still sold on the portal: it keeps another loop's same number loop-named (Arch Rock 20, not 20).
+        if (byNumber) { skippedSold.push(u); loops.set(u.id, loopLabel(f.loop)); }
+        continue;
+      }
       all.push(u);
       // A facility named after the park itself (its group camps, often) is labelled by the unit's type.
       loops.set(u.id, loopLabel(f.loop).toLowerCase() === cg.name.toLowerCase() ? u.type : loopLabel(f.loop));
@@ -98,7 +116,7 @@ export async function buildUsdMap(cg, night) {
   const id = `usd-${cg.key}`;
   const own = all.map((u) => ({ ...u, at: placedIds.has(u.id) ? u.at : null }));
   // A number two loops sell is named "<loop> <number>" (owner, 2026-12-08), so each name is one site.
-  const names = loopAwareNames(all, loops);
+  const names = loopAwareNames([...all, ...skippedSold], loops);
   const loopNamed = all.filter((u) => names.get(u.id) !== u.code).length;
   // One loop selling the same number twice is still one name on the map: say so rather than guess.
   const seen = new Map();

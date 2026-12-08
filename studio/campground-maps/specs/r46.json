@@ -1,0 +1,32 @@
+{
+ "round": 46,
+ "date": "2026-12-08",
+ "approved": "owner, 2026-12-08: Valley of Fire fix and First Landing",
+ "valleyOfFire": {
+  "id": "usd-nv-valley-of-fire",
+  "owner": "Drop them (Atlatl Rock 20 and 21: no pad or path shows)",
+  "change": "build-usd.mjs: per-facility skipUnits (specs/usd-3.json nv-valley-of-fire: { \"60\": [\"20\", \"21\"] }), tested and mutation-tested (a skip that ignores the facility id drops Arch Rock 20 too: the test fails). A number skipped this way is still sold on the portal, so it still counts when naming: Arch Rock 20 and 21 keep their loop name.",
+  "rebuilt": "from the cached portal data, no new portal reads",
+  "before": {
+   "units": 74,
+   "notDrawn": 0,
+   "unplaced": 1
+  },
+  "after": {
+   "units": 72,
+   "notDrawn": 2,
+   "unplaced": 1,
+   "qa": "review (1 site has no point: Atlatl Rock 01 on the park's own point, as before)"
+  },
+  "checked": "Atlatl Rock 20 and 21 gone (listed in review.notDrawnUnits as 'Atlatl Rock: Tent Only No Utilities #20/#21'); Arch Rock 20 and 21 remain at the same points and names; Atlatl Rock 22 kept (on the footpath); every other site, the roads and the POIs byte-identical to the previous build; frame unchanged."
+ },
+ "firstLanding": {
+  "id": "usd-va-first-landing",
+  "call": "held (nothing placed)",
+  "lidar": "Downloaded: USGS 3DEP VA_HamptonRoads_1_B23 (QL1, 2024-01-17..03-21), all 8 LAZ tiles from rockyweb.usgs.gov, 726 MB in 75 min (22.6 points and 3.77 ground points per m², ground seen in 73% of 0.5 m cells; covers 94% of the frame, the rest open bay). Not in the EPT bucket, not on the prd-tnm S3 mirror (only DEM GeoTIFFs and a .vpc pointing back to rockyweb), not on NOAA Digital Coast as points. rockyweb answered 429 (a meta-refresh 'wait' page) to every request at first, then served one connection after a few minutes; ground.py now has --conns (2 used) and a longer backoff, and --cover=0.9 (a parameter: frame.py rank_units(full_cover), tested and mutation-tested). Intensity and relief PNGs in .cache/pointcloud/ridb-usd-va-first-landing (git-ignored).",
+  "finding": "The point cloud shows the lanes (paved and gravel, darker bands) everywhere, but not the individual pads: under the pines the dirt and gravel pads return like the needle and sand ground round them (intensity is mostly interpolated cells there), and the relief shows a site only where it is a cleared flat patch or a pull-in spur off the lane. Reviewed 7 of 34 tiles at about 0.23 m per screen pixel (Kendall, the Gosnold group, Collier/Read, Archer west, Percy/Wingfield, the dune-side lane 194-205): about 15 of ~80 sites show a pad or spur at their point (~19%; Kendall 0 of 19; the Gosnold group's site field is one flat clearing with no pads in it). Far under the 70% bar, so it stays held; the remaining tiles were not worked.",
+  "staged": "hand/work/va-first-landing.staging.json: the 201 bookable units by loop (Virginia's site list mapped to the portal's ranges; 150 is in no range), 189 map numbers with their PDF positions, the lidar survey, the sources with URLs and dates, and the OpenStreetMap cross-check.",
+  "osm": "OpenStreetMap has 198 of the 201 bookable sites as numbered camp_pitch points (not 44, 45, 185; some numbers twice) plus the camp host; 7-10 and the host lie west of the lidar frame. Per loop their numbering agrees with Virginia's map (affine fit of the map's labels onto them: median 3.5-10 m in six loops, 17 m Collier, 24 m Kendall). Flagged for a look: 104, 114, 116, 117 (Read); 67, 73, 77, 80, 87, 91, 93, 95, 97, 98 (Collier); 143 (Wingfield); 155, 161 (Percy); 64 (Gosnold group); 171, 175, 177, 180, 191, 196 (Archer); 3, 4, 5, 28, 31 (Kendall). On the reviewed tiles their points sit along the lanes the lidar shows.",
+  "needsOwner": "Whether First Landing may be drawn from OpenStreetMap's numbered campsite points (ODbL, credited), each checked against Virginia's map numbering and the lidar lanes instead of a pad the lidar shows, labelled approximate. That would place roughly 170-196 of 201 (leaving the flagged ones that don't resolve, and 7-10 outside the lidar). Under the current rule (a pad must show) it stays held."
+ }
+}
