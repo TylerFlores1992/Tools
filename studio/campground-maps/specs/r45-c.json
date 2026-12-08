@@ -1,0 +1,57 @@
+{
+ "version": 1,
+ "round": "45-c",
+ "on": "2026-12-08",
+ "by": "round-45 worker c",
+ "method": "Traces over the NAIP photo and the USGS 3DEP lidar point-cloud intensity (pointcloud/ground.py, GROUND=intensity); ReserveCalifornia maps rebuilt one at a time with build-csp.mjs from their wave spec entry (map file only; the wave manifests are not rewritten here). Each trace checked over the photo after the rebuild (within about 3 m) and each site's distance to the nearest drawn road measured.",
+ "maps": [
+  {
+   "id": "csp-mcconnell",
+   "was": "hold",
+   "call": "usable",
+   "traced": true,
+   "source": "NAIP photo; USGS 3DEP lidar, CA_SanJoaquin_1_2021 (5.7 ground points per m2): intensity",
+   "note": "Replace trace: the paved lot past 7-11, the west lane past 11-19 and the east lane past 2 and 1 (under the oaks, over the lidar). Checked over the photo after the rebuild; all 17 sites within 20 m of a drawn lane. The lot is drawn as one lane along its middle; where the lanes meet the park road south of the frame isn't drawn."
+  },
+  {
+   "id": "csp-lake-oroville-lime-saddle",
+   "was": "hold",
+   "call": "usable",
+   "traced": true,
+   "source": "USGS 3DEP lidar, CA_SierraNevada_1_2022 (6.2 ground points per m2): intensity; NAIP photo",
+   "note": "Replace trace of every paved lane (14): entrance road, north arc and the lane past LS43-LS44, the turning circle and the LS41 spur, the diagonal and middle lane, the west loop with spurs to LS05-LS06 and LS07, the east loop's outer and inner lanes, spurs to LS17 and LS30. Checked over the photo after the rebuild; 36 of 37 sites within 20 m of a lane (LS27 22 m, on the hub's fan of pull-ins, not drawn). Short single-pad pull-ins left out."
+  },
+  {
+   "id": "csp-henry-w-coe",
+   "was": "usable",
+   "call": "usable",
+   "traced": true,
+   "source": "NAIP photo; USGS 3DEP lidar, CA_SantaClaraCounty_2020 (17 ground points per m2): intensity",
+   "note": "Added the gravel lane north-east from the lot past CR13 and the lot's lane down to CR11-CR12, joined to the loop. Checked over the photo after the rebuild; every site within 20 m of a lane."
+  },
+  {
+   "id": "csp-d-l-bliss-west-ridge",
+   "was": "usable",
+   "call": "usable",
+   "traced": true,
+   "source": "NAIP photo; USGS 3DEP lidar, CA_SierraNevada_5_2022 (4.4 ground points per m2): intensity",
+   "note": "Added the paved lane south from the loop past 122 and 123, joined to the loop; checked over the photo after the rebuild. The faint track toward 120 isn't drawn (120 sits about 10 m off the loop). The owner approved this map before the trace: the rebuilt map changed after that approval."
+  }
+ ],
+ "skipped": [
+  {"id": "csp-chino-hills", "why": "The inner lane is a faint gravel track on the photo (seen only with the contrast pushed) and doesn't show on the 2013 lidar intensity or relief; not placeable within 3 m. Map unchanged (owner-approved, usable)."},
+  {"id": "csp-salton-sea-new", "why": "No outer lane to trace: the photo and the 2021 lidar (12.7 points per m2) show one paved ring about 20 m wide; the drawn loop runs inside it and 42-45, 47-50 sit on its outer half as pads. Map unchanged (owner-approved, usable)."},
+  {"id": "csp-mt-san-jacinto-idyllwild", "why": "A full replace is needed, but the lanes show only in fragments between the pines on the 0.6 m photo and as faint bands in the 2018 lidar (2.4 ground points per m2); not placeable within 3 m. Lidar fetched (CA_SoCal_Wildfires_B1_2018)."},
+  {"id": "csp-el-capitan-middle-section-anza-group", "why": "A full replace of about 2 km of lanes over a 410 by 380 m frame; the north-west lanes show, but in the south-east half they run under oaks and are faint on both the photo and the 2018 lidar intensity (5.7 points per m2, low contrast, crowns dark). Not done this round; better with the review page's tracing tool."},
+  {"id": "232799", "why": "Moss Creek: the 2026 lidar relief shows the loop lanes plainly under the firs, but the site points are the problem: 012-014, 016, 017 and 008-010 sit roughly 20-70 m from any lane the relief shows (013 on a wide flat bench by the river), so tracing the lanes wouldn't make it usable."},
+  {"id": "232615", "why": "Kendall's east group: the 2023 lidar intensity and relief show no lanes among 055-065 (faint arcs only); 066-067 sit beside a field 100 m south. Unchanged since trace-44-b."},
+  {"id": "232747", "why": "Willow Grove: the west end past 43-49 shows only as broken pull-in bars in the 2016 lidar intensity (2.0 points per m2) and the photo is autumn canopy; which bar meets which lane can't be read within 3 m."},
+  {"id": "232722", "why": "Town Creek: not attempted; trace-44-a found the 1.7-point intensity interpolated noise over the west web, and no road inside the campground is drawn (every site 35-290 m from one)."},
+  {"id": "233581", "why": "Pettit Bay: not attempted; needs a full replace of about 25 lanes over a 600 by 1000 m frame with 1.28-point lidar (trace-44-b)."},
+  {"id": "232541", "why": "Canal (dense web): not attempted for time."},
+  {"id": "233472", "why": "Cross Lake (dense web): not attempted for time."},
+  {"id": "232593", "why": "Gunter Hill east (dense web): not attempted for time."},
+  {"id": "232727", "why": "Twin Lakes (SC) (dense web): not attempted for time."},
+  {"id": "233672", "why": "Wheatland Park: not attempted for time."}
+ ]
+}
