@@ -49,7 +49,9 @@ a = np.linalg.lstsq(A, pts[:, 2], rcond=None)[0]; b = np.linalg.lstsq(A, pts[:, 
 p = np.r_[a, b]
 print("init cost", cost(p, P, 15), "ctrl resid", np.round(np.hypot(*(apply(p, pts[:, :2]) - pts[:, 2:]).T), 1).tolist())
 # scale parameters so the optimiser steps are comparable
-for clip in (25, 12, 6):
+# "refine": false keeps the control-point fit alone (a photo whose roads are gravel under trees gives
+# the chamfer no clean pavement to pull towards).
+for clip in ((25, 12, 6) if job.get("refine", True) else ()):
     sc = np.array([1e-3, 1e-3, 1, 1e-3, 1e-3, 1])
     r = optimize.minimize(lambda q: cost(q * sc, P, clip), p / sc, method="Powell", options={"maxiter": 20000, "xtol": 1e-4, "ftol": 1e-6})
     p = r.x * sc

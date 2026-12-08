@@ -21,7 +21,8 @@ for u in units:
         left.append({"code": c, "why": leave.get(c) or leave[k]}); continue
     if k in moves or c in moves:
         m = moves.get(k) or moves[c]; how = "moved by hand to the pad the photo shows"
-    elif k in sites:
+    elif k in sites or c in sites:
+        k = k if k in sites else c
         m = sites[k]["m"]; how = "label" if sites[k]["snapM"] <= 4 else "label (not on pavement)"
     else:
         left.append({"code": c, "why": "no label for it was read on the park map"}); continue

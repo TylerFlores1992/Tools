@@ -9,9 +9,24 @@
    "route": "hand",
    "name": "Lost Dutchman State Park",
    "place": 13,
-   "facilities": [{ "id": 64, "loop": "Main Campground" }, { "id": 66, "loop": "Sites 105-134" }, { "id": 67, "loop": "Sites 75-104" }],
+   "facilities": [
+    {
+     "id": 64,
+     "loop": "Main Campground"
+    },
+    {
+     "id": 66,
+     "loop": "Sites 105-134"
+    },
+    {
+     "id": 67,
+     "loop": "Sites 75-104"
+    }
+   ],
    "result": {
-    "placed": 126, "of": 126, "minutes": 75,
+    "placed": 126,
+    "of": 126,
+    "minutes": 75,
     "firstLook": "good",
     "note": "The park map (2024) is to scale: its roads fit the photo's pavement with one affine (63% of road pixels within 2 m; 105-134 about 5 m off, corrected per site). Every number checked over the photo; 42, 115 and 117 moved by hand to their pads. Tent sites 1-15 are faint gravel spurs (pins at their ends). Minutes include building the tools. QA ready."
    }
@@ -22,9 +37,24 @@
    "route": "hand",
    "name": "Catalina State Park",
    "place": 3,
-   "facilities": [{ "id": 17, "loop": "A Loop" }, { "id": 18, "loop": "B Loop" }, { "id": 19, "loop": "Ringtail Loop" }],
+   "facilities": [
+    {
+     "id": 17,
+     "loop": "A Loop"
+    },
+    {
+     "id": 18,
+     "loop": "B Loop"
+    },
+    {
+     "id": 19,
+     "loop": "Ringtail Loop"
+    }
+   ],
    "result": {
-    "placed": 123, "of": 153, "minutes": 25,
+    "placed": 123,
+    "of": 153,
+    "minutes": 25,
     "firstLook": "good sites; Ringtail not drawn",
     "note": "The A and B inset (2026 map) fits the photo closely (89% of road pixels within 2 m); pins sit on the spur ends. A28 moved by hand (the nearest 28 label was a stray by the entrance). Ringtail Loop's 30 overflow stalls are one bare dirt lot with no markings: left unplaced (80% placed). QA review: the 30 unplaced."
    }
@@ -35,17 +65,61 @@
    "route": "hand",
    "name": "Dead Horse Ranch State Park",
    "place": 5,
-   "facilities": [{ "id": 27, "loop": "Blackhawk Loop" }, { "id": 29, "loop": "Cooper's Hawk Loop" }, { "id": 34, "loop": "Quail Loop" }, { "id": 36, "loop": "Red-Tailed Hawk Loop" }],
+   "facilities": [
+    {
+     "id": 27,
+     "loop": "Blackhawk Loop"
+    },
+    {
+     "id": 29,
+     "loop": "Cooper's Hawk Loop"
+    },
+    {
+     "id": 34,
+     "loop": "Quail Loop"
+    },
+    {
+     "id": 36,
+     "loop": "Red-Tailed Hawk Loop"
+    }
+   ],
    "result": {
-    "placed": 34, "of": 121, "minutes": 40,
+    "placed": 34,
+    "of": 121,
+    "minutes": 40,
     "firstLook": "held: under 70% placed",
     "note": "The insets (spring 2024) are schematic: per-loop fits left 10-30 m errors. Placed: Blackhawk 17 (read off the photo by hand, spur counts match the inset), Red-Tailed Hawk east spine 46-51, 53, 65-73 and 74. Left: Cooper's Hawk (inset spine doesn't match the photo's inner oval), Quail (spur count and spacing don't match), Red-Tailed Hawk west spine (7 spurs a side on the inset, 6 on the photo). Needs a better map (or the park's word) before it can be finished."
    }
+  },
+  {
+   "key": "az-kartchner-caverns",
+   "state": "AZ",
+   "route": "hand",
+   "name": "Kartchner Caverns State Park",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 50,
+     "loop": "Lower Loop"
+    },
+    {
+     "id": 51,
+     "loop": "Upper Loop"
+    }
+   ],
+   "result": {
+    "placed": 58,
+    "of": 58,
+    "minutes": 25,
+    "firstLook": "good sites; roads missing (trace)",
+    "note": "The inset is close to scale (78% of road pixels within 2 m after the fit). Every number checked over the photo; 43 moved by hand to its spur end. The map's 8, 10, 61 and 62 aren't sold on the portal; circled 1-4 are cabins (excluded). OSM has no campground lanes here (QA review: sites a median 102 m from roads): trace them before review."
+   }
   }
  ],
+ "notPlaced": {
+  "az-patagonia-lake": "Nothing placed, no map built (2026-12-08, 30 minutes). The park map (2024) has every number in its text layer (West W39-W108, East E-1 to E-37; circled 1-16 are cabins), but it is schematic: six control points on the West campground left 5-21 m residuals, its inner loops are laid out differently from the photo's, and most pads are gravel under oak canopy. No number could be matched to a pad unambiguously. Needs a to-scale map from the park."
+ },
  "notReached": {
-  "az-patagonia-lake": "Started: the 2024 park map has every number in its text layer (West W39-W108, East E-1 to E-37; the circled 1-12 are cabins), but its roads are light gravel under trees, so the pavement fit didn't converge (control residuals 6-18 m with 5 points). Needs more control points read by hand, or per-loop fits. Map: https://arizona-content.usedirect.com/storage/20241107090533pala_park-map.pdf",
-  "az-kartchner-caverns": "Map downloaded, not started: https://arizona-content.usedirect.com/storage/20241107101706kaca_park-map.pdf",
   "other Arizona": "Park map PDFs found for Alamo Lake, Buckskin Mountain, Cattail Cove, Fool Hollow Lake, Homolovi, Lake Havasu, Lyman Lake, Oracle, Picacho Peak, River Island and Roper Lake (each park's /explore/maps page). Slide Rock has no campground. Not started.",
   "Virginia": "Not started (First Landing first)."
  }

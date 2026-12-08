@@ -58,6 +58,8 @@ for a, b, c, d, t in words:
     if not re.fullmatch(job.get("codeRe", r"[A-Z]?\d{1,3}[A-Z]?"), t): continue
     cx, cy = (float(a) + float(c)) / 2 * s, (float(b) + float(d)) / 2 * s
     if not (x0 <= cx < x1 and y0 <= cy < y1): continue
+    # Labels that aren't campsites (circled cabin numbers): the job's "exclude" polygons drop them.
+    if any(inside(cx, cy, poly) for poly in job.get("exclude", [])): continue
     # Two loops numbered from 1 on one inset (Catalina's A and B): the label's region names its loop.
     if job.get("regions"):
         reg = next((r for r in job["regions"] if inside(cx, cy, r["poly"])), None)
