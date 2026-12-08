@@ -2431,6 +2431,336 @@
       ]
      ]
     }
+   },
+   {
+    "id": "232562",
+    "name": "CRICKET CREEK",
+    "agency": "US Army Corps of Engineers",
+    "state": "AR",
+    "recArea": "Table Rock Lake",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "3 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "36 of 36",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can\u2019t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "281 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 10 m; 9 in 10 within 15 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap\u2019s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap\u2019s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "3 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 36,
+     "placed": 36,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 36,
+     "outliers": [],
+     "spanM": 281,
+     "roads": {
+      "source": "osm",
+      "medianM": 10.1,
+      "p90M": 14.7
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 55.6,
+        "p90M": 105.6
+       },
+       "usfs": null,
+       "tiger": {
+        "medianM": 57.4,
+        "p90M": 108.2
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-south"
+      ],
+      "asOf": "2026-12-07T01:48:04Z"
+     },
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "The loop lanes north of the road traced: the outer loop past 6 to 22 and down the east side by 1 to 5, the inner loop past 23 to 32, and the short lane joining them by the dump station. Taken off the Corps of Engineers' campground map (its 36 labels fit RIDB's points at an 8.5 m median) and checked over the 2025 USGS 3DEP lidar intensity (5.4 points per m2), where every one shows as a crisp dark asphalt band; the traced lines sit within about 3 m of the bands. Pull-in spurs not drawn."
+     }
+    },
+    "layers": {
+     "roads": 9,
+     "trails": 0,
+     "water": 2,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -195.4,
+      "y": -150.2,
+      "w": 390.8,
+      "h": 300.4
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M146 61L161 180"
+      },
+      {
+       "service": true,
+       "d": "M-225 23L-138 16"
+      },
+      {
+       "service": false,
+       "d": "M146 61L165 35"
+      },
+      {
+       "service": false,
+       "d": "M125 30L127 39L146 61"
+      },
+      {
+       "service": true,
+       "d": "M-15 14L-13 28L47 46L107 75L150 90"
+      },
+      {
+       "service": false,
+       "d": "M225 29L213 33L181 36L-35 12L-83 11L-138 16"
+      },
+      {
+       "service": true,
+       "d": "M-132 16L-134 -9L-114 -33L-106 -61L-93 -73L-71 -81L34 -80L60 -87L75 -85L86 -70L87 19"
+      },
+      {
+       "service": true,
+       "d": "M-65 10L-64 -3L-59 -16L-53 -22L-37 -28L12 -31L28 -30L40 -21L46 -3L46 15"
+      },
+      {
+       "service": true,
+       "d": "M47 -3L64 -7L85 1L87 -1"
+      }
+     ],
+     "water": [
+      "M89 180L65 153L28 117L-1 95L-27 81L-63 69L-170 51L-225 51L-225 -12L-181 -17L-177 -21L-171 -59L-160 -79L-118 -114L-80 -137L-35 -152L-1 -157L82 -152L168 -151L182 -156L173 -168L151 -180L108 -180L109 -178L90 -173L59 -171L0 -169L-39 -171L-81 -162L-130 -134L-164 -108L-192 -79L-209 -34L-225 -33L-225 63L-166 66L-80 82L-26 102L0 118L63 180L-225 180L-225 -180L-225 180Z",
+      "M-225 -180L-225 180L63 180L0 118L-26 102L-80 82L-166 66L-225 63L-225 -33L-209 -34L-192 -79L-182 -91L-130 -134L-81 -162L-39 -171L90 -173L109 -178L108 -180Z"
+     ],
+     "dots": [
+      [
+       102,
+       -15
+      ],
+      [
+       103,
+       -37
+      ],
+      [
+       101,
+       -61
+      ],
+      [
+       35,
+       -69
+      ],
+      [
+       37,
+       -90
+      ],
+      [
+       8,
+       -71
+      ],
+      [
+       10,
+       -90
+      ],
+      [
+       -13,
+       -70
+      ],
+      [
+       -23,
+       -94
+      ],
+      [
+       -42,
+       -75
+      ],
+      [
+       -55,
+       -94
+      ],
+      [
+       -56,
+       -74
+      ],
+      [
+       -71,
+       -95
+      ],
+      [
+       -74,
+       -61
+      ],
+      [
+       -89,
+       -90
+      ],
+      [
+       -85,
+       -61
+      ],
+      [
+       -112,
+       -72
+      ],
+      [
+       -107,
+       -44
+      ],
+      [
+       -118,
+       -59
+      ],
+      [
+       -116,
+       -25
+      ],
+      [
+       -140,
+       -19
+      ],
+      [
+       26,
+       -14
+      ],
+      [
+       29,
+       -36
+      ],
+      [
+       6,
+       -14
+      ],
+      [
+       12,
+       -39
+      ],
+      [
+       -15,
+       -15
+      ],
+      [
+       -19,
+       -38
+      ],
+      [
+       -36,
+       -19
+      ],
+      [
+       -39,
+       -36
+      ],
+      [
+       -58,
+       -29
+      ],
+      [
+       -69,
+       -18
+      ],
+      [
+       63,
+       60
+      ],
+      [
+       81,
+       72
+      ],
+      [
+       102,
+       79
+      ],
+      [
+       122,
+       87
+      ],
+      [
+       140,
+       95
+      ]
+     ]
+    }
    }
   ]
  }

@@ -249,6 +249,86 @@
    "reason": "Partly contradicts the Park Service's map: 1 to 36 sit along the map's east lane in its order, but the map strings 37 to 70 along the north-west arc beside the Look Rock road, while RIDB's points for 41 to 69 sit 50 to 80 m inside it, round a drawn ring that isn't on the map.",
    "map": "https://www.nps.gov/grsm/planyourvisit/upload/Look_Rock_Campground_Map-2.pdf",
    "mapRead": "2026-12-08"
+  },
+  "249982": {
+   "name": "BUCKEYE FLAT CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "Disagrees with the Park Service's map: the map's one-way lane runs west along the north past 2 to 12 (about 10 m north of the drawn ring) and back south-east past 13 to 19 to the south loop by 20 to 27; the drawn ring cuts through the middle, so 6 to 12 sit on the wrong side of it. The map is near to scale (labels fit at 5.5 m), but under the oaks neither the photo nor the lidar shows the lane to confirm a retrace.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/72462_C462.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232562": {
+   "name": "CRICKET CREEK",
+   "was": "hold",
+   "call": "usable",
+   "action": "traced from the agency map and lidar intensity",
+   "reason": "The lanes north of the road traced: the outer loop past 6 to 22 and down the east side by 1 to 5, the inner loop past 23 to 32 and the short lane between them, taken off the Corps of Engineers' map (36 labels fit at 8.5 m) and checked over the 2025 USGS lidar intensity (5.4 points per m2), where each is a crisp dark asphalt band; after the rebuild the lines sit within about 3 m of the bands. Every site now on the lane the Corps map puts it on, in order. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2019/12/13/14/48/232562_24335e52-3c12-44e3-8942-3b3fc21033b9.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251938": {
+   "name": "THUNDER ROCK CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map's long loop has a north lane past T11 to T16 and a south lane past T25 to T38; only one line is drawn down the middle (plus the traced west turnaround), so the north row sits on a lane that isn't drawn. The 2015 lidar is too faint to trace it.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/ThunderRock-251938.pdf",
+   "mapRead": "2026-12-08"
   }
- }
+ },
+ "notReached": {
+  "textLayer": [
+   "10039887",
+   "10040022",
+   "10041495",
+   "10377584",
+   "231833",
+   "231980",
+   "232567",
+   "232596",
+   "232613",
+   "232677",
+   "232699",
+   "232703",
+   "232713",
+   "232715",
+   "232747",
+   "232749",
+   "232774",
+   "232840",
+   "232842",
+   "232843",
+   "232847",
+   "232851",
+   "232870",
+   "232872",
+   "233210",
+   "233343",
+   "233420",
+   "233444",
+   "233703",
+   "233769",
+   "233814",
+   "234156",
+   "234535",
+   "234537",
+   "234541",
+   "234542",
+   "234549",
+   "234643",
+   "234674",
+   "251434"
+  ],
+  "pictureOnly": 249,
+  "note": "Not looked at this round (usage budget). The text-layer ones have overlays made (parkmap_fit.py --grid); most are held for reasons agreement can't settle (sites with no lane at all, split listings, walk-ins, stacked points). The picture-only park maps need a side-by-side look (no labels to fit)."
+ },
+ "traceCandidates": {
+  "251471": "Eagle Rock: park map near to scale; 2024 USGS lidar intensity (cached) shows dark lane bands; the south lane past 25 to 28 needs placing.",
+  "232321": "White Cloud: the branch lane past 42 to 46 shows in pieces on the photo.",
+  "249982": "Buckeye Flat: park map near to scale (5.5 m) puts the north lane 10 m north of the drawn ring; no lidar intensity fetched yet.",
+  "251438": "Parksville Lake: north lane past P9/P7 to P10-P12; try USGS point-cloud intensity."
+ },
+ "method": "parkmap_fit.py lays the park map over the photo (and lidar). Where the park map is to scale, its lanes were taken off the page (the lane colour masked, skeletonized and carried into map metres through the label fit) and checked over the lidar before tracing: Ivan Oakes over the Oregon DOGAMI relief, Cricket Creek over the 2025 USGS point-cloud intensity."
 }

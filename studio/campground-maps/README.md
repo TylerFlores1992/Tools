@@ -121,6 +121,10 @@ The whole procedure (when to trace, when to replace, naming, checking over the p
   fits it to RIDB's points (RANSAC similarity or affine) and prints each site's disagreement; with
   `--grid <aerial-grid.png> x0 y0 x1 y1` it lays the park map half over the photo or lidar. Pure
   parts: `python3 -I studio/campground-maps/test_parkmap_fit.py`. Results: `specs/pm-ridb.json`.
+- **`agreesWith`** in a trace names the agency's campground map a map's roads and sites agree with
+  (owner, 2026-12-08); the credits then add "Lanes and site order checked against … (approximate)".
+- **`rebuild-aside.mjs <ridb-dir> <copy-dir> <id…>`** rebuilds maps after a trace without touching the
+  committed `waves/wave-NN.json` manifests (it writes their refreshed copies to `<copy-dir>`).
 - **The build stops on a bad file** (another map's, a road far outside the frame, an unknown point
   type): a trace that silently fails to apply is a map that silently keeps its gap.
 - Trace only what you can see on the photo, and say in `note` what you left out.

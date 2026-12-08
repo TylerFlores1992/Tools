@@ -1507,3 +1507,27 @@ Results, sources (URL, date read) and every area tried: `studio/campground-maps/
 - **Illinois:** Shabbona Lake and World Shooting Complex usable on a zoomed look; Sam Dale Lake still
   unsure. **Giant City:** 2025 lidar fetched for the family campground (17 points/m², lanes crisp,
   cached); not traced (a dense web, best with the review page's tool); the DNR's map has no campground plan.
+
+## Agency-map agreement sweep: round 48b (2026-12-08, branch `maps/r48-agree`, owner approved)
+Results per id (call, one-line reason, map URL, date read): `studio/campground-maps/specs/r48-agree.json`;
+first looks in `src/lab/camphawk/round2/maps/first-look/r48-agree.json` (not wired into `first-look/index.ts`).
+Pool: the hidden RIDB maps whose park map pm-ridb fetched; Cataloochee and Schoolhouse first, then the
+text-layer park maps (so `parkmap_fit.py --grid` lays the map over the photo), "unsure" before "hold".
+- **Looked at: 30. Proposed usable: 11 (37%); held: 19.** Usable on agreement alone (no road traced):
+  Cataloochee (233284), Indian Valley (234548), Whispering Falls (251470), Joe Graham (232863), House Rock
+  (233294), Yukwah (251583), Trout Creek (233295), Kingfisher (232854), North Arm (251452). Traced: Ivan Oakes
+  (10132176, every lane replaced off the Corps of Engineers' to-scale map, checked over the DOGAMI relief) and
+  Cricket Creek (232562, the lanes north of the road, off the Corps map, checked over the 2025 USGS point-cloud
+  intensity, within about 3 m).
+- **Why the holds hold:** a drawn road where the agency map has none or elsewhere (Schoolhouse's north lane,
+  Lost Creek, Buckeye Flat), lanes the agency map has that aren't drawn (Parksville, White Cloud, Camp Seven,
+  Thunder Rock, Brevoort, Thielsen View), or RIDB points that contradict the map's numbers by 30 to 120 m
+  (Ramshorn, Hampshire Rocks, Horseshoe Bend, Breitenbush, Packard Creek, Look Rock, Carp River).
+- **Credit:** a map called usable on agreement carries a trace with `agreesWith` (trace.mjs; tested and
+  mutation-checked), so its credits add "Lanes and site order checked against <the agency's map> (approximate)"
+  (`build.mjs agreementCredit`). Map URLs and dates are in the spec, not on the camper's map.
+- **Schematic maps:** several agreements are with schematic Forest Service maps; offsets of 10 to 20 m between a
+  drawn lane and the map's were accepted where every site keeps its lane, side and order (said per map).
+- **Rebuilds** went through `rebuild-aside.mjs`, which leaves the committed wave manifests alone; the refreshed
+  entries are in `specs/r48-agree-manifest-entries.json` for the orchestrator to merge.
+- **Not reached:** 40 text-layer maps (overlays made) and 249 picture-only park maps; trace candidates listed in the spec.

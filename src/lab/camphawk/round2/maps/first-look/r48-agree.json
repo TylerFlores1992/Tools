@@ -111,6 +111,18 @@
   "10207636": {
    "call": "hold",
    "note": "Partly contradicts the Park Service's map: 1 to 36 sit along the map's east lane in its order, but the map strings 37 to 70 along the north-west arc beside the Look Rock road, while RIDB's points for 41 to 69 sit 50 to 80 m inside it, round a drawn ring that isn't on the map."
+  },
+  "249982": {
+   "call": "hold",
+   "note": "Disagrees with the Park Service's map: the map's one-way lane runs west along the north past 2 to 12 (about 10 m north of the drawn ring) and back south-east past 13 to 19 to the south loop by 20 to 27; the drawn ring cuts through the middle, so 6 to 12 sit on the wrong side of it. The map is near to scale (labels fit at 5.5 m), but under the oaks neither the photo nor the lidar shows the lane to confirm a retrace."
+  },
+  "232562": {
+   "call": "usable",
+   "note": "The lanes north of the road traced: the outer loop past 6 to 22 and down the east side by 1 to 5, the inner loop past 23 to 32 and the short lane between them, taken off the Corps of Engineers' map (36 labels fit at 8.5 m) and checked over the 2025 USGS lidar intensity (5.4 points per m2), where each is a crisp dark asphalt band; after the rebuild the lines sit within about 3 m of the bands. Every site now on the lane the Corps map puts it on, in order. Credited, approximate."
+  },
+  "251938": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map's long loop has a north lane past T11 to T16 and a south lane past T25 to T38; only one line is drawn down the middle (plus the traced west turnaround), so the north row sits on a lane that isn't drawn. The 2015 lidar is too faint to trace it."
   }
  }
 }
