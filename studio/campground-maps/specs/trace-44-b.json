@@ -37,6 +37,24 @@
    "traced": false,
    "source": "USGS 3DEP lidar point cloud, 2024: intensity (already downloaded, not looked at before)",
    "note": "First check over the lidar: both drawn loops sit on the lane bands (within about 3 to 5 m), and the sites round them (003 to 036) sit at the ends of short pull-in spurs that show plainly, so the points aren't misplaced. Spurs not drawn; no site over 26 m from a drawn road. Not traced."
+  },
+  {
+   "id": "247586",
+   "name": "Staircase Campground (WA)",
+   "was": "hold",
+   "call": "usable",
+   "traced": false,
+   "source": "USGS 3DEP lidar point cloud WA_6County_2_A24, flown 2024-25 (3.6 ground points per m2; LAZ tiles from rockyweb, 336 MB in 448 s): intensity and relief",
+   "note": "The retried download came through. Over the intensity both drawn loops and the through road sit on the lane bands (within about 3 m), and the sites inside and round the loops sit along them. Only 13 to 16, in the south-east corner by a faint track, are over 20 m (45 to 62 m) from a drawn road. Not traced: that track is too faint to place."
+  },
+  {
+   "id": "234401",
+   "name": "Curly Jack Campground (CA)",
+   "was": "hold",
+   "call": "usable",
+   "traced": false,
+   "source": "USGS 3DEP lidar point cloud CA_OR_KLAMATHRIVER_2010 (2.1 ground points per m2; LAZ tiles from rockyweb, 84 MB in 261 s): intensity",
+   "note": "The retried download came through. Over the intensity the drawn loops and the middle lane sit on the lane bands; the east end of the south lane (x 55 to 110) runs about 6 to 8 m north of its band, which a person should look at (the survey is from 2010). All 16 sites are within 26 m of a drawn road; short spurs to 003, 004 and 012 show but aren't drawn. Not traced."
   }
  ],
  "skipped": [
@@ -47,6 +65,12 @@
   {"id": "232727", "why": "Twin Lakes (SC): sparse 1.4 points per m2 and dense lanes; not placeable to 3 m from a grid."},
   {"id": "233672", "why": "Wheatland Park: the north herringbone needs a replace trace and the south half's lanes don't show; not done this round."},
   {"id": "232821", "why": "Dorabelle: looked at over the cached 2022 lidar; the source roads run off the lane bands in places and 001 to 007 and 033 to 043 show no lanes at all, so it stays held."},
-  {"id": "232271", "why": "Sherwin Creek: not looked at again; its October note says the lanes show only faintly and 28 sites sit over 20 m out."}
+  {"id": "232271", "why": "Sherwin Creek: not looked at again; its October note says the lanes show only faintly and 28 sites sit over 20 m out."},
+  {"id": "232800", "why": "Oklahoma (WA): its point-cloud download was running at the end of the round and was stopped; not reached."},
+  {"id": "233720", "why": "Riverside (CO): download not reached this round."},
+  {"id": "119240", "why": "Doe Point: download not reached this round."},
+  {"id": "233420", "why": "Baileys Point: download not reached this round."},
+  {"id": "232613", "why": "John F Kennedy: download not reached this round."},
+  {"id": "233467,232669,232802,232513,233830,233911,233910,232088,119140,232528,250032", "why": "The rest of the lidar round's 'not reached' list: not downloaded this round (one download at a time, rockyweb about 4 to 8 minutes each). 234004, 232271 and 232821 were already cached and are above."}
  ]
 }
