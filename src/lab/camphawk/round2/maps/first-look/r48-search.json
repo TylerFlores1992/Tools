@@ -43,6 +43,26 @@
   "232547": {
    "call": "hold",
    "note": "The canopy part now has an answer: the drawn east loop matches the Corps' map (one loop from the park road with 29 to 35 along its north side, 22 to 28 round the east end and 17 to 21 along the south, in that order), so under the agency-map rule it may stand as drawn, labelled approximate. What still holds it is the north-west loops past 36 to 57, which show plainly on the photo and are drawn 5 to 15 m off the gravel: a replace trace of those from the photo, keeping the east loop as drawn, would likely make it usable (about 30 minutes; not done this round)."
+  },
+  "232150": {
+   "call": "usable",
+   "note": "Was unsure because the 2012 lidar is too sparse to tell lanes from paths under the pines. The Forest Service's own map of the loop has the same three loops and connections as the drawn roads: the north loop (from the south road, 79 to 100), the south-west loop (109 to 124) and the small loop (101 to 106) on its stem, all joined by the road along the south. Every site sits on the side of the lane the map puts it: inside the north loop 79, 81, 83, 84, 90, 91, 98 and 100, outside it 80, 82, 85 to 89 on the east and north and 92 to 97 and 99 on the west; inside the south-west loop 115, 117, 119 and 123, outside 113, 114, 116, 118, 120 to 122 on the west and 110 to 112 on the east; inside the small loop 101 and 106, outside 102 to 105, 107 and 108. 109 has no point in RIDB and isn't drawn. Under the agency-map rule: usable, positions approximate; credit the Forest Service's map."
+  },
+  "232151": {
+   "call": "unsure",
+   "note": "The Forest Service page links only the recreation area's road map: it shows the Norway Beach Loop's lanes in outline but no site numbers, so it can't say which side of which lane each site is on, and the agency-map rule needs that. A per-loop map like Chippewa Loop's (sites 79 to 124) would settle it; none is linked on the page (2026-12-08). Still unsure."
+  },
+  "119240": {
+   "call": "hold",
+   "note": "The Forest Service's map has the same two loops off the entry road, puts 7 to 14 outside the west loop, 3, 6 and 15 to 17 inside it, 22 to 25 round the east loop and 26 to 30 as tent sites south of it, all as drawn. But it runs the west loop's north side south of 1, 2, 4 and 5 (between them and 3), while the drawn loop's north side runs 20 to 30 m further north, so 01, 02, 04 and 05 sit inside it: a contradiction, so still held. Re-tracing that side from the Forest Service's map (under canopy, so approximate) is the next step."
+  },
+  "239417": {
+   "call": "hold",
+   "note": "Was held because no lane shows on the lidar east to 21 to 28. The Forest Service's diagram does draw one: from the junction by 6 east past 21 and 22 to a rectangular loop with 23 to 25 on its north side and 26 on its east, and a spur south from it to 27 and 28 (the loop past 1 to 20 agrees with the drawn one). The diagram has no scale, and the only feature the lidar shows there is a narrow raised grade running north-west to south-east past 25 to 28, which may be that spur or an old railroad grade; placing the lane and the rectangle from the diagram alone would be a guess at where they lie. Still held; the diagram confirms the lane exists."
+  },
+  "232088": {
+   "call": "hold",
+   "note": "The Forest Service's map shows why the drawn loops miss the sites: its three loops (1 to 16, 17 to 39, 40 to 65) run close along the shore side with the sites on their spurs, not through the middle of the woods where the drawn loops run. The map has a scale bar and every site number, so it could be fitted to RIDB's points by number and the loops traced from it under canopy (agency-map rule), but the labels are in the picture and need control points read by hand; not done this round. Still held."
   }
  }
 }
