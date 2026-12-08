@@ -19,6 +19,7 @@ import { aerialSource } from "../../src/lab/camphawk/round2/maps/aerial.ts";
 import { lidarSourcesFor } from "../../src/lab/camphawk/round2/maps/lidar.ts";
 import { GROUND_CREDIT, groundLayer } from "./ground.mjs";
 
+const mapKey = (m) => (String(m.facilityId).startsWith("csp-") ? m.facilityId : `ridb-${m.facilityId}`);
 const [file, specFile, by = "Claude (CampHawk session)"] = process.argv.slice(2);
 if (!file || !specFile) { console.error("usage: trace-from-grid.mjs <map.json> <spec.json> [by]"); process.exit(1); }
 let ground;
@@ -28,9 +29,9 @@ const t = JSON.parse(readFileSync(specFile, "utf8"));
 const f = map.frame, [w, s, e, n] = map.bbox;
 const deg = ([x, y]) => [Math.round((w + ((x - f.x) / f.w) * (e - w)) * 1e7) / 1e7, Math.round((n - ((y - f.y) / f.h) * (n - s)) * 1e7) / 1e7];
 // Rewriting a trace keeps who traced it first (the lidar pilot replaced "rollout trace-b", 2026-10-09).
-const before = (() => { try { return JSON.parse(readFileSync(join(TRACES, `ridb-${map.facilityId}.json`), "utf8")); } catch { return null; } })();
+const before = (() => { try { return JSON.parse(readFileSync(join(TRACES, `${mapKey(map)}.json`), "utf8")); } catch { return null; } })();
 const out = {
-  version: 1, map: `ridb-${map.facilityId}`, traced: new Date().toISOString().slice(0, 10),
+  version: 1, map: mapKey(map), traced: new Date().toISOString().slice(0, 10),
   by: creditWith(before?.by, by),
   // LIDAR=1: traced over the lidar relief (aerial-grid.mjs LIDAR=1) as well as, or instead of, the photo.
   // GROUND=…: over the ground from the lidar point clouds (aerial-grid.mjs GROUND=…; ground.mjs).

@@ -42,7 +42,7 @@ test("one source, or none", () => {
 });
 
 test("the order and margin are what the header says", () => {
-  assert.deepEqual(ROAD_ORDER, ["nps", "osm", "usfs", "tiger"]);
+  assert.deepEqual(ROAD_ORDER, ["nps", "csp", "osm", "usfs", "tiger"]);
   assert.deepEqual(MARGIN, { minM: 5, share: 0.25 });
 });
 

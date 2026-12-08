@@ -215,26 +215,35 @@ and its terms ban scraping), provider map images, and Google, Esri or Bing image
 - 19% of Recreation.gov campsites have no point (measured on the 2026-10-06 export: 106,502 of
   130,763 have one). Those campgrounds get the "no map yet" state.
 
-## ReserveCalifornia campgrounds: `build-csp.mjs` (local only, pending permission)
+## ReserveCalifornia campgrounds: `build-csp.mjs`, `csp-specs.mjs` (State Parks' data allowed, 2026-12-08)
 
 ```sh
-NODE_USE_ENV_PROXY=1 node studio/campground-maps/build-csp.mjs studio/campground-maps/specs/jedediah-smith.json
-# → public/lab-local/csp-jedediah-smith.json (git-ignored; the lab page loads it on a local run)
+NODE_USE_ENV_PROXY=1 node studio/campground-maps/csp-specs.mjs                         # → specs/csp-areas.json
+NODE_USE_ENV_PROXY=1 node studio/campground-maps/build-csp.mjs studio/campground-maps/specs/csp-1.json [key…]
+# → public/private/camphawk/maps/csp-<key>.json, waves/csp-01.json, src/lab/camphawk/round2/maps/csp/waves.json
+node studio/campground-maps/aerial-check.mjs <out-dir> public/private/camphawk/maps/csp-<key>.json
 ```
 
-- **Site points:** California State Parks' campsite layer (ArcGIS item
-  `f0374d8702f14ad5962023c7a502da65`, service `InternalCampsiteSpur`). **Its GIS terms ask for
-  approval before commercial use, so the output must never be committed (this repo is public) or
-  deployed until State Parks approves.** The permission and records requests were sent on
-  2026-10-07 (docs/NEXT-SESSION.md has what to do when they answer).
-- **Which units exist, and their loops:** RC's own unit list (its `search/grid`, the list
-  CampHawk's availability check reads), with a loop name per RC area in the spec. These are
-  facts; nothing from RC's map pictures is used.
-- **Roads, paths, restrooms, water, dump station:** OpenStreetMap (ODbL, credited on the map).
-- **River:** USGS NHD.
-- **Matching** (`match.mjs`, tested): kinds must agree, so RC's cabin "J24" is State Parks' cabin
-  "24". A number State Parks records twice, or not at all, is left off and listed, never guessed.
-  Hike-in and boat-in units are not drawn.
+- **Allowed** by the owner on 2026-12-08 (state and federal agencies' data; verbal approval).
+  Credited as State Parks' GIS terms ask, "California State Parks"
+  (https://www.parks.ca.gov/?page_id=29682: "must be attributed to CSP"). The maps are committed and
+  served to a signed-in lab visitor like the Recreation.gov ones.
+- **Site points:** State Parks' `CampsiteSpur` layer (ArcGIS item `f0374d8702f14ad5962023c7a502da65`,
+  service `InternalCampsiteSpur`; 11,554 points read 2026-12-08). URLs in `csp.mjs`.
+- **Which units exist, and their loops:** RC's own public lists (`fd/places`, `fd/facilities`,
+  `search/grid`; read one at a time with a pause). `csp-specs.mjs` groups RC's areas into maps by
+  the State Parks campground their units match (rules in its header). CampHawk's own catalog is in
+  campsite-finder's production database and isn't read from here.
+- **Roads:** picked by fit as for Recreation.gov (`roads.mjs`), with State Parks' own
+  `RecreationalRoutes` roads a candidate; restrooms and water per kind (Park Service, else
+  OpenStreetMap); lakes and rivers from USGS; traces keyed `csp-<key>` in `traces/`.
+- **Matching** (`match.mjs`, tested): kinds must agree (cabins, cottages and yurts only to roofed
+  units); RC's letter prefix allowed onto a plain number; a number State Parks records twice, or not
+  at all, or that two RC units would share, is left off and listed, never guessed; hike-in, boat-in
+  and hike-and-bike units aren't drawn.
+- **The check:** `qa.mjs` as for every map, plus the share of RC's units matched to a State Parks
+  point (`qa.metrics.rcMatch`, with its 95% interval).
+- **The review page** lists RC's waves after Recreation.gov's ("ReserveCalifornia 1"; `maps/csp.ts`).
 - **`NODE_USE_ENV_PROXY=1` is required in a session container.** Without it Node bypasses the
   proxy and RC's firewall answers 403.
 - Every source must answer 2xx or the build stops; answers are cached in `.cache/` (git-ignored).

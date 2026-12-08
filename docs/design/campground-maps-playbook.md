@@ -481,6 +481,9 @@ downloads one extract.
   - The fallback (option 2/3 in the design doc) is hand work from the aerial photo, about 30–90
     minutes a campground, with approximate site positions labelled as such. Most-watched first,
     and only on the owner's go-ahead.
+- **Done 2026-12-08** (branch `maps/csp-1`, after the owner allowed state and federal data): the
+  local-only rule is lifted, `build-csp.mjs` shares `build.mjs`'s pipeline (§6.2), specs for every
+  RC area come from `csp-specs.mjs`, and ReserveCalifornia wave 1 is built (design doc). What it was:
 - **Once cleared**, lift the local-only rule in one commit:
   - remove `/public/lab-local/` from `.gitignore`;
   - move built maps from `public/lab-local/` to `public/private/camphawk/maps/csp-<key>.json`;

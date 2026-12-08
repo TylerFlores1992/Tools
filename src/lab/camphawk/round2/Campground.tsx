@@ -253,7 +253,7 @@ function NoMap({ name, provider, pending }: { name: string; provider: string; pe
       <div>
         <h2 className="font-ch-display text-[19px] font-bold text-ch-ink">Site map</h2>
         <p className="mt-1 text-[15px] text-ch-ink-2">We haven’t drawn a map of {name} yet. You can see its sites on {provider}.</p>
-        {pending && <LabNote className="mt-3">This map is drawn from California State Parks’ campsite data, which waits on their permission. It renders on a local run only and is never deployed.</LabNote>}
+        {pending && <LabNote className="mt-3">This map is drawn from California State Parks’ campsite data and loads for a signed-in lab visitor. It didn’t load this time.</LabNote>}
       </div>
       <OutLink where={provider} className={buttonClasses({ variant: "cart", className: "px-5" })}>See the sites on {provider}<ExternalLink aria-hidden="true" className="size-3.5" /></OutLink>
     </div>
@@ -418,7 +418,7 @@ export function Campground() {
             </>
           )}
           <LabNote className="mt-3">
-            {siteMap ? `Example availability. The site map is real: every site, road and restroom is where the public data puts it.${siteMap.pending ? " Local run only: this map waits on " + siteMap.pending + "." : ""} ` : "Example data. "}
+            {siteMap ? `Example availability. The site map is real: every site, road and restroom is where the public data puts it. ` : "Example data. "}
             Photos are illustrations, not the campground.
           </LabNote>
         </section>
