@@ -23,9 +23,9 @@ for (const id of ids) {
 }
 mkdirSync(outDir, { recursive: true });
 for (const [f, only] of byWave) {
-  const n = JSON.parse(readFileSync(join(SPECS, f), "utf8")).drawn.wave;
+  const spec = JSON.parse(readFileSync(join(SPECS, f), "utf8")), n = spec.drawn.wave;
   const name = `wave-${String(n).padStart(2, "0")}.json`;
   const copy = join(outDir, name);
   if (!existsSync(copy)) copyFileSync(join(WAVES, name), copy);
-  await buildWave({ ridbDir, specFile: join(SPECS, f), manifestFile: copy, only, osm: "extract" });
+  await buildWave({ ridbDir, specFile: join(SPECS, f), manifestFile: copy, only, osm: process.env.OSM_FROM ?? (spec.drawn?.osm === "api" ? "auto" : "extract") }); // as build-wave.mjs: Alaska and Hawaii waves read the API
 }

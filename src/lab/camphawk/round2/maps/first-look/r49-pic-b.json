@@ -99,6 +99,66 @@
   "10377492": {
    "call": "usable",
    "note": "Agrees with the Forest Service's map (to scale): the camp lane east off Forest Road 308 with 2 and 3 on spurs north of it, 1, 4, 5 and 6 south, in the same order. The map's turnaround loop at the east end, with 7 on a spur north of it, isn't drawn (missing, not wrong), so 07 sits about 30 m from the drawn lane's end, and 02 about 25 m off on its spur. Credited, approximate."
+  },
+  "267070": {
+   "call": "hold",
+   "note": "Partly agrees with the Forest Service's map (rotated; not to scale): the west loop with 12 to 15, the middle lanes past 1 to 11 and the east loop with 17 to 21, in the same order. But the map puts 1 to 5 on short spurs and turnarounds just off the main lane, where RIDB's points sit 20 to 40 m from the drawn lanes, 16 on a turnaround of its own at the east end that isn't drawn (50 m off), and 8 to 11 on a web of spurs where one lane is drawn."
+  },
+  "233963": {
+   "call": "hold",
+   "note": "Disagrees with the drawn map: the Forest Service's map strings 2 to 14 on short spurs between the road and Rock Creek, the road running beside the creek past 12 to 14 to the turnaround by 15; the drawn road climbs north after 11 and runs 60 m north of 13 and 14."
+  },
+  "251454": {
+   "call": "hold",
+   "note": "Agrees with the Forest Service's map in order (the loop with 1 to 5 on long spurs east and north-east, 6 north by the restroom, 7 to 9 west), but every site is on a spur the drawn map lacks, 30 to 60 m from the loop: all nine sites with no drawn road, so it stays held on the bar. A spur trace off the lidar (where the loop shows plainly) is the next step."
+  },
+  "251616": {
+   "call": "hold",
+   "note": "Linn County's map (to scale) agrees with the lanes the lidar shows on the flat (the north lane past 1 to 8, the middle lane past 16, 19, 21, 23, 26 and 28, the river lane past 17 to 31, the west end round 9 to 15) and shows them joining the highway east of 1, outside the drawn frame. None is drawn yet, so 27 of 29 sites have no road: a trace off the photo and lidar with a wider frame to the east is the next step."
+  },
+  "267556": {
+   "call": "hold",
+   "note": "Agrees with the Forest Service's map in order and side (1, 3 to 7 inside the curve, 2 north, 8 inside the lower ring, 9 at its west end, 10 and 11 south), but the map's lower ring round 8 and the spurs aren't drawn, so 001, 003, 008 to 011 sit 20 to 60 m from any drawn road: too many for the bar."
+  },
+  "266140": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map: one ring in from Road 4370 on the west, with 1, 2, 3, 5, 6, 7, 10 and 12 outside it on pull-throughs and 4, 8, 9 and 11 inside, in the same order round it. The drawn east side runs 4 to 6 m east of the gravel the photo shows and the north side is under canopy; the outside sites sit 20 to 25 m from the ring, where the map draws short pull-through loops. Credited, approximate."
+  },
+  "266138": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (rotated; not to scale) on the drawn loop: 3, 4, 6, 8, 10, 14 and 16 along its creek side, 18 and 19 inside its far side and 1 and 2 outside it by the entrance, in the same order. The map's middle lane with pull-throughs (5, 7, 9, 11 to 13, 15) isn't drawn, but those sites sit 10 to 15 m inside the drawn creek-side lane; 17 sits about 15 m past the loop's end where the map has it just inside. Credited, approximate."
+  },
+  "266141": {
+   "call": "hold",
+   "note": "Disagrees with the drawn map: the Forest Service's map has a main lane with loops by 4 and 7 and a lower lane with spurs past 10 to 18, where only the one road is drawn; 003 and 010 to 017 sit 15 to 50 m from it."
+  },
+  "234729": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map: the campground road down the west side from Road 2690 to the turnaround in the south, and tent sites 1 to 11 strung between it and Big Lake's shore with no lane to them (walk-ins), in the same order, 1 to 5 rising north-east. RIDB's 001 sits about 80 m north-east of the drawn spur, farther out than the map's 1. Credited, approximate."
+  },
+  "251567": {
+   "call": "hold",
+   "note": "Disagrees with the drawn map: the Forest Service's map has a web of lanes on the flat (a north lane with pull-ins for 5 to 13, a west lane past 14 and 15, a south lane past 16 to 18 and the lane past 19) where only Road 60 is drawn; 006 to 018 sit 30 to 120 m from it. The photo shows the flat but no lane line to trace."
+  },
+  "267552": {
+   "call": "hold",
+   "note": "Disagrees with the drawn map: the Forest Service's map puts FS Road 800 east of the sites, with parking pull-ins off it and a dirt lane round 5 to 8, and the Metolius River west; the only drawn road runs along the west edge, 40 to 170 m from the sites, and Road 800 isn't drawn."
+  },
+  "267076": {
+   "call": "hold",
+   "note": "Only the county road is drawn; the Forest Service's map (2019, to scale) shows two loops off Montgomery Road with 1 to 7 round the south-east one and 8 to 12 round the north-west one and a turnaround loop beyond. Fitted to RIDB's points at 12 sites it leaves a median of 24 m (8 off by 44 m), so RIDB's points don't sit where the map does. A rebuild placing the sites and lanes off the map, checked over the photo, is the next step."
+  },
+  "267078": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (tent camping only): FS Road 900 on the east, one parking loop off it between the road and the Metolius, and tent sites 1 to 7 walked to from it, in the same order (1 by the road in the north-east, 2 to 4 round the west toward the river, 5 to 7 south). The map's loop is a small round lot with stalls, the drawn one an oval about 25 by 65 m under the firs. Credited, approximate."
+  },
+  "10377563": {
+   "call": "hold",
+   "note": "The Forest Service's map (to scale) agrees with the drawn loop round the meadow (13 to 16 north-west, 17 to 20 south) and shows the two lanes that would reach 02 to 09: one east from the loop's north-east corner past 8 to 11 to 6, and one east off Forest Road 348 past 1 to 5 back to Forest Road 28. Neither is drawn, so eight of twenty sites have no road; under the firs the photo shows only a faint track. A trace with the map laid over the lidar is the next step."
+  },
+  "10377502": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map (to scale): the map puts 1 to 5 all outside the west loop on spurs (3 off its north end), but RIDB's 03 sits inside the drawn loop, which is smaller than the map's; the east loop round 6 to 9 is drawn as a narrow triangle the map doesn't show."
   }
  }
 }

@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-266142",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Jack Creek Campground map (Deschutes National Forest, 1-2017)",
+ "note": "No road traced: agreement credit only (r49-pic-b). Agrees with the Forest Service's (schematic) map: the long loop from Road 1232, 1 to 3 down the east entry lane, 4 to 8 inside the south lane and 9 to 11 on it, 12 and 13 round the west end, and 14 to 19 on spurs inside the north lane, in the same order; the lidar intensity confirms both lanes and the end loop where drawn. 009 to 011 sit within about 7 m of the south lane, which the map puts them just outside. Credited, approximate. Map: https://cdn.recreation.gov/public/2020/04/20/19/57/266142_ad95e90c-a0ed-4f7b-bde5-5cca10b877c3.pdf, read 2026-12-08."
+}
