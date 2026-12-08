@@ -6,8 +6,9 @@
  "about": "Round 50b: tracing candidates (owner approved \"keep going\", 2026-12-08; branch maps/r50-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r50-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r50-trace.json (not wired into first-look/index.ts).",
  "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them, and over the NAIP photo where it doesn't. A rough centreline read off 10 m grids was snapped every 4 m to the centre of the lane's band (dark paved band on the intensity, or a crowned bed between ditches on the relief) by a scratch helper, then each lane was checked over the layer at 4 to 6 px per m and any kink fixed by hand. The agency's campground map gave the layout only. Every trace was rebuilt (rebuild-aside.mjs) and checked again over the layer with aerial-grid.mjs.",
  "counts": {
-  "looked": 1,
+  "looked": 2,
   "usable": 1,
+  "hold": 1,
   "notReached": 0
  },
  "sources": [
@@ -22,6 +23,18 @@
    "url": "s3://usgs-lidar-public/USGS_LPC_TN_Middle_B2_2018_LAS_2019",
    "read": "2026-12-08",
    "use": "ground intensity for Poole Knobs' lanes (public domain)"
+  },
+  {
+   "name": "U.S. Forest Service, Camp Sherman Campground map (Recreation.gov Print Facility Map)",
+   "url": "https://cdn.recreation.gov/public/2020/04/15/16/29/233198_16cc72ed-a6de-4d8c-b699-76c845aa6950.pdf",
+   "read": "2026-12-08",
+   "use": "layout (the north teardrop, the lane past 6-10, the south loop with 11-15)"
+  },
+  {
+   "name": "USGS 3D Elevation Program lidar point cloud, OR_DESCHUTES_OLC_2009_2011 (LAZ tiles from rockyweb.usgs.gov)",
+   "url": "https://rockyweb.usgs.gov/",
+   "read": "2026-12-08",
+   "use": "ground intensity for Camp Sherman's lanes (public domain)"
   }
  ],
  "results": {
@@ -39,6 +52,22 @@
    "farFromRoads": {
     "medianM": 18.5,
     "p90M": 34
+   }
+  },
+  "233198": {
+   "name": "CAMP SHERMAN CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "rebuilt": true,
+   "traced": "Replace trace, 6 roads over the 2011 lidar ground intensity: the entry road, the lane past 006-010 (the Forest Service line ran 7-12 m east of it), the north teardrop past 002-005 and the small loop round 011; Forest Road 14 and the road south-west kept as the Forest Service draws them (kept: usfs).",
+   "check": "Rebuilt and overlaid on the intensity: every traced lane on its dark band within about 2 m.",
+   "reason": "Improved, still held: the north half now agrees with the Forest Service's map and the lidar (distance to roads median 10 m, 9 in 10 within 34 m), but 012-014 sit 40-60 m south of the only south loop the lidar shows (a small loop round 011, about 25 m across); the Forest Service's schematic map draws a bigger south loop with 11-15 round it, which the lidar doesn't show. Nothing placed or traced there: nothing shows to 3 m.",
+   "look": "Improved: the lane past 006-010, the north teardrop and the small south loop retraced from the 2011 lidar intensity (the old line ran 7-12 m east of the lane). Still held: 012-014 sit 40-60 m south of the small loop round 011, with no lane on the lidar; the Forest Service's schematic map puts them round a bigger south loop that doesn't show.",
+   "map": "https://cdn.recreation.gov/public/2020/04/15/16/29/233198_16cc72ed-a6de-4d8c-b699-76c845aa6950.pdf",
+   "mapRead": "2026-12-08",
+   "farFromRoads": {
+    "medianM": 10.2,
+    "p90M": 34.3
    }
   }
  },

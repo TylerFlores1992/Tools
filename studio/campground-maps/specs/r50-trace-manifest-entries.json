@@ -1,6 +1,241 @@
 {
  "about": "Refreshed manifest entries for the maps r50-trace rebuilt (rebuild-aside.mjs), by wave manifest file; the orchestrator replaces these entries in public/private/camphawk/maps/waves/<file>.",
  "entries": {
+  "wave-06.json": [
+   {
+    "id": "233198",
+    "name": "CAMP SHERMAN CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Deschutes National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "6 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "14 of 14",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "284 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 10 m; 9 in 10 within 34 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "6 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 14,
+     "placed": 14,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 14,
+     "outliers": [],
+     "spanM": 284,
+     "roads": {
+      "source": "traced",
+      "medianM": 10.2,
+      "p90M": 34.3
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 6,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "usfs",
+     "roadPick": {
+      "why": "Its roads fit the sites better: 9 in 10 within 34 m, against 64 m",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 37,
+        "p90M": 63.6
+       },
+       "usfs": {
+        "medianM": 12.3,
+        "p90M": 34.3
+       },
+       "tiger": {
+        "medianM": 13.3,
+        "p90M": 36.8
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 6,
+      "points": 0,
+      "replace": true,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Replace trace over the 2011 lidar ground intensity (USGS 3DEP OR_DESCHUTES_OLC_2009_2011, 2.0 ground points per m2), where the paved lanes show as dark bands: the entry road from Forest Road 14, the lane past 006 to 010 (the Forest Service line ran 7 to 12 m east of it), the teardrop loop at the north end past 002 to 005, and the small loop round 011 at the south end, each snapped to the centre of its band every 3 m and checked at 3.5 to 5 px per m (within about 2 m). Forest Road 14 and the road to the south-west are kept as the Forest Service draws them (kept: usfs; FR 14 within about 3 m of its band). Left out: 012 to 015 south of the small loop, where the intensity and relief show only a faint track (not placed), and the pads."
+     }
+    },
+    "layers": {
+     "roads": 6,
+     "trails": 2,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -94,
+      "y": -196.8,
+      "w": 188,
+      "h": 393.6
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M67 -227L60 11L45 178L25 227"
+      },
+      {
+       "service": true,
+       "d": "M-90 227L-72 221L-35 198L-24 187L-18 171"
+      },
+      {
+       "service": true,
+       "d": "M61 3L56 7L27 3L14 -2"
+      },
+      {
+       "service": true,
+       "d": "M23 -80L14 -2L5 34L5 50"
+      },
+      {
+       "service": true,
+       "d": "M23 -80L23 -80"
+      },
+      {
+       "service": true,
+       "d": "M5 50L5 50"
+      }
+     ],
+     "water": [
+      "M-124 227L-124 192L-94 161L-68 127L-59 109L-35 45L-31 24L-32 -81L-29 -98L6 -157L17 -167L36 -170L46 -227L3 -227L-39 -165L-60 -129L-73 -113L-73 -100L-60 -75L-58 -55L-65 86L-88 115L-93 128L-124 152Z"
+     ],
+     "dots": [
+      [
+       39,
+       -86
+      ],
+      [
+       28,
+       -142
+      ],
+      [
+       2,
+       -138
+      ],
+      [
+       0,
+       -89
+      ],
+      [
+       8,
+       -59
+      ],
+      [
+       8,
+       -38
+      ],
+      [
+       6,
+       -8
+      ],
+      [
+       0,
+       25
+      ],
+      [
+       -5,
+       45
+      ],
+      [
+       -12,
+       76
+      ],
+      [
+       -39,
+       123
+      ],
+      [
+       1,
+       142
+      ],
+      [
+       19,
+       114
+      ],
+      [
+       15,
+       82
+      ]
+     ]
+    }
+   }
+  ],
   "wave-15.json": [
    {
     "id": "232677",
