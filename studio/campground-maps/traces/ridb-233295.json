@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-233295",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Trout Creek Campground map",
+ "note": "No road traced. Checked against the Willamette National Forest's campground map (schematic): the road in from Highway 20 to one long loop, 1 to 7 along its west side, 8 to 20 along the south, 21 to 24 on the east, with the return lane past the open area, and every drawn site on the same lane and in the same order. RIDB's 22 to 24 sit on the east side of the east lane where the map draws them on its west side. Under canopy; the 2008 lidar is too sparse and nothing contradicts."
+}

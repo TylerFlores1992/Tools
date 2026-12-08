@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-251583",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Yukwah Campground map",
+ "note": "No road traced. Checked against the Willamette National Forest's campground map (schematic): one loop from the host site, 13 to 19 along its north side, 9 to 12 on the east, 1 to 8 along the south, with 11, 15 and 17 inside, and every drawn site on the same lane, side and order. The drawn south side runs 10 to 20 m south of the map's, within its schematic error. Under canopy; the 2008-09 lidar is too sparse and nothing contradicts."
+}

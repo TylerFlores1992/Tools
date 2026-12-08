@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-251470",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Whispering Falls Campground map",
+ "note": "No road traced. Checked against the Willamette National Forest's campground map (schematic): one loop entered from the north-west, 2 to 10 along its west and south sides and 12 to 16 along its north side, in the same order as the drawn loop's sites. The drawn south side runs about 10 m south of the map's, within its schematic error. Under canopy; the lidar covers only the south edge and nothing contradicts."
+}

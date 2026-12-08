@@ -15,6 +15,102 @@
   "10132176": {
    "call": "usable",
    "note": "Every campground lane retraced: the Corps of Engineers' map is to scale (its 24 labels fit RIDB's points at a 0.5 m median), its lanes were taken off it and checked over the Oregon DOGAMI lidar relief, where the outer loop's ditches, both cross lanes and the south loop show as bands; checked after the rebuild. Every site now sits on the lane the Corps map puts it on, in its order. Spurs not drawn. Credited, approximate."
+  },
+  "234548": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map: west loop, middle lane and south loop as drawn, and every site on the lane, side and order the map gives (1 to 7 round the west loop, 8 and 9 west and 15 and 16 east of the middle lane, 10 to 14 round the south loop). Under canopy; nothing contradicts. Credited, approximate."
+  },
+  "251470": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: one loop from the north-west, 2 to 10 on its west and south sides and 12 to 16 on its north side, same order. The drawn south side sits about 10 m south of the map's, within its schematic error; the lidar covers only the south edge and nothing contradicts. Credited, approximate."
+  },
+  "232863": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: the teardrop loop with 1 to 10 round its outside and 11 to 14 along the west road, same order. The map brings the road in from the north-west, the drawn line from due north; neither shows on the photo or the sparse relief. Credited, approximate."
+  },
+  "251471": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map (near to scale, 4.4 m median): the map's south lane past 26, 25 and 27 to 28 runs 15 to 25 m south of the drawn west loop, and the turnarounds at 25/26 and 18 and the lane from 29 to the entrance aren't drawn. 26 sits 25 m from any drawn road."
+  },
+  "232838": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the drawn loop runs south toward the creek, while the map's loop runs east past 9, 10 and 11 to 7 and 8, north of where it is drawn. The relief shows neither plainly."
+  },
+  "251438": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map has a north lane past P9 and P7 (two pull-through islands) on to P10 to P12 and P6, outside the drawn ring; only the inner ring is drawn, so 07, 09 to 12 sit 15 to 30 m north of any drawn road. The lidar is sparse (2 points per m2) and the photo shows the north lane only faintly."
+  },
+  "250046": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map's east lane runs south from the north turn-off past 9 to 7 and 8, but isn't drawn, so 7 and 8 sit nearest the west lane instead; RIDB's 11 sits about 25 m north of the map's 11, off any lane. Sparse lidar; the photo doesn't show the east lane."
+  },
+  "232321": {
+   "call": "hold",
+   "note": "Mostly agrees with the Forest Service's map (the main lane, the west lower lane past 36 to 41, the south loop past 6 to 16), but the map's branch lane south-west from the main lane past 45, 46, 43, 44 and 42 isn't drawn, and the long pull-in spurs to 20 to 34 aren't either, so those sites sit 20 to 40 m off the drawn lanes. Trace candidate: the branch shows in pieces on the photo."
+  },
+  "233294": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map: the river lane past 8 to 14 to the turnaround by 15 to 17 and the branch to 2 to 7 are the drawn lanes, every site on the lane, side and order the map gives. Under canopy; the 2008 lidar is too sparse to check and nothing contradicts. Credited, approximate."
+  },
+  "234543": {
+   "call": "hold",
+   "note": "The lower loop (1 to 10) agrees with the Forest Service's map (labels within about 4 m), but the map puts the upper loop (11 to 16) just north of it, while RIDB's points and the drawn upper loop sit 60 to 80 m north-east in the trees. Contradicting sites hold it until one of the two is confirmed on the ground."
+  },
+  "251583": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: one loop from the host site, 13 to 19 on the north side, 9 to 12 east, 1 to 8 south, 11, 15 and 17 inside, same lanes, sides and order. The drawn south side runs 10 to 20 m south of the map's, within its schematic error; sparse lidar, nothing contradicts. Credited, approximate."
+  },
+  "233295": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: the road in from Highway 20 to one long loop, 1 to 7 on the west, 8 to 20 on the south, 21 to 24 on the east, same lanes and order (RIDB's 22 to 24 sit just east of the east lane, the map's just west of it). Sparse lidar, nothing contradicts. Credited, approximate."
+  },
+  "232854": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: one loop from Road 70 at its north-west corner, 19 to 24 on the north side, 14 to 18 at the east end, 1 to 13 on the south side toward the river, same lanes, sides and order. Under canopy; nothing contradicts. Credited, approximate."
+  },
+  "234083": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map brings the road in from FR-3445 to the north past 1 and 2, where the drawn road comes in from the east; RIDB's 001 and 002 sit 80 m east of the map's 1 and 2, by the highway. The south loop and 3 to 20 otherwise agree."
+  },
+  "251452": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map closely: the loop from the kiosk, 1 to 4 down its east side to the boat launch, 9 to 16 up its west side, 17 to 19 at the top, and the shore track past 5 to 8, same lanes and order. Closed canopy; nothing contradicts. Credited, approximate."
+  },
+  "232261": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: fitted on the east loop, the map puts 2 to 5, 30 and 31 by the host site, but RIDB's points for them sit 60 to 110 m further west, beyond the map's west end; the east loop (10 to 21) otherwise agrees. Contradicting sites hold it."
+  },
+  "234080": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map has a web of lanes on the east point (an outer ring past 20 to 41, inner lanes past 13 to 19 and 42 to 48) and a chain of lanes on the west loops, where the drawn map has two coarse rings; the outer rows (X20 to X34, 023 to 033) sit on lanes that aren't drawn. Full canopy."
+  },
+  "251364": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: on the west lane RIDB's 005 to 016 run 30 to 60 m north of the map's numbers (RIDB's 008 to 011 sit north of the map's north loop, where the drawn loop is stretched 50 m north to reach them), and the drawn north loop is not the map's. The south loop (17 to 25) and 1 to 4 agree."
+  },
+  "233301": {
+   "call": "hold",
+   "note": "Contradicts the Forest Service's map: the west lane and 1 to 14 agree, but the map's east loop (15 to 29) sits just east of the junction, while RIDB's points for 16 to 27 and the drawn east loop spread 50 to 120 m further east toward Short Creek."
+  },
+  "251548": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map's A and B loops are two long rings with a lane down the middle between them, which the drawn lines don't follow (they cut across the rings); on loop C, RIDB's 10 to 16 sit 30 to 60 m north of the map's C10 to C16, with the drawn loop stretched north to reach them."
+  },
+  "232318": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map has inner lanes the drawn map lacks (the lane past 14, 15 and 17 between the two north rows, the small loop past 18 to 20, the lane past 23 to 26), so those sites sit nearest a different drawn lane than the map's; the outer lanes and the south loop (1 to 12, 27 to 31) roughly agree."
+  },
+  "232894": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map's north loop (30 to 33) is a small ring by the fee station, but RIDB's 30 to 33 and the drawn north lanes sit 40 to 120 m further north and east; the drawn middle lanes don't follow the map's lanes past 1 to 12. The east point (21 to 28) roughly agrees."
+  },
+  "251570": {
+   "call": "hold",
+   "note": "The linked map's numbers that fitted are forest road numbers on a district inset, not site labels, so there is no campground plan to compare; the previous hold (lanes under the firs, broken lidar) stands."
+  },
+  "10207636": {
+   "call": "hold",
+   "note": "Partly contradicts the Park Service's map: 1 to 36 sit along the map's east lane in its order, but the map strings 37 to 70 along the north-west arc beside the Look Rock road, while RIDB's points for 41 to 69 sit 50 to 80 m inside it, round a drawn ring that isn't on the map."
   }
  }
 }

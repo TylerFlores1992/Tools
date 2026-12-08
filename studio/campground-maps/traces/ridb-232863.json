@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-232863",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Joe Graham Horse Camp map",
+ "note": "No road traced. Checked against the Mt. Hood National Forest's campground map (schematic): the teardrop loop with 1 to 10 round its outside and 11 to 14 and the host along its west road, in the same order as the drawn loop's sites. The map draws the road in from the north-west where the drawn one comes from due north; the photo and the sparse lidar show neither, so the drawn Forest Service line is kept."
+}
