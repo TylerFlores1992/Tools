@@ -7,6 +7,10 @@
   "231833": {
    "call": "usable",
    "note": "Tent sites 010-014 moved by number to where the Forest Service's map puts them: across the creek by the trail bridge (which shows on the photo), reached on foot by stairs and footpaths; RIDB lists them as walk-to. Placed off a schematic map, so approximate to about 15 m; the footpaths aren't drawn. 002-009 and the turnaround agree with the map as before."
+  },
+  "232749": {
+   "call": "hold",
+   "note": "Improved: the road between the points (along the causeway's bed), the lane north of 061-063 and the north spur to 059-060 are now drawn from the 2025 lidar; sites more than 40 m from a road fell from 69 to 50 of 79. Still held: the far-west lanes (069-076), 064-068, the 052-055 loop, 077-080, and most of the east point's lanes (009-047) aren't drawn."
   }
  }
 }

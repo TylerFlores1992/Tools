@@ -225,6 +225,509 @@
      ]
     }
    }
+  ],
+  "wave-18.json": [
+   {
+    "id": "232749",
+    "name": "WINFIELD",
+    "agency": "US Army Corps of Engineers",
+    "state": "GA",
+    "recArea": "J. Strom Thurmond Lake",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "far-from-roads",
+      "text": "Sites sit far from the roads (median 77 m)"
+     },
+     {
+      "code": "traced",
+      "text": "7 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "79 of 79",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can\u2019t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "1.2 km",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 77 m; 9 in 10 within 271 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "review"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap\u2019s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap\u2019s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "7 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 79,
+     "placed": 79,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 79,
+     "outliers": [],
+     "spanM": 1189,
+     "roads": {
+      "source": "osm",
+      "medianM": 77.2,
+      "p90M": 270.6
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 7,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 516.9,
+        "p90M": 693.3
+       },
+       "usfs": null,
+       "tiger": {
+        "medianM": 537.1,
+        "p90M": 706.4
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-south"
+      ],
+      "asOf": "2026-12-07T01:48:04Z"
+     },
+     "traced": {
+      "roads": 7,
+      "points": 0,
+      "by": "Claude (r48-trace); Claude (r49-hand)",
+      "on": "2026-12-08",
+      "note": "Traced over the 2025 lidar relief (GA_HurricaneHelene_3_D25, 2 ground points per m2), where the graded road beds show as smooth bands between ditches, on 10 m grids with 5 m checks: on the east point, the campground road from the south-west corner of the frame to the junction by 006, the hairpin loop south from it past 001 to 005, and the road north-east toward 008-033. Left out: everything on the west point (051-080) and the road between the points, the ring round the island by 037-040 and the lanes to 034-036, 041-047 and 009-033, which need a longer session. Round 49d: the road between the points traced over the 2025 lidar (ground relief and intensity), from the east point's road by the entrance, along the causeway's crowned bed (followed step by step on the band centre, checked across it every 25 m) to the west point and on to its west side by 077; the lane round the north side of 061-063 off it, and the north spur up the peninsula past 056-058 to 059-060. Left out on the west point: the far-west lanes by 069-076 (an open mown flat where no bed shows), the lanes to 064-068, the loop by 052-055 and the spur to 054, and the lanes to 077-080 (beds too faint to place within 3 m); on the east point, as before, the island ring by 037-040 and the lanes to 009-047. Also the broad bed from the main road north to the spur's foot (west of 051)."
+     }
+    },
+    "layers": {
+     "roads": 8,
+     "trails": 0,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -649.5,
+      "y": -341.8,
+      "w": 1299,
+      "h": 683.6
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M81 372L71 348L38 316"
+      },
+      {
+       "service": true,
+       "d": "M54 334L70 321L98 288L161 198L210 153L239 137L292 121L324 121L357 127L394 141"
+      },
+      {
+       "service": true,
+       "d": "M394 141L394 141"
+      },
+      {
+       "service": true,
+       "d": "M239 137L275 98L316 62L333 40"
+      },
+      {
+       "service": true,
+       "d": "M68 323L44 289L18 270L13 262L-9 252L-49 224L-108 158L-128 123L-147 107L-156 105L-175 91L-214 50L-255 25L-260 18L-301 -8L-319 -24L-339 -31L-365 -50L-387 -60L-404 -61"
+      },
+      {
+       "service": true,
+       "d": "M-358 -46L-356 -57L-350 -67L-337 -77L-310 -72L-278 -58"
+      },
+      {
+       "service": true,
+       "d": "M-278 -58L-266 -150L-266 -188"
+      },
+      {
+       "service": true,
+       "d": "M-291 -1L-278 -58"
+      }
+     ],
+     "water": [
+      "M-679 -372L-679 372L-139 372L-124 339L-115 328L-92 331L-66 325L-48 310L-29 303L-11 291L-5 273L-88 205L-136 148L-144 129L-168 114L-194 110L-216 95L-226 72L-255 54L-294 43L-319 47L-342 56L-382 80L-438 84L-446 75L-451 63L-432 46L-427 33L-414 28L-358 47L-345 47L-343 36L-355 19L-390 -6L-394 -20L-388 -30L-389 -42L-409 -48L-421 -40L-432 -47L-461 -76L-478 -85L-498 -82L-521 -70L-540 -51L-560 -37L-582 -30L-601 -32L-620 -42L-636 -57L-636 -80L-596 -112L-576 -148L-563 -147L-530 -182L-508 -184L-446 -171L-441 -208L-434 -216L-416 -207L-391 -182L-346 -151L-318 -114L-311 -113L-304 -123L-292 -118L-282 -165L-286 -186L-295 -199L-297 -213L-265 -235L-247 -225L-238 -191L-241 -164L-252 -141L-253 -118L-240 -97L-221 -81L-156 -111L-151 -109L-132 -128L-123 -127L-119 -100L-179 -24L-194 -19L-211 -6L-205 24L-190 30L-164 72L-140 88L-76 106L-76 136L-85 154L-70 190L-49 200L-29 215L4 203L12 191L26 182L37 199L44 186L59 201L63 212L71 219L75 218L77 183L73 176L65 176L59 161L48 165L29 159L16 142L20 135L51 134L63 142L76 128L61 112L57 102L60 92L75 92L73 81L80 71L87 70L113 49L118 29L123 20L133 13L145 13L156 17L171 30L183 28L199 37L203 31L213 33L220 26L233 25L246 29L269 20L281 13L410 -132L407 -164L400 -175L389 -184L352 -194L316 -214L312 -227L332 -303L341 -308L358 -309L410 -322L417 -312L414 -300L420 -282L427 -266L436 -258L438 -247L414 -196L432 -179L460 -174L568 -168L602 -157L611 -160L616 -166L633 -176L633 -167L611 -136L608 -119L593 -93L580 -78L560 -62L541 -55L539 -29L527 -11L522 4L531 37L527 44L436 46L421 54L415 61L410 102L418 113L460 136L471 151L476 180L446 228L445 237L450 259L445 269L421 286L424 293L437 289L463 289L561 296L574 294L617 268L631 264L638 276L651 317L680 332L680 372L680 -372ZM-560 -364L-560 -364ZM-300 114L-300 114ZM-457 191L-457 191Z"
+     ],
+     "dots": [
+      [
+       410,
+       287
+      ],
+      [
+       430,
+       265
+      ],
+      [
+       434,
+       212
+      ],
+      [
+       436,
+       184
+      ],
+      [
+       452,
+       163
+      ],
+      [
+       417,
+       141
+      ],
+      [
+       390,
+       120
+      ],
+      [
+       378,
+       60
+      ],
+      [
+       410,
+       49
+      ],
+      [
+       434,
+       32
+      ],
+      [
+       471,
+       9
+      ],
+      [
+       502,
+       -13
+      ],
+      [
+       521,
+       -44
+      ],
+      [
+       535,
+       -70
+      ],
+      [
+       570,
+       -91
+      ],
+      [
+       595,
+       -126
+      ],
+      [
+       564,
+       -140
+      ],
+      [
+       528,
+       -140
+      ],
+      [
+       491,
+       -141
+      ],
+      [
+       441,
+       -143
+      ],
+      [
+       411,
+       -211
+      ],
+      [
+       413,
+       -242
+      ],
+      [
+       403,
+       -272
+      ],
+      [
+       374,
+       -287
+      ],
+      [
+       340,
+       -275
+      ],
+      [
+       333,
+       -240
+      ],
+      [
+       346,
+       -215
+      ],
+      [
+       377,
+       -197
+      ],
+      [
+       402,
+       -104
+      ],
+      [
+       376,
+       -76
+      ],
+      [
+       353,
+       -36
+      ],
+      [
+       323,
+       3
+      ],
+      [
+       300,
+       32
+      ],
+      [
+       256,
+       75
+      ],
+      [
+       200,
+       69
+      ],
+      [
+       163,
+       47
+      ],
+      [
+       131,
+       49
+      ],
+      [
+       102,
+       73
+      ],
+      [
+       83,
+       99
+      ],
+      [
+       104,
+       123
+      ],
+      [
+       138,
+       144
+      ],
+      [
+       107,
+       202
+      ],
+      [
+       69,
+       274
+      ],
+      [
+       27,
+       209
+      ],
+      [
+       10,
+       240
+      ],
+      [
+       37,
+       275
+      ],
+      [
+       -94,
+       146
+      ],
+      [
+       -103,
+       128
+      ],
+      [
+       -107,
+       113
+      ],
+      [
+       -233,
+       -18
+      ],
+      [
+       -204,
+       -36
+      ],
+      [
+       -175,
+       -50
+      ],
+      [
+       -146,
+       -89
+      ],
+      [
+       -207,
+       -68
+      ],
+      [
+       -267,
+       -81
+      ],
+      [
+       -263,
+       -105
+      ],
+      [
+       -260,
+       -135
+      ],
+      [
+       -252,
+       -192
+      ],
+      [
+       -273,
+       -205
+      ],
+      [
+       -302,
+       -63
+      ],
+      [
+       -322,
+       -65
+      ],
+      [
+       -350,
+       -61
+      ],
+      [
+       -371,
+       -96
+      ],
+      [
+       -377,
+       -133
+      ],
+      [
+       -397,
+       -160
+      ],
+      [
+       -422,
+       -182
+      ],
+      [
+       -446,
+       -172
+      ],
+      [
+       -550,
+       -131
+      ],
+      [
+       -568,
+       -113
+      ],
+      [
+       -594,
+       -95
+      ],
+      [
+       -571,
+       -61
+      ],
+      [
+       -553,
+       -81
+      ],
+      [
+       -524,
+       -102
+      ],
+      [
+       -472,
+       -103
+      ],
+      [
+       -438,
+       -77
+      ],
+      [
+       -375,
+       -34
+      ],
+      [
+       -356,
+       -12
+      ],
+      [
+       -323,
+       10
+      ],
+      [
+       -281,
+       29
+      ]
+     ]
+    }
+   }
   ]
  }
 }

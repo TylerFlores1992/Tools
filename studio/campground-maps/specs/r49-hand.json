@@ -5,7 +5,12 @@
  "on": "2026-12-08",
  "by": "Claude (r49-hand)",
  "sources": [
-  {"name": "U.S. Forest Service, South Fork Campground map (Recreation.gov Print Facility Map)", "url": "https://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf", "read": "2026-12-08", "use": "positions of tent sites 10-14 across the trail bridge (schematic; placed by number, approximate)"}
+  {
+   "name": "U.S. Forest Service, South Fork Campground map (Recreation.gov Print Facility Map)",
+   "url": "https://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf",
+   "read": "2026-12-08",
+   "use": "positions of tent sites 10-14 across the trail bridge (schematic; placed by number, approximate)"
+  }
  ],
  "maps": {
   "231833": {
@@ -17,6 +22,20 @@
    "check": "Rebuilt and overlaid on the photo: the five sites now sit across the creek from the turnaround, south-east of the bridge, in the agency map's order (10 and 11 west of the stairs, 13 east, 12 and 14 at the far end); the photo can't confirm pads under the canopy, so positions are approximate (about 15 m). Sites 002-009 and the roads are unchanged.",
    "note": "Walk-in tent sites across the bridge, reached by stairs and footpaths (written in the trace note; the credits name the Forest Service's map as the source of the five positions). The footpaths aren't drawn: no source has them and the canopy hides them. The distance check stays at review (median 19 m, 9 in 10 within 73 m), as it should for walk-ins.",
    "minutes": 25
+  },
+  "232749": {
+   "name": "WINFIELD",
+   "was": "hold",
+   "call": "hold",
+   "traced": "4 roads appended to the r48 trace over the cached 2025 lidar (GA_HurricaneHelene_3_D25; ground relief and intensity): the road between the points, the lane round the north side of 061-063, the north spur past 056-058 to 059-060, and the bed from the main road to the spur's foot.",
+   "how": "The causeway road was followed step by step on the centre of its bed (a session helper scoring dark intensity and smooth relief across the lane every 4 m), then checked by profiles across the bed every 25 m; the lane and the spur were read off profiles across them at 10-20 m spacing. The first hand reading off 10 m grids put the causeway road 10-15 m off its bed, so it was not used.",
+   "check": "Rebuilt and overlaid on the relief: the causeway road on the crowned bed between its ditches the whole way (within about 2-3 m); the lane and the spur on their bands.",
+   "note": "Improved but still held: sites more than 40 m from a road fell from 69 to 50 of 79. Not drawn: on the west point the far-west lanes by 069-076 (an open mown flat with no bed), 064-068, the loop by 052-055 and the spur to 054, and 077-080 (beds too faint to place within 3 m); on the east point the island ring by 037-040 and the lanes to 009-047. The east point's lanes (009-033) and 052-055 are the next session's (the relief is cached).",
+   "farOver40m": {
+    "before": 69,
+    "after": 50
+   },
+   "minutes": 75
   }
  }
 }
