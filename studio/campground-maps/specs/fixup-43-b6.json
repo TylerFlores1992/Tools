@@ -1,0 +1,890 @@
+{
+ "version": 1,
+ "batch": 6,
+ "ridbExport": "2026-12-07",
+ "by": "Claude (fix-up 43, batch 6)",
+ "on": "2026-12-08",
+ "maps": [
+  {
+   "id": "231925",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Over the USGS 3DEP point-cloud intensity (2019-20, 4.7 ground points per m2) every paved pull-in shows as a plain dark band under the firs, where the photo showed only shadow. Traced the 17 spurs off the loop (B002 to B017 and one unnumbered); checked after the rebuild, each on its band within about 3 m. Every site now sits at the end of a drawn spur. OpenStreetMap's loop runs 2 to 4 m off the band on its west side, so usable rather than good.",
+   "traced": true
+  },
+  {
+   "id": "232041",
+   "wave": 31,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: OpenStreetMap's roads changed a little (12 roads, one fewer) but the group site still can't be told on the photo at the pin or at the Forest Service's point (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232046",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Over the USGS 3DEP point clouds (2020 QL1) the campground lane shows plainly in the intensity and the relief: replace trace of the lane from the main road down past 009 to 021, the east loop past 018 and 019, and the road in from the south-west (a plain relief band about 10 m south of the Forest Service line); north road past 001 to 008 kept as drawn. Checked after the rebuild, on the bands within about 3 m. The old drawn loop that ran 8 to 12 m off the lane is gone. Sites sit 10 to 28 m beside the lane with no spurs showing (017 about 40 m).",
+   "traced": true
+  },
+  {
+   "id": "232169",
+   "wave": 7,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The lidar relief (3DEP) is smooth over the river flat and shows no lanes to 004, 006, 008, 010 and 011, which still sit 20 to 25 m toward the river past the trees; about a third of the sites with no drawn way in.",
+   "traced": false
+  },
+  {
+   "id": "232212",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. GS-1 still sits across the river 200 m from any road with no pad that can be told as the group site; one site with no point. Not looked at again over the photo.",
+   "traced": false
+  },
+  {
+   "id": "232217",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: OpenStreetMap now has a campground outline here (31% of sites inside it) but no new roads; the Forest Service lane and the sites 20 to 40 m off it still can't be checked under the pines (October lidar look). Not traced.",
+   "traced": false
+  },
+  {
+   "id": "232335",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Traced the open gravel drive from the drawn road to the north corner of the group building (001), over the NAIP photo, checked after the rebuild (on the drive's middle). OpenStreetMap's 2026-12-07 roads now also draw the west lane round to the end by 002, on the visible gravel. Both group sites are now about 20 m from a drawn road (002's last stretch under trees).",
+   "traced": true
+  },
+  {
+   "id": "232379",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No plain group pad, lot or loop at the pin or the Forest Service's point (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233126",
+   "wave": 32,
+   "by": "delegated",
+   "was": "hold",
+   "call": "good",
+   "note": "Replace trace of the road over the USGS 3DEP lidar relief, where it shows as a plain crowned band with its ditch the whole way: from the north edge down the east side of the summit, round its south side and up the west side, plus the gravel spur up the lookout clearing; checked after the rebuild over the relief and the photo (within about 3 m; the upper west stretch moved 2-4 m onto its band). The pin stays on the lookout cabin's roof (October move). Left out: the west road past 160 m north, a small inner track round the summit's south lobe (may be a footpath).",
+   "traced": true
+  },
+  {
+   "id": "233252",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Which of the station's buildings is the guard station still isn't plain (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233596",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2019-20, 4.6 ground points per m2): the intensity is mottled under the trees with no lane band, and the relief shows only faint broken lines inside the drawn outline-shaped loop, so the lanes still can't be placed and 003 to 013 still have no road. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "233856",
+   "wave": 8,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Many area-1 sites still sit under the firs 15 to 30 m from the gravel pads that show, with nothing to say which pad is which (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233962",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The cabin still can't be told at the Forest Service's point or the pin (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234029",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2017 QL1 survey, only 1.9 ground points per m2): the drawn loop's south-east side runs along a faint grey band, but the rest of the loop and a fainter diagonal lane east of 006 to 009 don't show plainly enough to place to 3 m, so 010 to 013 still sit off any drawn road. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "234096",
+   "wave": 12,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2023 QL1, 11 ground points per m2): the gravel lane shows as a faint light band along the drawn road, but no spur to 002, 004 or 008 shows in the intensity, so 3 of 8 sites still have no drawn way in. Nothing traced. (The first point-cloud run was killed for memory on the shared machine, exit 144; rerun once and finished.)",
+   "traced": false
+  },
+  {
+   "id": "234098",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Already traced over the lidar intensity in October; 006, 008, 009 and 010 still sit 40 to 50 m west of the lane where no lane shows (4 of 10 sites); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234100",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Already traced over the lidar intensity in October; 002, 003, 006 and 007 still sit 40 to 95 m west with no lane (half the sites); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234153",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. 001 to 009, 011 and 012 are still scattered 60 to 200 m from the loops, and the pads can't be matched to numbers (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234164",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Walk-in sites on the wooded point, 41 to 119 m from the one drawn road, with no lane or lot on the point to draw (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234190",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. 005 sits 20 m off the loop with no lane, and 001 and 006 sit by the highway 600 to 800 m south at no pad, so they look misplaced (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234268",
+   "wave": 27,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. No building at the pin or at the Forest Service's point that is plainly the guard station (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234275",
+   "wave": 31,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No one pad or loop at the Forest Service's point is plainly the group site; the pin is still on a building by the road (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234482",
+   "wave": 32,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No building or pad at the pin or the Forest Service's point on the crest (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234609",
+   "wave": 27,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Neither the pin nor the Forest Service's point shows the guard station (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "251847",
+   "wave": 31,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Looked at again over the photo: the drawn spur loop follows the gravel strip by the highway and the pin sits 15 m south of it, but no pad there reads as the group site, so the October call stands. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "272098",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Which of the ranger station's buildings is the rental cabin isn't plain (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232318",
+   "wave": 20,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Two sites share a point, one has none, and the Forest Service loops can't be checked under the trees in the 2015 survey (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233212",
+   "wave": 38,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The pin is on a grassy opening with no road to it and the listing's own point is 4.2 km away (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233253",
+   "wave": 20,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: OpenStreetMap adds one short road at the entrance (4 roads). Over the 3DEP relief the drawn loop is still a smooth ring that follows no band, and only thin meandering lines show; 6 of 19 sites stay over 40 m from it (the NAIP service didn't answer on retries today). Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "233255",
+   "wave": 21,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. OpenStreetMap's loop runs within 3 to 7 m of the faint band in a sparse survey (1.4 ground points per m2); every site within 27 m, but the east side can't be checked to 3 m (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233342",
+   "wave": 21,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The drawn FS 5776 and east loop follow the river channel, not a road, and the campground lanes can't be placed (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233769",
+   "wave": 21,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. 001 to 004 and the group sites sit 50 to 160 m from the lot under full forest with no lane (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234080",
+   "wave": 20,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Coarse drawn rings under full canopy on the point and the west loops; 11 of 69 sites over 40 m from a road (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234083",
+   "wave": 21,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Only the entry lane shows in the sparse survey; the loops and spurs can't be checked (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234235",
+   "wave": 38,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No building gap or pad at the pin or the Forest Service's point under the hardwoods (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234620",
+   "wave": 21,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The east loop's south side can't be checked (relief arc 10 to 20 m inside the drawn line); every site within 30 m of a road (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234678",
+   "wave": 38,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Neither the pin nor the Forest Service's point under full canopy shows a clearing, pad or loop (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234734",
+   "wave": 38,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The sparse 2-point survey shows no pad at the pin and the photo only canopy (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "273340",
+   "wave": 38,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No pad shows at the pin; an undrawn dirt track runs to the shore 45 m north while the drawn loop follows no lane (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "273351",
+   "wave": 38,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The relief confirms the drawn track but shows no pad or clearing at the pin (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "273353",
+   "wave": 38,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The track may run along the creek bank but can't be told from a ditch, and no pad shows at the pin (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "231849",
+   "wave": 22,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The lanes to 021 to 023, 032 and 024 to 031 south of the bluff still can't be placed; 10 of 32 sites over 40 m from a road (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "231864",
+   "wave": 22,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: OpenStreetMap splits one road in two (14 roads, same length). 023, 029 and 051 still share one point by the north-east restroom with several unmarked pull-ins, so which is which can't be told (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "231882",
+   "wave": 23,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Under spruce; 002 to 004 and 008 to 011 sit off the Census lane and their lanes don't show (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "231883",
+   "wave": 23,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: RIDB 2026-12-07 now lists a sixth site (006, beside 005 at the bottom), which moved the frame slightly. The October hold stands: the traced lower lanes past 004 to 006 still don't join the upper one under the trees. Not looked at again over the photo (the NAIP service didn't answer today).",
+   "traced": false
+  },
+  {
+   "id": "232155",
+   "wave": 23,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Sparse survey; the Census loops stay angular lines through the spruce off whatever lanes there are (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233281",
+   "wave": 22,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2018-19, 5.7 ground points per m2): the relief shows the entry road, the east hairpin and the south lane plainly, and OpenStreetMap's south and diagonal lines run on or near their bands, but zoomed on a 10 m grid the lanes inside the west loop past 012 to 025 are broad soft bands that can't be placed to 3 m, and the intensity shows none. Nothing traced; a careful replace trace of the relief might rescue it.",
+   "traced": false
+  },
+  {
+   "id": "233387",
+   "wave": 22,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Over the USGS 3DEP point-cloud intensity (2024, 8.6 ground points per m2) the whole campground road shows as a plain dark band. The west side from 001 past 003 to 010 (drawn up to 6 m east of it) and round past 012 to 015 (up to 5 m off) was retraced down the band's middle, the cross lane's west end moved onto it, and the spurs to 021 and 022 added; checked after the rebuild, on the band within about 3 m. Every site sits beside the drawn road; one listed site still has no point and the pull-ins east of the lane by 003 to 007 aren't drawn.",
+   "traced": true
+  },
+  {
+   "id": "233720",
+   "wave": 22,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. A point-cloud check was tried (2023 QL1 survey) but rockyweb's download stalled; the October hold stands: 6 of 18 sites over 40 m from any road under the lodgepole. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "233804",
+   "wave": 35,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The Forest Service's point lands by an undrawn dirt road and a small roof that can't be told for the group site; the pin is in unbroken forest (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233805",
+   "wave": 35,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The Forest Service's point is at a bare clearing that may be the pad or a turnaround; the pin is in unbroken forest (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233833",
+   "wave": 23,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The south-west drawn loop doesn't match the banks and ditches the relief shows, and it can't be told which are lanes (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233936",
+   "wave": 23,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "usable",
+   "note": "Over the USGS 3DEP point-cloud intensity (2024, 7.4 ground points per m2) every drawn lane, including the south loop round 008 to 013 under the spruce that the photo couldn't settle, runs on its dark band within about 3 m. Traced the lane across the south loop (by 005 to by 013) and the spur east past 011; checked after the rebuild, within about 2 to 3 m. 012 still sits 35 m east of the loop with no lane showing.",
+   "traced": true
+  },
+  {
+   "id": "233941",
+   "wave": 35,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The pin sits on open scrub 15 m from the road, on no pad that is plainly a group area (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233979",
+   "wave": 35,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The guard station can't be told from the sheds by the Forest Service's point; the pin is on open sagebrush (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234129",
+   "wave": 35,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. No cabin at the Forest Service's point or the pin (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234211",
+   "wave": 35,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The pin is in forest 40 m from an open area with several lanes and flats, none marked as the group site (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234648",
+   "wave": 22,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Four loops reuse 001 to 017 with no loop name in the site names, and the drawn OpenStreetMap loops only partly follow the lanes (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234706",
+   "wave": 35,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: OpenStreetMap's roads changed a little (43). The matched Forest Service point is still Cabin 1's and nothing names cabin 2, so the pin stays on open grass (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234794",
+   "wave": 22,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. 12 to 14, 18 and 20 to 24 sit on the slopes with no lane showing; 9 of 24 sites over 40 m from a road (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "10317346",
+   "wave": 23,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. No lane to the ranger cabin on the photo or the relief, 66 m from any drawn road (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "231994",
+   "wave": 37,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No group pad or lane at the Forest Service's point or the pin under closed hardwoods (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232482",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2017, 7.3 ground points per m2): the intensity shows light gravel patches by 4 to 6 but no lane band along or inside the two drawn half-circles, which still run through solid trees. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "232484",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2017, 8.2 ground points per m2): the gravel lot by 2 shows plainly under the drawn rounded loop, but the large drawn ring east of it follows no band, and 3, 4 and 5 sit outside it with no lane showing. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "233109",
+   "wave": 37,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The pin is on an empty wooded hillside and the Forest Service's point shows no pad or loop that plainly makes it the group camp (October unit look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233284",
+   "wave": 15,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The Park Service's loops are drawn as the park's map shows them, but neither loop can be checked to 3 m under full canopy (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "233954",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The drawn loops are crude polygons off the lanes and the intensity and relief don't show every lane plainly enough to redraw the whole map (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234228",
+   "wave": 15,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Loop A and the middle loops can't be checked to 3 m in the intensity or the busy relief; seven sites have no point (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234584",
+   "wave": 37,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No pad, footprint or drive at the pin in the relief (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234585",
+   "wave": 37,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No pad, footprint or drive at the pin in the relief (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "234743",
+   "wave": 37,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. No levelled area or lane to the pin within 150 m in the dense lidar (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "251534",
+   "wave": 17,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The drawn loops among 001 to 045 can't be checked in the mottled intensity, and 012 to 020 sit outside them (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "273780",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2017, 6.3 ground points per m2): the field and the east road show, but the lanes round the field's wooded north and west sides and the ring by 005 to 008 show only as mottled light patches, not bands that can be placed to 3 m. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "273848",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Over the USGS 3DEP point-cloud intensity (2017, 7.8 ground points per m2) the gravel shows plainly under the autumn canopy: traced the lane east from the loop's end through the gravel area past 26 to 31 (checked after the rebuild, down the middle of the light strip). The pads west of the road by 33 to 43 show as light pull-ins 10 to 20 m from the drawn road, not lanes, so they're left as they are (11 of 43 sites, under a third).",
+   "traced": true
+  },
+  {
+   "id": "232515",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The pads show but the sites sit 20 to 40 m from them all round with nothing to match pad to number (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232747",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2015-16, 2.0 ground points per m2): unlike the autumn photo, the intensity shows the paved lanes and nearly every pull-in plainly as grey bands, including the west end past 32 to 49 and the east loop past 01 to 16 that the drawn Census lines miss or run off. Not traced in this batch for time: it needs a full replace trace of about 30 lanes, which these bands look good enough to support. Best next candidate.",
+   "traced": false
+  },
+  {
+   "id": "251438",
+   "wave": 16,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Sparse survey; the lanes to 06, 07 and 09 to 12 and inside the loop can't be placed (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "251757",
+   "wave": 17,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. Sparse survey; no graded lane to 03 to 10 along the creek bank (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "251938",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The drawn south side of the loop runs 5 to 10 m off the pale lane where the photo opens, and the lanes can't be placed in the 2015 survey (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "273821",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Walk-in tent sites on footpaths; 7 of 12 sites over 40 m from the only drawn road (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "10207636",
+   "wave": 15,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No individual pad can be told apart under the bare trees; many sites 20 to 40 m off the loops and six with no point (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232258",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. The drawn road runs 5 to 15 m east of the pull-ins that show, two series of numbers are mixed along it, and B05 to B08 sit south of the loop with no lane (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232537",
+   "wave": 17,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. No road is drawn; the relief shows terraced pads with lanes between but too sparse and striped to place (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232566",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. C11 to C14 are bunched in the trees where only two pads show, P1 to P4 sit up the slope, and B01 is a lone boat-in site 1.5 km south (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232585",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Over the USGS 3DEP point-cloud intensity (2020, 2.9 ground points per m2) the paved campground road shows as a plain dark band under the summer canopy that hid it on the photo. Replace trace: the road down the west shore past 01 to 09 (drawn 4 to 6 m east of its band), round the south past 10 to 18 and north past 19 to 21 to the top loop by 22 to 26, plus the lane down by 26; OpenStreetMap's straight line across the woods, which followed nothing, is dropped. Checked after the rebuild over the intensity (corner and north lane nudged 3 to 4 m onto the band, then within about 3 m). Every site now sits beside the drawn road; the short pull-ins and the spurs to 23 and 24 aren't drawn.",
+   "traced": true
+  },
+  {
+   "id": "258992",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. Sites 6 to 12 sit 50 to 90 m into the woods along a path with no drawn way to them (October look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232568",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. No road inside the campground is drawn (55 of 60 sites over 40 m from one) and the 2018 survey (1.2 points per m2) places no loop (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232571",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "usable",
+   "note": "Over the USGS 3DEP point-cloud intensity (2023, 2.6 ground points per m2) the paved lanes show as plain dark bands under the summer canopy. Traced the loop north of the main road past 12 to 14, the large north-east loop past 07, 08, 04, 05 and 03, the small loop south of the main road, the lower south-west lane past 32 to 40 and the end of the upper one by 35; checked after the rebuild, each on its band within about 2 to 3 m. The drawn main road and loops follow their bands. No site is now over about 40 m from a drawn road, though many sit 20 to 30 m off it on pull-ins that aren't drawn (06 about 36 m).",
+   "traced": true
+  },
+  {
+   "id": "233946",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: nothing changed. 28 of 36 sites lie along the creek valley with no drawn road; the dark band in the intensity is the creek channel (October lidar look); not looked at again.",
+   "traced": false
+  },
+  {
+   "id": "232722",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Checked over the USGS 3DEP point clouds (2020, 1.7 ground points per m2): the lanes along the river past 041 to 100 and 066 to 082 and the west lanes past 001 to 039 show as grey bands in the intensity, where the photo showed only broken gaps; still no campground road is drawn. Not traced in this batch for time (about 1.2 km of lanes); a strong candidate for a careful trace.",
+   "traced": false
+  },
+  {
+   "id": "10040547",
+   "wave": 24,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: nothing changed. The cut along the shore past 1 to 8 reads as the shore trail, not a road, so the drawn shore lines can't be confirmed (October lidar look); not looked at again.",
+   "traced": false
+  }
+ ],
+ "skipped": [
+  {
+   "id": "233263",
+   "why": "Boat-in sites in coves round Bartoo Island with no road to any; waits on the area/dispersed design."
+  },
+  {
+   "id": "233264",
+   "why": "Boat-in island sites with no roads; the only drawn road is a Census line a trace can't remove; waits on the area/dispersed design."
+  },
+  {
+   "id": "232456",
+   "why": "Two trail-only group camps 1.4 km apart on South Manitou Island; no road to draw, waits on the dispersed-area design."
+  },
+  {
+   "id": "233210",
+   "why": "All four walk-in sites share one point and the pads under the canopy can't be told apart; needs a source for the site positions."
+  },
+  {
+   "id": "273333",
+   "why": "Dispersed lakeside sites, not one campground; waits on the dispersed-area design."
+  },
+  {
+   "id": "273334",
+   "why": "Dispersed lakeside sites, not one campground; waits on the dispersed-area design."
+  },
+  {
+   "id": "273342",
+   "why": "Two dispersed sites 1 km apart; waits on the dispersed-area design."
+  },
+  {
+   "id": "273346",
+   "why": "Three dispersed sites on different shores; waits on the dispersed-area design."
+  },
+  {
+   "id": "273355",
+   "why": "Two sites on opposite shores; waits on the dispersed-area design."
+  },
+  {
+   "id": "273357",
+   "why": "Two dispersed sites 450 m apart, each at the end of its own road; waits on the dispersed-area design."
+  },
+  {
+   "id": "273358",
+   "why": "Ten boat-in or walk-in sites scattered round a lake; waits on the dispersed-area design."
+  },
+  {
+   "id": "273361",
+   "why": "Dispersed sites along 500 m of shore; waits on the dispersed-area design."
+  },
+  {
+   "id": "10122789",
+   "why": "Sites stacked in pairs on a coarse grid across an open gravel lot with no separate pads; needs a source for the site positions."
+  },
+  {
+   "id": "10011396",
+   "why": "All 11 sites share four points within 5 m under full canopy; needs a source for the site positions."
+  },
+  {
+   "id": "10236797",
+   "why": "All 8 sites share one point and no row of pads shows in the frame; needs a source for the site positions."
+  }
+ ]
+}

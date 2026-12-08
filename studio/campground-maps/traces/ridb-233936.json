@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "map": "ridb-233936",
+ "traced": "2026-12-08",
+ "by": "Claude (fix-up 43, batch 6)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -107.9834927,
+     39.0414979
+    ],
+    [
+     -107.9833426,
+     39.0414835
+    ],
+    [
+     -107.9831577,
+     39.0414763
+    ],
+    [
+     -107.9829844,
+     39.0414979
+    ],
+    [
+     -107.9829151,
+     39.0415249
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -107.9828227,
+     39.0411107
+    ],
+    [
+     -107.9826609,
+     39.0411377
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Over the USGS 3DEP point-cloud intensity (2024, 7.4 ground points per m2) every drawn lane, including the south loop round 008 to 013 under the spruce, runs on its dark band. Added the lane across the south loop from by 005 to by 013 and the short spur east past 011, both plain bands. Left out: the open dark ground round 002 and 003 (a lot, not a lane) and anything toward 012, which shows no lane."
+}
