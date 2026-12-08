@@ -71,3 +71,17 @@ test("round 45 (owner, in chat, 2026-12-08): 15 approved, improved maps kept, Ro
   assert.equal(all.filter((d) => d.decision === "approved").length, 25);
   assert.equal(calls["usd-fl-rodman"], "hidden");
 });
+
+import usdDecisions03 from "./usd/decisions-03.json" with { type: "json" };
+import usd3 from "../../../../../studio/campground-maps/specs/usd-3.json" with { type: "json" };
+import { readFileSync as readR46 } from "node:fs";
+
+test("round 46 (owner, in chat, 2026-12-08): Valley of Fire approved as rebuilt, without Atlatl Rock 20 and 21", () => {
+  assert.deepEqual(usdDecisions03.decisions.map((d) => [d.id, d.decision, d.by, d.on]), [["usd-nv-valley-of-fire", "approved", "Owner", "2026-12-08"]]);
+  assert.equal(finalCalls(usdDecisions, usdDecisions02, usdDecisions03)["usd-nv-valley-of-fire"], "approved");
+  // The approval is for the map without them: the skip must still be in the spec and the built map.
+  assert.match(JSON.stringify(usd3), /"60":\["20","21"\]/);
+  const map = JSON.parse(readR46(new URL("../../../../../public/private/camphawk/maps/usd-nv-valley-of-fire.json", import.meta.url), "utf8"));
+  const names = JSON.stringify(map.sites ?? map.units ?? map);
+  assert.ok(!/Atlatl Rock 20"|Atlatl Rock 21"/.test(names), "Atlatl Rock 20/21 are back on the map");
+});

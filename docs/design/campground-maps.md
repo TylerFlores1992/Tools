@@ -121,6 +121,18 @@ federal sites."*
 - **How:** credit each source by name on the map; record each source's URL and date here;
   positions read off a map picture are labelled approximate until checked over the photo.
 
+### Park maps for every map (owner, 2026-12-08)
+The owner, in chat, 2026-12-08, after round 46: *"Use the park maps for all missing maps. Use park
+maps to improve existing ones. It is approved."*
+- **Missing maps:** any campground not drawn or kept hidden may be built from its park's own
+  published campground map (state or federal), placed by site number and checked over the photo
+  and lidar. The usable bar still decides what is offered for approval.
+- **Existing maps:** a park map may correct site numbers, loop names, missing sites and roads on
+  a drawn map; a changed approved map goes back to the owner as "improved".
+- **OpenStreetMap:** allowed for First Landing (VA) only (owner, "Sure", 2026-12-08): its numbered
+  campsite points, credited (ODbL), checked against Virginia's map and the lidar lanes, labelled
+  approximate. Any other use of OpenStreetMap is still the owner's call.
+
 ## ReserveCalifornia: the State Parks campsite layer (2026-10-07, afternoon)
 
 ### What it is
