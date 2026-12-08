@@ -1,0 +1,2104 @@
+{
+ "about": "Refreshed manifest entries for the maps r50-pic rebuilt (rebuild-aside.mjs), by wave manifest file; the orchestrator replaces these entries in public/private/camphawk/maps/waves/<file>.",
+ "entries": {
+  "wave-05.json": [
+   {
+    "id": "232755",
+    "name": "GOOSE MEADOWS",
+    "agency": "Forest Service",
+    "state": "CA",
+    "recArea": "Tahoe National Forest",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "24 of 24",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "181 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 10 m; 9 in 10 within 19 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "100%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 24,
+     "placed": 24,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 24,
+     "outliers": [],
+     "spanM": 181,
+     "roads": {
+      "source": "osm",
+      "medianM": 10.3,
+      "p90M": 18.7
+     },
+     "outline": {
+      "insideShare": 1
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 10.3,
+        "p90M": 18.7
+       },
+       "usfs": {
+        "medianM": 13.2,
+        "p90M": 21.3
+       },
+       "tiger": {
+        "medianM": 50.2,
+        "p90M": 136.9
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (Tahoe NF prospectus, schematic): the north lane from CA 89 with 2, 4 and 6 north and 1, 3, 5 and 7 south, its loop with 13 to 10 round the west and north, 9 east and 8 south-east; the south lane with 24, 23 and 22 north and 14, 15 and 16 south, its loop with 21 and 20 north, 19 east, 18 south-east and 17 south, in the same order. The drawn loops are rough (straight sides under the pines), 013 sits just inside the north loop's west side where the map has it just outside, and no site is over 20 m from a drawn lane. Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/71516_GOOM.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 3,
+     "trails": 0,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -122.4,
+      "y": -145.3,
+      "w": 244.8,
+      "h": 290.6
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-144 46L-121 47L-101 36L-80 9L-1 -17L44 -44L55 -63L47 -74L10 -66L-20 -10"
+      },
+      {
+       "service": true,
+       "d": "M-147 93L-119 94L-94 81L-79 79L-45 59L-14 65L22 55L47 60L51 74L31 83L-14 65"
+      },
+      {
+       "service": false,
+       "d": "M-148 175L-147 93L-138 -16L-122 -110L-105 -175"
+      }
+     ],
+     "water": [
+      "M113 175L123 136L121 57L125 1L125 -47L120 -80L121 -160L117 -175L95 -175L101 -142L101 -90L92 -21L92 29L102 125L98 175Z"
+     ],
+     "dots": [
+      [
+       -39,
+       6
+      ],
+      [
+       -35,
+       -20
+      ],
+      [
+       -17,
+       3
+      ],
+      [
+       -24,
+       -27
+      ],
+      [
+       -5,
+       -5
+      ],
+      [
+       -8,
+       -35
+      ],
+      [
+       7,
+       -15
+      ],
+      [
+       39,
+       -35
+      ],
+      [
+       67,
+       -47
+      ],
+      [
+       64,
+       -74
+      ],
+      [
+       46,
+       -87
+      ],
+      [
+       30,
+       -90
+      ],
+      [
+       8,
+       -55
+      ],
+      [
+       -67,
+       84
+      ],
+      [
+       -33,
+       76
+      ],
+      [
+       -22,
+       71
+      ],
+      [
+       2,
+       78
+      ],
+      [
+       40,
+       90
+      ],
+      [
+       61,
+       69
+      ],
+      [
+       48,
+       44
+      ],
+      [
+       40,
+       38
+      ],
+      [
+       -2,
+       51
+      ],
+      [
+       -51,
+       52
+      ],
+      [
+       -67,
+       61
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-06.json": [
+   {
+    "id": "251008",
+    "name": "Crystal Springs Campground Mid-Sized Group Sites",
+    "agency": "National Park Service",
+    "state": "CA",
+    "recArea": "Sequoia & Kings Canyon National Parks",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "1 road traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "14 of 14",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "191 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 7 m; 9 in 10 within 11 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "100%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "1 road",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 14,
+     "placed": 14,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 14,
+     "outliers": [],
+     "spanM": 191,
+     "roads": {
+      "source": "osm",
+      "medianM": 7.2,
+      "p90M": 10.8
+     },
+     "outline": {
+      "insideShare": 1
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 1,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 7.3,
+        "p90M": 10.8
+       },
+       "usfs": null,
+       "tiger": {
+        "medianM": 166.8,
+        "p90M": 249.9
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 1,
+      "points": 0,
+      "by": "Claude (fix fix-03); Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Traced the paved lane east from the west road past N and on as dirt toward G. A and B sit in the trees by the drawn lane with no pads showing, so nothing else is traced. No road traced: agreement credit only (r50-pic). Agrees with the Park Service's map (Sequoia and Kings Canyon, 2009): the loop south from the main road with A west and B east of its west side, C at its foot, D outside and E inside its east side, G west and F east of the lane north, N on the lane east from the main road, and the east loop with H south, J east, I, K and L inside and M at its north-west, in the same order. Every site is within 15 m of a drawn lane; the drawn west side between A and B runs under trees where the photo shows no lane, as the map puts it. Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/72486_CSCS.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 5,
+     "trails": 1,
+     "water": 4,
+     "buildings": 0,
+     "pois": 1
+    },
+    "thumb": {
+     "frame": {
+      "x": -141.3,
+      "y": -150.6,
+      "w": 282.6,
+      "h": 301.2
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-171 105L-134 93L-119 100L-113 112L-105 164L-97 181"
+      },
+      {
+       "service": true,
+       "d": "M-134 93L-125 43L-100 -10L-105 -82L-82 -114L-57 -140L-60 -161L-76 -181M103 -181L109 -172L108 -168L82 -145L59 -143L-3 -169L-40 -172L-60 -161"
+      },
+      {
+       "service": true,
+       "d": "M-113 14L-90 18L-76 58L-43 86L-12 85L-10 47L-17 -50L-55 -47L-76 -20L-90 18"
+      },
+      {
+       "service": true,
+       "d": "M-17 -50L21 -54L53 -45L81 -51L83 -73L77 -80L22 -95L8 -86L-7 -51"
+      },
+      {
+       "service": true,
+       "d": "M-112 11L-73 -12L-50 -14L-28 -11"
+      }
+     ],
+     "water": [
+      "M-171 181L-127 181L-139 141L-146 132L-171 125Z",
+      "M155 -150L155 -150Z",
+      "M-145 -138L-145 -138Z",
+      "M-139 121L-139 121Z"
+     ],
+     "dots": [
+      [
+       -86,
+       44
+      ],
+      [
+       -73,
+       42
+      ],
+      [
+       -21,
+       96
+      ],
+      [
+       -1,
+       78
+      ],
+      [
+       -17,
+       63
+      ],
+      [
+       -7,
+       -28
+      ],
+      [
+       -19,
+       -27
+      ],
+      [
+       73,
+       -39
+      ],
+      [
+       62,
+       -54
+      ],
+      [
+       86,
+       -76
+      ],
+      [
+       53,
+       -80
+      ],
+      [
+       24,
+       -85
+      ],
+      [
+       16,
+       -96
+      ],
+      [
+       -74,
+       -3
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-07.json": [
+   {
+    "id": "232386",
+    "name": "CRAB FLATS",
+    "agency": "Forest Service",
+    "state": "CA",
+    "recArea": "San Bernardino National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "unplaced",
+      "text": "1 site has no point"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "27 of 28",
+      "limit": "All of them",
+      "result": "review"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "252 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 13 m; 9 in 10 within 22 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 28,
+     "placed": 27,
+     "unplaced": [
+      "014"
+     ],
+     "stackedShare": 0,
+     "distinctPoints": 27,
+     "outliers": [],
+     "spanM": 252,
+     "roads": {
+      "source": "osm",
+      "medianM": 13.2,
+      "p90M": 22.1
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 13.2,
+        "p90M": 22.1
+       },
+       "usfs": {
+        "medianM": 12.5,
+        "p90M": 20.3
+       },
+       "tiger": {
+        "medianM": 56,
+        "p90M": 122.2
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (schematic, no north arrow): the entry lane with 1 and 4 on one side and 2 and 3 on the other, the cross lane at the loop's foot, then round the loop 6, 8, 11, 13 and 15 outside and 7, 9, 10, 12 and 16 inside, 17 to 19 outside its far end, 20, 22, 24, 25 and 26 inside and 21 and 23 outside on the return, and 27 to 29 outside by the start, in the same order. No site is over 23 m from a drawn lane (014 has no point). Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/70790_CRAB.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 5,
+     "trails": 0,
+     "water": 0,
+     "buildings": 0,
+     "pois": 2
+    },
+    "thumb": {
+     "frame": {
+      "x": -181.1,
+      "y": -146,
+      "w": 362.2,
+      "h": 292
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-211 -94L-165 -92L-152 -85L-123 -36L-93 -6L-84 9"
+      },
+      {
+       "service": true,
+       "d": "M36 176L25 168L-16 109L-57 89L-84 9"
+      },
+      {
+       "service": true,
+       "d": "M-22 -57L-32 -37L-28 -22L20 56L30 66L74 83L85 84L97 79L103 68L103 34L80 -16L61 -33L47 -59L38 -68L26 -70L-5 -55L-22 -57L-41 -60L-92 -85L-115 -77L-121 -68L-137 -65"
+      },
+      {
+       "service": true,
+       "d": "M-121 -68L-125 -41"
+      },
+      {
+       "service": true,
+       "d": "M-46 -63L-32 -37"
+      }
+     ],
+     "water": [],
+     "dots": [
+      [
+       -126,
+       -91
+      ],
+      [
+       -94,
+       -65
+      ],
+      [
+       -73,
+       -56
+      ],
+      [
+       -42,
+       -86
+      ],
+      [
+       -42,
+       -19
+      ],
+      [
+       -16,
+       -22
+      ],
+      [
+       -26,
+       -1
+      ],
+      [
+       -1,
+       -4
+      ],
+      [
+       11,
+       12
+      ],
+      [
+       7,
+       52
+      ],
+      [
+       19,
+       35
+      ],
+      [
+       35,
+       73
+      ],
+      [
+       62,
+       90
+      ],
+      [
+       69,
+       76
+      ],
+      [
+       96,
+       91
+      ],
+      [
+       119,
+       73
+      ],
+      [
+       126,
+       47
+      ],
+      [
+       97,
+       50
+      ],
+      [
+       123,
+       22
+      ],
+      [
+       89,
+       9
+      ],
+      [
+       102,
+       -7
+      ],
+      [
+       64,
+       -11
+      ],
+      [
+       50,
+       -25
+      ],
+      [
+       38,
+       -45
+      ],
+      [
+       38,
+       -77
+      ],
+      [
+       15,
+       -79
+      ],
+      [
+       2,
+       -69
+      ]
+     ]
+    }
+   },
+   {
+    "id": "233215",
+    "name": "Little Lava Lake",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Deschutes National Forest",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "16 of 16",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "206 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 9 m; 9 in 10 within 21 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "94%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 16,
+     "placed": 16,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 16,
+     "outliers": [],
+     "spanM": 206,
+     "roads": {
+      "source": "osm",
+      "medianM": 8.9,
+      "p90M": 21
+     },
+     "outline": {
+      "insideShare": 0.94
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 8.9,
+        "p90M": 21
+       },
+       "usfs": {
+        "medianM": 22.3,
+        "p90M": 56.8
+       },
+       "tiger": {
+        "medianM": 64.6,
+        "p90M": 89.3
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (not to scale): the west loop off FS Road 500 with 1 on its south side, 2 below it, 3 and 5 south and 4 east of its east side, 6 south of the lane east, 8 and 10 north of it and 7 and 9 south, the lane north to the small loop with 11 by its foot, 15 west, 14 and 13 at its head and 12 east, and the group tent site by the day-use area, in the same order. The drawn north loop sits west of the gravel the photo shows, so 011 and 012 are 21 to 24 m off it, on the side the map gives. Credited, approximate. Map: https://cdn.recreation.gov/public/2020/04/20/20/05/233215_a5250cd2-f857-45c5-abac-08cc23830b8e.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 4,
+     "trails": 4,
+     "water": 2,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -157.8,
+      "y": -118.3,
+      "w": 315.6,
+      "h": 236.6
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-188 39L-177 5L-164 -20L-146 -39L-126 -50L-113 -49L-97 -38L-59 9L-27 26L-10 24L18 2L39 -5L135 -23"
+      },
+      {
+       "service": true,
+       "d": "M39 -5L38 -35L45 -59L37 -82L30 -91L17 -92L10 -85L16 -62L38 -35"
+      },
+      {
+       "service": true,
+       "d": "M-16 26L29 33L78 0L116 -3L121 -9L117 -19"
+      },
+      {
+       "service": true,
+       "d": "M-83 -22L-103 0L-113 21L-113 37L-104 50L-86 54L-67 47L-39 22"
+      }
+     ],
+     "water": [
+      "M-74 148L-60 131L-43 124L-22 123L16 113L30 114L89 134L106 136L108 110L119 92L116 91L47 95L-44 95L-79 101L-83 106L-94 148Z",
+      "M106 136L106 136Z"
+     ],
+     "dots": [
+      [
+       -90,
+       53
+      ],
+      [
+       -103,
+       60
+      ],
+      [
+       -76,
+       63
+      ],
+      [
+       -52,
+       48
+      ],
+      [
+       -31,
+       41
+      ],
+      [
+       -4,
+       33
+      ],
+      [
+       52,
+       30
+      ],
+      [
+       33,
+       21
+      ],
+      [
+       62,
+       21
+      ],
+      [
+       48,
+       24
+      ],
+      [
+       63,
+       -35
+      ],
+      [
+       65,
+       -51
+      ],
+      [
+       54,
+       -63
+      ],
+      [
+       42,
+       -59
+      ],
+      [
+       32,
+       -45
+      ],
+      [
+       103,
+       -13
+      ]
+     ]
+    }
+   },
+   {
+    "id": "233964",
+    "name": "BLACKBERRY",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Siuslaw National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "6 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "32 of 32",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "303 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 9 m; 9 in 10 within 17 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "97%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "6 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 32,
+     "placed": 32,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 32,
+     "outliers": [],
+     "spanM": 303,
+     "roads": {
+      "source": "osm",
+      "medianM": 9.2,
+      "p90M": 17.3
+     },
+     "outline": {
+      "insideShare": 0.97
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 6,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 10.6,
+        "p90M": 17.3
+       },
+       "usfs": {
+        "medianM": 9.2,
+        "p90M": 20.6
+       },
+       "tiger": {
+        "medianM": 14.8,
+        "p90M": 31.4
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 6,
+      "points": 0,
+      "by": "Claude (fix fix-04); Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Traced from NAIP: the gravel spurs across the lawn (the cross by 16 and 20, the spur toward 08, the short lane by 09) and the spur to 12. Left out: the west row along the river (15, 17, 18, 22, 25, 27 to 30), whose lane shows only in gaps under the trees. No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (north is to the right on the page): the entry from OR 34 to the loop's south end, the highway-side lane with 2, 5, 6, 7, 11 and 12 east of it and 3, 4, 8 and 9 inside, the river-side lane with 15, 17, 18, 20, 22, 25, 27, 28 and 29 west of it and 16, 21, 23, 24 and 26 inside, 30 to 33 round the south end and 13 and 14 by the day-use loop at the north, in the same order. 01 sits just inside the corner by the entry (the map has it just outside); 33 is 32 m south of the loop's end, where the map has it on a spur. Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/73918_BLBE.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 13,
+     "trails": 0,
+     "water": 1,
+     "buildings": 6,
+     "pois": 2
+    },
+    "thumb": {
+     "frame": {
+      "x": -105.8,
+      "y": -206.6,
+      "w": 211.6,
+      "h": 413.2
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M74 -237L64 -208L52 -151L49 -84L110 237"
+      },
+      {
+       "service": true,
+       "d": "M37 88L37 88"
+      },
+      {
+       "service": true,
+       "d": "M-136 -91L-94 -201L-74 -237"
+      },
+      {
+       "service": true,
+       "d": "M79 84L37 88"
+      },
+      {
+       "service": true,
+       "d": "M-37 -95L-43 -102L-46 -114L-50 -172"
+      },
+      {
+       "service": true,
+       "d": "M-13 -103L-10 -107L21 -119L24 -133L18 -140L8 -142L-29 -137L-46 -122"
+      },
+      {
+       "service": true,
+       "d": "M-2 -84L3 -101L16 -117"
+      },
+      {
+       "service": true,
+       "d": "M-36 -23L-50 -37"
+      },
+      {
+       "service": true,
+       "d": "M-37 -21L-48 -14"
+      },
+      {
+       "service": true,
+       "d": "M-34 -28L-27 -46"
+      },
+      {
+       "service": true,
+       "d": "M-31 2L-21 -17"
+      },
+      {
+       "service": true,
+       "d": "M-1 -86L12 -64"
+      },
+      {
+       "service": true,
+       "d": "M3 -45L2 -30"
+      }
+     ],
+     "water": [
+      "M-82 -237L-104 -139L-109 -86L-106 -31L-103 -1L-88 59L-39 209L-32 237L-14 237L-57 44L-65 -28L-64 -135L-55 -196L-45 -237Z"
+     ],
+     "dots": [
+      [
+       29,
+       89
+      ],
+      [
+       41,
+       58
+      ],
+      [
+       13,
+       45
+      ],
+      [
+       13,
+       17
+      ],
+      [
+       34,
+       31
+      ],
+      [
+       27,
+       -1
+      ],
+      [
+       17,
+       -32
+      ],
+      [
+       6,
+       -18
+      ],
+      [
+       0,
+       -35
+      ],
+      [
+       -9,
+       -62
+      ],
+      [
+       10,
+       -60
+      ],
+      [
+       7,
+       -81
+      ],
+      [
+       13,
+       -151
+      ],
+      [
+       -7,
+       -152
+      ],
+      [
+       -46,
+       -98
+      ],
+      [
+       -29,
+       -41
+      ],
+      [
+       -50,
+       -75
+      ],
+      [
+       -51,
+       -44
+      ],
+      [
+       -46,
+       -16
+      ],
+      [
+       -21,
+       11
+      ],
+      [
+       -41,
+       7
+      ],
+      [
+       -9,
+       41
+      ],
+      [
+       -8,
+       70
+      ],
+      [
+       -41,
+       32
+      ],
+      [
+       1,
+       110
+      ],
+      [
+       -34,
+       55
+      ],
+      [
+       -31,
+       81
+      ],
+      [
+       -25,
+       104
+      ],
+      [
+       -21,
+       132
+      ],
+      [
+       17,
+       152
+      ],
+      [
+       19,
+       129
+      ],
+      [
+       51,
+       146
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-08.json": [
+   {
+    "id": "233788",
+    "name": "QUINN MEADOW HORSE CAMP",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Deschutes National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "3 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "26 of 26",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "236 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 13 m; 9 in 10 within 20 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "100%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "3 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 26,
+     "placed": 26,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 26,
+     "outliers": [],
+     "spanM": 236,
+     "roads": {
+      "source": "osm",
+      "medianM": 13.4,
+      "p90M": 19.8
+     },
+     "outline": {
+      "insideShare": 1
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 14.2,
+        "p90M": 19.8
+       },
+       "usfs": {
+        "medianM": 14.9,
+        "p90M": 18.8
+       },
+       "tiger": {
+        "medianM": 53.1,
+        "p90M": 145.9
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "by": "Claude (fix fix-05); Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Traced from the photo the gravel pull-outs west of the lane by 003 and 005, and the lane east to 024. Left out: the rest of the horse-camp spurs, which show only as pale patches between the firs that can't be followed. No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (not to scale): the west lane with 1, 3, 5, 7 and 9 west of it and 2, 4, 6 and 8 inside, the south side with 10, 11 and 13 inside and 12 and 14 outside by the host and log shelter, 15 outside the east end and 16 inside it, and the east lane with 17, 18, 20, 23, 24 and 26 east of it and 19, 21, 22 and 25 inside, in the same order. The horse sites' pull-through loops aren't drawn; no site is over 22 m from a drawn lane. Credited, approximate. Map: https://cdn.recreation.gov/public/2020/04/20/15/31/233788_07555712-3784-4d95-9f0e-10333d3f2289.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 4,
+     "trails": 4,
+     "water": 0,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -149.1,
+      "y": -172.8,
+      "w": 298.2,
+      "h": 345.6
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M-23 -194L-61 -152L-70 -136L-74 -122L-76 2L-69 36L-58 65L-46 87L-31 100L9 107L56 100L68 94L74 79L72 61L67 57L40 50L23 42L14 33L8 20L-22 -118L-25 -142L-23 -203"
+      },
+      {
+       "service": true,
+       "d": "M-75 -61L-91 -60"
+      },
+      {
+       "service": true,
+       "d": "M-75 -12L-91 -15"
+      },
+      {
+       "service": true,
+       "d": "M-17 -91L-1 -88"
+      }
+     ],
+     "water": [],
+     "dots": [
+      [
+       -91,
+       -86
+      ],
+      [
+       -61,
+       -63
+      ],
+      [
+       -91,
+       -58
+      ],
+      [
+       -61,
+       -33
+      ],
+      [
+       -93,
+       -15
+      ],
+      [
+       -62,
+       -1
+      ],
+      [
+       -94,
+       29
+      ],
+      [
+       -59,
+       25
+      ],
+      [
+       -80,
+       62
+      ],
+      [
+       -47,
+       54
+      ],
+      [
+       -33,
+       80
+      ],
+      [
+       -39,
+       118
+      ],
+      [
+       34,
+       91
+      ],
+      [
+       57,
+       114
+      ],
+      [
+       94,
+       80
+      ],
+      [
+       45,
+       64
+      ],
+      [
+       26,
+       30
+      ],
+      [
+       15,
+       2
+      ],
+      [
+       -10,
+       14
+      ],
+      [
+       8,
+       -29
+      ],
+      [
+       -13,
+       -13
+      ],
+      [
+       -21,
+       -33
+      ],
+      [
+       4,
+       -60
+      ],
+      [
+       4,
+       -86
+      ],
+      [
+       -29,
+       -97
+      ],
+      [
+       -6,
+       -118
+      ]
+     ]
+    }
+   },
+   {
+    "id": "267073",
+    "name": "FALL RIVER CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Deschutes National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "5 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "10 of 10",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "161 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 13 m; 9 in 10 within 29 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "5 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 10,
+     "placed": 10,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 10,
+     "outliers": [],
+     "spanM": 161,
+     "roads": {
+      "source": "osm",
+      "medianM": 12.7,
+      "p90M": 29.3
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 5,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 17,
+        "p90M": 29.3
+       },
+       "usfs": {
+        "medianM": 19,
+        "p90M": 29.5
+       },
+       "tiger": {
+        "medianM": 88,
+        "p90M": 120.3
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 5,
+      "points": 0,
+      "by": "Claude (fix fix-05); Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Spurs traced from the photo to 09, 08, 07 and 12 off the loop, and the paved lane past 03. Left out: anything to 02, 04 and 06 by the river, where no lane shows under the pines. No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (not to scale): the lane in from Road 42 to the loop, 3 north of it and 2 and 4 south of it toward the river (2 west of 4), the loop with 12 west of its west side, 10 and 11 inside it, 9 at its north end, 8 and 7 east of it and 6 south-east by the river, in the same order. 02, 04 and 06 sit 28 to 31 m off the drawn lanes on the river side, where the map puts them on short spurs (spurs missing, not wrong); RIDB lists no 1 or 5. Credited, approximate. Map: https://cdn.recreation.gov/public/2020/04/20/13/38/267073_5a67bdc9-93b9-4913-838a-48ae53043561.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 7,
+     "trails": 0,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -110.4,
+      "y": -135.7,
+      "w": 220.8,
+      "h": 271.4
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M-140 -7L17 -166"
+      },
+      {
+       "service": true,
+       "d": "M-140 -6L-129 6L-122 25L-128 74L-126 83L-117 94L-105 96L-95 93L-82 83L-40 35L-18 24L24 15L38 1L40 -18L28 -54L22 -64L13 -69L4 -64L-1 -56L-3 -16L-11 22"
+      },
+      {
+       "service": true,
+       "d": "M7 -68L5 -77"
+      },
+      {
+       "service": true,
+       "d": "M27 -58L38 -61"
+      },
+      {
+       "service": true,
+       "d": "M41 -22L50 -26"
+      },
+      {
+       "service": true,
+       "d": "M-5 -3L-13 0"
+      },
+      {
+       "service": true,
+       "d": "M-42 34L-49 32L-52 37L-55 51"
+      }
+     ],
+     "water": [
+      "M-38 166L-28 158L-8 123L15 106L45 98L108 91L140 78L140 12L117 -15L100 -61L102 -99L115 -115L140 -133L140 -166L126 -166L95 -150L80 -131L71 -96L72 -49L85 -19L94 0L102 9L114 20L130 28L136 39L134 46L119 52L68 58L19 59L-15 79L-25 96L-32 114L-49 136L-71 143L-105 143L-135 166Z"
+     ],
+     "dots": [
+      [
+       -39,
+       81
+      ],
+      [
+       -55,
+       38
+      ],
+      [
+       -11,
+       52
+      ],
+      [
+       55,
+       27
+      ],
+      [
+       53,
+       -31
+      ],
+      [
+       40,
+       -69
+      ],
+      [
+       5,
+       -81
+      ],
+      [
+       13,
+       -38
+      ],
+      [
+       13,
+       -10
+      ],
+      [
+       -23,
+       3
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-13.json": [
+   {
+    "id": "267077",
+    "name": "RESERVOIR CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Deschutes National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "unplaced",
+      "text": "1 site has no point"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "23 of 24",
+      "limit": "All of them",
+      "result": "review"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "308 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 18 m; 9 in 10 within 22 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 24,
+     "placed": 23,
+     "unplaced": [
+      "01 Host"
+     ],
+     "stackedShare": 0,
+     "distinctPoints": 23,
+     "outliers": [],
+     "spanM": 308,
+     "roads": {
+      "source": "osm",
+      "medianM": 17.9,
+      "p90M": 21.9
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 17.9,
+        "p90M": 21.9
+       },
+       "usfs": {
+        "medianM": 21.2,
+        "p90M": 37.8
+       },
+       "tiger": {
+        "medianM": 23.4,
+        "p90M": 38.1
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (not to scale): the west loop with 13, 15 and 17 outside and 10, 11, 12, 14, 16 and 18 inside, the small north loop with 22 to 24 round it and 21 east, 20 by the lane south-east and 19 at that lane's end, and the south lane with 8 north and 9, 7 and 6 south of it, 5 and 4 east of its east end and 3 west and 2 east of the lane to the pay station, in the same order. Most sites sit 16 to 28 m off the drawn lanes, where the map puts them on short spurs; the host site has no point. Credited, approximate. Map: https://cdn.recreation.gov/public/2020/04/20/15/43/267077_16acee65-f26e-4798-873e-8c747e9b0c5a.pdf, read 2026-12-08."
+     }
+    },
+    "layers": {
+     "roads": 5,
+     "trails": 0,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -162.1,
+      "y": -208.9,
+      "w": 324.2,
+      "h": 417.8
+     },
+     "roads": [
+      {
+       "service": false,
+       "d": "M48 239L30 217L6 193L-20 175L-52 159L-82 150L-106 148L-192 148"
+      },
+      {
+       "service": true,
+       "d": "M32 -110L47 -135L61 -148L76 -148L91 -130L93 -110L90 -97L69 -79L49 -70L36 -54L34 -45L36 -39L39 -34L56 -23"
+      },
+      {
+       "service": true,
+       "d": "M-79 56L-108 62L-192 63M-192 -20L-152 -14L-100 -17"
+      },
+      {
+       "service": true,
+       "d": "M121 -90L39 -110L28 -109L-30 -89L-78 -66L-96 -50L-100 -40L-96 10L-89 40L-76 60L-59 72L-42 81L-13 84L42 61L62 60L73 68L80 84L80 93L43 163"
+      },
+      {
+       "service": true,
+       "d": "M119 175L3 156L-8 160L-20 175"
+      }
+     ],
+     "water": [
+      "M-75 -239L-133 -167L-165 -146L-192 -139L-190 -91L-140 -95L-76 -117L-38 -139L68 -212L123 -239L144 -238L158 -214L162 -195L156 -118L148 -67L140 57L141 239L192 239L192 -239Z"
+     ],
+     "dots": [
+      [
+       83,
+       154
+      ],
+      [
+       19,
+       139
+      ],
+      [
+       96,
+       101
+      ],
+      [
+       86,
+       42
+      ],
+      [
+       23,
+       89
+      ],
+      [
+       -16,
+       102
+      ],
+      [
+       -43,
+       63
+      ],
+      [
+       -56,
+       91
+      ],
+      [
+       -64,
+       44
+      ],
+      [
+       -72,
+       15
+      ],
+      [
+       -78,
+       -20
+      ],
+      [
+       -107,
+       -64
+      ],
+      [
+       -62,
+       -53
+      ],
+      [
+       -57,
+       -93
+      ],
+      [
+       -23,
+       -70
+      ],
+      [
+       -5,
+       -117
+      ],
+      [
+       34,
+       -87
+      ],
+      [
+       72,
+       -13
+      ],
+      [
+       99,
+       -73
+      ],
+      [
+       107,
+       -128
+      ],
+      [
+       81,
+       -152
+      ],
+      [
+       66,
+       -154
+      ],
+      [
+       41,
+       -139
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

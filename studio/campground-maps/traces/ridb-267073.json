@@ -1,8 +1,8 @@
 {
  "version": 1,
  "map": "ridb-267073",
- "traced": "2026-10-09",
- "by": "Claude (fix fix-05)",
+ "traced": "2026-12-08",
+ "by": "Claude (fix fix-05); Claude (CampHawk session)",
  "photo": "USDA NAIP via USGS The National Map (public domain)",
  "roads": [
   {
@@ -95,5 +95,6 @@
   }
  ],
  "points": [],
- "note": "Spurs traced from the photo to 09, 08, 07 and 12 off the loop, and the paved lane past 03. Left out: anything to 02, 04 and 06 by the river, where no lane shows under the pines."
+ "agreesWith": "the Forest Service's Fall River Campground map (Deschutes National Forest)",
+ "note": "Spurs traced from the photo to 09, 08, 07 and 12 off the loop, and the paved lane past 03. Left out: anything to 02, 04 and 06 by the river, where no lane shows under the pines. No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (not to scale): the lane in from Road 42 to the loop, 3 north of it and 2 and 4 south of it toward the river (2 west of 4), the loop with 12 west of its west side, 10 and 11 inside it, 9 at its north end, 8 and 7 east of it and 6 south-east by the river, in the same order. 02, 04 and 06 sit 28 to 31 m off the drawn lanes on the river side, where the map puts them on short spurs (spurs missing, not wrong); RIDB lists no 1 or 5. Credited, approximate. Map: https://cdn.recreation.gov/public/2020/04/20/13/38/267073_5a67bdc9-93b9-4913-838a-48ae53043561.pdf, read 2026-12-08."
 }

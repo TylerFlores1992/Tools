@@ -1,8 +1,8 @@
 {
  "version": 1,
  "map": "ridb-233964",
- "traced": "2026-10-09",
- "by": "Claude (fix fix-04)",
+ "traced": "2026-12-08",
+ "by": "Claude (fix fix-04); Claude (CampHawk session)",
  "photo": "USDA NAIP via USGS The National Map (public domain)",
  "roads": [
   {
@@ -111,5 +111,6 @@
   }
  ],
  "points": [],
- "note": "Traced from NAIP: the gravel spurs across the lawn (the cross by 16 and 20, the spur toward 08, the short lane by 09) and the spur to 12. Left out: the west row along the river (15, 17, 18, 22, 25, 27 to 30), whose lane shows only in gaps under the trees."
+ "agreesWith": "the Forest Service's Blackberry Campground map (Siuslaw National Forest)",
+ "note": "Traced from NAIP: the gravel spurs across the lawn (the cross by 16 and 20, the spur toward 08, the short lane by 09) and the spur to 12. Left out: the west row along the river (15, 17, 18, 22, 25, 27 to 30), whose lane shows only in gaps under the trees. No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (north is to the right on the page): the entry from OR 34 to the loop's south end, the highway-side lane with 2, 5, 6, 7, 11 and 12 east of it and 3, 4, 8 and 9 inside, the river-side lane with 15, 17, 18, 20, 22, 25, 27, 28 and 29 west of it and 16, 21, 23, 24 and 26 inside, 30 to 33 round the south end and 13 and 14 by the day-use loop at the north, in the same order. 01 sits just inside the corner by the entry (the map has it just outside); 33 is 32 m south of the loop's end, where the map has it on a spur. Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/73918_BLBE.pdf, read 2026-12-08."
 }

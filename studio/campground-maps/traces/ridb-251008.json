@@ -1,8 +1,8 @@
 {
  "version": 1,
  "map": "ridb-251008",
- "traced": "2026-10-09",
- "by": "Claude (fix fix-03)",
+ "traced": "2026-12-08",
+ "by": "Claude (fix fix-03); Claude (CampHawk session)",
  "photo": "USDA NAIP via USGS The National Map (public domain)",
  "roads": [
   {
@@ -47,5 +47,6 @@
   }
  ],
  "points": [],
- "note": "Traced the paved lane east from the west road past N and on as dirt toward G. A and B sit in the trees by the drawn lane with no pads showing, so nothing else is traced."
+ "agreesWith": "the Park Service's Crystal Springs Campground map (Sequoia and Kings Canyon National Parks, 2009)",
+ "note": "Traced the paved lane east from the west road past N and on as dirt toward G. A and B sit in the trees by the drawn lane with no pads showing, so nothing else is traced. No road traced: agreement credit only (r50-pic). Agrees with the Park Service's map (Sequoia and Kings Canyon, 2009): the loop south from the main road with A west and B east of its west side, C at its foot, D outside and E inside its east side, G west and F east of the lane north, N on the lane east from the main road, and the east loop with H south, J east, I, K and L inside and M at its north-west, in the same order. Every site is within 15 m of a drawn lane; the drawn west side between A and B runs under trees where the photo shows no lane, as the map puts it. Credited, approximate. Map: http://cdn.recreation.gov/webphotos/facilitymaps/72486_CSCS.pdf, read 2026-12-08."
 }
