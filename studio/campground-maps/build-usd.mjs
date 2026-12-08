@@ -25,6 +25,7 @@ import { join } from "node:path";
 import { buildRidbMap } from "./build.mjs";
 import { PORTALS, placedUnits, places, units } from "./usd.mjs";
 import { loopAwareNames, loopLabel } from "./usd-names.mjs";
+import { shownCredits } from "./credits.mjs";
 
 /** Units that are not campsites a camper books for the night, or that sit away from the roads. */
 const NOT_DRAWN = /shelter|pavilion|day.?use|parking|hike.?in|boat.?in|backpack|wedding|hunt|stall|banquet|meeting|amphithea/i;
@@ -43,7 +44,7 @@ export function ridbRowsOf(id, list) {
   }));
 }
 
-/** The credits line: the state's portal named for the sites, the rest as buildRidbMap wrote it. */
+/** The full credit text (provenance): the state's portal named for the sites, the rest as buildRidbMap wrote it. */
 export function usdCredits(credits, portalName, site) {
   return credits.replace(/^Drawn by CampHawk\. Sites: Recreation\.gov \(RIDB, CC BY 4\.0\)/, `Drawn by CampHawk. Sites: ${portalName} (${site})`);
 }
@@ -62,7 +63,7 @@ export function handUnits(list, hand) {
 }
 
 /**
- * The credits line for a hand-placed map: the state's map named for the numbers, positions approximate.
+ * The full credit text (provenance) for a hand-placed map: the state's map named for the numbers, positions approximate.
  * A file whose positions came from elsewhere says so in its own `credit` ("Sites: ...": First Landing's
  * OpenStreetMap points, round 47a), which then replaces the sites sentence whole. Pure, tested.
  */
@@ -141,7 +142,11 @@ export async function buildUsdMap(cg, night) {
     ridbExport: "", portal: `${p.name} booking site (${p.site}), unit list read ${new Date().toISOString().slice(0, 10)}`, built: map.source.built,
     ...(hand ? { hand: { file: `studio/campground-maps/hand/${cg.key}.json`, placed: hand.placed, by: hand.by, sources: hand.sources.map((s) => ({ name: s.name, url: s.url, read: s.read })) } } : {}),
   };
-  map.credits = hand ? handCredits(map.credits, p.name, p.site, hand) : usdCredits(map.credits, p.name, p.site);
+  // The full text names the state's portal (provenance); the RIDB line goes from what is shown.
+  map.provenance = hand ? handCredits(map.provenance, p.name, p.site, hand) : usdCredits(map.provenance, p.name, p.site);
+  const shown = shownCredits(map.provenance, { osm: map.sources?.osm });
+  if (shown) map.credits = shown;
+  else delete map.credits;
   // A loop-aware name keeps the portal's own number beside it (`number`), for matching a booking.
   map.sites = map.sites.map((s) => ({ ...s, ...(numberOf.get(s.name) !== s.name ? { number: numberOf.get(s.name) } : {}), loop: loopOf.get(s.name) }));
   map.review = {

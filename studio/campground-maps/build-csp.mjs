@@ -34,6 +34,7 @@ import { entryOf } from "./build-wave.mjs";
 import { indexRow } from "./lab-index.mjs";
 import { CSP_CREDIT, CSP_ROADS, cspAllSites, cspRoadWhere, isCspRoad, rcArea } from "./csp.mjs";
 import { wilson } from "../../src/lab/camphawk/round2/maps/sample.ts";
+import { creditFields } from "./credits.mjs";
 
 const ROOT = join(import.meta.dirname, "../..");
 export const MAPS = join(ROOT, "public/private/camphawk/maps");
@@ -243,7 +244,7 @@ export async function buildCspMap(spec, meta = {}) {
       osmFrom: osmFrom.from === "extract" ? { from: "extract", regions: osmFrom.regions, asOf: osmFrom.asOf } : { from: "api", on: new Date().toISOString().slice(0, 10) },
       traced: { roads: traced.length, points: tracedPoints.length, ...(replaced ? { replace: true } : {}), ...(trace ? { by: trace.by ?? "", on: trace.traced ?? "", note: trace.note ?? "" } : {}) },
     },
-    credits: credit.join(" "),
+    ...creditFields(credit.join(" "), { osm: usedOsm }),
     review: { duplicateNumbers: match.dupes, notInStateParksData: match.notFound, notDrawnKinds: match.skipped, sharedPoint: match.shared },
     frame,
     bbox: bboxArr.map((v) => Math.round(v * 1e6) / 1e6),

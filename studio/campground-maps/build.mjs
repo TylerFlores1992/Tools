@@ -30,6 +30,7 @@ import { splitAreas } from "../../src/lab/camphawk/round2/maps/areas.ts";
 import { pickRoadSource, roadFit } from "./roads.mjs";
 import { applySiteMoves, readTrace } from "./trace.mjs";
 import { poiKind } from "./pois.mjs";
+import { creditFields } from "./credits.mjs";
 
 const NPS = "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets";
 const USFS_ROADS = "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RoadBasic_01/MapServer/0";
@@ -329,7 +330,8 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
     qa = checkDispersed(qa, view.groups);
   }
 
-  // The credit line names each layer's source, so a reader can tell what came from where.
+  // The full credit text names each layer's source, so a reviewer can tell what came from where.
+  // It is kept as `provenance`; a camper sees only the license lines (credits.mjs).
   // What the traces were drawn over (the trace's `photo`): aerial photos, lidar relief, or both.
   const over = tracedOver(trace?.photo);
   const SRC = { nps: "National Park Service", osm: "OpenStreetMap", usfs: "Forest Service", tiger: "US Census Bureau (TIGER)", usgs: "USGS", traced: `CampHawk, traced from ${over}` };
@@ -367,7 +369,7 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
       ...(osmFrom ? { osmFrom: osmFrom.from === "extract" ? { from: "extract", regions: osmFrom.regions, asOf: osmFrom.asOf } : { from: "api", on: new Date().toISOString().slice(0, 10) } } : {}),
       traced: { roads: traced.length, points: tracedPoints.length, ...(replaced ? { replace: true } : {}), ...(trace ? { by: trace.by ?? "", on: trace.traced ?? "", note: trace.note ?? "" } : {}) },
     },
-    credits,
+    ...creditFields(credits, { osm: usedOsm }),
     frame,
     /** The frame in degrees [west, south, east, north], to ask for the aerial photo under it. */
     bbox: bboxArr.map((v) => Math.round(v * 1e6) / 1e6),
