@@ -74,3 +74,10 @@ test("with the prefix rule off, only exact numbers match", () => {
   assert.equal(matchUnits([{ name: "Campsite #B002", code: "B002", loop: "Bluff" }], pts as never).matched.length, 1);
   assert.equal(matchUnits([{ name: "Campsite #B002", code: "B002", loop: "Bluff" }], pts as never, { prefix: false }).matched.length, 0);
 });
+
+test("hike-and-bike units are not drawn, so a prefix never carries one onto a campsite", () => {
+  const pts = [{ properties: { SITE_NBR: "12", SITE_TYPE: "Tent, Non-elect, std", CampgroundName: "Anacapa" } }];
+  const r = matchUnits([{ name: "Hike/Bike Campsite #HB12", code: "HB12", loop: "Anacapa" }], pts as never);
+  assert.equal(r.matched.length, 0);
+  assert.deepEqual(r.skipped, ["Hike/Bike Campsite #HB12"]);
+});

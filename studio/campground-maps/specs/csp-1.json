@@ -10,21 +10,21 @@
  "population": {
   "measured": "2026-12-08",
   "rcAreasRead": 395,
-  "maps": 170,
-  "rcAreasWithPoints": 220,
-  "rcAreasNoPoints": 96,
-  "rcAreasSkipped": 79,
-  "drawableUnits": 8471,
-  "matchedUnits": 6836,
+  "maps": 165,
+  "rcAreasWithPoints": 216,
+  "rcAreasNoPoints": 92,
+  "rcAreasSkipped": 87,
+  "drawableUnits": 8448,
+  "matchedUnits": 6827,
   "automatic": {
-   "maps": 156,
-   "units": 6565,
-   "matched": 6530
+   "maps": 151,
+   "units": 6554,
+   "matched": 6522
   },
   "review": {
    "maps": 13,
-   "units": 385,
-   "matched": 305
+   "units": 384,
+   "matched": 304
   },
   "manual": {
    "maps": 1,
@@ -32,8 +32,8 @@
    "matched": 1
   },
   "noPoints": {
-   "areas": 96,
-   "units": 1515
+   "areas": 92,
+   "units": 1504
   }
  },
  "picked": [
@@ -58,6 +58,29 @@
     {
      "id": 767,
      "loop": "Main Camp (sites 131-188)"
+    }
+   ]
+  },
+  {
+   "key": "san-elijo",
+   "name": "San Elijo SB",
+   "park": "San Elijo SB",
+   "unit": 654,
+   "campgrounds": [
+    "San Elijo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 665,
+     "loop": "Middle Section (sites 1-39, 93-128)"
+    },
+    {
+     "id": 666,
+     "loop": "Northern Section (sites 130-171)"
+    },
+    {
+     "id": 670,
+     "loop": "Southern Section (sites 40-92)"
     }
    ]
   },
@@ -124,25 +147,6 @@
    ]
   },
   {
-   "key": "san-elijo-southern-section",
-   "name": "San Elijo: Northern Section (sites 130-171); Southern Section (sites 40-92)",
-   "park": "San Elijo SB",
-   "unit": 654,
-   "campgrounds": [
-    "San Elijo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 666,
-     "loop": "Northern Section (sites 130-171)"
-    },
-    {
-     "id": 670,
-     "loop": "Southern Section (sites 40-92)"
-    }
-   ]
-  },
-  {
    "key": "jedediah-smith",
    "name": "Jedediah Smith Redwoods SP",
    "park": "Jedediah Smith Redwoods SP",
@@ -164,21 +168,6 @@
     {
      "id": 903,
      "loop": "Redwoods Cabin Area"
-    }
-   ]
-  },
-  {
-   "key": "san-elijo-middle-section",
-   "name": "San Elijo: Middle Section (sites 1-39, 93-128)",
-   "park": "San Elijo SB",
-   "unit": 654,
-   "campgrounds": [
-    "San Elijo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 665,
-     "loop": "Middle Section (sites 1-39, 93-128)"
     }
    ]
   },
@@ -221,8 +210,7 @@
    "unit": 514,
    "campgrounds": [
     "Anacapa Campground",
-    "Anacapa  Campground",
-    "Anacapa Loop Campground"
+    "Anacapa  Campground"
    ],
    "facilities": [
     {
@@ -824,6 +812,569 @@
      "loop": "Kelsey Creek (sites 27-91)"
     }
    ]
+  },
+  {
+   "key": "del-norte-coast-redwood-mill-creek-northern-loop",
+   "name": "Del Norte Coast Redwood: Mill Creek Northern Loop (sites 75-145)",
+   "park": "Del Norte Coast Redwood SP Mill Creek Campground",
+   "unit": 103,
+   "campgrounds": [
+    "Mill Creek Northern Loop (sites 75-145)"
+   ],
+   "facilities": [
+    {
+     "id": 461,
+     "loop": "Mill Creek Northern Loop (sites 75-145)"
+    }
+   ]
   }
- ]
+ ],
+ "results": {
+  "built": "2026-12-08",
+  "summary": {
+   "ready": 23,
+   "review": 17,
+   "notDrawn": 0,
+   "failed": 0
+  },
+  "firstLook": {
+   "usable": 21,
+   "good": 11,
+   "hold": 8
+  },
+  "rcMatch": {
+   "units": 3654,
+   "matched": 3598,
+   "share": 0.985
+  },
+  "perMap": [
+   {
+    "id": "csp-pfeiffer-big-sur",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 152,
+    "units": 153,
+    "share": 0.993,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-san-elijo",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 144,
+    "units": 145,
+    "share": 0.993,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-leo-carrillo",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 118,
+    "units": 118,
+    "share": 1,
+    "ci95Pct": [
+     97,
+     100
+    ]
+   },
+   {
+    "id": "csp-carpinteria-santa-rosa",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 117,
+    "units": 117,
+    "share": 1,
+    "ci95Pct": [
+     97,
+     100
+    ]
+   },
+   {
+    "id": "csp-doheny-south-loop",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 107,
+    "units": 107,
+    "share": 1,
+    "ci95Pct": [
+     97,
+     100
+    ]
+   },
+   {
+    "id": "csp-jedediah-smith",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "nps",
+    "matched": 75,
+    "units": 77,
+    "share": 0.974,
+    "ci95Pct": [
+     91,
+     99
+    ]
+   },
+   {
+    "id": "csp-crystal-cove",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 50,
+    "units": 50,
+    "share": 1,
+    "ci95Pct": [
+     93,
+     100
+    ]
+   },
+   {
+    "id": "csp-carpinteria-santa-cruz",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 38,
+    "units": 42,
+    "share": 0.905,
+    "ci95Pct": [
+     78,
+     96
+    ]
+   },
+   {
+    "id": "csp-carpinteria-anacapa",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 22,
+    "units": 25,
+    "share": 0.88,
+    "ci95Pct": [
+     70,
+     96
+    ]
+   },
+   {
+    "id": "csp-lake-perris-deer-loop",
+    "verdict": "review",
+    "look": "good",
+    "roads": "osm",
+    "matched": 226,
+    "units": 227,
+    "share": 0.996,
+    "ci95Pct": [
+     98,
+     100
+    ]
+   },
+   {
+    "id": "csp-south-carlsbad",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 199,
+    "units": 199,
+    "share": 1,
+    "ci95Pct": [
+     98,
+     100
+    ]
+   },
+   {
+    "id": "csp-san-onofre",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 140,
+    "units": 140,
+    "share": 1,
+    "ci95Pct": [
+     97,
+     100
+    ]
+   },
+   {
+    "id": "csp-hearst-san-simeon-creek-lower-section",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 114,
+    "units": 114,
+    "share": 1,
+    "ci95Pct": [
+     97,
+     100
+    ]
+   },
+   {
+    "id": "csp-silverwood-lake-old-mesa",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "tiger",
+    "matched": 114,
+    "units": 114,
+    "share": 1,
+    "ci95Pct": [
+     97,
+     100
+    ]
+   },
+   {
+    "id": "csp-silver-strand",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 113,
+    "units": 113,
+    "share": 1,
+    "ci95Pct": [
+     97,
+     100
+    ]
+   },
+   {
+    "id": "csp-sugar-pine-point",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 105,
+    "units": 105,
+    "share": 1,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-new-brighton",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 103,
+    "units": 103,
+    "share": 1,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-henry-cowell-redwoods",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 99,
+    "units": 99,
+    "share": 1,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-perris-coyote-loop",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 98,
+    "units": 98,
+    "share": 1,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-morro-bay-lower-section",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 93,
+    "units": 93,
+    "share": 1,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-brannan-island-cottonwood",
+    "verdict": "ready",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 91,
+    "units": 91,
+    "share": 1,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-lake-oroville-loafer-creek",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "csp",
+    "matched": 88,
+    "units": 88,
+    "share": 1,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-pismo-north-beach",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "tiger",
+    "matched": 87,
+    "units": 87,
+    "share": 1,
+    "ci95Pct": [
+     96,
+     100
+    ]
+   },
+   {
+    "id": "csp-folsom-lake-peninsula",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 81,
+    "units": 81,
+    "share": 1,
+    "ci95Pct": [
+     95,
+     100
+    ]
+   },
+   {
+    "id": "csp-sonoma-coast-bodega-dunes",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 81,
+    "units": 81,
+    "share": 1,
+    "ci95Pct": [
+     95,
+     100
+    ]
+   },
+   {
+    "id": "csp-cuyamaca-rancho-paso-picacho-cabins",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 70,
+    "units": 80,
+    "share": 0.875,
+    "ci95Pct": [
+     78,
+     93
+    ]
+   },
+   {
+    "id": "csp-anza-borrego-desert-borrego-palm-canyon",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 73,
+    "units": 79,
+    "share": 0.924,
+    "ci95Pct": [
+     84,
+     96
+    ]
+   },
+   {
+    "id": "csp-emma-wood",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 79,
+    "units": 79,
+    "share": 1,
+    "ci95Pct": [
+     95,
+     100
+    ]
+   },
+   {
+    "id": "csp-morro-strand",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "tiger",
+    "matched": 54,
+    "units": 73,
+    "share": 0.74,
+    "ci95Pct": [
+     63,
+     83
+    ]
+   },
+   {
+    "id": "csp-benbow",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 68,
+    "units": 68,
+    "share": 1,
+    "ci95Pct": [
+     95,
+     100
+    ]
+   },
+   {
+    "id": "csp-pismo-oceano",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 67,
+    "units": 67,
+    "share": 1,
+    "ci95Pct": [
+     95,
+     100
+    ]
+   },
+   {
+    "id": "csp-grover-hot-springs",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 66,
+    "units": 66,
+    "share": 1,
+    "ci95Pct": [
+     94,
+     100
+    ]
+   },
+   {
+    "id": "csp-hearst-san-simeon-washburn",
+    "verdict": "ready",
+    "look": "good",
+    "roads": "osm",
+    "matched": 65,
+    "units": 65,
+    "share": 1,
+    "ci95Pct": [
+     94,
+     100
+    ]
+   },
+   {
+    "id": "csp-prairie-creek-redwoods-elk-prairie",
+    "verdict": "review",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 57,
+    "units": 61,
+    "share": 0.934,
+    "ci95Pct": [
+     84,
+     97
+    ]
+   },
+   {
+    "id": "csp-san-clemente-rv",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 60,
+    "units": 60,
+    "share": 1,
+    "ci95Pct": [
+     94,
+     100
+    ]
+   },
+   {
+    "id": "csp-del-norte-coast-redwood-mill-creek-southern-loop",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "nps",
+    "matched": 59,
+    "units": 59,
+    "share": 1,
+    "ci95Pct": [
+     94,
+     100
+    ]
+   },
+   {
+    "id": "csp-sue-meg-abalone",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 57,
+    "units": 58,
+    "share": 0.983,
+    "ci95Pct": [
+     91,
+     100
+    ]
+   },
+   {
+    "id": "csp-plumas-eureka",
+    "verdict": "review",
+    "look": "hold",
+    "roads": "osm",
+    "matched": 54,
+    "units": 58,
+    "share": 0.931,
+    "ci95Pct": [
+     84,
+     97
+    ]
+   },
+   {
+    "id": "csp-clear-lake-kelsey-creek",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 57,
+    "units": 57,
+    "share": 1,
+    "ci95Pct": [
+     94,
+     100
+    ]
+   },
+   {
+    "id": "csp-del-norte-coast-redwood-mill-creek-northern-loop",
+    "verdict": "ready",
+    "look": "usable",
+    "roads": "osm",
+    "matched": 57,
+    "units": 57,
+    "share": 1,
+    "ci95Pct": [
+     94,
+     100
+    ]
+   }
+  ],
+  "traced": [
+   "csp-san-clemente-rv (north lane only; checked over NAIP after the rebuild)"
+  ],
+  "georeference": {
+   "tried": 0,
+   "why": "RC's map pictures don't load: cali-content.usedirect.com answers 404 for every facility picture and unit icon, including the URLs RC's own grid gives (checked 2026-12-08 with browser headers and a referer). RC's enterprise settings name no other CDN."
+  }
+ }
 }

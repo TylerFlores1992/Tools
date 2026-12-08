@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "map": "csp-san-clemente-rv",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -117.5998096,
+     33.4056409
+    ],
+    [
+     -117.6002481,
+     33.4055328
+    ],
+    [
+     -117.6006093,
+     33.405403
+    ],
+    [
+     -117.6009188,
+     33.4053056
+    ],
+    [
+     -117.6012026,
+     33.4051866
+    ],
+    [
+     -117.6014605,
+     33.4050568
+    ],
+    [
+     -117.6017185,
+     33.4049162
+    ],
+    [
+     -117.6019507,
+     33.4047864
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "The north lane past sites 57-71, traced over NAIP. Left out: the middle lanes between the rows of sites 5-21 and 40-53, which the photo shows only in part between parked RVs; a person should trace those with the review page's tool."
+}

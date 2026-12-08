@@ -3,21 +3,21 @@
  "coverage": {
   "measured": "2026-12-08",
   "rcAreasRead": 395,
-  "maps": 170,
-  "rcAreasWithPoints": 220,
-  "rcAreasNoPoints": 96,
-  "rcAreasSkipped": 79,
-  "drawableUnits": 8471,
-  "matchedUnits": 6836,
+  "maps": 165,
+  "rcAreasWithPoints": 216,
+  "rcAreasNoPoints": 92,
+  "rcAreasSkipped": 87,
+  "drawableUnits": 8448,
+  "matchedUnits": 6827,
   "automatic": {
-   "maps": 156,
-   "units": 6565,
-   "matched": 6530
+   "maps": 151,
+   "units": 6554,
+   "matched": 6522
   },
   "review": {
    "maps": 13,
-   "units": 385,
-   "matched": 305
+   "units": 384,
+   "matched": 304
   },
   "manual": {
    "maps": 1,
@@ -25,8 +25,8 @@
    "matched": 1
   },
   "noPoints": {
-   "areas": 96,
-   "units": 1515
+   "areas": 92,
+   "units": 1504
   }
  },
  "specs": [
@@ -66,7 +66,7 @@
     }
    ],
    "sharedPoint": 0,
-   "units": 227,
+   "units": 226,
    "matched": 226,
    "class": "automatic"
   },
@@ -128,6 +128,33 @@
    "sharedPoint": 0,
    "units": 153,
    "matched": 152,
+   "class": "automatic"
+  },
+  {
+   "key": "san-elijo",
+   "name": "San Elijo SB",
+   "park": "San Elijo SB",
+   "unit": 654,
+   "campgrounds": [
+    "San Elijo Campground"
+   ],
+   "facilities": [
+    {
+     "id": 665,
+     "loop": "Middle Section (sites 1-39, 93-128)"
+    },
+    {
+     "id": 666,
+     "loop": "Northern Section (sites 130-171)"
+    },
+    {
+     "id": 670,
+     "loop": "Southern Section (sites 40-92)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 145,
+   "matched": 144,
    "class": "automatic"
   },
   {
@@ -615,29 +642,6 @@
    "class": "automatic"
   },
   {
-   "key": "san-elijo-southern-section",
-   "name": "San Elijo: Northern Section (sites 130-171); Southern Section (sites 40-92)",
-   "park": "San Elijo SB",
-   "unit": 654,
-   "campgrounds": [
-    "San Elijo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 666,
-     "loop": "Northern Section (sites 130-171)"
-    },
-    {
-     "id": 670,
-     "loop": "Southern Section (sites 40-92)"
-    }
-   ],
-   "sharedPoint": 0,
-   "units": 79,
-   "matched": 79,
-   "class": "automatic"
-  },
-  {
    "key": "jedediah-smith",
    "name": "Jedediah Smith Redwoods SP",
    "park": "Jedediah Smith Redwoods SP",
@@ -739,25 +743,6 @@
    "sharedPoint": 0,
    "units": 67,
    "matched": 67,
-   "class": "automatic"
-  },
-  {
-   "key": "san-elijo-middle-section",
-   "name": "San Elijo: Middle Section (sites 1-39, 93-128)",
-   "park": "San Elijo SB",
-   "unit": 654,
-   "campgrounds": [
-    "San Elijo Campground"
-   ],
-   "facilities": [
-    {
-     "id": 665,
-     "loop": "Middle Section (sites 1-39, 93-128)"
-    }
-   ],
-   "sharedPoint": 2,
-   "units": 67,
-   "matched": 64,
    "class": "automatic"
   },
   {
@@ -1671,8 +1656,8 @@
    "class": "automatic"
   },
   {
-   "key": "gaviota-gaviota",
-   "name": "Gaviota: Gaviota Campground",
+   "key": "gaviota",
+   "name": "Gaviota SP",
    "park": "Gaviota SP",
    "unit": 542,
    "campgrounds": [
@@ -2221,8 +2206,7 @@
    "unit": 514,
    "campgrounds": [
     "Anacapa Campground",
-    "Anacapa  Campground",
-    "Anacapa Loop Campground"
+    "Anacapa  Campground"
    ],
    "facilities": [
     {
@@ -2231,29 +2215,9 @@
     }
    ],
    "sharedPoint": 0,
-   "units": 26,
-   "matched": 23,
+   "units": 25,
+   "matched": 22,
    "class": "review"
-  },
-  {
-   "key": "d-l-bliss-lower-pine",
-   "name": "D.L. Bliss: Lower Pine (sites 1-32)",
-   "park": "D.L. Bliss SP",
-   "unit": 303,
-   "campgrounds": [
-    "Lower Pines Campground",
-    "Lower Pine Campground"
-   ],
-   "facilities": [
-    {
-     "id": 453,
-     "loop": "Lower Pine (sites 1-32)"
-    }
-   ],
-   "sharedPoint": 0,
-   "units": 26,
-   "matched": 26,
-   "class": "automatic"
   },
   {
    "key": "grizzly-creek-redwoods",
@@ -2310,6 +2274,26 @@
    "sharedPoint": 0,
    "units": 25,
    "matched": 25,
+   "class": "automatic"
+  },
+  {
+   "key": "d-l-bliss-lower-pine",
+   "name": "D.L. Bliss: Lower Pine (sites 1-32)",
+   "park": "D.L. Bliss SP",
+   "unit": 303,
+   "campgrounds": [
+    "Lower Pines Campground",
+    "Lower Pine Campground"
+   ],
+   "facilities": [
+    {
+     "id": 453,
+     "loop": "Lower Pine (sites 1-32)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 24,
+   "matched": 24,
    "class": "automatic"
   },
   {
@@ -2448,28 +2432,6 @@
    "class": "automatic"
   },
   {
-   "key": "samuel-p-taylor-creekside-loop",
-   "name": "Samuel P. Taylor: Creekside Loop (sites 1-25)",
-   "park": "Samuel P. Taylor SP",
-   "unit": 233,
-   "campgrounds": [
-    "Creekside Campground ",
-    "Creekside  Campground",
-    "Creekside Campground Group  ",
-    "Madrone Group Camping"
-   ],
-   "facilities": [
-    {
-     "id": 653,
-     "loop": "Creekside Loop (sites 1-25)"
-    }
-   ],
-   "sharedPoint": 0,
-   "units": 22,
-   "matched": 22,
-   "class": "automatic"
-  },
-  {
    "key": "san-clemente-tent-west-section",
    "name": "San Clemente: Tent Campground West Section (sites 73-99)",
    "park": "San Clemente SB",
@@ -2539,6 +2501,27 @@
     {
      "id": 454,
      "loop": "Beach Camp (sites 141-165)"
+    }
+   ],
+   "sharedPoint": 0,
+   "units": 21,
+   "matched": 21,
+   "class": "automatic"
+  },
+  {
+   "key": "samuel-p-taylor-creekside-loop",
+   "name": "Samuel P. Taylor: Creekside Loop (sites 1-25)",
+   "park": "Samuel P. Taylor SP",
+   "unit": 233,
+   "campgrounds": [
+    "Creekside Campground ",
+    "Creekside  Campground",
+    "Creekside Campground Group  "
+   ],
+   "facilities": [
+    {
+     "id": 653,
+     "loop": "Creekside Loop (sites 1-25)"
     }
    ],
    "sharedPoint": 0,
@@ -3323,45 +3306,6 @@
    "class": "automatic"
   },
   {
-   "key": "gaviota-hike-bike-campsite",
-   "name": "Gaviota: Hike/Bike Campsite",
-   "park": "Gaviota SP",
-   "unit": 542,
-   "campgrounds": [
-    "Gaviota Campground 1-39"
-   ],
-   "facilities": [
-    {
-     "id": 2175,
-     "loop": "Hike/Bike Campsite"
-    }
-   ],
-   "sharedPoint": 0,
-   "units": 2,
-   "matched": 2,
-   "class": "automatic"
-  },
-  {
-   "key": "el-capitan-hike-bike-campsite",
-   "name": "El Capitan: Hike/Bike Campsite",
-   "park": "El Capitan SB",
-   "unit": 527,
-   "campgrounds": [
-    "El Capitan SB Campground"
-   ],
-   "facilities": [
-    {
-     "id": 2176,
-     "loop": "Hike/Bike Campsite"
-    }
-   ],
-   "sharedPoint": 0,
-   "exactOnly": true,
-   "units": 2,
-   "matched": 2,
-   "class": "automatic"
-  },
-  {
    "key": "mcarthur-burney-falls-memorial-lottery-mini-group",
    "name": "Mcarthur-Burney Falls Memorial: Lottery Mini Group sites",
    "park": "Mcarthur-Burney Falls Memorial SP",
@@ -3490,45 +3434,6 @@
     }
    ],
    "sharedPoint": 0,
-   "units": 1,
-   "matched": 1,
-   "class": "automatic"
-  },
-  {
-   "key": "van-damme-hike-bike-campsite",
-   "name": "Van Damme: Hike/Bike Campsite",
-   "park": "Van Damme SP",
-   "unit": 142,
-   "campgrounds": [
-    "Van Damme SP"
-   ],
-   "facilities": [
-    {
-     "id": 2170,
-     "loop": "Hike/Bike Campsite"
-    }
-   ],
-   "sharedPoint": 0,
-   "units": 1,
-   "matched": 1,
-   "class": "automatic"
-  },
-  {
-   "key": "russian-gulch-hike-bike-campsite",
-   "name": "Russian Gulch: Hike/Bike Campsite",
-   "park": "Russian Gulch SP",
-   "unit": 141,
-   "campgrounds": [
-    "Russian Gulch CG"
-   ],
-   "facilities": [
-    {
-     "id": 2174,
-     "loop": "Hike/Bike Campsite"
-    }
-   ],
-   "sharedPoint": 0,
-   "exactOnly": true,
    "units": 1,
    "matched": 1,
    "class": "automatic"
@@ -4485,19 +4390,6 @@
    "unitsAll": 4
   },
   {
-   "id": 1940,
-   "name": "Trail Camp",
-   "park": "Andrew Molera SP",
-   "placeId": 1077,
-   "at": [
-    -121.844013,
-    36.28840486
-   ],
-   "image": "California/Facilities/NoMapImage.jpg",
-   "units": 2,
-   "unitsAll": 22
-  },
-  {
    "id": 1971,
    "name": "ADA Camping/Lower Ranch",
    "park": "Hollister Hills SVRA",
@@ -4624,7 +4516,7 @@
     39.67610498
    ],
    "image": "California/Facilities/NoMapImage.jpg",
-   "units": 18,
+   "units": 17,
    "unitsAll": 18
   },
   {
@@ -4637,7 +4529,7 @@
     39.67610498
    ],
    "image": "California/Facilities/NoMapImage.jpg",
-   "units": 43,
+   "units": 42,
    "unitsAll": 43
   },
   {
@@ -4732,32 +4624,6 @@
    "unitsAll": 1
   },
   {
-   "id": 2173,
-   "name": "Hike/Bike Campsite",
-   "park": "Mackerricher SP",
-   "placeId": 668,
-   "at": [
-    -123.7900136,
-    39.48900497
-   ],
-   "image": "",
-   "units": 1,
-   "unitsAll": 1
-  },
-  {
-   "id": 2177,
-   "name": "Hike and Bike",
-   "park": "Refugio SB",
-   "placeId": 699,
-   "at": [
-    -120.0690825,
-    34.46512979
-   ],
-   "image": "",
-   "units": 1,
-   "unitsAll": 1
-  },
-  {
    "id": 2191,
    "name": "Tolowa Dunes Environmental Camp",
    "park": "Tolowa Dunes SP",
@@ -4769,19 +4635,6 @@
    "image": "California/Facilities/NoMapImage.jpg",
    "units": 6,
    "unitsAll": 6
-  },
-  {
-   "id": 2192,
-   "name": "Hike/Bike Campsites",
-   "park": "Jedediah Smith Redwoods SP",
-   "placeId": 660,
-   "at": [
-    -124.0827693,
-    41.79719048
-   ],
-   "image": "",
-   "units": 5,
-   "unitsAll": 5
   }
  ],
  "skipped": [
@@ -5026,6 +4879,11 @@
    "why": "no units"
   },
   {
+   "id": 1940,
+   "name": "Trail Camp",
+   "why": "only hike-in or boat-in units"
+  },
+  {
    "id": 1956,
    "name": "Frog Flat",
    "why": "only hike-in or boat-in units"
@@ -5151,6 +5009,11 @@
    "why": "not a campground by its name"
   },
   {
+   "id": 2170,
+   "name": "Hike/Bike Campsite",
+   "why": "only hike-in or boat-in units"
+  },
+  {
    "id": 2171,
    "name": "Group Campground NORTH",
    "why": "no units"
@@ -5159,6 +5022,31 @@
    "id": 2172,
    "name": "Group Campground SOUTH",
    "why": "no units"
+  },
+  {
+   "id": 2173,
+   "name": "Hike/Bike Campsite",
+   "why": "only hike-in or boat-in units"
+  },
+  {
+   "id": 2174,
+   "name": "Hike/Bike Campsite",
+   "why": "only hike-in or boat-in units"
+  },
+  {
+   "id": 2175,
+   "name": "Hike/Bike Campsite",
+   "why": "only hike-in or boat-in units"
+  },
+  {
+   "id": 2176,
+   "name": "Hike/Bike Campsite",
+   "why": "only hike-in or boat-in units"
+  },
+  {
+   "id": 2177,
+   "name": "Hike and Bike",
+   "why": "only hike-in or boat-in units"
   },
   {
    "id": 2178,
@@ -5179,6 +5067,11 @@
    "id": 2188,
    "name": "San Mateo Glamping Tents by The Holidays",
    "why": "no units"
+  },
+  {
+   "id": 2192,
+   "name": "Hike/Bike Campsites",
+   "why": "only hike-in or boat-in units"
   }
  ]
 }

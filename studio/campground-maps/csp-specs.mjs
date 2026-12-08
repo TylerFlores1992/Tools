@@ -19,7 +19,7 @@
 // "manual" under 50%. The thresholds are the earlier one-off's, kept as they were.
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { matchUnits } from "./match.mjs";
+import { NOT_DRAWN, matchUnits } from "./match.mjs";
 import { cspAllSites, rcArea, rcFacilities, rcPlaces } from "./csp.mjs";
 
 const OUT = join(import.meta.dirname, "specs/csp-areas.json");
@@ -55,7 +55,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (NOT_CAMPING.test(fac.Name)) { skipped.push({ id: fac.FacilityId, name: fac.Name, why: "not a campground by its name" }); continue; }
     let area;
     try { area = await rcArea(fac.FacilityId); } catch (e) { skipped.push({ id: fac.FacilityId, name: fac.Name, why: `RC grid failed: ${e.message}` }); continue; }
-    const drawable = area.units.filter((u) => !/hike.?in|boat.?in/i.test(u.name));
+    const drawable = area.units.filter((u) => !NOT_DRAWN.test(u.name));
     if (!drawable.length) { skipped.push({ id: fac.FacilityId, name: fac.Name, why: area.units.length ? "only hike-in or boat-in units" : "no units" }); continue; }
     // RC's own point for the area, unless it is missing or far from its park's (San Clemente's
     // tent area has its longitude's sign flipped, +117.6).

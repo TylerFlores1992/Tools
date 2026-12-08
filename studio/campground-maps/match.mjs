@@ -5,6 +5,9 @@
 const norm = (s) => String(s ?? "").trim().toUpperCase().replace(/^([A-Z]*)0+(?=\d)/, "$1");
 // A roofed unit (cabin, cottage, yurt) is never a campsite: Crystal Cove's beach cottages share
 // numbers with Moro's campsites, and matched them until cottages counted as cabins (2026-12-08).
+/** Units not drawn: hike-in and boat-in sites sit away from the roads; hike-and-bike sites are a
+    shared area (Carpinteria's "HB12" reached Anacapa's point "12" by the prefix rule, 2026-12-08). */
+export const NOT_DRAWN = /hike.?in|boat.?in|hike.{0,3}(and|&|\/).{0,3}bike/i;
 const isCabin = (t) => /cabin|cottage|yurt/i.test(t ?? "");
 
 /**
@@ -21,7 +24,7 @@ const isCabin = (t) => /cabin|cottage|yurt/i.test(t ?? "");
 export function matchUnits(units, points, { prefix = true } = {}) {
   const matched = [], notFound = [], dupes = [], skipped = [];
   for (const u of units) {
-    if (/hike.?in|boat.?in/i.test(u.name)) { skipped.push(u.name); continue; }
+    if (NOT_DRAWN.test(u.name)) { skipped.push(u.name); continue; }
     const cabin = isCabin(u.name);
     const key = cabin ? norm(String(u.code).replace(/^[A-Z]+/i, "")) : norm(u.code);
     const ours = (f) => isCabin(f.properties.SITE_TYPE) === cabin && !/hike|bike/i.test(f.properties.CampgroundName ?? "");

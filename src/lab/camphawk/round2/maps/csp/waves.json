@@ -14,12 +14,11 @@
    "export": "RC public lists (RDR fd/places, fd/facilities, search/grid) and State Parks CampsiteSpur, read 2026-12-08",
    "ids": [
     "csp-pfeiffer-big-sur",
+    "csp-san-elijo",
     "csp-leo-carrillo",
     "csp-carpinteria-santa-rosa",
     "csp-doheny-south-loop",
-    "csp-san-elijo-southern-section",
     "csp-jedediah-smith",
-    "csp-san-elijo-middle-section",
     "csp-crystal-cove",
     "csp-carpinteria-santa-cruz",
     "csp-carpinteria-anacapa",
@@ -52,7 +51,8 @@
     "csp-del-norte-coast-redwood-mill-creek-southern-loop",
     "csp-sue-meg-abalone",
     "csp-plumas-eureka",
-    "csp-clear-lake-kelsey-creek"
+    "csp-clear-lake-kelsey-creek",
+    "csp-del-norte-coast-redwood-mill-creek-northern-loop"
    ]
   }
  ]
