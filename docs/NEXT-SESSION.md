@@ -43,6 +43,14 @@
   maps (Olallie 232403, Riverside 233258); unattributed Rec.gov-linked maps; Auke Village 251356 (an API-wave rebuild
   drops its FS roads: check any API-wave rebuild before keeping it). Not reached: ~86 picture maps, trace candidates in
   specs r49-*.json (`nextCandidates`); rebuild-aside.mjs now reads OSM via the API for AK/HI waves (untested).
+- Round 49 approved (29 + Giant City). **Credits removed** (owner, 2026-12-08; maps/no-credits merged): `credits` keeps only
+  the OSM/RIDB license lines (studio/campground-maps/credits.mjs), full text in `provenance` (not exported). Open with the
+  owner: keep those two lines? CSP's terms ask "attributed to CSP"; "Positions are approximate" caveat (camphawk.app's
+  SiteMap only showed it via credits, so campsite-finder needs it at export).
+- **Round 50 (merged) waits on the owner:** 13 proposed usable (r50-pic 12 ids in its manifest-entries file, sites up to
+  20-32 m off on agency-drawn spurs, a looser reading than r49's 15-20 m; r50-trace Poole Knobs 232677). Improved, held:
+  Camp Sherman, Santiam Flats (frame can't widen: builder change), Cedron Creek. Bug: lidar.ts treats Oregon DOGAMI feet
+  as metres (relief 3.3x too contrasty). Not reached: 74 picture maps (spec `notReachedNote`), 11 trace candidates.
 
 ## Money: pay stubs read reliably and tick the right work days (2026-11-17, #152, #153, #154)
 Three owner reports in one day, all on Income. Details in `docs/MONEY.md#income`.
