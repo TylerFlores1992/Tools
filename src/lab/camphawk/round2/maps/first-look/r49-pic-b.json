@@ -1,0 +1,104 @@
+{
+ "version": 1,
+ "wave": "r49-pic-b",
+ "by": "Claude (agency-map agreement, r49-pic-b)",
+ "on": "2026-12-08",
+ "looks": {
+  "234018": {
+   "call": "hold",
+   "note": "The Forest Service's map (no site numbers) has lanes that aren't drawn: a turnaround loop at the north end of the west lane (toward 018) and a spur loop north off the east lane's west end (toward 004 and 005); 005 still sits 50 m from any road. Under canopy, nothing to trace from."
+  },
+  "234086": {
+   "call": "hold",
+   "note": "Mostly agrees with the Forest Service's map (north is to the left on the page): one ring entered from the north-west, 1 to 6 along its north lane, 7 to 29 round it in the same order. But the map puts 14 inside the ring and the drawn east side runs west of it (the lidar band there is 8 to 10 m east of the drawn line), and the north lane sits 15 to 25 m south of 1 to 6, which the map shows on short spurs off it. A lidar retrace of the east side is the next step."
+  },
+  "234469": {
+   "call": "hold",
+   "note": "The Forest Service's map is a schematic recreation-area map: one loop of spurs at the lake's west end and the group area, not the south loops where 001 to 015 sit, and no site numbers. Nothing to check the drawn map against."
+  },
+  "234362": {
+   "call": "hold",
+   "note": "Partly agrees with the Forest Service's map (rotated; numbers shown): Lakeshore 1 to 11 and Dogwood 14 to 40 round the outer lane and inner ring in the same order. But the map draws the Loblolly loop wide, with 41 to 47 on spurs off its west side, while the drawn loop is narrow and 044 to 047 sit 25 to 40 m west of it; and 53 to 56 and C by the Sawmill loop have no lane on either."
+  },
+  "234502": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map (numbers shown): the map's rings are wider than the drawn ones. North ring: 13 hangs inside its north lane but sits north of the drawn line, and 6 to 16 sit 15 to 30 m outside it. Middle loop: the map's east side past 1 to 3 isn't drawn. South ring: 30 hangs inside its south lane but sits south of the drawn line. A retrace of all three loops with the map over the photo is a candidate."
+  },
+  "234620": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map: the north lane from FR 3142 with 9 and 10 north of it, the south lane with 1, 3 and 5 south of it and 2 and 4 between the two, the cross lane between 4 and 6, and the east end closed round 6 with 7 and 8 south of it, in the same order. The map's east end is schematic (a small box where the drawn loop runs about 150 m round the gravel the photo shows); every site keeps its lane and side. Credited, approximate."
+  },
+  "234720": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map puts Group A's meeting area on the south side of the ring by 5A and 6A and Group B on its east side, while RIDB's Group A point is 50 m east of the drawn ring and Group B west of it."
+  },
+  "234731": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map strings 1 to 4 and 10 to 12 along the one lane in from Forest Road 19 (4 between 3 and 10, by a small turnaround) with 5 to 9 round the end loop, but RIDB's 04 is 600 m east of the rest."
+  },
+  "250032": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map's loops are lanes with spurs (Upper Loop a ring with 28 to 39 on spurs off it and a middle lane past 21 to 24, 40 to 43; Lower Loop a spine with spurs past 1 to 20), while the drawn rings run round the outside of the sites as outlines, and the middle lanes aren't drawn."
+  },
+  "251356": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map: the entry lane from the north gate with 1 and 9 west of it and 2 east, down round the south to 3, the west lane north past 5, 6 and 8 (west) and 4 and 7 (east) to the west gate, and the cross lane from it north-east past 11 to the junction by 10, each site on the same lane and side, in the same order. The drawn lanes run 3 to 13 m off the faint lidar bands (canopy). Credited, approximate."
+  },
+  "251534": {
+   "call": "hold",
+   "note": "Partly agrees with the Park Service's map (north is to the left on the page): Loop A's ring and Loop B's 1 to 14 along the north side, east to west. But the map has Loop B as an outer ring with spurs and an inner ring round the restrooms (4, 6, 41 to 44), which the drawn west ring and middle lane don't match, and 12 to 20 sit 20 to 30 m outside the drawn ring. Needs a closer side-by-side."
+  },
+  "251538": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: the lane in from the south to the junction by 1 and 3, then the ring with 21, 19, 17 and 16 west of its west side and 2, 20 and 18 inside, 14, 12, 11 and 10 round the north, 13 and 15 inside, 9, 7 and 5 inside its east side and 8, 6, 4 and 3 outside, in the same order. The map's two short inner lanes aren't drawn (lanes missing, not wrong); the west side runs up to 15 to 20 m from the sites on its spurs. Credited, approximate."
+  },
+  "251713": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (north is down on the page): the lane in from Road 46 to the ring, 1 to 7 along its north-west side (2, 4 and 7 inside, 1, 3, 5 and 6 outside on spurs), 8 at the west corner, 9 to 19 along the river side (11, 16 and 18 inside, the rest outside), 20 and 21 on the east side, every site on the same side of the same lane in the same order. The sites outside the ring sit 5 to 15 m from it, on the map's short spurs. Credited, approximate."
+  },
+  "251757": {
+   "call": "hold",
+   "note": "Disagrees with the drawn map: the Forest Service's map puts 1 to 10 on spurs off a one-way camp lane between TN 133 and Beaverdam Creek, which isn't drawn, so 03 to 10 sit 30 to 60 m from any drawn road. The lidar showed no graded lane there to trace."
+  },
+  "255135": {
+   "call": "hold",
+   "note": "Mostly agrees with Linn County's map (to scale): the middle loop with 13 to 23 round it (15, 18 and 21 inside), 31 and 32 on the lane south of it, 12 east, 24 to 26 along the lane west and 27 to 30 round the west loop. But 4 to 11 are walk-in sites off a footpath loop by the parking lot on the county's map, and the drawn map has a road loop there. Dropping that loop would need a replace trace of every lane."
+  },
+  "266139": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map: the map's lane is one broad ring from FS Road 12, with 1 to 6 and 8 on spurs along its river side, 9, 10 and 12 round its east end and 7 and 11 inside, while the drawn loop is a narrow north-south ring between 04 and 07 with 08 to 12 40 to 60 m east of it and no lane there."
+  },
+  "266142": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's (schematic) map: the long loop from Road 1232, 1 to 3 down the east entry lane, 4 to 8 inside the south lane and 9 to 11 on it, 12 and 13 round the west end, and 14 to 19 on spurs inside the north lane, in the same order; the lidar intensity confirms both lanes and the end loop where drawn. 009 to 011 sit within about 7 m of the south lane, which the map puts them just outside. Credited, approximate."
+  },
+  "267079": {
+   "call": "hold",
+   "note": "Disagrees with the drawn map: the Forest Service's map has a web of lanes (a north lane past 2, 4, 7 and 8, middle lanes past 3, 5, 6, 22 and 24, the shore lane past 20, 23, 26 to 32, and loops at the west end round 9 to 18) where only one loop is drawn; the shore row sits 15 to 25 m off it."
+  },
+  "10047913": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (2018, to scale): the north lane with 1, 2, 4, 6, 10, 12 and 14 north of it and 3, 5, 7 to 9, 11 and 13 south, 15 to 21 round the west end, the south lane with 22, 23, 26, 27, 30, 32, 35 and 37 inside and 24, 25, 28, 29, 31, 33, 34 and 36 outside, and the south B loop with 38 at its west junction, 39 to 43 round it and 44 at the south, every site on the same side of the same lane in the same order. The lidar confirms the north loop within about 3 m; the B loop rests on the agreement. Credited, approximate."
+  },
+  "10048215": {
+   "call": "hold",
+   "note": "Disagrees with the Forest Service's map (2018, to scale): the map puts 8 between the two lanes (RIDB's is east of the east lane), 9 by the restroom on the east lane's middle (RIDB's is about 150 m north-east), and numbers the site at the north-west spur's end 1 and the one by the south restroom 1A, where RIDB has 10 and 1."
+  },
+  "10048253": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (2018, to scale): its only lane is South Willow Canyon road (the drawn road), and it draws no lane to the sites, which sit south of it in the same order (1 west, 2, then 3 nearest the road at the east). RIDB's points spread about 1.5 times wider than the map's and sit 15 to 34 m from the road where the map has 11 to 16 m. Credited, approximate."
+  },
+  "10075391": {
+   "call": "hold",
+   "note": "Nearly agrees with the Forest Service's map (page 2): one loop, 3 outside its north side, 4 and 1 inside, 5 outside the west end, 6 and 7 inside. But the map puts 2 inside the loop and RIDB's 02 is about 10 m north of the drawn line, and 8 and 9 aren't on the map at all (it says 8 sites)."
+  },
+  "10377487": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (to scale): Forest Road 003 in from the north to the junction, the turnaround loop west with 1 off its west end, 4 on a spur north and 2 on a spur south just east of the junction, and the lane east to 3, in the same order. The map's spurs to 2 and 4 and the small turnaround by 3 aren't drawn (missing, not wrong). Credited, approximate."
+  },
+  "10377492": {
+   "call": "usable",
+   "note": "Agrees with the Forest Service's map (to scale): the camp lane east off Forest Road 308 with 2 and 3 on spurs north of it, 1, 4, 5 and 6 south, in the same order. The map's turnaround loop at the east end, with 7 on a spur north of it, isn't drawn (missing, not wrong), so 07 sits about 30 m from the drawn lane's end, and 02 about 25 m off on its spur. Credited, approximate."
+  }
+ }
+}

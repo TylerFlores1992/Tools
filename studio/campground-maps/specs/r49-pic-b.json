@@ -1,0 +1,368 @@
+{
+ "version": 1,
+ "about": "Round 49b, half b: agency-map agreement sweep over the picture-only park maps (owner approved, 2026-12-08; branch maps/r49-pic-b). The 249 hidden RIDB maps whose park map pm-ridb fetched as a picture (no text layer), sorted by RIDB id; this half takes the last 124 (233729 to 10377563). Each park map was fetched again from the URL in specs/pm-ridb.json (one at a time, a fixed 2.5 s pause, 2026-12-08) and laid side by side with the drawn map over the photo. A map is proposed usable only when its roads and every site agree with the agency's own campground map: same lanes and loops, each site on the lane and side the agency map puts it on, in the same order (owner, 2026-12-08). Proposed calls only; the owner decides.",
+ "ridbExport": "2026-12-07",
+ "on": "2026-12-08",
+ "by": "Claude (r49-pic-b)",
+ "credit": "A map called usable on agreement carries a trace with agreesWith (no road changed), so its credits say 'Lanes and site order checked against <the agency's map> (approximate)' (build.mjs agreementCredit). Map URLs and dates are here, not on the camper's map.",
+ "manifests": "Maps rebuilt here were rebuilt with rebuild-aside.mjs: the committed waves/wave-NN.json manifests are untouched; the refreshed entries are in r49-pic-b-manifest-entries.json next to this file.",
+ "counts": {
+  "half": 124,
+  "looked": 24,
+  "usable": 9,
+  "held": 15,
+  "unsure": 0,
+  "skippedQuickly": 13,
+  "notReached": 87
+ },
+ "results": {
+  "234018": {
+   "name": "HELLS CROSSING CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The Forest Service's map (no site numbers) has lanes that aren't drawn: a turnaround loop at the north end of the west lane (toward 018) and a spur loop north off the east lane's west end (toward 004 and 005); 005 still sits 50 m from any road. Under canopy, nothing to trace from.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74019_HECR.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234086": {
+   "name": "Big Creek (Gifford Pinchot National Forest, WA)",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Mostly agrees with the Forest Service's map (north is to the left on the page): one ring entered from the north-west, 1 to 6 along its north lane, 7 to 29 round it in the same order. But the map puts 14 inside the ring and the drawn east side runs west of it (the lidar band there is 8 to 10 m east of the drawn line), and the north lane sits 15 to 25 m south of 1 to 6, which the map shows on short spurs off it. A lidar retrace of the east side is the next step.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74098_BCRK.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234469": {
+   "name": "Lake Winfield Scott Recreation Area",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The Forest Service's map is a schematic recreation-area map: one loop of spurs at the lake's west end and the group area, not the south loops where 001 to 015 sit, and no site numbers. Nothing to check the drawn map against.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75347_LWSC.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234362": {
+   "name": "RATCLIFF LAKE RECREATION AREA",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Partly agrees with the Forest Service's map (rotated; numbers shown): Lakeshore 1 to 11 and Dogwood 14 to 40 round the outer lane and inner ring in the same order. But the map draws the Loblolly loop wide, with 41 to 47 on spurs off its west side, while the drawn loop is narrow and 044 to 047 sit 25 to 40 m west of it; and 53 to 56 and C by the Sawmill loop have no lane on either.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75227_RATC.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234502": {
+   "name": "ALDER DUNE",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map (numbers shown): the map's rings are wider than the drawn ones. North ring: 13 hangs inside its north lane but sits north of the drawn line, and 6 to 16 sit 15 to 30 m outside it. Middle loop: the map's east side past 1 to 3 isn't drawn. South ring: 30 hangs inside its south lane but sits south of the drawn line. A retrace of all three loops with the map over the photo is a candidate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75387_ALDE.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234620": {
+   "name": "THREE LAKES",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map: the north lane from FR 3142 with 9 and 10 north of it, the south lane with 1, 3 and 5 south of it and 2 and 4 between the two, the cross lane between 4 and 6, and the east end closed round 6 with 7 and 8 south of it, in the same order. The map's east end is schematic (a small box where the drawn loop runs about 150 m round the gravel the photo shows); every site keeps its lane and side. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75516_THRE.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234720": {
+   "name": "Bear Springs Campground",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map puts Group A's meeting area on the south side of the ring by 5A and 6A and Group B on its east side, while RIDB's Group A point is 50 m east of the drawn ring and Group B west of it.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/107683_BSGC.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234731": {
+   "name": "FRISSELL CROSSING CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map strings 1 to 4 and 10 to 12 along the one lane in from Forest Road 19 (4 between 3 and 10, by a small turnaround) with 5 to 9 round the end loop, but RIDB's 04 is 600 m east of the rest.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/108985_B985.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "250032": {
+   "name": "LOWER FALLS CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map's loops are lanes with spurs (Upper Loop a ring with 28 to 39 on spurs off it and a middle lane past 21 to 24, 40 to 43; Lower Loop a spine with spurs past 1 to 20), while the drawn rings run round the outside of the sites as outlines, and the middle lanes aren't drawn.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/116439_C439.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251356": {
+   "name": "AUK VILLAGE CAMPGROUND",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map: the entry lane from the north gate with 1 and 9 west of it and 2 east, down round the south to 3, the west lane north past 5, 6 and 8 (west) and 4 and 7 (east) to the west gate, and the cross lane from it north-east past 11 to the junction by 10, each site on the same lane and side, in the same order. The drawn lanes run 3 to 13 m off the faint lidar bands (canopy). Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/124890_E890.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251534": {
+   "name": "Otter Creek Campground",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Partly agrees with the Park Service's map (north is to the left on the page): Loop A's ring and Loop B's 1 to 14 along the north side, east to west. But the map has Loop B as an outer ring with spurs and an inner ring round the restrooms (4, 6, 41 to 44), which the drawn west ring and middle lane don't match, and 12 to 20 sit 20 to 30 m outside the drawn ring. Needs a closer side-by-side.",
+   "map": "https://cdn.recreation.gov/public/2022/12/02/19/45/251534_acadade3-ad26-4726-bc52-25dc141d50b0.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251538": {
+   "name": "SOUTH TWIN LAKE CAMPGROUND",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: the lane in from the south to the junction by 1 and 3, then the ring with 21, 19, 17 and 16 west of its west side and 2, 20 and 18 inside, 14, 12, 11 and 10 round the north, 13 and 15 inside, 9, 7 and 5 inside its east side and 8, 6, 4 and 3 outside, in the same order. The map's two short inner lanes aren't drawn (lanes missing, not wrong); the west side runs up to 15 to 20 m from the sites on its spurs. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2020/04/20/16/01/251538_974d3984-2d3c-435c-84c5-ccbc18c5668c.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251713": {
+   "name": "HUMBUG CAMPGROUND",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map (north is down on the page): the lane in from Road 46 to the ring, 1 to 7 along its north-west side (2, 4 and 7 inside, 1, 3, 5 and 6 outside on spurs), 8 at the west corner, 9 to 19 along the river side (11, 16 and 18 inside, the rest outside), 20 and 21 on the east side, every site on the same side of the same lane in the same order. The sites outside the ring sit 5 to 15 m from it, on the map's short spurs. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/127940_K940.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251757": {
+   "name": "BACKBONE ROCK CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the drawn map: the Forest Service's map puts 1 to 10 on spurs off a one-way camp lane between TN 133 and Beaverdam Creek, which isn't drawn, so 03 to 10 sit 30 to 60 m from any drawn road. The lidar showed no graded lane there to trace.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/BackboneRock-251757.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "255135": {
+   "name": "Southshore at Detroit Lake - Willamette (OR)",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Mostly agrees with Linn County's map (to scale): the middle loop with 13 to 23 round it (15, 18 and 21 inside), 31 and 32 on the lane south of it, 12 east, 24 to 26 along the lane west and 27 to 30 round the west loop. But 4 to 11 are walk-in sites off a footpath loop by the parking lot on the county's map, and the drawn map has a road loop there. Dropping that loop would need a replace trace of every lane.",
+   "map": "https://cdn.recreation.gov/public/2025/06/12/22/08/255135_c843c96d-a13d-4d0a-99b6-70ee1c50c7cc.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "266139": {
+   "name": "LOWER BRIDGE CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map's lane is one broad ring from FS Road 12, with 1 to 6 and 8 on spurs along its river side, 9, 10 and 12 round its east end and 7 and 11 inside, while the drawn loop is a narrow north-south ring between 04 and 07 with 08 to 12 40 to 60 m east of it and no lane there.",
+   "map": "https://cdn.recreation.gov/public/2020/04/16/12/38/266139_bd92609e-395b-4ff4-8387-77fdb5f4628f.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "266142": {
+   "name": "JACK CREEK CAMPGROUND",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: the long loop from Road 1232, 1 to 3 down the east entry lane, 4 to 8 inside the south lane and 9 to 11 on it, 12 and 13 round the west end, and 14 to 19 on spurs inside the north lane, in the same order; the lidar intensity confirms both lanes and the end loop where drawn. 009 to 011 sit within about 7 m of the south lane, which the map puts them just outside. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2020/04/20/19/57/266142_ad95e90c-a0ed-4f7b-bde5-5cca10b877c3.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "267079": {
+   "name": "PRINCESS CREEK CAMPGROUND",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the drawn map: the Forest Service's map has a web of lanes (a north lane past 2, 4, 7 and 8, middle lanes past 3, 5, 6, 22 and 24, the shore lane past 20, 23, 26 to 32, and loops at the west end round 9 to 18) where only one loop is drawn; the shore row sits 15 to 25 m off it.",
+   "map": "https://cdn.recreation.gov/public/2020/04/20/17/19/267079_3ac4e2be-3c5d-4522-ad7b-0ee6da867d93.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10047913": {
+   "name": "Hoop Lake Campground",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map (2018, to scale): the north lane with 1, 2, 4, 6, 10, 12 and 14 north of it and 3, 5, 7 to 9, 11 and 13 south, 15 to 21 round the west end, the south lane with 22, 23, 26, 27, 30, 32, 35 and 37 inside and 24, 25, 28, 29, 31, 33, 34 and 36 outside, and the south B loop with 38 at its west junction, 39 to 43 round it and 44 at the south, every site on the same side of the same lane in the same order. The lidar confirms the north loop within about 3 m; the B loop rests on the agreement. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2020/06/09/19/33/10047913_32951e74-34b3-473c-ad95-588210a90b91.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10048215": {
+   "name": "Loop Campground (UT)",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map (2018, to scale): the map puts 8 between the two lanes (RIDB's is east of the east lane), 9 by the restroom on the east lane's middle (RIDB's is about 150 m north-east), and numbers the site at the north-west spur's end 1 and the one by the south restroom 1A, where RIDB has 10 and 1.",
+   "map": "https://cdn.recreation.gov/public/2020/11/04/15/43/10048215_527621f8-d175-48f6-b5de-b319e6ea0074.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10048253": {
+   "name": "Lower Narrows Campground",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map (2018, to scale): its only lane is South Willow Canyon road (the drawn road), and it draws no lane to the sites, which sit south of it in the same order (1 west, 2, then 3 nearest the road at the east). RIDB's points spread about 1.5 times wider than the map's and sit 15 to 34 m from the road where the map has 11 to 16 m. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2020/11/04/15/45/10048253_d361da76-f4ed-4503-8dd8-ed8697f35799.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10075391": {
+   "name": "Deep Hole Recreation Area",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Nearly agrees with the Forest Service's map (page 2): one loop, 3 outside its north side, 4 and 1 inside, 5 outside the west end, 6 and 7 inside. But the map puts 2 inside the loop and RIDB's 02 is about 10 m north of the drawn line, and 8 and 9 aren't on the map at all (it says 8 sites).",
+   "map": "https://cdn.recreation.gov/public/2020/11/12/23/08/10075391_33424d5a-c646-4062-bd01-2e0378019a4b.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10377487": {
+   "name": "Ash Flat Campground",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map (to scale): Forest Road 003 in from the north to the junction, the turnaround loop west with 1 off its west end, 4 on a spur north and 2 on a spur south just east of the junction, and the lane east to 3, in the same order. The map's spurs to 2 and 4 and the small turnaround by 3 aren't drawn (missing, not wrong). Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2026/02/26/18/40/10377487_e8d7e250-e10e-418f-9e02-e6ab9065b1bc.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10377492": {
+   "name": "Boulder Creek Campground",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map (to scale): the camp lane east off Forest Road 308 with 2 and 3 on spurs north of it, 1, 4, 5 and 6 south, in the same order. The map's turnaround loop at the east end, with 7 on a spur north of it, isn't drawn (missing, not wrong), so 07 sits about 30 m from the drawn lane's end, and 02 about 25 m off on its spur. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2026/02/26/18/42/10377492_bf78773d-95f2-4c10-b207-81f552cde38f.pdf",
+   "mapRead": "2026-12-08"
+  }
+ },
+ "skipped": {
+  "233729": {
+   "name": "HORSE CAMPGROUND",
+   "why": "broken coordinates",
+   "reason": "The sites' points are scattered across four states: broken coordinates, which no park map fixes."
+  },
+  "233995": {
+   "name": "JARVIES FAMILY BOAT IN",
+   "why": "sites with no lane",
+   "reason": "Boat-in sites with no road to them: agreement with the park map can't give them a lane."
+  },
+  "236938": {
+   "name": "Cultus Lake Boat In - Big Cove Campground",
+   "why": "sites with no lane",
+   "reason": "Boat-in sites with no road to them: agreement with the park map can't give them a lane."
+  },
+  "236991": {
+   "name": "Cultus Lake Boat In - West Campground",
+   "why": "sites with no lane",
+   "reason": "Boat-in sites with no road to them: agreement with the park map can't give them a lane."
+  },
+  "237056": {
+   "name": "Cultus Lake Boat In - Little Cove Campground",
+   "why": "sites with no lane",
+   "reason": "Boat-in sites with no road to them: agreement with the park map can't give them a lane."
+  },
+  "250036": {
+   "name": "GREEN RIVER FLOAT-IN CAMPSITES",
+   "why": "sites with no lane",
+   "reason": "Float-in sites strung along 7 km of river with no roads: not a campground plan to agree with."
+  },
+  "233877": {
+   "name": "La Wis Wis Campground",
+   "why": "split listing / reused numbers",
+   "reason": "Several loops reuse the same site numbers (17% share a spot): a listing problem a park map can't settle."
+  },
+  "251431": {
+   "name": "Oregon Inlet Campground",
+   "why": "split listing / reused numbers",
+   "reason": "Nearly every site is listed twice on one pad (A020 and 020): a listing problem a park map can't settle."
+  },
+  "234648": {
+   "name": "VALLECITO CAMPGROUND",
+   "why": "split listing / reused numbers",
+   "reason": "Four loops each reuse 001 to 017 within 500 m: a split-listing problem a park map can't settle."
+  },
+  "10052638": {
+   "name": "Redbud Bay",
+   "why": "several sites on one point",
+   "reason": "All 11 sites share one point in an open field."
+  },
+  "234790": {
+   "name": "GRAND ISLAND CABINS",
+   "why": "not a campground plan",
+   "reason": "Two cabins 4 km apart: two single units, not a site map."
+  },
+  "10119505": {
+   "name": "Haleakalā National Park (Wilderness Tent Permit)",
+   "why": "sites with no lane",
+   "reason": "Wilderness tent sites reached on foot: no campground map."
+  },
+  "251861": {
+   "name": "Kenai Fjords National Park Cabins",
+   "why": "not a campground plan",
+   "reason": "Two park cabins 6 km apart with no roads and no public-domain photo."
+  }
+ },
+ "notReached": [
+  "233775",
+  "233788",
+  "233804",
+  "233805",
+  "233815",
+  "233820",
+  "233830",
+  "233850",
+  "233885",
+  "233911",
+  "233916",
+  "233933",
+  "233949",
+  "233963",
+  "233964",
+  "233990",
+  "234020",
+  "234039",
+  "234040",
+  "234114",
+  "234116",
+  "234133",
+  "234135",
+  "234148",
+  "234151",
+  "234167",
+  "234208",
+  "234216",
+  "234218",
+  "234224",
+  "234235",
+  "234289",
+  "234383",
+  "234466",
+  "234485",
+  "234519",
+  "234524",
+  "234554",
+  "234575",
+  "234590",
+  "234593",
+  "234632",
+  "234729",
+  "234732",
+  "234739",
+  "234743",
+  "234751",
+  "234756",
+  "234760",
+  "234780",
+  "234781",
+  "234784",
+  "234794",
+  "250031",
+  "251008",
+  "251365",
+  "251449",
+  "251454",
+  "251567",
+  "251577",
+  "251580",
+  "251615",
+  "251616",
+  "266137",
+  "266138",
+  "266140",
+  "266141",
+  "267070",
+  "267072",
+  "267073",
+  "267076",
+  "267077",
+  "267078",
+  "267080",
+  "267552",
+  "267553",
+  "267556",
+  "267557",
+  "274471",
+  "10008944",
+  "10040012",
+  "10110742",
+  "10114392",
+  "10114427",
+  "10165435",
+  "10377502",
+  "10377563"
+ ]
+}
