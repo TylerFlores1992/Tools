@@ -27,7 +27,7 @@
   },
   "usd-nv-dayton": {
    "call": "usable",
-   "note": "Sites under the trees round a gravel loop that was not drawn: traced over NAIP (its north end under the trees left out)."
+   "note": "Sites under the trees round a gravel loop OpenStreetMap lacks: traced over NAIP and checked after the rebuild (on the gravel; the loop's north end under the trees by 01-04 left out)."
   },
   "usd-nv-echo-canyon": {
    "call": "good",

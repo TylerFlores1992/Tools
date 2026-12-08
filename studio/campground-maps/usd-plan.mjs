@@ -19,6 +19,11 @@ const NOT_DRAWN = /shelter|pavilion|day.?use|parking|hike.?in|boat.?in|backpack|
 /** One map's sites fit this box (m). The frame stops at 5 km (build.mjs), but a 3.6 km map of two
     corners and empty land between (Guernsey, first try) is no use to a camper: 3 km. */
 export const ONE_MAP_M = 3000;
+/** Facilities kept on a map of their own, by the first look: a part that can't be checked mustn't
+    hold back the rest of the park's map. */
+const APART = {
+  MO: { 1021: { key: "200s", name: "sites 200-338", why: "St. Francois sites 200-338 sit in an open field with no pad or lane on the NAIP photo (newer than the photo?); sites 1-110 check out (usd-3 first look, 2026-12-08)" } },
+};
 /** Areas closer than this (nearest sites, m) stay on one map when the park is split. */
 const LINK_M = 1500;
 
@@ -85,14 +90,19 @@ export async function planState(st, night, pilots = []) {
     const pilot = pilots.find((c) => c.state === st && c.place === placeId);
     const loopOf = (a) => pilot?.facilities.find((f) => f.id === a.id)?.loop ?? a.loop;
     const whole = boxM(areas.flatMap((a) => a.pts)) <= ONE_MAP_M;
-    let groups = whole ? [areas] : clusterAreas(areas);
+    const apart = APART[st] ?? {};
+    const kept = areas.filter((a) => !apart[a.id]);
+    let groups = kept.length && boxM(kept.flatMap((a) => a.pts)) <= ONE_MAP_M ? [kept] : clusterAreas(kept);
     groups = mergeWhileFits(groups.flatMap((g) => (boxM(g.flatMap((a) => a.pts)) <= ONE_MAP_M ? [g] : g.map((a) => [a]))));
     groups.sort((a, b) => b.reduce((n, x) => n + x.units, 0) - a.reduce((n, x) => n + x.units, 0));
+    groups = [...groups.filter((g) => g.length), ...areas.filter((a) => apart[a.id]).map((a) => [a])];
     const base = pilot?.key ?? `${st.toLowerCase()}-${slug(park.Name)}`;
     groups.forEach((g, i) => {
       const lead = [...g].sort((a, b) => b.units - a.units)[0];
-      const key = groups.length === 1 || (i === 0 && pilot) ? base : `${base}-${slug(lead.loop)}`;
-      const name = groups.length === 1 ? (pilot?.name ?? park.Name) : `${park.Name}: ${[...new Set(g.map((a) => loopOf(a)))].join(", ")}`;
+      const own = apart[lead.id];
+      const alone = groups.filter((x) => !apart[x[0].id]).length === 1;
+      const key = own ? `${base}-${own.key}` : alone || (i === 0 && pilot) ? base : `${base}-${slug(lead.loop)}`;
+      const name = own ? `${park.Name}: ${own.name}` : alone ? (pilot?.name ?? park.Name) : `${park.Name}: ${[...new Set(g.map((a) => loopOf(a)))].join(", ")}`;
       out.push({ key, state: st, route: "portal", name, place: placeId, facilities: g.map((a) => ({ id: a.id, loop: loopOf(a) })), units: g.reduce((n, a) => n + a.units, 0), spanM: Math.round(boxM(g.flatMap((a) => a.pts))) });
     });
   }

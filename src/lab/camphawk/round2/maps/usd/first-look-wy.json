@@ -7,7 +7,7 @@
  "looks": {
   "usd-wy-boysen-cottonwood-bay-group-site": {
    "call": "usable",
-   "note": "Both group pads with their shelters are where the photo shows them; the lane to them was not drawn: traced over NAIP."
+   "note": "Both group pads with their shelters are where the photo shows them; no lane reaches them on the map. A trace was tried and taken back: over the photo it cut across open sand, not along a track."
   },
   "usd-wy-boysen-lakeside": {
    "call": "usable",
@@ -39,7 +39,7 @@
   },
   "usd-wy-buffalo-bill-north-fork": {
    "call": "usable",
-   "note": "Zoomed: the loops and pads match, but the herringbone lane past 89-112 and the Stagecoach cabins loop were not drawn: traced over NAIP."
+   "note": "Zoomed: the loops and pads match. Traced over NAIP the herringbone lane past 89-112 and the Stagecoach cabins loop; checked over the photo after the rebuild (on the gravel within about 5 m)."
   },
   "usd-wy-curt-gowdy": {
    "call": "usable",
@@ -55,7 +55,7 @@
   },
   "usd-wy-glendo-elkhorn": {
    "call": "usable",
-   "note": "Sites by the shore; the shoreline track past EH06-EH10 was not drawn: traced over NAIP."
+   "note": "Sites by the shore. Traced over NAIP the shoreline track past EH06-EH10 and the spur to EH05; checked after the rebuild (within about 5 m). The tent sites' faint tracks left out."
   },
   "usd-wy-glendo-reno-cove": {
    "call": "usable",

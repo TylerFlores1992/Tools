@@ -1,0 +1,185 @@
+{
+ "version": 1,
+ "state": "MO",
+ "by": "usd-3 (state-parks worker 3)",
+ "on": "2026-12-08",
+ "how": "Every map over the NAIP photo (aerial-grid.mjs), whole frame; frames over about 1 km zoomed where the sites cluster. Calls: good, usable, unsure, hold.",
+ "looks": {
+  "usd-mo-annie-and-abel-van-meter": {
+   "call": "good",
+   "note": "Sites on the pads round the drawn loop at the forest edge."
+  },
+  "usd-mo-arrow-rock": {
+   "call": "good",
+   "note": "The north loop and the south lanes drawn; sites on the pads beside them under the trees."
+  },
+  "usd-mo-battle-of-athens": {
+   "call": "unsure",
+   "note": "Under full canopy: no lane or pad shows, and the drawn TIGER loop misses most sites (001-008 and 013-019 sit 20-60 m off it). A lidar look would settle it."
+  },
+  "usd-mo-bennett-spring": {
+   "call": "good",
+   "note": "Unchanged on the rebuild; the usd-1 pilot's look stands: all five campgrounds along their lanes (median 11.1 m)."
+  },
+  "usd-mo-big-lake": {
+   "call": "good",
+   "note": "The campground grid drawn, sites on its pads; the camper cabins along the lake road and 059-064 on the south lane."
+  },
+  "usd-mo-crowder": {
+   "call": "good",
+   "note": "Sites on the pads along the drawn loops; the lanes show through gaps in the canopy where they are drawn."
+  },
+  "usd-mo-cuivre-river-campground": {
+   "call": "good",
+   "note": "Sites on the pads along the drawn lanes and loops through the woods; the 069-100 rows on their grid by the entrance."
+  },
+  "usd-mo-cuivre-river-equestrian": {
+   "call": "good",
+   "note": "The equestrian sites sit on the gravel pads along the drawn lane."
+  },
+  "usd-mo-dr-edmund-a-babler": {
+   "call": "good",
+   "note": "Both campgrounds' sites on the pads along the drawn lanes under the canopy, where the lanes show through."
+  },
+  "usd-mo-echo-bluff": {
+   "call": "good",
+   "note": "Every site of the main campground on its pad along the drawn lanes; the walk-in tent sites W1-W12 are in the woods to the north, off any road by design."
+  },
+  "usd-mo-finger-lakes": {
+   "call": "good",
+   "note": "Sites on the pads along the drawn loops and lanes."
+  },
+  "usd-mo-graham-cave": {
+   "call": "usable",
+   "note": "Under full canopy: the sites line the drawn lanes, which only show at the entrance; plausible, not checked against the ground."
+  },
+  "usd-mo-harry-s-truman": {
+   "call": "usable",
+   "note": "Six campgrounds on wooded ridges; every site lines the drawn ridge lanes at the whole-frame view (50 m grid), not zoomed loop by loop."
+  },
+  "usd-mo-hawn": {
+   "call": "good",
+   "note": "Sites ring the drawn loop in the woods; 046-050 are the walk-in sites past its north end."
+  },
+  "usd-mo-johnsons-shut-ins": {
+   "call": "good",
+   "note": "As the usd-1 pilot found: loops 1-4 and the cabins sit along their drawn loops; loop 5 (501-514) is walk-in tent sites in the woods, off the roads by design."
+  },
+  "usd-mo-knob-noster": {
+   "call": "good",
+   "note": "Sites on the pads along the drawn lane and its south loop."
+  },
+  "usd-mo-lake-of-the-ozarks-outpost-lodging": {
+   "call": "hold",
+   "note": "Eight outpost cabins scattered 60-120 m into the woods round a small lot; no path or cabin shows under the canopy, so the photo can't check them."
+  },
+  "usd-mo-lake-of-the-ozarks-section-4": {
+   "call": "good",
+   "note": "Four sections' lanes all drawn, sites on the pads along them; yurts A-F along the east lane."
+  },
+  "usd-mo-lake-wappapello": {
+   "call": "good",
+   "note": "Both campgrounds' sites on the pads along the drawn lanes; Asher Creek's lanes by the lake drawn."
+  },
+  "usd-mo-lewis-and-clark": {
+   "call": "good",
+   "note": "Every site on its pull-in off the drawn lanes of the grid; the pull-ins themselves aren't drawn."
+  },
+  "usd-mo-long-branch": {
+   "call": "good",
+   "note": "Both campgrounds' sites on the pads along the drawn loops; the shore spur by 054-061 is drawn to its end."
+  },
+  "usd-mo-mark-twain": {
+   "call": "usable",
+   "note": "The three loops are drawn and the sites line them under the canopy; the camper cabins B-E and A sit in the woods off any lane that shows."
+  },
+  "usd-mo-meramec": {
+   "call": "usable",
+   "note": "Sections 1-3 along the river on their drawn lanes at the whole-frame view (50 m grid; too dense to judge site by site without zooming); the group tent sites and the cabins A-C off to the south."
+  },
+  "usd-mo-montauk": {
+   "call": "good",
+   "note": "All four loops drawn, sites on the pads beside them under the canopy."
+  },
+  "usd-mo-onondaga-cave": {
+   "call": "good",
+   "note": "Sites along the drawn creek lane and its loops; the lane shows through the canopy where the sites are."
+  },
+  "usd-mo-pershing": {
+   "call": "good",
+   "note": "Sites on the pads round the drawn loop and along the north lanes."
+  },
+  "usd-mo-pomme-de-terre": {
+   "call": "good",
+   "note": "Zoomed on both campgrounds (20 m grid): Hermitage's and Pittsburg's sites sit on the pads along their drawn loops; two areas 2 km apart across the lake; 4 sites have no point."
+  },
+  "usd-mo-roaring-river": {
+   "call": "usable",
+   "note": "TIGER roads. Zoomed on Campground 1 (10 m grid): its sites line the narrow valley lane, which TIGER draws within a few metres where it shows through the canopy; campgrounds 2 and 3 sit along their lanes by the river. A lidar look would firm up the canopy parts."
+  },
+  "usd-mo-robertsville": {
+   "call": "usable",
+   "note": "Under canopy: sites line the drawn loop where gravel shows through; 003, 006 and 012 sit 20 m off it with no pad visible; two have no point."
+  },
+  "usd-mo-sam-a-baker-campground-1": {
+   "call": "good",
+   "note": "Sites on the pads round the drawn loops under the trees (Campground 1's two halves)."
+  },
+  "usd-mo-sam-a-baker-campground-2": {
+   "call": "usable",
+   "note": "Zoomed on Campground 2 (20 m grid): sites line the drawn lanes by the river; the equestrian camp is 900 m north with its own lane drawn only at the edges."
+  },
+  "usd-mo-st-francois": {
+   "call": "good",
+   "note": "Sites 1-110 on the pads along both drawn loops by the river and up the north lane."
+  },
+  "usd-mo-st-francois-200s": {
+   "call": "hold",
+   "note": "Sites 200-338 sit in an open field and the woods by it with no pad or lane on the NAIP photo: most likely newer than the photo. Needs a newer photo or the park's own map before it is shown. Split from the main map for that reason."
+  },
+  "usd-mo-st-joe-campground-1": {
+   "call": "good",
+   "note": "Both halves of Campground 1 (1-50, 101-125) sit along their drawn loops under the canopy, where gravel shows through."
+  },
+  "usd-mo-st-joe-equestrian-campground-2": {
+   "call": "unsure",
+   "note": "Under full canopy: sites scattered 20-60 m either side of the drawn lane, with no pad visible. A lidar look would settle it."
+  },
+  "usd-mo-stockton": {
+   "call": "good",
+   "note": "Both campgrounds' sites on the pads along the drawn loops; the walk-in sites W1-W5 are in the woods to the north by design."
+  },
+  "usd-mo-table-rock": {
+   "call": "good",
+   "note": "Both campgrounds' sites on the pads along the drawn lanes beside the marina; the platform tent sites PA1-PA6 at the south-east lane."
+  },
+  "usd-mo-thousand-hills": {
+   "call": "good",
+   "note": "Sites along the drawn lanes and their end loops; Campground 2 (050-058) on its loop to the south."
+  },
+  "usd-mo-trail-of-tears": {
+   "call": "unsure",
+   "note": "Lake Boutin's basic sites line the drawn ridge lanes under full canopy (zoomed, 20 m grid), but no pad shows; the Mississippi River camp, 2 km east, sits on its drawn loop. A lidar look would settle the canopy part."
+  },
+  "usd-mo-wakonda": {
+   "call": "usable",
+   "note": "Boulder Lake's sites line the drawn shore lanes at the whole-frame view (50 m grid), dense; Wakonda Lake's 100-115 sit round their loop 1.5 km south; walk-ins W1-W4 off the road by design."
+  },
+  "usd-mo-wallace": {
+   "call": "good",
+   "note": "All four campgrounds' sites on the pads along their drawn loops."
+  },
+  "usd-mo-washington": {
+   "call": "good",
+   "note": "Sites on the pads round the drawn east loop and along the west lane under the canopy."
+  },
+  "usd-mo-watkins-mill": {
+   "call": "usable",
+   "note": "Under canopy: sites line the drawn lanes either side, where gravel shows through; the pads themselves mostly don't show."
+  },
+  "usd-mo-weston-bend": {
+   "call": "usable",
+   "note": "Sites on the pads round the drawn loop; the west loop (039-050) sits 20-30 m outside OpenStreetMap's line under the trees."
+  }
+ }
+}
