@@ -147,6 +147,12 @@ export function tracedOver(photo = "") {
   return [photos && "aerial photos", who && `${points ? "lidar" : "lidar elevation"} (${who})`].filter(Boolean).join(" and ");
 }
 
+/** The sources whose lines a replace trace kept as they were (each road's `kept`, trace.mjs), in order of
+    first use: a replace trace that keeps OpenStreetMap's lanes where they fit must still credit it. */
+export function keptSources(trace) {
+  return [...new Set((trace?.roads ?? []).map((r) => r.kept).filter(Boolean))];
+}
+
 /** The credit for a map whose roads and sites were checked against the agency's own campground map
     (a trace's `agreesWith`; owner, 2026-12-08): names that map and says approximate. "" without one. */
 export function agreementCredit(trace) {
@@ -328,7 +334,8 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
   const over = tracedOver(trace?.photo);
   const SRC = { nps: "National Park Service", osm: "OpenStreetMap", usfs: "Forest Service", tiger: "US Census Bureau (TIGER)", usgs: "USGS", traced: `CampHawk, traced from ${over}` };
   const poiSrc = [...new Set(pois.map((p) => p.src))];
-  const roadCredit = replaced ? SRC.traced
+  const keptFrom = keptSources(trace);
+  const roadCredit = replaced ? [SRC.traced, ...keptFrom.map((k) => SRC[k])].join(", and ")
     : [roadSource !== "none" && SRC[roadSource], traced.length && (roadSource === "none" ? SRC.traced : `campground roads CampHawk traced from ${over}`)].filter(Boolean).join(", and ");
   const credit = [
     `Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0)${moved ? `; ${moved === 1 ? "one" : moved} ${trace?.sitesFrom ? `placed by CampHawk by number from ${trace.sitesFrom.replace(/[.\s]+$/, "")}, checked over ${over} (approximate)` : `moved by CampHawk to where aerial photos show ${moved === 1 ? "it" : "them"}`}` : ""}.`,
@@ -337,7 +344,7 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
     poiSrc.length && `Restrooms and water: ${poiSrc.map((k) => SRC[k]).join(" and ")}.`,
     (waterParts.length || flowlines.length) && `Lakes and rivers: ${SRC[waterSource]}.`,
   ].filter(Boolean);
-  const usedOsm = (roadSource === "osm" && !replaced) || poiSrc.includes("osm") || (waterSource === "osm" && (waterParts.length || flowlines.length)) || (roadSource !== "nps" && (trails.length || lots.length || buildings.length));
+  const usedOsm = (roadSource === "osm" && !replaced) || keptFrom.includes("osm") || poiSrc.includes("osm") || (waterSource === "osm" && (waterParts.length || flowlines.length)) || (roadSource !== "nps" && (trails.length || lots.length || buildings.length));
   if (usedOsm) credit.push("Map data © OpenStreetMap contributors.");
   credit.push("Positions are approximate. Check the booking site before you go.");
   const credits = credit.join(" ");

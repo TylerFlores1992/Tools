@@ -104,6 +104,16 @@ test("agreesWith names the agency map the roads and sites were checked against, 
   assert.equal(agreementCredit(null), "");
 });
 
+test("a replace trace that keeps a source's lines says which, and the roads credit names that source too", async () => {
+  const kept = { ...ok(), replace: true, roads: [{ ...ok().roads[0], kept: "osm" }, ok().roads[0]] };
+  assert.deepEqual(traceProblems(kept, "ridb-274721", bbox), []);
+  assert.match(traceProblems({ ...kept, roads: [{ ...ok().roads[0], kept: "google" }] }, "ridb-274721", bbox).join(), /kept must be one of/);
+  const { keptSources } = await import("../studio/campground-maps/build.mjs");
+  assert.deepEqual(keptSources(kept), ["osm"]);
+  assert.deepEqual(keptSources(ok()), []);
+  assert.deepEqual(keptSources(null), []);
+});
+
 test("the build moves a traced site and keeps where the listing had it; an unknown name stops the build", () => {
   const sites = [{ name: "A09", lat: 44.5, lon: -122.3 }, { name: "A10", lat: 44.6, lon: -122.4 }, { name: "A11", lat: 0, lon: 0 }];
   const moved = applySiteMoves(sites, [{ name: "A09", at: [-122.31, 44.51] }, { name: "A11", at: [-122.32, 44.52] }]);

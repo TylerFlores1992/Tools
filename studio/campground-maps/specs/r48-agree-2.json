@@ -106,5 +106,12 @@
    "map": "http://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf",
    "mapRead": "2026-12-08"
   }
+ },
+ "creditFixes": {
+  "10130532": "North Park: agreement trace (agreesWith: the Corps of Engineers' North Park map, URL and date from r48-search.json); no road changed; rebuilt aside.",
+  "10083831": "Porcupine Flat: agreement trace (the Park Service's 2023 campground map); no road changed; rebuilt aside.",
+  "232676": "Plowman Creek: agreement trace (the Corps' Plowman Creek park map); no road changed; rebuilt aside.",
+  "232150": "Chippewa Loop: agreement trace (the Forest Service's Chippewa Loop map, 3/2022); no road changed; rebuilt aside.",
+  "232752": "Yegua Creek: the replace trace's roads that match OpenStreetMap's pre-r48-search lines (5 within 1 m; the east loop at a 0.4 m median, 7 m at most) are marked kept: osm (new trace field, tested and mutation-checked), so the roads credit reads 'CampHawk, traced from aerial photos, and OpenStreetMap'; the retraced west ring and park road stay CampHawk's. Rebuilt aside. Its credits don't name the Corps' map (no agreesWith), as before."
  }
 }

@@ -42,7 +42,7 @@ const out = {
   // LIDAR=1: traced over the lidar relief (aerial-grid.mjs LIDAR=1) as well as, or instead of, the photo.
   // GROUND=…: over the ground from the lidar point clouds (aerial-grid.mjs GROUND=…; ground.mjs).
   photo: [aerialSource(map)?.credit, process.env.LIDAR && lidarSourcesFor(map.bbox)[0].credit, ground && GROUND_CREDIT].filter(Boolean).join("; ") || "none",
-  roads: t.roads.map((r) => ({ coords: (Array.isArray(r) ? r : r.c).map(deg), ...(r.through ? { through: true } : {}), ...(r.name ? { name: r.name } : {}) })),
+  roads: t.roads.map((r) => ({ coords: (Array.isArray(r) ? r : r.c).map(deg), ...(r.through ? { through: true } : {}), ...(r.name ? { name: r.name } : {}), ...(r.kept ? { kept: r.kept } : {}) })),
   points: (t.points ?? []).map((p) => ({ type: p.type, at: deg(p.at) })),
   ...(t.sites?.length ? { sites: t.sites.map((m) => ({ name: m.name, at: deg(m.at) })) } : {}),
   ...(t.replace ? { replace: true } : {}),

@@ -6,7 +6,7 @@
 //
 //   { "version": 1, "map": "ridb-274721", "traced": "2026-10-07", "by": "…",
 //     "photo": "USDA NAIP via USGS The National Map (public domain)",   (aerial.ts's credit for the map)
-//     "roads":  [{ "coords": [[lon, lat], …], "through": true?, "name": "…"? }],
+//     "roads":  [{ "coords": [[lon, lat], …], "through": true?, "name": "…"?, "kept": "osm"? }],
 //     "points": [{ "type": "Restroom" | "Water", "at": [lon, lat] }],
 //     "sites":  [{ "name": "A09", "at": [lon, lat] }]?,
 //     "replace": true?, "note": "…",
@@ -39,6 +39,8 @@ import { join } from "node:path";
 
 export const TRACE_VERSION = 1;
 export const POINT_TYPES = ["Restroom", "Water"];
+/** The road sources a replace trace may keep a line from as drawn (`kept` on a road; build.mjs SRC keys). */
+export const KEPT_SOURCES = ["osm", "nps", "usfs", "tiger"];
 export const TRACES = join(import.meta.dirname, "traces");
 
 /** How far past the map's frame a traced point may sit, as a share of the frame's size: a lane
@@ -71,6 +73,8 @@ export function traceProblems(trace, mapKey, bbox) {
     else if (!r.coords.every(near)) out.push(`road ${i + 1} runs far outside the map`);
     if (r?.through !== undefined && typeof r.through !== "boolean") out.push(`road ${i + 1}: through must be true or false`);
     if (r?.name !== undefined && (typeof r.name !== "string" || r.name.length > 80)) out.push(`road ${i + 1}: name must be text, up to 80 characters`);
+    // A road a replace trace kept as its source drew it (not traced): the credits then name that source too.
+    if (r?.kept !== undefined && !KEPT_SOURCES.includes(r.kept)) out.push(`road ${i + 1}: kept must be one of ${KEPT_SOURCES.join(", ")}`);
   });
   trace.points.forEach((p, i) => {
     if (!POINT_TYPES.includes(p?.type)) out.push(`point ${i + 1} must be one of ${POINT_TYPES.join(", ")}`);

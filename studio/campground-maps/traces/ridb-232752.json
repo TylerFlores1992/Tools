@@ -51,7 +51,8 @@
      -96.5403113,
      30.3069814
     ]
-   ]
+   ],
+   "kept": "osm"
   },
   {
    "coords": [
@@ -75,7 +76,8 @@
      -96.5417668,
      30.3058626
     ]
-   ]
+   ],
+   "kept": "osm"
   },
   {
    "coords": [
@@ -331,7 +333,8 @@
      -96.5407168,
      30.3071708
     ]
-   ]
+   ],
+   "kept": "osm"
   },
   {
    "coords": [
@@ -359,7 +362,8 @@
      -96.540748,
      30.3075498
     ]
-   ]
+   ],
+   "kept": "osm"
   },
   {
    "coords": [
@@ -531,7 +535,8 @@
      -96.5385336,
      30.3073964
     ]
-   ]
+   ],
+   "kept": "osm"
   },
   {
    "coords": [
@@ -603,10 +608,11 @@
      -96.5374004,
      30.3070536
     ]
-   ]
+   ],
+   "kept": "osm"
   }
  ],
  "points": [],
  "replace": true,
- "note": "Replace (Yegua Creek, r48-search, 2026-12-08): every road traced. West: the paved one-way ring round 001 to 013 and its return lane past 004 to 007, read off the photo on a 5 m grid with the Corps' park map laid over it (they agree), in place of OpenStreetMap's bubble over the field south of it; the park road from the entrance to the boat ramp moved 4 to 6 m north onto its pavement; the diagonal road past 046 to 048 moved onto its pavement. The middle loop (014 to 041) is under canopy: its outer loop and middle lane are kept as OpenStreetMap drew them, which agree with the Corps' map (same loop, same middle lane, sites on the same sides). The east loop, the lane past 051 to 056 and the small loop round 063 and 064 are kept as drawn (they follow the pavement). Left out: the pull-in spurs (the Corps' map draws one per site), the dirt lane from the diagonal to the beach by 049 and 050, and the footpaths to the tent sites 042 to 050 (dashed on the Corps' map). Checked against: Yegua Creek Park, Somerville Lake (USACE Fort Worth District), https://www.swf-wc.usace.army.mil/somerville/maps/SO%20YEGUA%20CREEK%20PARK.pdf, read 2026-12-08."
+ "note": "Replace (Yegua Creek, r48-search, 2026-12-08): every road traced. West: the paved one-way ring round 001 to 013 and its return lane past 004 to 007, read off the photo on a 5 m grid with the Corps' park map laid over it (they agree), in place of OpenStreetMap's bubble over the field south of it; the park road from the entrance to the boat ramp moved 4 to 6 m north onto its pavement; the diagonal road past 046 to 048 moved onto its pavement. The middle loop (014 to 041) is under canopy: its outer loop and middle lane are kept as OpenStreetMap drew them, which agree with the Corps' map (same loop, same middle lane, sites on the same sides). The east loop, the lane past 051 to 056 and the small loop round 063 and 064 are kept as drawn (they follow the pavement). Left out: the pull-in spurs (the Corps' map draws one per site), the dirt lane from the diagonal to the beach by 049 and 050, and the footpaths to the tent sites 042 to 050 (dashed on the Corps' map). Checked against: Yegua Creek Park, Somerville Lake (USACE Fort Worth District), https://www.swf-wc.usace.army.mil/somerville/maps/SO%20YEGUA%20CREEK%20PARK.pdf, read 2026-12-08. Roads kept as OpenStreetMap drew them are marked kept (credited to OpenStreetMap; r48-agree-2)."
 }

@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-232150",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Chippewa Loop campground map, 3/2022 (https://www.fs.usda.gov/sites/nfs/files/r09/chippewa/image/ChippewaLoop_NWB.jpg, read 2026-12-08)",
+ "note": "No road traced: agreement credit only (r48-agree-2, for the r48-search look). The Forest Service's map has the same three loops and connections as the drawn roads, every site on the side of the lane it gives."
+}
