@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "wave": "pm-ridb",
+ "by": "Claude (park maps, pm-ridb)",
+ "on": "2026-12-08",
+ "looks": {
+  "232593": {
+   "call": "usable",
+   "note": "The park map gave the east peninsula's lane topology (076 to 142) and the north lobe's two rings (034 to 048); every lane traced off the 2021 USGS 3DEP lidar intensity (2.8 points per m\u00b2), where each shows as a dark band, and checked over it on a 5 m grid after the rebuild (peninsula within about 3 m; north lobe within about 3 to 5 m). Sites to drawn roads: median 101 m to 20 m, 9 in 10 within 268 m to 41 m. Left out: the 100 to 105 teardrop and the 117 to 124 west lane (bands not plain enough). Minutes include building the overlay tool."
+  },
+  "232489": {
+   "call": "usable",
+   "note": "Was unsure because in the south half (011 to 024) the ring shows as two parallel bands and nothing said which is the lane. The park map answers it: the one-way lane runs between the outer row (011, 014, 015, 016, 018, 019, 021, 023, 024) and the inner block (012, 013, 017, 020, 022), and the drawn ring separates exactly those two sets of RIDB points over the photo."
+  },
+  "232730": {
+   "call": "hold",
+   "note": "The park map's network is schematic: shifted 10 to 30 m loop by loop, so it can't place the intricate lanes the relief shows to 3 m; it confirms the topology only."
+  },
+  "232615": {
+   "call": "hold",
+   "note": "The park map's A loop is a branched spine from 063 down to 077, but RIDB's 057 to 068 sit 50 to 120 m east of the traced lane in a pattern that matches neither the spine nor the faint ring the 2023 lidar shows; many points would need moving by number onto pads the lidar doesn't separate."
+  },
+  "10058090": {
+   "call": "hold",
+   "note": "Neither map is to scale against RIDB's points; the stacked 35/36/39 and 64/65 can't be told apart from them."
+  },
+  "231900": {
+   "call": "good",
+   "note": "001, 004, 005, 008, 009, 010 and 015 to 018 sat 30 to 60 m off the lane on open slope. The map numbers every spur in order along the lane, so each went to the end of its own spur (as OpenStreetMap draws them and the photo shows them); checked over the photo after the rebuild. Credits name the map and call the positions approximate. The map's site 19 is not in the listing."
+  },
+  "232830": {
+   "call": "hold",
+   "note": "The map shows loop 1's west lane past 016 to 025, but it is under full canopy on the photo, so it can't be traced; 017's place on the map is by the shore, which doesn't settle a pad."
+  },
+  "231907": {
+   "call": "hold",
+   "note": "The lanes are crisp on the photo; what is missing is a replace trace of six dense pull-through webs, a photo job for the review page's tracing tool. The park map adds nothing the photo doesn't show."
+  },
+  "232909": {
+   "call": "hold",
+   "note": "The sketch puts the group sites around a loop much larger than the map's 136 m frame, under trees; it can't place them to a pad."
+  },
+  "232637": {
+   "call": "hold",
+   "note": "066 to 075 are numbers spread over an open horse-camp lot on the map, with no pads to tie them to; the north lanes past 016 to 054 are still undrawn."
+  },
+  "232817": {
+   "call": "hold",
+   "note": "The photo shows a two-loop lane system 100 to 200 m north-west of RIDB's points, shaped like the sketch's, but with no spurs or pads on it (the area burned in 2020), so no site can be tied to a pad."
+  },
+  "10216501": {
+   "call": "hold",
+   "note": "Not a campground map."
+  }
+ }
+}

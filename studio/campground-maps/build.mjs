@@ -325,7 +325,7 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
   const roadCredit = replaced ? SRC.traced
     : [roadSource !== "none" && SRC[roadSource], traced.length && (roadSource === "none" ? SRC.traced : `campground roads CampHawk traced from ${over}`)].filter(Boolean).join(", and ");
   const credit = [
-    `Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0)${moved ? `; ${moved === 1 ? "one" : moved} moved by CampHawk to where aerial photos show ${moved === 1 ? "it" : "them"}` : ""}.`,
+    `Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0)${moved ? `; ${moved === 1 ? "one" : moved} ${trace?.sitesFrom ? `placed by CampHawk by number from ${trace.sitesFrom.replace(/[.\s]+$/, "")}, checked over ${over} (approximate)` : `moved by CampHawk to where aerial photos show ${moved === 1 ? "it" : "them"}`}` : ""}.`,
     roadCredit && `Roads: ${roadCredit}.`,
     poiSrc.length && `Restrooms and water: ${poiSrc.map((k) => SRC[k]).join(" and ")}.`,
     (waterParts.length || flowlines.length) && `Lakes and rivers: ${SRC[waterSource]}.`,

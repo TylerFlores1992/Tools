@@ -82,6 +82,15 @@ test("a trace may move sites: each by the listing's name, once, to a point near 
   assert.deepEqual(traceProblems({ ...ok(), sites: [{ name: "A09", at: [-120, 44.585] }] }, "ridb-274721", null), []);
 });
 
+test("sitesFrom names the agency map the moved sites' numbers came from, and only with sites", () => {
+  const sites = [{ name: "A09", at: [-122.38, 44.585] }];
+  assert.deepEqual(traceProblems({ ...ok(), sites, sitesFrom: "Forest Service, Print Facility Map, https://cdn.recreation.gov/x.pdf (read 2026-12-08)" }, "ridb-274721", bbox), []);
+  assert.match(traceProblems({ ...ok(), sitesFrom: "Forest Service map" }, "ridb-274721", bbox).join(), /needs sites/);
+  assert.match(traceProblems({ ...ok(), sites, sitesFrom: " " }, "ridb-274721", bbox).join(), /must name the map/);
+  assert.match(traceProblems({ ...ok(), sites, sitesFrom: 7 }, "ridb-274721", bbox).join(), /must name the map/);
+  assert.match(traceProblems({ ...ok(), sites, sitesFrom: "x".repeat(301) }, "ridb-274721", bbox).join(), /300 characters/);
+});
+
 test("the build moves a traced site and keeps where the listing had it; an unknown name stops the build", () => {
   const sites = [{ name: "A09", lat: 44.5, lon: -122.3 }, { name: "A10", lat: 44.6, lon: -122.4 }, { name: "A11", lat: 0, lon: 0 }];
   const moved = applySiteMoves(sites, [{ name: "A09", at: [-122.31, 44.51] }, { name: "A11", at: [-122.32, 44.52] }]);

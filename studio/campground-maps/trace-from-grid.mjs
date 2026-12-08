@@ -7,7 +7,8 @@
 // spec.json: { "roads": [ [[x, y], …] | { "c": [[x, y], …], "through": true, "name": "WY 70" } ],
 //              "points": [{ "type": "Restroom" | "Water", "at": [x, y] }],
 //              "sites": [{ "name": "A09", "at": [x, y] }],   (a site moved to where the photo shows it)
-//              "replace": false, "note": "what was left out and why" }
+//              "replace": false, "note": "what was left out and why",
+//              "sitesFrom": "the agency's campground map the site numbers came from (title, URL, date)" }
 // Traced over the lidar relief (aerial-grid.mjs with LIDAR=1)? Run this with LIDAR=1 too, so the
 // file credits it. Over the ground from the lidar point clouds (GROUND=intensity or relief)? Run it
 // with that GROUND too.
@@ -40,8 +41,22 @@ const out = {
   points: (t.points ?? []).map((p) => ({ type: p.type, at: deg(p.at) })),
   ...(t.sites?.length ? { sites: t.sites.map((m) => ({ name: m.name, at: deg(m.at) })) } : {}),
   ...(t.replace ? { replace: true } : {}),
+  ...(t.sitesFrom ? { sitesFrom: t.sitesFrom } : {}),
   note: t.note ?? "",
 };
+// APPEND=1 keeps the earlier trace whole and adds this spec to it: its roads, points and site moves
+// (a site moved again takes the new place), both photo credits and both notes. Without it the spec
+// replaces the earlier trace, as it always has.
+if (process.env.APPEND && before) {
+  out.roads = [...before.roads, ...out.roads];
+  out.points = [...before.points, ...out.points];
+  const moves = new Map([...(before.sites ?? []), ...(out.sites ?? [])].map((m) => [m.name, m]));
+  if (moves.size) out.sites = [...moves.values()];
+  out.photo = [...new Set([before.photo, out.photo].flatMap((p) => (p ?? "").split("; ")).filter((p) => p && p !== "none"))].join("; ") || "none";
+  out.note = [before.note, out.note].filter(Boolean).join(" ");
+  if (before.replace) out.replace = true;
+  if (before.sitesFrom && !out.sitesFrom) out.sitesFrom = before.sitesFrom;
+}
 const problems = traceProblems(out, out.map, map.bbox);
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
 const dest = join(TRACES, `${out.map}.json`);
