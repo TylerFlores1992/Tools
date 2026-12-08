@@ -398,7 +398,7 @@
   },
   "232673": {
    "call": "hold",
-   "note": "Fix-up 41 (2026-12-08): rebuilt and zoomed on a 5 m grid over the north group (003 to 030): full pine canopy, with only short pieces of lane between crowns, nothing that can be placed to 3 m from the photo. Never checked over the lidar point clouds; a candidate for that."
+   "note": "Fix-up 41 (2026-12-08): rebuilt and zoomed on a 5 m grid over the north group (003 to 030): full pine canopy, with only short pieces of lane between crowns. Over the 2016 lidar (1.66 ground points per m²) the intensity is noise and the relief shows the levelled pads and cut edges but no continuous lane, even zoomed on the south peninsula (084 to 137), so nothing can be placed to 3 m. Not traced."
   },
   "232608": {
    "call": "good",
