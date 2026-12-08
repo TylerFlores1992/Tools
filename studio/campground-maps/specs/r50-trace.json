@@ -6,10 +6,10 @@
  "about": "Round 50b: tracing candidates (owner approved \"keep going\", 2026-12-08; branch maps/r50-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r50-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r50-trace.json (not wired into first-look/index.ts).",
  "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them, and over the NAIP photo where it doesn't. A rough centreline read off 10 m grids was snapped every 4 m to the centre of the lane's band (dark paved band on the intensity, or a crowned bed between ditches on the relief) by a scratch helper, then each lane was checked over the layer at 4 to 6 px per m and any kink fixed by hand. The agency's campground map gave the layout only. Every trace was rebuilt (rebuild-aside.mjs) and checked again over the layer with aerial-grid.mjs.",
  "counts": {
-  "looked": 2,
+  "looked": 3,
   "usable": 1,
-  "hold": 1,
-  "notReached": 0
+  "hold": 2,
+  "notReached": 4
  },
  "sources": [
   {
@@ -35,6 +35,12 @@
    "url": "https://rockyweb.usgs.gov/",
    "read": "2026-12-08",
    "use": "ground intensity for Camp Sherman's lanes (public domain)"
+  },
+  {
+   "name": "U.S. Army Corps of Engineers (Fort Worth District), Cedron Creek park map",
+   "url": "https://www.swf-wc.usace.army.mil/whitney/maps/cedron26.pdf",
+   "read": "2026-12-08",
+   "use": "layout (the north lane east of 36 to the park road)"
   }
  ],
  "results": {
@@ -69,9 +75,30 @@
     "medianM": 10.2,
     "p90M": 34.3
    }
+  },
+  "232547": {
+   "name": "CEDRON CREEK",
+   "was": "hold",
+   "call": "hold",
+   "rebuilt": true,
+   "traced": "Add-only: 1 road, the north gravel lane from the loop by 36 and 37 east to the park road, read off the NAIP photo at a 5 m grid.",
+   "check": "Rebuilt and overlaid on the photo (5 m grid): on the gravel's centre within about 2 m; it meets the loop and the park road.",
+   "reason": "Improved, still held: the north lane the Corps of Engineers' map shows is now drawn. The spur south to 45 and the loop west to 50 aren't: on the photo they are bare dirt among bare dirt with no edge to 3 m, and there is no lidar here that shows them (r49-text tried). The middle loop's diagonal (about 8 m west of the drawn one, r49-text) is unchanged.",
+   "look": "Improved: the north gravel lane east of 36 to the park road traced off the photo (it shows plainly). Still held: the spur to 45 and the loop west to 50 (bare dirt, no edge to 3 m) and the middle loop's diagonal, about 8 m off, aren't fixed.",
+   "map": "https://www.swf-wc.usace.army.mil/whitney/maps/cedron26.pdf",
+   "mapRead": "2026-12-08",
+   "farFromRoads": {
+    "medianM": 18.5,
+    "p90M": 30.4
+   }
   }
  },
- "notReached": {},
+ "notReached": {
+  "251454": "Whispering Pines Horse Camp: checked over the 2013 lidar intensity and relief (OR_PoleCreek_2013, 3.4 ground points per m2). The loop shows plainly (as drawn), but the long spurs east and north-east to 1-5 don't show on either layer, so nothing was traced; still held (every site 30-60 m off the loop).",
+  "232321": "White Cloud: checked over the 2022 lidar intensity and relief (CA_SierraNevada_4_2022, 5.4 ground points per m2). The drawn lanes and loops agree with the dark bands; the Forest Service map's branch past 42-46 shows only as broken mottle and the pull-in spurs to 20-34 don't show as lanes, so nothing was traced; still held.",
+  "232781": "Hume Lake: looked over the photo (10 m grid). The dirt road east from 22 and 23 toward 26 and 28, and a dirt road from 65 north-east past 67, show plainly, but where they join the drawn lanes (between 20, 24 and 23, under pines) doesn't; tracing them would leave roads joined to nothing, so nothing was traced. Next: lidar (none fetched).",
+  "10377563": "South Umpqua Falls: no USGS point cloud covers it (ground.py); not traced. Next: Oregon DOGAMI's relief (LIDAR=1, but scale its feet to metres first; see oddities)."
+ },
  "oddities": [
   "The repo's LIDAR=1 relief for Oregon (DOGAMI) treats the DTM's elevations as metres; DOGAMI's mosaic answers in feet (Santiam Flats: mean 1575 at about 480 m), so the relief's contrast is about 3.3 times too strong and saturates. Scaling by 0.3048 gives a normal relief. Not fixed here (shared code; lidar.ts)."
  ]

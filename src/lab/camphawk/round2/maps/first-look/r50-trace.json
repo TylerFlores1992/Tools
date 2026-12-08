@@ -11,6 +11,10 @@
   "233198": {
    "call": "hold",
    "note": "Improved: the lane past 006-010, the north teardrop and the small south loop retraced from the 2011 lidar intensity (the old line ran 7-12 m east of the lane). Still held: 012-014 sit 40-60 m south of the small loop round 011, with no lane on the lidar; the Forest Service's schematic map puts them round a bigger south loop that doesn't show."
+  },
+  "232547": {
+   "call": "hold",
+   "note": "Improved: the north gravel lane east of 36 to the park road traced off the photo (it shows plainly). Still held: the spur to 45 and the loop west to 50 (bare dirt, no edge to 3 m) and the middle loop's diagonal, about 8 m off, aren't fixed."
   }
  }
 }

@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "map": "ridb-232547",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -97.4200195,
+     31.9671797
+    ],
+    [
+     -97.4198926,
+     31.9672067
+    ],
+    [
+     -97.4197339,
+     31.9672022
+    ],
+    [
+     -97.4195224,
+     31.9671797
+    ],
+    [
+     -97.4193108,
+     31.9671481
+    ],
+    [
+     -97.4191522,
+     31.9671346
+    ],
+    [
+     -97.4190358,
+     31.9671255
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Added the north gravel lane from the loop by 36 and 37 east to the park road, read off the NAIP photo at a 5 m grid (it shows plainly; within about 2 m). Left out: the spur south to 45 and the loop west to 50 (bare dirt among bare dirt, no edge to 3 m) and the middle loop between 47 and 57 (r49-text: dirt among oaks)."
+}
