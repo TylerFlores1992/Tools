@@ -1,0 +1,86 @@
+{
+ "version": 1,
+ "about": "Round 48a: hand tracing from lidar and photo (owner approved, 2026-12-08; branch maps/r48-trace). Maps whose lanes show plainly and careful tracing decides. Proposed calls only; the owner decides. Lanes were read off 5 m grids with a helper that follows the centre of the band in the lidar intensity (the band's skeleton between hand-picked areas, pieces dropped by hand where they were parking edges or pad spurs), then every lane checked over the picture after the rebuild.",
+ "on": "2026-12-08",
+ "by": "Claude (r48-trace)",
+ "maps": {
+  "usd-il-giant-city": {
+   "name": "Giant City State Park (family campground)",
+   "was": "approved (usable)",
+   "call": "improved",
+   "traced": "56 lanes over the 2025 lidar intensity (cached frame .cache/pointcloud/ridb-pm-giant-family; IL_22County_5_D25, QL1, 17 ground points per m2)",
+   "check": "Rebuilt and overlaid on the intensity: every traced lane on its band (median 0.2-0.5 m from the band centre, the worst vertices 2.5-4 m, at junctions); sites 001-085 each beside a lane.",
+   "note": "Every lane of the family campground is now drawn: the 001-010 loop, the web of pull-throughs 011-033, the 034-047 ladder, the 048-065 loop and the 068-085 loop. The campground road itself stays Census TIGER's, along the west edge of its band (4-9 m from the centre), as approved; the lanes are joined to it. Tent area (T-01 to T-14) and the other areas are outside the lidar frame and unchanged.",
+   "minutes": 70
+  },
+  "232703": {
+   "name": "SHILOH",
+   "was": "hold",
+   "call": "hold",
+   "traced": "4 lanes appended to the October trace (replace stays true) over the 2025 lidar intensity (AR_Western_3_B24, QL1, 5.75 ground points per m2; 195 MB from rockyweb in 30 minutes)",
+   "check": "Rebuilt and overlaid on the intensity on 5 m grids: each new lane on its band (median 0.2-0.5 m from the band centre).",
+   "note": "Much improved: the C row lane past C07 to C12, the shore road round the C loop (C09 to C13) and its south side, the lane from the C junction down the E block's north-west corner, and the E loop's south road past E05 and E06 are now drawn; sites more than 40 m from a road fell from 19 to 11 of 82. Still held: the E loop's north-east side (E07 to E12, 41-95 m from a road) can't be told from the edge of the wide mown strip by the shore in either the intensity or the relief, and D10-D14 sit 40-60 m west of the drawn D lane with no lane placeable there.",
+   "farOver40m": {
+    "before": 19,
+    "after": 11
+   },
+   "minutes": 35
+  },
+  "233814": {
+   "name": "NOTREBES BEND PARK",
+   "was": "hold",
+   "call": "hold",
+   "traced": "3 lanes over the 2024 lidar relief (AR_Eastern_7_D23, 8.6 ground points per m2, from the EPT bucket in 27 s)",
+   "check": "Rebuilt and overlaid on the relief on 5 m grids: the C loop's east lane and the C10 spur sit on the crowned band (within about 2 m); the top lane sits on a fainter band, within about 3 m.",
+   "note": "Improved: the C loop's top lane (by C16 and C15), its east lane past C13, C12 and C11, and the spur to C10 are now drawn from the 2024 relief, which shows them plainly at 5 m; sites more than 40 m from a road fell from 10 to 1 of 30. Still held: the lane's way south past C09 to C05 to the B-C road doesn't show, so C05-C09 sit 25-52 m from a road with no lane, and the Census road through the B loop runs 5-8 m west of the crowned band the relief shows.",
+   "farOver40m": {
+    "before": 10,
+    "after": 1
+   },
+   "minutes": 20
+  },
+  "232596": {
+   "name": "HAWE CREEK",
+   "was": "hold",
+   "call": "hold",
+   "traced": "6 roads, replace (OpenStreetMap's set drew the west point loop up to 15 m off), over the 2025 lidar relief (GA_HurricaneHelene_3_D25, 3.05 ground points per m2; 223 MB from rockyweb in 10 minutes)",
+   "check": "Rebuilt and overlaid on the relief on 5 m grids: each road on its graded bed, within about 3-4 m (the beds are 8-12 m wide between their ditches).",
+   "note": "The relief shows the road beds plainly where the 2025 intensity was mottle: the road in and to the west point, its two loops (round the upper island past 04 and 05, round the lower past 06 to 08), the middle point road, and the east point road, its loop past 28, 32 and 33 and its branch to 29 and 30 are now drawn; sites more than 40 m from a road fell from 7 to 2 of 32. Still held for 26 and 27 (55 and 83 m from a road; no bed shows to them). If the owner's look at the agency map finds 26 and 27 are walk-ins, this could be usable.",
+   "farOver40m": {
+    "before": 7,
+    "after": 2
+   },
+   "minutes": 30
+  },
+  "232749": {
+   "name": "WINFIELD",
+   "was": "hold",
+   "call": "hold",
+   "traced": "3 roads on the east point over the 2025 lidar relief (GA_HurricaneHelene_3_D25, 2.02 ground points per m2; 634 MB from rockyweb in 17 minutes)",
+   "check": "Rebuilt and overlaid on the relief: each road on its graded bed (beds 8-12 m wide), within about 3 m at 10 m grids.",
+   "note": "Started: the relief shows the road beds on both points plainly (the intensity was mottle), so the east point's campground road, its hairpin loop past 001-005 and the road north-east toward 008-033 are drawn. Not finished: the west point (051-080), the road between the points, the island ring by 037-040 and the lanes to the rest; 69 of 79 sites are still more than 40 m from a road. A further session over the same cached relief (5 m grids, about 60 minutes) can finish it.",
+   "farOver40m": {
+    "before": 79,
+    "after": 69
+   },
+   "minutes": 25
+  },
+  "232699": {
+   "name": "SANDY CREEK",
+   "was": "hold",
+   "call": "hold",
+   "traced": "4 lanes from the NAIP photo in the north part of the south area (the 2016-17 lidar, 1.35 ground points per m2 from the EPT bucket, is too sparse to add anything)",
+   "check": "Rebuilt and overlaid on the photo on 5 m grids: each lane on its grey band, within about 2-3 m.",
+   "note": "The north part of the south area is drawn: the teardrop loop past 33 and 31, the lane south along 34 toward 36, and the lane north to 35. Still held: the lane east of the loop toward 29 and 30 starts under trees, 36-67 are under canopy with no lane placeable (the lidar is under 1.5 points per m2), and the other areas weren't reopened.",
+   "minutes": 15
+  },
+  "231907": {
+   "name": "LUCERNE CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "traced": "nothing",
+   "note": "Not traced this round: the job is a replace of six dense, curving pull-through webs from the photo, and a session helper that reads the gravel lanes off the photo's colour gave broken, noisy centrelines (the pads and parking are the same grey as the lanes), so each lane would have to be read by hand at 5 m; it didn't fit after the lidar maps. Still best done with the review page's tracing tool, loop by loop.",
+   "minutes": 15
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "map": "ridb-233814",
+ "traced": "2026-12-08",
+ "by": "Claude (r48-trace)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -91.3084375,
+     33.9876881
+    ],
+    [
+     -91.3082719,
+     33.9876394
+    ],
+    [
+     -91.3081214,
+     33.9876232
+    ],
+    [
+     -91.307841,
+     33.9876439
+    ],
+    [
+     -91.3074892,
+     33.9876728
+    ],
+    [
+     -91.3072532,
+     33.9876394
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -91.3072532,
+     33.9876394
+    ],
+    [
+     -91.3072143,
+     33.9875583
+    ],
+    [
+     -91.307185,
+     33.9874771
+    ],
+    [
+     -91.3071558,
+     33.987396
+    ],
+    [
+     -91.3071071,
+     33.9873148
+    ],
+    [
+     -91.3070487,
+     33.9872337
+    ],
+    [
+     -91.3069999,
+     33.9871525
+    ],
+    [
+     -91.306961,
+     33.9870714
+    ],
+    [
+     -91.3069317,
+     33.9869902
+    ],
+    [
+     -91.3068928,
+     33.9869091
+    ],
+    [
+     -91.3068733,
+     33.9868685
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -91.3068733,
+     33.9868685
+    ],
+    [
+     -91.3068538,
+     33.9868604
+    ],
+    [
+     -91.3067369,
+     33.9868198
+    ],
+    [
+     -91.3066005,
+     33.9867829
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Traced over the 2024 lidar relief (AR_Eastern_7_D23, 8.6 ground points per m2) on 5 m grids: the crowned top lane from the Census road east past C16 and C15, the lane down the C loop's east side past C13, C12 and C11, and its spur to C10. Left out: the lane's continuation south toward C09 to C05 and the B-C road, which the relief doesn't show plainly, and the site spurs."
+}
