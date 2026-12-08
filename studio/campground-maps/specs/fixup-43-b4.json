@@ -1,0 +1,960 @@
+{
+ "version": 1,
+ "batch": 4,
+ "ridbExport": "2026-12-07",
+ "by": "Claude (fix-up 43, batch 4)",
+ "on": "2026-12-08",
+ "maps": [
+  {
+   "id": "119290",
+   "wave": 3,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "usable",
+   "note": "Rebuilt (sites and roads unchanged; 20 of 21 sites have a point). Never checked over lidar before. The 2024 point cloud is too sparse here (0.32 ground points per m²), but the 3DEP elevation relief (LIDAR=1, zoomed on a 5 m grid) shows the loop as a plain graded band with its cut bank: the drawn loop follows it all the way round, within about 3 m on the north and west sides and about 5 m outside it on the east side, and the highway band matches. Every placed site is within 40 m of a drawn road. Sites can't be checked against pads under the firs. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "232018",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity is mottled under the firs and shows no lane;",
+   "traced": false
+  },
+  {
+   "id": "232051",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity is mottled under the firs (1.9 ground points per square meter) and shows only the highway, and in the relief the two drawn lanes (past 061 to 070 and past 077 to 081) show only as faint smooth strips in the noise, close to the drawn roads but not plain enough to check to 3 m;",
+   "traced": false
+  },
+  {
+   "id": "232072",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Under closed canopy inside the drawn loop, neither the photo nor the noisy ground relief shows a pad at the pin or at the Forest Service's point 28 m west-southwest.",
+   "traced": false
+  },
+  {
+   "id": "232074",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Traced the lane that runs south through the middle past 002 and 014, which the lidar intensity shows as a continuous band and the photo shows paved where the canopy opens.",
+   "traced": false
+  },
+  {
+   "id": "232096",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar survey is sparse (0.96 ground points per square meter), but the intensity shows the loop's east side and its south end past 007 and 009 as a smooth band within a few meters of the drawn road.",
+   "traced": false
+  },
+  {
+   "id": "232113",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity is mottled under the firs (1.9 ground points per square meter) and shows no lane.",
+   "traced": false
+  },
+  {
+   "id": "232118",
+   "wave": 6,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Only the highway is drawn.",
+   "traced": false
+  },
+  {
+   "id": "232120",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Only the highway is drawn.",
+   "traced": false
+  },
+  {
+   "id": "232315",
+   "wave": 6,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity is mottled under the forest and shows only the highway and the gravel bar by the creek;",
+   "traced": false
+  },
+  {
+   "id": "232373",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 558 m east, is under canopy beside an undrawn lane that forks off the river road, and the ground relief shows no plain group pad there;",
+   "traced": false
+  },
+  {
+   "id": "232374",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 957 m east-southeast, is under closed canopy beside a shadowed band that may be a lane, with no clearing or pad in the photo and a featureless lidar relief, and the pin still shows no camp.",
+   "traced": false
+  },
+  {
+   "id": "232375",
+   "wave": 12,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): A sparse, mottled survey (1.11 ground points per m²).",
+   "traced": false
+  },
+  {
+   "id": "232377",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 3.1 km west, is under closed canopy beside a river bar with no clearing or pad, and the pin still shows nothing of the group camp.",
+   "traced": false
+  },
+  {
+   "id": "232407",
+   "wave": 31,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity shows the group site's lane plainly under the firs, running south from the campground road to a small turnaround loop;",
+   "traced": false
+  },
+  {
+   "id": "232465",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The 2008 survey has only 0.4 ground points per m² under the old-growth firs: the relief shows the highway and the river terraces but none of the campground's lanes, and the intensity is noise, so Loops A to H can't be checked.",
+   "traced": false
+  },
+  {
+   "id": "232509",
+   "wave": 12,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The 2008 lidar survey is sparse (0.48 ground points per m²) and full of gaps: the main road shows as a dark line in the southeast where drawn, and a lighter strip near the lane by GRP 1, but the lanes to Group Sites 1 and 2 can't be followed to 3 m.",
+   "traced": false
+  },
+  {
+   "id": "232510",
+   "wave": 9,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt: Paradise Road (the through road at the south edge) is no longer drawn from the source; the loop and sites are unchanged. The October look stands: the 2009 lidar is too sparse (0.43 ground points per m²) to check the loop. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "232799",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "hold",
+   "note": "Rebuilt (unchanged). Never checked over lidar before. The new 2026 point cloud (OR_Western D23, 2.96 ground points per m²) shows the real lanes as smooth grey bands under the firs, and the drawn Census loop doesn't follow them: the west lane runs 5 to 10 m off it, and the south lane curves past 006 about 10 m south of the drawn loop. The lanes break up toward 008 to 012, so a replace can't be placed whole. Held: drawn roads off the visible lanes. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "232800",
+   "wave": 10,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Under full canopy: the lanes drawn north of the road can't be seen through the firs, and the sites along them show no pads;",
+   "traced": false
+  },
+  {
+   "id": "232852",
+   "wave": 9,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar layers are mottled under the firs (2.41 ground points per square meter): in the south the intensity shows a faint band for the east road 3 to 6 m east of the drawn one past 016 to 020, and a band for the west road near 004 that sits up to 20 m east of the drawn bend, but north of 011 and around 005 to 009 nothing shows plainly enough to place either road.",
+   "traced": false
+  },
+  {
+   "id": "232855",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar relief shows smooth lane-like bands that don't follow the drawn loop: one runs down the middle of the loop past 017 and one heads west past 011, and the intensity hints at the middle one too, but the layers are mottled under the firs (3.86 ground points per square meter) and disagree by up to 9 m, so neither can be placed to 3 m and the drawn loop can't be confirmed.",
+   "traced": false
+  },
+  {
+   "id": "232857",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The 2016 survey is sparse (1.7 ground points per square meter): the intensity shows only the lane in from the northwest as a faint band where it is drawn, and the relief shows river terraces rather than lanes, so the drawn loop and the row of sites south of it (013 to 021, with 017 and 018 just over 40 m from a road) can't be checked.",
+   "traced": false
+  },
+  {
+   "id": "232860",
+   "wave": 6,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity is mottled under the firs and shows only the access road and the lot by the lake;",
+   "traced": false
+  },
+  {
+   "id": "232862",
+   "wave": 5,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Full canopy: neither the drawn loops nor Sites 001 to 042 can be checked against anything on the photo, and interior sites such as 004, 006, 011 to 016 and 029 sit 20 to 40 m from any drawn road.",
+   "traced": false
+  },
+  {
+   "id": "232864",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Under canopy, and half the sites sit 43 to 97 m from any drawn road: 004 to 017 east and south of the loop and group site A to the west.",
+   "traced": false
+  },
+  {
+   "id": "232892",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): One big ring road is drawn round the campground;",
+   "traced": false
+  },
+  {
+   "id": "232895",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The 2016 survey is sparse (1.6 ground points per square meter): the intensity is mottled under the firs and the relief shows only the creek and the highway, so the drawn Forest Service loop can't be checked anywhere, and the lane to Group 1 shows only as a faint gap in the trees.",
+   "traced": false
+  },
+  {
+   "id": "232897",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point (\"North Fork GCG\", shared with the Bear group camp's listing), 185 m south-southwest of the pin, is on a small knoll beside a graded lane the ground relief shows under the canopy, with no pad or loop;",
+   "traced": false
+  },
+  {
+   "id": "232898",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 304 m south, is under closed canopy, and the ground relief shows only rough forest floor there between a graded lane and a creek, no group pad;",
+   "traced": false
+  },
+  {
+   "id": "233114",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 100 m east of the pin on the drawn road along the river, shows only a small pale fleck and a patch of bare ground 30 m west of it among trees, nothing plainly a group pad;",
+   "traced": false
+  },
+  {
+   "id": "233143",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point (\"Cottonwood Guard Station\"), 140 m southeast of the pin on the bench beside the drawn spur, shows a level bench in the relief but no roof;",
+   "traced": false
+  },
+  {
+   "id": "233682",
+   "wave": 29,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar layers show the area's real lanes east of the pin: a loop at 40 to 90 m east and a road along x 85 to 90 m that the intensity shows as plain bands, while the drawn Census roads cut diagonally across the forest past the pin where the relief shows only a ditch or embankment, not a lane.",
+   "traced": false
+  },
+  {
+   "id": "233740",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Both the pin and the Forest Service's point 15 m west sit in the same flat clearing the lidar shows at the end of the drawn spur, but no roof or building-shaped gap is plain at either (a smooth patch just east of the pin might be one).",
+   "traced": false
+  },
+  {
+   "id": "233743",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar shows a clearing running south from Rd 2510 that holds both the Forest Service's point and, at its edge, the pin 17 m south, but no roof or building-shaped gap is plain in it, so the cabin can't be placed.",
+   "traced": false
+  },
+  {
+   "id": "233861",
+   "wave": 8,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The 2014-15 survey is too sparse here (0.5 ground points per square meter): the intensity is speckle with large gaps, and the light bands it shows (gravel by the road west of 019, around 003 and 001) are too broken to place the drawn lanes or the small loop by 021 to 024 to 3 m.",
+   "traced": false
+  },
+  {
+   "id": "233865",
+   "wave": 7,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity and relief show the main road plainly where it is drawn, but the north lane past 003 to 010 shows only as faint smooth strips among old river terraces in the relief, not clearly enough to check it to 3 m.",
+   "traced": false
+  },
+  {
+   "id": "233891",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The west loop is drawn and 009 to 011, 015 and 017 to 022 sit near it.",
+   "traced": false
+  },
+  {
+   "id": "233938",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity shows the highway north of the pin as a plain paved band with the drawn road on it, but around the pin and along the drawn spur both layers show only an even, lightly mottled forest floor, with no lane, pad or clearing that marks the group site, and the photo shows only canopy.",
+   "traced": false
+  },
+  {
+   "id": "233949",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar layers show the north loop by 002 and 012, the highway, and a pale strip along the shore, but the two clearings toward 005, 006 and 009 are wet hollows in the relief and no lane shows through the cedars to 003 to 011 (34 to 97 m from any drawn road);",
+   "traced": false
+  },
+  {
+   "id": "233985",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point 100 m south-southeast falls on the traced loop lane among small ordinary pads, and the pin is under conifers inside the loop;",
+   "traced": false
+  },
+  {
+   "id": "233986",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 583 m west, lands on the highway at a spur junction, where the ground relief shows no group pad, and the pin by the river loop still shows none.",
+   "traced": false
+  },
+  {
+   "id": "233988",
+   "wave": 32,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The pin is in unbroken forest and the Forest Service's point 68 m north is on the river's open gravel bar;",
+   "traced": false
+  },
+  {
+   "id": "233997",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 701 m southwest, is under conifers on a lakeside bench where the ground relief shows undrawn lanes nearby but no plain group pad, and the pin still shows no site.",
+   "traced": false
+  },
+  {
+   "id": "233998",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar shows the highway and its pull-off as plain bands with the drawn roads on them, and the relief a faint graded lane along the drawn road west of the pin;",
+   "traced": false
+  },
+  {
+   "id": "234018",
+   "wave": 9,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity shows the west lane past 011 to 016 and the east lane past 001 to 003 as faint bands, and the drawn roads sit on them within about 3 m except the west lane's north end by 017 (about 5 m off).",
+   "traced": false
+  },
+  {
+   "id": "234020",
+   "wave": 11,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "234086",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar (3.49 ground points per square meter) shows the loop's west and south sides as smooth graded bands within a few meters of the drawn line, and the east side (by 014 and 015) as a band 8 to 10 m east of it, but the north side between 029 and 012, and the north-west and north-east corners, show no band in either layer, only mottled forest floor, and the band past 001 to 006 is the creek.",
+   "traced": false
+  },
+  {
+   "id": "234091",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Under tall firs, neither the pin nor the Forest Service's point 95 m east shows a roof in the photo, and the lidar relief here carries no ground detail.",
+   "traced": false
+  },
+  {
+   "id": "234092",
+   "wave": 26,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Under lodgepole pines, the ground relief shows no building-shaped gap or pad at the pin or at the Forest Service's point 49 m north-northeast by the forest road.",
+   "traced": false
+  },
+  {
+   "id": "234126",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity shows N Fork Teanaway Road as a plain asphalt band, and the Census line ran up to 22 m east of it past the guard station, so the road is redrawn on the band from the bend by the river to the frame's south edge.",
+   "traced": false
+  },
+  {
+   "id": "234310",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Neither the pin on the drawn lakeshore road nor the Forest Service's point 12 m south (trees and grass by the shore) shows a group pad in the photo or the ground relief;",
+   "traced": false
+  },
+  {
+   "id": "234498",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 130 m northwest, is on the highway at the spur's turnoff, which is the entrance, not the group site;",
+   "traced": false
+  },
+  {
+   "id": "234501",
+   "wave": 5,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Neither lidar layer helps here: the survey is sparse (1.6 ground points per square meter), the intensity is mottled with no band even under the drawn Middle Fork Road, and the relief is triangle noise with only the two drawn loops faintly smooth.",
+   "traced": false
+  },
+  {
+   "id": "234503",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point 73 m south lies near the end of the drawn southern road on smooth floodplain, and the pin on the same floodplain to the north;",
+   "traced": false
+  },
+  {
+   "id": "234632",
+   "wave": 29,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point (\"Swan Lake\" group campground), 140 m south of the pin by the lakeshore, is under trees with no pad or shelter;",
+   "traced": false
+  },
+  {
+   "id": "234705",
+   "wave": 30,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar (4.56 ground points per square meter) shows the pin on forest floor beside a ditched lane that carries on south-east from the end of the drawn road, 15 to 20 m east of the pin, toward the river;",
+   "traced": false
+  },
+  {
+   "id": "234784",
+   "wave": 28,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar relief shows the campground lane as a smooth band from Icicle Road down the west side of the loop, and the drawn lane follows it within a few meters;",
+   "traced": false
+  },
+  {
+   "id": "246852",
+   "wave": 4,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged from the lidar pass: the sparse survey under the dense canopy shows only the highway, so the drawn loops and the sites 15 to 30 m off them (10 to 12, 14, 15, 17) can't be checked.",
+   "traced": false
+  },
+  {
+   "id": "251365",
+   "wave": 4,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Only the loop by 013 to 022 is drawn.",
+   "traced": false
+  },
+  {
+   "id": "251884",
+   "wave": 12,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity shows the forest road past 03 to 06 as a faint band where drawn, and faint lanes round the loop by 09 to 12 that sit 5 to 15 m inside and outside the drawn outline (its west side runs west of 12, the lane east of it);",
+   "traced": false
+  },
+  {
+   "id": "269838",
+   "wave": 26,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Both the pin, on the highway pull-out where cars park (the trailhead), and the Forest Service's point 24 m northeast in the forest beside it mark the trailhead, not the lookout up the ridge;",
+   "traced": false
+  },
+  {
+   "id": "275029",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged: the loop at the south end follows the visible gravel, with 1 to 8 around it.",
+   "traced": false
+  },
+  {
+   "id": "275085",
+   "wave": 10,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Not traced.",
+   "traced": false
+  },
+  {
+   "id": "275092",
+   "wave": 9,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged: only the road to the boat ramp is drawn.",
+   "traced": false
+  },
+  {
+   "id": "10004932",
+   "wave": 13,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar layers are too coarse here (1.62 ground points per m², steep rocky ground): the highway shows, but neither the intensity nor the relief shows the campground lanes, so the drawn lanes past 1 to 7 and to 8 can't be checked.",
+   "traced": false
+  },
+  {
+   "id": "10132085",
+   "wave": 27,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Neither the pin at the end of the drawn road nor the Forest Service's point 20 m east-northeast shows a lookout building in the photo, and the lidar relief shows no plain summit pad.",
+   "traced": false
+  },
+  {
+   "id": "10406480",
+   "wave": 13,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "232430",
+   "wave": 2,
+   "by": "owner",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Only some lanes are drawn.",
+   "traced": false
+  },
+  {
+   "id": "232547",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Not traced: a replace needs every road, and the east loop's arc past 22 to 28 and its south side past 19 to 21 run under full canopy where the photo can't place the lane, so a replace would leave those sites without a road.",
+   "traced": false
+  },
+  {
+   "id": "232651",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged: zoomed on a 5 m grid, sites 01 to 16 sit under full oak canopy between the two drawn roads, with only scattered clearings and no lane that can be placed;",
+   "traced": false
+  },
+  {
+   "id": "232676",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "232685",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The drawn roads are coarse straight lines off the real lanes.",
+   "traced": false
+  },
+  {
+   "id": "232698",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Still held: half the sites (50 of 99) are more than 40 m from a drawn road, and OpenStreetMap's lines cut through the pines away from the lanes.",
+   "traced": false
+  },
+  {
+   "id": "232709",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Traced the lane north to the lot by 31 to 34 and on toward 29 and 30, the lanes to the group site 41-43 and the double site 39-40, the loop round 009 to 012 and the lane toward 013, 016 and 017;",
+   "traced": false
+  },
+  {
+   "id": "233200",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The survey is sparse (about 1.2 ground points per m²).",
+   "traced": false
+  },
+  {
+   "id": "233579",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged: the paved A ring, B ring, C loop and access road show plainly, but the drawn roads include a straight line cutting through the A loop, and the sites inside the A ring (A19 to A34), inside the B ring (B18 to B28), along the B finger (B01 to B12) and west of the C loop (C01 to C06) sit on sand tracks that, zoomed on a 10 m grid, can't be told from the open sand round the pads.",
+   "traced": false
+  },
+  {
+   "id": "233790",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Still held: 10 of 30 sites are more than 40 m from a drawn road.",
+   "traced": false
+  },
+  {
+   "id": "233828",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt: OpenStreetMap now has Malden Lake Road at the frame's edge, so one road is drawn, but 37 of 38 sites are still more than 40 m from it; the October look over the photo and lidar (the middle lane shows, the H sites have no lanes) stands. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "234362",
+   "wave": 15,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged from the lidar pass: under the pines the Dogwood and Loblolly loops past 015 to 040 and 041 to 052 read the same as the litter in the intensity and can't be checked, and 053 to 056 and C Group by the old sawmill have no lane on the layers or the photo, which shows a grass field there.",
+   "traced": false
+  },
+  {
+   "id": "234628",
+   "wave": 0,
+   "by": "owner",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Its lanes cannot be seen on the photo.",
+   "traced": false
+  },
+  {
+   "id": "234643",
+   "wave": 17,
+   "by": "delegated",
+   "was": "usable (held by the final check)",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The road in and the parking lot follow the visible pavement.",
+   "traced": false
+  },
+  {
+   "id": "234703",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar relief shows a gravel loop round 024 and faint lanes north of it toward 020 to 022, and the intensity shows the park road continuing south from the lot, but nothing plainly joins the campground lanes to the drawn road (the lines between are ditches and old tracks), so they would float and aren't traced.",
+   "traced": false
+  },
+  {
+   "id": "10130532",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The two loops follow the visible lanes and 08 to 10 and 15 to 20 sit beside them, but the east shore past 01 to 07 and the south point by 11 to 14 are open dirt flats with no defined lane;",
+   "traced": false
+  },
+  {
+   "id": "233444",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "233464",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged: the drawn lines on the west point are mostly area outlines that cut across the trees and the beach.",
+   "traced": false
+  },
+  {
+   "id": "233500",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "233581",
+   "wave": 15,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Traced the visible lanes the map lacked: in loop A the road north-west to A28 to A35 and its branches, the lane west to A27, the spur north past A12 and A13, the lane past A14 to A15, the lane east past A16 and A17 and the lane to the boat-ramp lot;",
+   "traced": false
+  },
+  {
+   "id": "233584",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Traced from the photo the paved lane from the boat-ramp road north past the lot and west along the shore past L01 to L11, its spurs to L07, L08 and the open ground by L03 to L06, and loop M's teardrop with its spurs to M02 and M04;",
+   "traced": false
+  },
+  {
+   "id": "10035048",
+   "wave": 16,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged: the Census lines run 5 to 8 m off the visible roads (the park road's diagonal sits south of its crowned pavement on the photo and the lidar relief), and the lanes the sites sit on show only as pale pieces under the trees: past 03 to 05 and south past 07 toward 09 in the east woods, and past 20, 22 and 24 to 27 in the north.",
+   "traced": false
+  },
+  {
+   "id": "10041495",
+   "wave": 18,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "10052638",
+   "wave": 17,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "233644",
+   "wave": 24,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lane through the south loop past 42 to 50 is traced on the photo, but OpenStreetMap's outer loop round the south area runs through the trees on both sides, where the photo shows no lane, and its west side cuts across the woods from the 29 to 40 area to 42.",
+   "traced": false
+  },
+  {
+   "id": "234681",
+   "wave": 39,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The Forest Service's point, 210 m west of the pin across an old meadow, is under closed hardwoods, and the ground relief there shows a steep-sided gully, no building gap or pad;",
+   "traced": false
+  },
+  {
+   "id": "251575",
+   "wave": 24,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "251963",
+   "wave": 24,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): A boat-to-shore campground on a mown point: the gravel lane south from the parking past 17 and 13 is traced from the photo, but 22 of 50 sites at the north end sit 40 to 125 m from it across open lawn with no vehicle lane.",
+   "traced": false
+  },
+  {
+   "id": "272174",
+   "wave": 24,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): 001 to 022 and 044 line the drawn lanes by the river.",
+   "traced": false
+  },
+  {
+   "id": "10122722",
+   "wave": 24,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "234167",
+   "wave": 20,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar layers show the cabins on their roofs and link them with narrow branching lines, 2 to 3 m wide, which read as footpaths, not vehicle lanes;",
+   "traced": false
+  },
+  {
+   "id": "251568",
+   "wave": 21,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "usable",
+   "note": "Rebuilt (unchanged). No USGS point cloud covers it, but the 3DEP elevation relief (LIDAR=1) shows the west loop, the road along the shore row and the east road as smooth bands where they are drawn, within a few metres (the relief is soft at 5 m zoom). All 26 sites are within 40 m of a drawn road (median 14 m); interior sites 03, 04, 10, 13, 15 and 17 sit 20 to 30 m in from the loop and can't be checked against pads. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "251939",
+   "wave": 20,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt (unchanged). No USGS point cloud covers it; the 3DEP elevation relief (LIDAR=1) shows the highway where drawn, but the ground is hummocky esker and creek beds, and no band follows the campground lanes or the loop by 22 and 26 plainly enough to check them. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "255121",
+   "wave": 20,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "usable",
+   "note": "Rebuilt (unchanged). No USGS point cloud covers it, but the 3DEP elevation relief (LIDAR=1) shows the north loop, the long middle loop, the east road and the south loop as smooth bands following the drawn lines within a few metres. All 37 sites are within 40 m of a drawn road; the shore row 023 to 035 sits 20 to 40 m west of the middle loop with no spur showing, and pads can't be checked under the canopy. Nothing traced.",
+   "traced": false
+  },
+  {
+   "id": "232179",
+   "wave": 24,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): Unchanged.",
+   "traced": false
+  },
+  {
+   "id": "239417",
+   "wave": 24,
+   "by": "delegated",
+   "was": "hold",
+   "call": "hold",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar relief shows the loop past 13 to 19 and the lanes to 1 to 9 as crowned strips that OpenStreetMap's lines follow, but no lane runs east to 21 to 28: the only feature there is a narrow raised grade with a ditch running north-west to south-east past 25 to 28, which reads as an old railroad or logging grade, not a campground lane.",
+   "traced": false
+  },
+  {
+   "id": "233476",
+   "wave": 24,
+   "by": "delegated",
+   "was": "unsure",
+   "call": "unsure",
+   "note": "Rebuilt with the 2026-12-07 export: sites and roads unchanged. Already looked at over the photo and, under canopy, the lidar in the October fix-after campaign; no new public source, so that look stands (not re-traced): The lidar intensity is mottled under the trees (2016 survey, 1.9 ground points per square meter) with no lane band, and the relief shows only a faint edge along the east side of the drawn loop by 03 to 07 and the levelled square by 05, so neither the loop's west side past 19 to 22 nor any spur to 08 to 11 can be checked against a plain band.",
+   "traced": false
+  }
+ ],
+ "skipped": [
+  {
+   "id": "232043",
+   "why": "The 2026-12-07 RIDB export lists no bookable overnight campsites for Excelsior Group Camp, so it can't be rebuilt; the old map file is left as it was."
+  }
+ ]
+}
