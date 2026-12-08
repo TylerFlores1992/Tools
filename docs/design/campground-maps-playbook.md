@@ -94,11 +94,13 @@ the design doc's "Wave 1".
 - **Federal GIS** (Park Service, Forest Service, USGS, Census TIGER) and **USDA NAIP photos** are
   public domain. Tracing from NAIP is our own work.
 - **Never trace from Google, Esri or Bing imagery.** Their terms forbid it.
-- **California State Parks' campsite data stays out of this public repository and every deploy
-  until they approve** (`public/lab-local/` is git-ignored). After approval, follow their terms
-  exactly (§6.1).
-- **RC's map pictures and their pixel positions are never used for a map.** They are a private
-  yardstick only (§6.3): never committed, never published.
+- **State and federal agencies' data and maps may be used (owner, in chat, 2026-12-08):** "The
+  state and federal sites are public and tax payer funded. I have verbal approval from each. Let's
+  build anything we can't build on our own using the state or federal sites." This replaces the
+  local-only rule for California State Parks' data and the ban on booking sites' map pictures.
+  Credit each source by name, record its URL and date in the design doc, and label positions read
+  off a map picture approximate until checked over the photo. Public data first; a state's or
+  agency's own data where public data can't do it.
 - **`campsite-finder` (camphawk.app) is not changed from this repository.** Bringing maps into
   CampHawk is its own step (§9), gated on the owner.
 

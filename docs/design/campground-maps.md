@@ -107,6 +107,20 @@ GoingToCamp, ReserveAmerica, TNSC and the other UseDirect states are untested. E
 same check: does the API carry per-site coordinates, what do the terms say, and is there
 open GIS? About an hour per provider.
 
+## State and federal sources allowed (owner, 2026-12-08)
+The owner, in chat, 2026-12-08: *"The state and federal sites are public and tax payer funded. I
+have verbal approval from each. Let's build anything we can't build on our own using the state or
+federal sites."*
+- **What it allows:** California State Parks' campsite layer (`CampsiteSpur`), the other states'
+  GIS layers, the state booking sites' campground map pictures and their unit positions, and
+  federal agencies' published campground maps.
+- **What it is:** the owner's report of verbal approvals. No written terms are on file (checked
+  2026-12-08: no state's reply in the owner's Gmail or Yahoo; California's Public Records Act
+  answer of 2026-10-16 only set a ~60-day date). If a state later asks for different terms, its
+  maps come down.
+- **How:** credit each source by name on the map; record each source's URL and date here;
+  positions read off a map picture are labelled approximate until checked over the photo.
+
 ## ReserveCalifornia: the State Parks campsite layer (2026-10-07, afternoon)
 
 ### What it is

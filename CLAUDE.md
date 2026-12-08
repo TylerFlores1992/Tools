@@ -87,8 +87,8 @@ detail lives. `scripts/docs.test.mts` fails above 120 lines. Detail → a skill;
   roads from the source the sites fit (`roads.mjs`), plus what a person traced from the photo
   (`studio/campground-maps/traces/`, downloaded from the review page's tracing tool);
   plan, research and the 50-campground Rec.gov sample in `docs/design/campground-maps.md`; its
-  review queue (admin mock) is `/private/camphawk/golden-hour/admin/site-maps` (`round2/admin/`). **State Parks' campsite
-  data is local-only (`public/lab-local/`, git-ignored) until they approve: never commit it**
+  review queue (admin mock) is `/private/camphawk/golden-hour/admin/site-maps` (`round2/admin/`). **State parks' and agencies'
+  own data and maps may be used (owner: verbal approval from each, 2026-12-08; credit each source; design doc)**
 - `public/media/hero/<hash>/` hero art (AVIF/WebP cuts), cached immutable (`src/lib/hero-media.ts`)
 
 ## End of every session

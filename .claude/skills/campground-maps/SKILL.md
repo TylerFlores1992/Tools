@@ -27,9 +27,9 @@ Then, for context: `docs/NEXT-SESSION.md` ("Campground site maps"), `docs/design
 - **A wrong map is worse than no map.** Unsure → "We haven't drawn a map of X yet".
 - **Measured vs estimated, always said.** Shares come with a 95% interval (`wilson()`).
   Thresholds are fixed before results; a later change is said out loud.
-- **Never commit State Parks' campsite data** (`public/lab-local/`, git-ignored) until they approve.
-- **RC's own map pictures and positions are a private yardstick only**: never committed, drawn
-  from or published.
+- **State and federal agencies' own data and maps may be used** (the owner, 2026-12-08: verbal
+  approval from each). Credit every source by name; record each one's URL and date; positions
+  read off a booking site's map picture are approximate until checked over the photo, and say so.
 - **No recreation.gov `/api` scraping.** RIDB (CC BY 4.0) only. **OSM is ODbL**: credit it; a road
   name from OSM is OSM data. **Never trace from Google, Esri or Bing**; NAIP is public domain.
 - **Trace only what the photo shows**, and say what was left out in the trace's `note`. Check every
