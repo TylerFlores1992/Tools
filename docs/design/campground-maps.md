@@ -1507,3 +1507,49 @@ Results, sources (URL, date read) and every area tried: `studio/campground-maps/
 - **Illinois:** Shabbona Lake and World Shooting Complex usable on a zoomed look; Sam Dale Lake still
   unsure. **Giant City:** 2025 lidar fetched for the family campground (17 points/m², lanes crisp,
   cached); not traced (a dense web, best with the review page's tool); the DNR's map has no campground plan.
+
+## Agency websites for the hidden maps with no linked park map: r48-search (2026-12-08, owner approved)
+Pool: the 583 hidden RIDB maps with no park map linked in RIDB (`specs/pm-ridb.json`). Results per id, every
+page tried with its answer, and the maps worked: `studio/campground-maps/specs/r48-search.json`; first looks in
+`src/lab/camphawk/round2/maps/first-look/r48-search.json` (not yet wired into `first-look/index.ts`).
+- **How it searched (no search engines):** Forest Service pages matched by name in each forest's own sitemap
+  (`https://www.fs.usda.gov/<region>/<forest>/sitemap.xml`, 83 forests, read 2026-12-08); Park Service pages from each
+  park's campgrounds, camping and maps pages and the campground's own page; the Corps' Fort Worth District lake map
+  pages (`https://www.swf-wc.usace.army.mil/<lake>/Information/Maps.shtml`); Reclamation and Fish and Wildlife Service
+  pages by hand. One request at a time, a fixed 2.5 s between requests to a host.
+- **Blocked:** `usace.army.mil` and its district sites and `blm.gov` answered 403 on the first request (2026-12-08), so
+  those hosts were stopped: most of the pool's 83 Corps and 21 BLM maps could not be searched.
+- **Found: 29 of 583 (5%, 95% interval 3.5 to 7.1%)**, 28 of the 333 family campgrounds (8%), 1 of 76 group sites,
+  none of the 174 cabins and lookouts (their pages show photos, not plans). By agency: Corps 14 of 83 (all 14 of the
+  Fort Worth District lakes' campgrounds; the other 68 unsearchable), Forest Service 9 of 423 (a page was found for 378;
+  most new-style forest pages carry photos and a forest-wide map link, rarely a campground plan), Park Service 6 of 47,
+  Reclamation 0 of 4 (lake-wide maps only), Fish and Wildlife Service 0 of 4, BLM 0 of 21 (blocked). Of the 29, 6 are
+  not workable as they stand (two split listings, a dispersed listing, two with walk-ins by footpath, one with its
+  points on the wrong ground) and 2 are old Forest Service PDFs not opened.
+- **Worked (15 looked at, best candidates first; about 10 minutes a look, Yegua Creek 45): 5 proposed usable, 9 still
+  held, 1 unsure (33%).** Every call is proposed; the owner decides.
+  - **Usable unchanged, the agency map agreeing with the drawn map (agency-map rule, positions approximate):**
+    North Park (10130532; USACE `https://www.swf-wc.usace.army.mil/canyon/maps/CN_NORTH_PARK.pdf`: all 19 numbers fit
+    RIDB's points, median 2.4 m; the shore sites have no lane on either), Porcupine Flat (10083831; NPS
+    `https://www.nps.gov/yose/planyourvisit/images/yose_porcupine-map-2023.jpg`), Plowman Creek (232676; USACE
+    `https://www.swf-wc.usace.army.mil/whitney/maps/plowman26.pdf`: the equestrian stalls in the same two rows and order;
+    P44 isn't on the Corps' map) and Chippewa Loop (232150; Forest Service
+    `https://www.fs.usda.gov/sites/nfs/files/r09/chippewa/image/ChippewaLoop_NWB.jpg`: every site on the same side of
+    the same loop). All read 2026-12-08.
+  - **Yegua Creek (232752): usable after a replace trace.** The west ring and the park road traced off the photo with the
+    Corps' map (`https://www.swf-wc.usace.army.mil/somerville/maps/SO%20YEGUA%20CREEK%20PARK.pdf`, near to scale:
+    70 of 77 numbers within 12 m) laid over it; the canopy middle loop agrees with the Corps' map. Checked after the
+    rebuild by measuring the pavement's centre at 20 points (within about 2 to 3 m).
+  - **Still held:** Tamarack Flat (4 to 6 contradict the Park Service's map), Tuolumne Meadows (about twenty lanes on the
+    Park Service's map aren't drawn), Clear Springs (E01 to E09 30 to 60 m off the Corps' map), Doe Point (01, 02, 04,
+    05 inside the drawn loop, outside it on the Forest Service's map), Cedron Creek (east loop agrees; the north-west
+    loops need a replace trace off the photo), Red Bridge (the Forest Service's to-scale map shows the loops along the
+    shore; needs control points read by hand), Big Rock (the diagram confirms a lane east to 21 to 28 but can't place
+    it), Reynolds Creek and Murrell Park. **Unsure:** Norway Beach (only a road map without site numbers).
+- **Next, by yield:** Cedron Creek (replace the north-west loops off the photo), Doe Point and Red Bridge (lanes from
+  the Forest Service's maps under canopy), Rocky Point, San Augustine, Ebenezer and Rayburn (Corps' maps with a text
+  layer; canopy lanes and some points that disagree), and Reynolds Creek's group-site and tent lanes.
+- **Credits:** the four maps called usable unchanged keep their credits (the agency map was a check, not a source);
+  Yegua Creek's replace trace makes the credits say "Roads: CampHawk, traced from aerial photos", though its middle and
+  east lanes keep OpenStreetMap's lines (OpenStreetMap stays credited). The trace format can't credit a map used only
+  as a check (`sitesFrom` needs moved sites): a gap for the owner or the next session.
