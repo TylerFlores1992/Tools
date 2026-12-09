@@ -256,6 +256,8 @@ they are.
     approximate. Check the booking site before you go." only inside `credits`; it must now show
     that caveat itself, on every map, after the credits (as the lab's `mapCaption`,
     `src/lab/camphawk/round2/maps/caption.ts`). The export doesn't add it to the data.
+  - **Done (2026-12-09, campsite-finder #954):** the app prints no credit line at all; a "Map
+    sources" link to /sources#maps carries the licences, and the app prints the caveat itself.
 - **Colour never alone.** Open and booked sites differ by shape and a word, not only by hue
   (`camphawk-design`, and the owner is colour-blind).
 

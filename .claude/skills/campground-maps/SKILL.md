@@ -30,11 +30,12 @@ Then, for context: `docs/NEXT-SESSION.md` ("Campground site maps"), `docs/design
 - **State and federal agencies' own data and maps may be used** (the owner, 2026-12-08: verbal
   approval from each). Record each one's URL and date (design doc, and the map's `provenance`);
   positions read off a booking site's map picture are approximate until checked over the photo.
-- **No credits on maps** (owner, 2026-12-08), except license conditions, pending the owner: "©
+- **No credits on maps** (owner, 2026-12-08), except license conditions, kept in the map files and shown on the lab pages: "©
   OpenStreetMap contributors" (ODbL), "Sites: Recreation.gov (CC BY 4.0)" (RIDB) and "Data:
   California State Parks" (its GIS terms; every csp-* map, owner 2026-12-09). The builders
   write the full source text to `provenance` (never shown); `credits` is only those lines
   (`studio/campground-maps/credits.mjs`, one constant each; `no-credits.mjs` re-applies it).
+  camphawk.app shows no credit line: its "Map sources" link (/sources#maps) carries the licences (owner, 2026-12-09; campsite-finder #954).
 - **No recreation.gov `/api` scraping.** RIDB (CC BY 4.0) only. **OSM is ODbL**: its license line stays; a road
   name from OSM is OSM data. **Never trace from Google, Esri or Bing**; NAIP is public domain.
 - **Trace only what the photo shows**, and say what was left out in the trace's `note`. Check every
