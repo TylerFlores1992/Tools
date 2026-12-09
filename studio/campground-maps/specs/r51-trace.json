@@ -6,10 +6,10 @@
  "about": "Round 51b: the remaining tracing candidates (owner approved \"keep going\", 2026-12-09; branch maps/r51-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r51-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r51-trace.json (not wired into first-look/index.ts).",
  "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them. Rough centrelines read off 10 m grids were snapped every 3 m by a scratch helper to the centre of the lane's band on the intensity (a dark band lighter on both sides, not just the darkest strip, so tree shadows aren't taken for lanes), thinned to a point every 6 m, checked over the layer and numerically across the band (1 m profiles), and drawn by hand off the relief where the intensity is broken. Every trace was rebuilt (rebuild-aside.mjs) and checked again with aerial-grid.mjs.",
  "counts": {
-  "looked": 2,
-  "usable": 0,
+  "looked": 3,
+  "usable": 1,
   "hold": 2,
-  "notReached": 10
+  "notReached": 9
  },
  "sources": [
   {
@@ -29,6 +29,12 @@
    "url": "s3://usgs-lidar-public/OR_WWildfires_1_A22",
    "read": "2026-12-09",
    "use": "ground intensity for Santiam Flats' east lane (public domain)"
+  },
+  {
+   "name": "U.S. Forest Service, Big Creek Lakes Campground map (Recreation.gov Print Facility Map)",
+   "url": "https://cdn.recreation.gov/webphotos/facilitymaps/70040_BIGL.pdf",
+   "read": "2026-12-09",
+   "use": "site numbers for 023 and 029 (placed by number, approximate); 051's position confirmed"
   }
  ],
  "results": {
@@ -61,6 +67,22 @@
     "medianM": 6.5,
     "p90M": 18.5
    }
+  },
+  "231864": {
+   "name": "BIG CREEK LAKES CAMPGROUND",
+   "was": "hold",
+   "call": "usable",
+   "rebuilt": true,
+   "traced": "Two sites moved (trace sites, sitesFrom the Forest Service's map): 023 to the top of the north loop between 024's and 022's places (inside the lane, on open ground), 029 to the west side of the lane from the north loop down to the west loop. 051 left where RIDB has it.",
+   "check": "Rebuilt and looked at over the photo (5 m grids): no stacked sites now (stacked share 0, was 13%); 023 and 029 sit on open ground by the lane the Forest Service's map puts them on; 051 sits by the east loop's restroom, as the map has 51. Distance to roads median 3.7 m, 9 in 10 within 6.7 m.",
+   "reason": "The only hold was 023, 029 and 051 sharing one point. RIDB's shared point is 51's place on the Forest Service's map (north side of the east loop by the restroom), so 051 stays; 023 and 029 were placed by number on the lanes the map puts them on. Their exact pads can't be told from the schematic map: approximate. Still flagged by the check, as before: 024's RIDB point is 259 km away (left off), and 74% of sites lie inside OpenStreetMap's campground outline.",
+   "look": "Stacking fixed: 023 and 029 placed by number from the Forest Service's map (approximate: on the lanes it puts them on, pads not told apart); 051 kept at RIDB's point, which is 51's place on the map. Roads unchanged (OpenStreetMap, on the photo's lanes).",
+   "map": "https://cdn.recreation.gov/webphotos/facilitymaps/70040_BIGL.pdf",
+   "mapRead": "2026-12-09",
+   "farFromRoads": {
+    "medianM": 3.7,
+    "p90M": 6.7
+   }
   }
  },
  "notReached": {
@@ -68,7 +90,6 @@
   "249982": "Buckeye Flat: not reached.",
   "251438": "Parksville Lake: not reached.",
   "232849": "Clear Lake (OR): not reached.",
-  "231864": "Big Creek Lakes: not reached.",
   "267076": "Monty: not reached.",
   "119240": "Doe Point: not reached.",
   "232088": "Red Bridge: not reached.",

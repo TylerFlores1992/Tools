@@ -702,6 +702,321 @@
      ]
     }
    }
+  ],
+  "wave-22.json": [
+   {
+    "id": "231864",
+    "name": "BIG CREEK LAKES CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "CO",
+    "recArea": "Medicine Bow-Routt NFs & Thunder Basin NG",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "unplaced",
+      "text": "024’s point is 259 km from every other site, so it’s left off"
+     },
+     {
+      "code": "outline",
+      "text": "Only 74% of sites inside OpenStreetMap’s campground outline"
+     },
+     {
+      "code": "traced",
+      "text": "2 site positions traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "23 of 24",
+      "limit": "All of them",
+      "result": "review"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "1.2 km",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 4 m; 9 in 10 within 7 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "74%",
+      "limit": "At least 80%",
+      "result": "review"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "2 site positions",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 24,
+     "placed": 23,
+     "unplaced": [
+      "024"
+     ],
+     "stackedShare": 0,
+     "distinctPoints": 23,
+     "outliers": [],
+     "spanM": 1216,
+     "roads": {
+      "source": "osm",
+      "medianM": 3.7,
+      "p90M": 6.7
+     },
+     "outline": {
+      "insideShare": 0.74
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 2
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 3.7,
+        "p90M": 6.7
+       },
+       "usfs": {
+        "medianM": 5.2,
+        "p90M": 29.6
+       },
+       "tiger": {
+        "medianM": 25.6,
+        "p90M": 49
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (r51-trace)",
+      "on": "2026-12-09",
+      "note": "023 and 029 shared one point with 051 (RIDB). Placed by number from the Forest Service's (schematic) map: 023 at the top of the north loop between 024 and 022, on the inside of the lane; 029 on the lane from the north loop down to the west loop (30-41), on its west side. Both rest on the picture map alone (no pad on the photo can be told to be theirs): approximate. 051 kept where RIDB has it: it already sits at the north side of the east loop by the restroom, where the Forest Service's map puts 51."
+     }
+    },
+    "layers": {
+     "roads": 14,
+     "trails": 0,
+     "water": 2,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -662.9,
+      "y": -271.4,
+      "w": 1325.8,
+      "h": 542.8
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M349 -147L383 -160L415 -158L442 -165L469 -189L499 -197L531 -199L562 -189L578 -178L596 -152L626 -61L622 -42L600 -39"
+      },
+      {
+       "service": false,
+       "d": "M274 -236L288 -245L311 -252L397 -263L447 -301"
+      },
+      {
+       "service": false,
+       "d": "M693 93L658 74L649 66L634 15L615 -6L600 -39L562 -77L530 -78L349 -147L298 -200"
+      },
+      {
+       "service": true,
+       "d": "M-316 3L-391 47L-429 83L-446 104L-470 143L-493 202L-524 237L-525 245L-516 258L-495 255L-468 241L-448 219L-432 180L-352 63L-308 -10L-291 -28"
+      },
+      {
+       "service": false,
+       "d": "M298 -200L286 -213"
+      },
+      {
+       "service": true,
+       "d": "M192 -227L168 -217L151 -213L75 -208L26 -225L18 -222L9 -212L8 -205L11 -198L23 -191L39 -195L58 -212"
+      },
+      {
+       "service": true,
+       "d": "M-352 63L-338 87L-337 94L-342 108L-366 140L-380 197L-423 217L-445 214"
+      },
+      {
+       "service": true,
+       "d": "M8 -205L4 -203"
+      },
+      {
+       "service": true,
+       "d": "M-468 241L-464 249L-468 267L-528 286L-531 298L-529 301M-505 301L-481 285L-474 270"
+      },
+      {
+       "service": false,
+       "d": "M-291 -28L-253 -107L-233 -163L-196 -192L-155 -241L-95 -282L-80 -286L-62 -285L-15 -258L3 -253L59 -254L80 -250L161 -224L192 -227L225 -237L274 -236"
+      },
+      {
+       "service": true,
+       "d": "M-393 3L-434 21L-466 32L-477 39L-490 56L-498 72L-534 81L-564 80L-574 83L-580 89L-583 109L-594 138L-593 149L-581 172L-576 199L-573 205L-558 211L-548 209L-536 196L-535 164L-530 149L-524 141L-508 130L-498 110L-498 72"
+      },
+      {
+       "service": true,
+       "d": "M-340 44L-347 34L-357 28L-368 29L-376 25L-393 3L-372 -36L-337 -65L-313 -99L-301 -130L-299 -145L-301 -157L-308 -166L-317 -171L-332 -173L-357 -167L-427 -106L-434 -88L-430 -68L-431 -45L-457 -7L-454 26"
+      },
+      {
+       "service": true,
+       "d": "M68 -252L74 -264L116 -293L123 -301"
+      },
+      {
+       "service": false,
+       "d": "M286 -213L274 -236"
+      }
+     ],
+     "water": [
+      "M624 301L616 269L613 225L628 166L630 81L606 32L555 -29L532 -44L481 -70L455 -74L447 -79L397 -82L343 -102L273 -121L230 -128L151 -148L127 -147L84 -131L69 -131L27 -148L-11 -177L-37 -184L-66 -181L-123 -166L-196 -134L-211 -125L-224 -110L-231 -96L-245 -48L-241 4L-257 83L-270 113L-282 129L-298 177L-315 196L-365 267L-375 301Z",
+      "M-572 -135L-572 -135Z"
+     ],
+     "dots": [
+      [
+       -324,
+       22
+      ],
+      [
+       -385,
+       198
+      ],
+      [
+       -359,
+       130
+      ],
+      [
+       -376,
+       159
+      ],
+      [
+       -333,
+       85
+      ],
+      [
+       -387,
+       38
+      ],
+      [
+       -394,
+       50
+      ],
+      [
+       -406,
+       55
+      ],
+      [
+       -426,
+       82
+      ],
+      [
+       -464,
+       140
+      ],
+      [
+       -473,
+       144
+      ],
+      [
+       -505,
+       216
+      ],
+      [
+       -333,
+       -167
+      ],
+      [
+       -432,
+       -107
+      ],
+      [
+       -497,
+       47
+      ],
+      [
+       -608,
+       146
+      ],
+      [
+       -590,
+       130
+      ],
+      [
+       121,
+       -206
+      ],
+      [
+       114,
+       -204
+      ],
+      [
+       8,
+       -216
+      ],
+      [
+       608,
+       -117
+      ],
+      [
+       511,
+       -202
+      ],
+      [
+       431,
+       -159
+      ]
+     ]
+    }
+   }
   ]
  }
 }

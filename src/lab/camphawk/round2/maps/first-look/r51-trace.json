@@ -11,6 +11,10 @@
   "251616": {
    "call": "hold",
    "note": "Improved: frame widened 200 m east; the lane through 12-14 now on the gravel; the gravel lane east along OR 22 traced off the photo and lidar to the frame's south edge. Held: it joins OR 22 off the frame (about 300 m further per Linn County's map), and the north-edge lane past 8 and the middle loop's lower arm aren't drawn."
+  },
+  "231864": {
+   "call": "usable",
+   "note": "Stacking fixed: 023 and 029 placed by number from the Forest Service's map (approximate: on the lanes it puts them on, pads not told apart); 051 kept at RIDB's point, which is 51's place on the map. Roads unchanged (OpenStreetMap, on the photo's lanes)."
   }
  }
 }
