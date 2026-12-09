@@ -1,15 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { LOCAL_MAPS, mapFor, type SiteMapData } from "./index";
+import { FETCHED_MAPS, mapFor, type SiteMapData } from "./index";
 
 export type SiteMapState = { map: SiteMapData | null; status: "ready" | "loading" | "none" | "pending" };
 
-/** A campground's drawn map: bundled ones at once, local-only ones fetched. A local map that
-    isn't there (every deploy) reads "pending", never "loading" for ever. */
+/** A campground's drawn map: bundled ones at once, the rest fetched. A fetched map that doesn't
+    load (signed out, or not built) reads "pending", never "loading" for ever. */
 export function useSiteMap(campgroundId: string, enabled: boolean): SiteMapState {
   const bundled = mapFor(campgroundId);
-  const url = LOCAL_MAPS[campgroundId];
+  const url = FETCHED_MAPS[campgroundId];
   const [local, setLocal] = useState<{ id: string; map: SiteMapData | null } | null>(null);
   useEffect(() => {
     if (!enabled || bundled || !url) return;

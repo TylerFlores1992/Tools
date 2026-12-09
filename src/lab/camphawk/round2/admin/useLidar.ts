@@ -25,7 +25,7 @@ export function useLidar(bbox: Bbox | undefined, frameW: number, widthPx: number
       for (const source of lidarSourcesFor(bbox)) {
         const res = await fetch(lidarUrl(bbox, size, source), { signal: ctl.signal, cache: attempt ? "reload" : "default" }).catch(() => null);
         if (ctl.signal.aborted) return;
-        const dem = res?.ok ? decodeBip(await res.arrayBuffer(), size.width, size.height) : null;
+        const dem = res?.ok ? decodeBip(await res.arrayBuffer(), size.width, size.height, source) : null;
         if (!dem || mostlyMissing(dem)) continue;
         const gray = lidarRelief(dem, size.width, size.height, metresPerPx(bbox, size));
         const canvas = document.createElement("canvas");

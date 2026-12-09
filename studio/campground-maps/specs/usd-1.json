@@ -1,0 +1,476 @@
+{
+ "version": 1,
+ "about": "usd-1: pilot of state-park campground maps for the seven UseDirect auto-cart states (FL, AZ, IL, MO, NV, VA, WY). Two campgrounds a state, picked before any result from the brief's named examples and the parks CampHawk alerts show most (no CampHawk database was read). Facility ids are each portal's own (/rdr/fd/facilities, read 2026-12-08). route: portal = the portal's own per-unit coordinates (build-usd.mjs); picture = the portal's campground picture georeferenced over NAIP (georef.mjs); none = no usable source found from here.",
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "fl-anastasia",
+   "state": "FL",
+   "route": "portal",
+   "name": "Anastasia State Park",
+   "place": 2,
+   "facilities": [
+    {
+     "id": 4,
+     "loop": "Loop AWNG"
+    },
+    {
+     "id": 5,
+     "loop": "Loop COQU"
+    },
+    {
+     "id": 6,
+     "loop": "Loop QCON"
+    },
+    {
+     "id": 7,
+     "loop": "Loop SAND"
+    },
+    {
+     "id": 8,
+     "loop": "Loop SEAB"
+    },
+    {
+     "id": 9,
+     "loop": "Loop SEAU"
+    },
+    {
+     "id": 10,
+     "loop": "Loop SEYE"
+    }
+   ],
+   "result": {
+    "firstLook": "good sites, roads partial",
+    "note": "Points sit on the pads and clearings the photo shows (zoomed 10 m grid, north loops). OSM lacks the lane past sites 025-035 (under canopy): trace it over the lidar before review. QA ready."
+   }
+  },
+  {
+   "key": "fl-bahia-honda",
+   "state": "FL",
+   "route": "portal",
+   "name": "Bahia Honda State Park",
+   "place": 4,
+   "facilities": [
+    {
+     "id": 12,
+     "loop": "Loop BAYC"
+    },
+    {
+     "id": 13,
+     "loop": "Loop BAYS"
+    },
+    {
+     "id": 14,
+     "loop": "Loop BTWC"
+    },
+    {
+     "id": 15,
+     "loop": "Loop SSC"
+    }
+   ],
+   "result": {
+    "firstLook": "usable sites, roads poor; repeated numbers",
+    "note": "54 of 71 units match an OSM camp_pitch of the same number: median 2.9 m, 90% within 6.4 m. Roads picked from TIGER (OSM fits worse): lanes need tracing. Three camps; 001, 002, 005, 006 are sold in two loops, so names need a loop prefix before review."
+   }
+  },
+  {
+   "key": "az-lost-dutchman",
+   "state": "AZ",
+   "route": "picture",
+   "name": "Lost Dutchman State Park",
+   "place": 13,
+   "facilities": [
+    {
+     "id": 64,
+     "loop": "Main Campground"
+    },
+    {
+     "id": 66,
+     "loop": "Sites 105-134"
+    },
+    {
+     "id": 67,
+     "loop": "Sites 75-104"
+    }
+   ],
+   "result": {
+    "firstLook": "not built",
+    "note": "Portal gives 0.0 coordinates; picture route measured on Main Campground (facility 64): affine fit of 6 control points, median held-out error 35.5 m (max 57.3), check point 55 m. Too loose to place sites: the picture is schematic. Not built."
+   }
+  },
+  {
+   "key": "az-catalina",
+   "state": "AZ",
+   "route": "picture",
+   "name": "Catalina State Park",
+   "place": 3,
+   "facilities": [
+    {
+     "id": 17,
+     "loop": "A Loop"
+    },
+    {
+     "id": 18,
+     "loop": "B Loop"
+    },
+    {
+     "id": 19,
+     "loop": "Ringtail Loop"
+    }
+   ],
+   "result": {
+    "firstLook": "not built",
+    "note": "Same route as Lost Dutchman; not attempted after its measurement."
+   }
+  },
+  {
+   "key": "il-starved-rock",
+   "state": "IL",
+   "route": "portal",
+   "name": "Starved Rock State Park",
+   "place": 61,
+   "facilities": [
+    {
+     "id": 363,
+     "loop": "East"
+    },
+    {
+     "id": 364,
+     "loop": "West"
+    }
+   ],
+   "result": {
+    "firstLook": "good sites, roads poor",
+    "note": "118 of 126 units match an OSM camp_pitch: median 9.8 m, p90 26.9 m. Points sit beside the pads on the photo. OSM has no lanes here (TIGER picked, crude): trace both loops' lanes (open grass in the west loop) before review."
+   }
+  },
+  {
+   "key": "il-pere-marquette",
+   "state": "IL",
+   "route": "portal",
+   "name": "Pere Marquette State Park",
+   "place": 48,
+   "facilities": [
+    {
+     "id": 303,
+     "loop": "Class A"
+    },
+    {
+     "id": 304,
+     "loop": "Duncan Hill"
+    }
+   ],
+   "result": {
+    "firstLook": "plausible, not zoomed",
+    "note": "Main campground's sites hug OSM lanes (median 11.3 m); youth group camps YGC1-5 sit 600 m east as their own area."
+   }
+  },
+  {
+   "key": "mo-johnsons-shut-ins",
+   "state": "MO",
+   "route": "portal",
+   "name": "Johnson's Shut-Ins State Park",
+   "place": 47,
+   "facilities": [
+    {
+     "id": 781,
+     "loop": "Camper cabins"
+    },
+    {
+     "id": 782,
+     "loop": "Loop 1 (equestrian)"
+    },
+    {
+     "id": 783,
+     "loop": "Loop 2"
+    },
+    {
+     "id": 784,
+     "loop": "Loop 3"
+    },
+    {
+     "id": 785,
+     "loop": "Loop 4"
+    },
+    {
+     "id": 786,
+     "loop": "Loop 5 (walk-in)"
+    }
+   ],
+   "result": {
+    "firstLook": "good",
+    "note": "Loops 1-3 and the cabins sit along OSM's loops on the photo; loop 5 is walk-in tent sites in the woods (far from roads by design)."
+   }
+  },
+  {
+   "key": "mo-bennett-spring",
+   "state": "MO",
+   "route": "portal",
+   "name": "Bennett Spring State Park",
+   "place": 11,
+   "facilities": [
+    {
+     "id": 763,
+     "loop": "Campground 1"
+    },
+    {
+     "id": 764,
+     "loop": "Campground 2"
+    },
+    {
+     "id": 765,
+     "loop": "Campground 3"
+    },
+    {
+     "id": 766,
+     "loop": "Campground 4"
+    },
+    {
+     "id": 767,
+     "loop": "Campground 5"
+    },
+    {
+     "id": 845,
+     "loop": "Campground 5"
+    }
+   ],
+   "result": {
+    "firstLook": "good",
+    "note": "All five campgrounds' 184 sites sit along OSM's lanes on the photo (median 11.1 m, p90 14.4). QA ready."
+   }
+  },
+  {
+   "key": "nv-valley-of-fire",
+   "state": "NV",
+   "route": "portal",
+   "name": "Valley of Fire State Park",
+   "place": 22,
+   "facilities": [
+    {
+     "id": 60,
+     "loop": "Atlatl Rock"
+    },
+    {
+     "id": 61,
+     "loop": "Arch Rock"
+    }
+   ],
+   "result": {
+    "firstLook": "good sites; repeated numbers",
+    "note": "Sites on the pads in both campgrounds; 23 OSM pitches match within a median 8.4 m. Atlatl Rock and Arch Rock both sell 01-29: names need a loop prefix. One 01 sits on the park's own point (left unplaced). Atlatl's 20-22 sit ~100 m south of the loop: check."
+   }
+  },
+  {
+   "key": "nv-washoe-lake",
+   "state": "NV",
+   "route": "portal",
+   "name": "Washoe Lake State Park",
+   "place": 26,
+   "facilities": [
+    {
+     "id": 68,
+     "loop": "Loop A"
+    },
+    {
+     "id": 69,
+     "loop": "Loop B"
+    }
+   ],
+   "result": {
+    "firstLook": "good",
+    "note": "Every site beside a pad and ramada on the photo; roads from OSM fit (median 8.3 m). QA ready."
+   }
+  },
+  {
+   "key": "va-first-landing",
+   "state": "VA",
+   "route": "none",
+   "name": "First Landing State Park",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 58
+    },
+    {
+     "id": 59
+    },
+    {
+     "id": 60
+    },
+    {
+     "id": 62
+    },
+    {
+     "id": 63
+    },
+    {
+     "id": 64
+    },
+    {
+     "id": 65
+    },
+    {
+     "id": 66
+    }
+   ],
+   "result": {
+    "firstLook": "not built",
+    "note": "Virginia's unit list (/search/grid) answered 403 to this container; its facility list answered. No open GIS layer found on ArcGIS Online. Not built."
+   }
+  },
+  {
+   "key": "va-douthat",
+   "state": "VA",
+   "route": "none",
+   "name": "Douthat State Park",
+   "place": 7,
+   "facilities": [
+    {
+     "id": 43
+    },
+    {
+     "id": 45
+    },
+    {
+     "id": 46
+    }
+   ],
+   "result": {
+    "firstLook": "not built",
+    "note": "As First Landing."
+   }
+  },
+  {
+   "key": "wy-sinks-canyon",
+   "state": "WY",
+   "route": "portal",
+   "name": "Sinks Canyon State Park",
+   "place": 15,
+   "facilities": [
+    {
+     "id": 384,
+     "loop": "Popo Agie"
+    },
+    {
+     "id": 385,
+     "loop": "Sawmill"
+    }
+   ],
+   "result": {
+    "firstLook": "plausible, not zoomed",
+    "note": "Two camps 2 km apart along the canyon road; sites beside the road."
+   }
+  },
+  {
+   "key": "wy-curt-gowdy",
+   "state": "WY",
+   "route": "portal",
+   "name": "Curt Gowdy State Park",
+   "place": 8,
+   "facilities": [
+    {
+     "id": 315,
+     "loop": "Aspen Grove"
+    },
+    {
+     "id": 317,
+     "loop": "Crystal"
+    },
+    {
+     "id": 319,
+     "loop": "Granite Point"
+    },
+    {
+     "id": 320,
+     "loop": "Happy Jack"
+    },
+    {
+     "id": 323,
+     "loop": "Jerre's Haven"
+    },
+    {
+     "id": 324,
+     "loop": "North Causeway"
+    },
+    {
+     "id": 325,
+     "loop": "Sherman Hills"
+    },
+    {
+     "id": 326,
+     "loop": "Silver Crown"
+    },
+    {
+     "id": 327,
+     "loop": "South Causeway"
+    },
+    {
+     "id": 328,
+     "loop": "Tumbleweeds"
+    },
+    {
+     "id": 329,
+     "loop": "Twin Bays"
+    },
+    {
+     "id": 401,
+     "loop": "Twin Lakes"
+    }
+   ],
+   "result": {
+    "firstLook": "plausible, not zoomed per area",
+    "note": "150 sites in 8 areas round the reservoirs, along OSM's shore roads at the whole-frame view; Loop T tent sites up to ~270 m off roads. Each area needs a zoomed look."
+   }
+  }
+ ],
+ "results": {
+  "read": "2026-12-08",
+  "perUnitCoordinates": {
+   "FL": "yes",
+   "IL": "yes",
+   "MO": "yes",
+   "NV": "yes",
+   "WY": "yes",
+   "AZ": "no (0.0; pixel positions on a picture)",
+   "VA": "unknown (grid 403 from the session container)"
+  },
+  "sampleCoverage": "18 more facilities, 3 per state at random (seed 7): every campground facility sampled in FL, IL, MO, NV, WY carried its own unit coordinates; AZ none",
+  "facilityLists": {
+   "FL": {
+    "places": 147,
+    "webPlaces": 140,
+    "webFacilities": 173
+   },
+   "AZ": {
+    "places": 25,
+    "webPlaces": 20,
+    "webFacilities": 62
+   },
+   "IL": {
+    "places": 71,
+    "webPlaces": 70,
+    "webFacilities": 283
+   },
+   "MO": {
+    "places": 114,
+    "webPlaces": 47,
+    "webFacilities": 165
+   },
+   "NV": {
+    "places": 27,
+    "webPlaces": 25,
+    "webFacilities": 85
+   },
+   "VA": {
+    "places": 44,
+    "webPlaces": 39,
+    "webFacilities": 196
+   },
+   "WY": {
+    "places": 11,
+    "webPlaces": 11,
+    "webFacilities": 103
+   }
+  }
+ }
+}

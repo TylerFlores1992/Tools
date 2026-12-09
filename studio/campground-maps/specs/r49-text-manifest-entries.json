@@ -1,0 +1,804 @@
+{
+ "about": "Refreshed manifest entries for the maps r49-text rebuilt (rebuild-aside.mjs), by wave manifest file; the orchestrator replaces these entries in public/private/camphawk/maps/waves/<file>.",
+ "entries": {
+  "wave-06.json": [
+   {
+    "id": "232870",
+    "name": "CLACKAMAS LAKE",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Mt. Hood National Forest",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "44 of 44",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "377 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 20 m; 9 in 10 within 37 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 44,
+     "placed": 44,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 44,
+     "outliers": [],
+     "spanM": 377,
+     "roads": {
+      "source": "osm",
+      "medianM": 19.9,
+      "p90M": 37.4
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 19.9,
+        "p90M": 37.4
+       },
+       "usfs": {
+        "medianM": 14.3,
+        "p90M": 34.8
+       },
+       "tiger": {
+        "medianM": 19.7,
+        "p90M": 37.5
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced. Checked against the Mt. Hood National Forest's (schematic) campground map: the drawn west loop, north lane, cross lane from 022 to 045, east lane and south lane are the map's loop and cross lane, and every site keeps the side and order the map gives (001 to 008 west, 009 to 026 north of the north lane, 027 to 036 round the east end with 028, 031 and 035 inside, 037 to 043 inside the south lane, 046 west of the cross lane). Sites sit 20 to 40 m off the lanes on spurs the map shows as leaders and the pines hide; the spurs aren't drawn."
+     }
+    },
+    "layers": {
+     "roads": 4,
+     "trails": 3,
+     "water": 2,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -243.4,
+      "y": -180.9,
+      "w": 486.8,
+      "h": 361.8
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M25 -37L-13 25L-106 28L-144 39L-189 77L-254 80"
+      },
+      {
+       "service": true,
+       "d": "M-144 39L-137 9L-158 -70L-157 -86L-144 -101L-122 -101L-37 -54L25 -37L87 -33L109 -20L143 34L180 72L185 87L183 102L165 122L143 127L64 62L-13 25"
+      },
+      {
+       "service": true,
+       "d": "M-137 9L-125 19L-106 28"
+      },
+      {
+       "service": true,
+       "d": "M178 211L158 204L70 159L42 150L-100 129L-211 99L-254 80"
+      }
+     ],
+     "water": [
+      "M202 -102L202 -102Z",
+      "M273 -211L-270 -211L-273 -208L-273 -190L-243 -198L-228 -194L-193 -163L-174 -155L-140 -161L-112 -158L-53 -133L-20 -112L61 -91L103 -87L127 -80L140 -63L159 -14L182 11L273 43ZM202 -102L202 -102ZM-145 -195L-145 -195Z"
+     ],
+     "dots": [
+      [
+       -168,
+       -16
+      ],
+      [
+       -175,
+       -38
+      ],
+      [
+       -157,
+       -58
+      ],
+      [
+       -183,
+       -61
+      ],
+      [
+       -188,
+       -100
+      ],
+      [
+       -179,
+       -126
+      ],
+      [
+       -97,
+       -111
+      ],
+      [
+       -102,
+       -95
+      ],
+      [
+       -81,
+       -104
+      ],
+      [
+       -84,
+       -80
+      ],
+      [
+       -63,
+       -72
+      ],
+      [
+       -70,
+       -96
+      ],
+      [
+       -48,
+       -67
+      ],
+      [
+       -50,
+       -90
+      ],
+      [
+       -32,
+       -83
+      ],
+      [
+       -21,
+       -57
+      ],
+      [
+       -12,
+       -79
+      ],
+      [
+       5,
+       -76
+      ],
+      [
+       23,
+       -24
+      ],
+      [
+       32,
+       -41
+      ],
+      [
+       27,
+       -75
+      ],
+      [
+       42,
+       -75
+      ],
+      [
+       66,
+       -72
+      ],
+      [
+       85,
+       -69
+      ],
+      [
+       105,
+       -13
+      ],
+      [
+       122,
+       19
+      ],
+      [
+       134,
+       -17
+      ],
+      [
+       152,
+       11
+      ],
+      [
+       156,
+       69
+      ],
+      [
+       188,
+       37
+      ],
+      [
+       180,
+       76
+      ],
+      [
+       178,
+       111
+      ],
+      [
+       139,
+       89
+      ],
+      [
+       136,
+       126
+      ],
+      [
+       108,
+       73
+      ],
+      [
+       99,
+       110
+      ],
+      [
+       89,
+       52
+      ],
+      [
+       68,
+       84
+      ],
+      [
+       61,
+       24
+      ],
+      [
+       36,
+       49
+      ],
+      [
+       17,
+       32
+      ],
+      [
+       10,
+       1
+      ],
+      [
+       -23,
+       22
+      ],
+      [
+       -54,
+       -13
+      ]
+     ]
+    }
+   }
+  ],
+  "wave-08.json": [
+   {
+    "id": "232872",
+    "name": "LITTLE CRATER LAKE",
+    "agency": "Forest Service",
+    "state": "OR",
+    "recArea": "Mt. Hood National Forest",
+    "verdict": "ready",
+    "reasons": [],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "15 of 15",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "163 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 7 m; 9 in 10 within 11 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "No outline mapped",
+      "limit": "At least 80%",
+      "result": "none"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "Nothing",
+      "limit": "A person approves anything traced",
+      "result": "none"
+     }
+    ],
+    "metrics": {
+     "sites": 15,
+     "placed": 15,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 15,
+     "outliers": [],
+     "spanM": 163,
+     "roads": {
+      "source": "usfs",
+      "medianM": 7.4,
+      "p90M": 10.9
+     },
+     "outline": null,
+     "pitches": null,
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "usfs",
+     "roadPick": {
+      "why": "Its roads fit the sites better: 9 in 10 within 11 m, against 18 m",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 4.1,
+        "p90M": 17.8
+       },
+       "usfs": {
+        "medianM": 7.4,
+        "p90M": 10.9
+       },
+       "tiger": {
+        "medianM": 5.5,
+        "p90M": 11.3
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 0,
+      "points": 0,
+      "by": "Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "No road traced. Checked against the Mt. Hood National Forest's (schematic) campground map: the drawn loop is the map's loop and the road along its north side, with 003, 002 and 001 west to east along the north, 005 to 009 down the west, 010 and 011 south, 012 to 016 up the east (013 inside, 014 and 016 outside), and 004 inside, in the map's order. Sites on spurs under the firs aren't drawn."
+     }
+    },
+    "layers": {
+     "roads": 1,
+     "trails": 1,
+     "water": 1,
+     "buildings": 0,
+     "pois": 2
+    },
+    "thumb": {
+     "frame": {
+      "x": -136.5,
+      "y": -129,
+      "w": 273,
+      "h": 258
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M167 -76L81 -52L56 -17L4 26L-36 68L-64 91L-71 89L-86 61L-89 8L-84 -4L-59 -32L-31 -52L1 -67L36 -72L81 -52"
+      }
+     ],
+     "water": [
+      "M-166 -159L-166 159L-36 159L0 105L22 92L36 93L85 125L134 147L150 159L167 159L167 51L153 28L135 12L105 -1L75 6L24 38L-44 101L-56 106L-73 107L-87 98L-104 48L-104 5L-101 -8L-89 -29L-56 -61L-33 -95L-16 -128L-4 -144L3 -159Z"
+     ],
+     "dots": [
+      [
+       65,
+       -68
+      ],
+      [
+       20,
+       -74
+      ],
+      [
+       -27,
+       -58
+      ],
+      [
+       -14,
+       -48
+      ],
+      [
+       -59,
+       -43
+      ],
+      [
+       -60,
+       -23
+      ],
+      [
+       -79,
+       1
+      ],
+      [
+       -81,
+       21
+      ],
+      [
+       -80,
+       41
+      ],
+      [
+       -59,
+       74
+      ],
+      [
+       -35,
+       54
+      ],
+      [
+       -8,
+       29
+      ],
+      [
+       52,
+       -24
+      ],
+      [
+       67,
+       -16
+      ],
+      [
+       82,
+       -31
+      ]
+     ]
+    }
+   },
+   {
+    "id": "234535",
+    "name": "PACKSADDLE",
+    "agency": "Forest Service",
+    "state": "CA",
+    "recArea": "Tahoe National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "4 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "16 of 16",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "202 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 13 m; 9 in 10 within 20 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "94%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "4 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 16,
+     "placed": 16,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 16,
+     "outliers": [],
+     "spanM": 202,
+     "roads": {
+      "source": "osm",
+      "medianM": 13.1,
+      "p90M": 19.5
+     },
+     "outline": {
+      "insideShare": 0.94
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 4,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "osm",
+     "roadPick": {
+      "why": "The usual source, and its roads fit the sites as well as any",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 14.5,
+        "p90M": 20.7
+       },
+       "usfs": {
+        "medianM": 17.7,
+        "p90M": 23.6
+       },
+       "tiger": {
+        "medianM": 21.6,
+        "p90M": 45.6
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": true,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 4,
+      "points": 0,
+      "by": "Claude (fix fix-05); Claude (CampHawk session)",
+      "on": "2026-12-08",
+      "note": "Spurs traced from the photo to 004, 002, 007 and 012. Left out: lanes to 001, 003, 005, 006, 010, 011, 013, 015 and 016, where the pale open ground between the pines shows no lane that can be followed. No new road. Checked against the Tahoe National Forest's campground map (near to scale; 15 of 16 labels within 15 m, 6.1 m median): the drawn west and east loops and the lane between them are the map's, and each site sits at the end of the short spur the map draws off the loop, in the map's order (1 to 4, 15, 16 and 14 round the west loop, 5 to 7 on the connector, 8 to 13 round the east loop). The spurs not already traced aren't drawn."
+     }
+    },
+    "layers": {
+     "roads": 7,
+     "trails": 4,
+     "water": 0,
+     "buildings": 1,
+     "pois": 1
+    },
+    "thumb": {
+     "frame": {
+      "x": -156,
+      "y": -120.1,
+      "w": 312,
+      "h": 240.2
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M-33 20L-22 21L3 34L10 34L27 22L39 25L62 41L69 39L82 32L89 12L84 -1L64 -20L54 -26L43 -24L31 3L27 22"
+      },
+      {
+       "service": true,
+       "d": "M-59 -83L-35 -41L-33 1L-34 34L-36 39L-45 43L-62 45L-81 37L-86 28L-86 19L-75 -6L-64 -46L-49 -66"
+      },
+      {
+       "service": false,
+       "d": "M19 -150L1 -126L-25 -102L-59 -83L-76 -77L-86 -77L-125 -96L-141 -99L-162 -90L-186 -60"
+      },
+      {
+       "service": true,
+       "d": "M-85 18L-98 37"
+      },
+      {
+       "service": true,
+       "d": "M-75 -12L-88 -13"
+      },
+      {
+       "service": true,
+       "d": "M27 21L14 9"
+      },
+      {
+       "service": true,
+       "d": "M82 33L99 41"
+      }
+     ],
+     "water": [],
+     "dots": [
+      [
+       -81,
+       -49
+      ],
+      [
+       -89,
+       -13
+      ],
+      [
+       -97,
+       11
+      ],
+      [
+       -101,
+       38
+      ],
+      [
+       -16,
+       41
+      ],
+      [
+       10,
+       45
+      ],
+      [
+       12,
+       8
+      ],
+      [
+       46,
+       4
+      ],
+      [
+       77,
+       -16
+      ],
+      [
+       101,
+       8
+      ],
+      [
+       101,
+       22
+      ],
+      [
+       100,
+       42
+      ],
+      [
+       50,
+       49
+      ],
+      [
+       -35,
+       -65
+      ],
+      [
+       -68,
+       65
+      ],
+      [
+       -33,
+       59
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

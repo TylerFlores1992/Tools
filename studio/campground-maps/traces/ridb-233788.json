@@ -1,8 +1,8 @@
 {
  "version": 1,
  "map": "ridb-233788",
- "traced": "2026-10-09",
- "by": "Claude (fix fix-05)",
+ "traced": "2026-12-08",
+ "by": "Claude (fix fix-05); Claude (CampHawk session)",
  "photo": "USDA NAIP via USGS The National Map (public domain)",
  "roads": [
   {
@@ -55,5 +55,6 @@
   }
  ],
  "points": [],
- "note": "Traced from the photo the gravel pull-outs west of the lane by 003 and 005, and the lane east to 024. Left out: the rest of the horse-camp spurs, which show only as pale patches between the firs that can't be followed."
+ "agreesWith": "the Forest Service's Quinn Meadow Horse Camp map (Deschutes National Forest)",
+ "note": "Traced from the photo the gravel pull-outs west of the lane by 003 and 005, and the lane east to 024. Left out: the rest of the horse-camp spurs, which show only as pale patches between the firs that can't be followed. No road traced: agreement credit only (r50-pic). Agrees with the Forest Service's map (not to scale): the west lane with 1, 3, 5, 7 and 9 west of it and 2, 4, 6 and 8 inside, the south side with 10, 11 and 13 inside and 12 and 14 outside by the host and log shelter, 15 outside the east end and 16 inside it, and the east lane with 17, 18, 20, 23, 24 and 26 east of it and 19, 21, 22 and 25 inside, in the same order. The horse sites' pull-through loops aren't drawn; no site is over 22 m from a drawn lane. Credited, approximate. Map: https://cdn.recreation.gov/public/2020/04/20/15/31/233788_07555712-3784-4d95-9f0e-10333d3f2289.pdf, read 2026-12-08."
 }

@@ -1,0 +1,119 @@
+{
+ "pic": "dl/horubig-2.png",
+ "naip": "n-horu.png",
+ "half": 240,
+ "out": "horu",
+ "codeRe": "\\d{1,3}",
+ "roadGrey": [
+  85,
+  100
+ ],
+ "key": "az-homolovi",
+ "state": "AZ",
+ "name": "Homolovi State Park",
+ "place": 9,
+ "facilities": [
+  {
+   "id": 46,
+   "loop": "East Loop"
+  },
+  {
+   "id": 48,
+   "loop": "West Loop"
+  }
+ ],
+ "placed": "2026-12-08",
+ "by": "CampHawk (Claude session, usd-hand)",
+ "sources": [
+  {
+   "name": "Arizona State Parks' Homolovi State Park map (park map PDF, August 2023, page 2, Campground inset)",
+   "url": "https://arizona-content.usedirect.com/storage/HORU_Park%20Map_8-2023.pdf",
+   "read": "2026-12-08",
+   "use": "which pad is which number"
+  },
+  {
+   "name": "Arizona State Parks booking site (azstateparks.com), unit list",
+   "url": "https://azrdr.usedirect.com/azrdr/rdr/search/grid",
+   "read": "2026-12-08",
+   "use": "which units exist, their type"
+  }
+ ],
+ "pdf": {
+  "page": 2,
+  "dpi": 400
+ },
+ "moves": {
+  "46": [
+   93.2,
+   -147.3
+  ],
+  "48": [
+   124.3,
+   -145.4
+  ]
+ },
+ "leave": {},
+ "pts": [
+  [
+   1909.7,
+   3117.3,
+   -130,
+   38
+  ],
+  [
+   1496.7,
+   2540.4,
+   96,
+   -134
+  ],
+  [
+   2099.8,
+   2933.8,
+   -38,
+   103
+  ],
+  [
+   1693.3,
+   2107.8,
+   221,
+   -58
+  ],
+  [
+   1693.3,
+   2894.4,
+   -96,
+   -38
+  ]
+ ],
+ "regions": [
+  {
+   "prefix": "",
+   "pad": 2,
+   "poly": [
+    [
+     1300.0,
+     1780.0
+    ],
+    [
+     3922.2,
+     1780.0
+    ],
+    [
+     3922.2,
+     4402.2
+    ],
+    [
+     1300.0,
+     4402.2
+    ]
+   ]
+  }
+ ],
+ "crop": [
+  1431,
+  1898,
+  2244,
+  3196
+ ],
+ "fitNote": "The inset is to scale: an affine fit of its roads onto the photo asphalt put 90% of road pixels within 2 m. Every number checked over the photo; 46 and 48 (labels not read from the PDF text) placed by hand on the two north spurs between 44 and 49."
+}

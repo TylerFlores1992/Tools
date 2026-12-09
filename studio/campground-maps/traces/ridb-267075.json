@@ -1,0 +1,137 @@
+{
+ "version": 1,
+ "map": "ridb-267075",
+ "traced": "2026-12-08",
+ "by": "Fix-up 43 b3 (Claude, 2026-12-08)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -121.6368982,
+     44.4722531
+    ],
+    [
+     -121.6373504,
+     44.4715914
+    ],
+    [
+     -121.6377725,
+     44.470982
+    ]
+   ],
+   "through": true
+  },
+  {
+   "coords": [
+    [
+     -121.6376293,
+     44.4711899
+    ],
+    [
+     -121.6377046,
+     44.4712025
+    ],
+    [
+     -121.6378014,
+     44.471244
+    ],
+    [
+     -121.6378654,
+     44.4713034
+    ],
+    [
+     -121.6379282,
+     44.4713628
+    ],
+    [
+     -121.6379622,
+     44.4714519
+    ],
+    [
+     -121.6379622,
+     44.4715734
+    ],
+    [
+     -121.6379571,
+     44.4716949
+    ],
+    [
+     -121.6379446,
+     44.4718165
+    ],
+    [
+     -121.6379282,
+     44.4719056
+    ],
+    [
+     -121.6379056,
+     44.4719785
+    ],
+    [
+     -121.6378491,
+     44.4720595
+    ],
+    [
+     -121.6377587,
+     44.4721405
+    ],
+    [
+     -121.6377021,
+     44.4722053
+    ],
+    [
+     -121.6376795,
+     44.4723026
+    ],
+    [
+     -121.6377021,
+     44.4723836
+    ],
+    [
+     -121.6377474,
+     44.4724565
+    ],
+    [
+     -121.6378265,
+     44.4725051
+    ],
+    [
+     -121.6379169,
+     44.4725051
+    ],
+    [
+     -121.6379735,
+     44.4724727
+    ],
+    [
+     -121.6379961,
+     44.4723998
+    ],
+    [
+     -121.6379911,
+     44.4723026
+    ],
+    [
+     -121.6379735,
+     44.472181
+    ],
+    [
+     -121.6379509,
+     44.4720757
+    ],
+    [
+     -121.6379282,
+     44.4719947
+    ],
+    [
+     -121.6379282,
+     44.4719299
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "replace": true,
+ "note": "Replace trace over the 2009-11 USGS 3DEP lidar intensity (2.51 ground points per m2), where the paved lane shows as one plain dark band: a stem from the highway north past 001 to 003 and 008 to 010, ending in a teardrop loop past 004 to 007. The Forest Service's figure-eight drew a second lower loop and a crossing that show nowhere on the lidar. The highway is drawn as a through road along its band. Left out: the road along the frame's north edge (outside the campground, not checked) and the short pull-ins to each site."
+}

@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "map": "csp-plumas-eureka",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -120.7065193,
+     39.7411765
+    ],
+    [
+     -120.706496,
+     39.7410234
+    ],
+    [
+     -120.7064843,
+     39.7408432
+    ],
+    [
+     -120.706496,
+     39.7407082
+    ],
+    [
+     -120.7065193,
+     39.7406091
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -120.7046221,
+     39.7413044
+    ],
+    [
+     -120.7044027,
+     39.741326
+    ],
+    [
+     -120.7041425,
+     39.7413746
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Two lanes traced over the USGS 3DEP lidar intensity (2022, 4.5 ground points per m²): the lane past sites 18-19 and the lane east to sites 38 and 40. Left out: spurs to single sites; OpenStreetMap's south loop (sites 10-14) runs about 8 m inside the lane the lidar shows, and its lane from 37 toward 42 doesn't show in the intensity; both left as drawn for a person to judge."
+}

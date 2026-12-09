@@ -1,0 +1,40 @@
+{
+  "drawn": {
+    "wave": 42,
+    "count": 2,
+    "export": "RIDB full export, 2026-12-07",
+    "kind": "multi",
+    "osm": "api",
+    "order": "Watched on CampHawk (read 2026-11-22) with no map, outside the population rule (under 90% of sites with a point): Willow Creek Horse Camp (8 of 9) and Kelty Meadow (7 of 15). Sites with no point are listed, never guessed.",
+    "planned": "2026-12-08"
+  },
+  "population": {
+    "campgrounds": 3209,
+    "singleUnit": {
+      "campgrounds": 1016
+    },
+    "multiSite": {
+      "campgrounds": 2193
+    }
+  },
+  "picked": [
+    {
+      "id": "231843",
+      "name": "WILLOW CREEK HORSE CAMP",
+      "agency": "Forest Service",
+      "state": "",
+      "recArea": "Black Hills National Forest",
+      "overnightSites": 9,
+      "placed": 8
+    },
+    {
+      "id": "232880",
+      "name": "KELTY MEADOW",
+      "agency": "Forest Service",
+      "state": "CA",
+      "recArea": "Sierra National Forest",
+      "overnightSites": 15,
+      "placed": 7
+    }
+  ]
+}

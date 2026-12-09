@@ -23,6 +23,7 @@ import { useSavedTraceIds, useTraceDraft } from "./useTraceDraft";
 import { createBrowserStore, isRecord } from "./browserStore";
 import { useFocusOnChange } from "../useSwapFocus";
 import { withDraft } from "../maps/trace";
+import { mapKeyOf, mapPath } from "../maps/csp";
 import { RECORDED, decisionsFileFor, suggestedDecision, type Decision } from "../maps/decisions";
 
 // Site maps: the queue where CampHawk's automatically drawn campground maps wait for a person
@@ -519,7 +520,7 @@ function useMap(id: string): { map: SiteMapData | null; state: "loading" | "read
   useEffect(() => {
     let live = true;
     // A retry asks past any cached failure.
-    fetch(`/private/camphawk/maps/ridb-${id}.json${attempt ? `?retry=${attempt}` : ""}`, attempt ? { cache: "reload" } : undefined)
+    fetch(`${mapPath(id)}${attempt ? `?retry=${attempt}` : ""}`, attempt ? { cache: "reload" } : undefined)
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null)
       .then((m: SiteMapData | null) => { if (live) setGot({ id, try: attempt, map: m && Array.isArray(m.sites) ? m : null }); });
@@ -595,7 +596,7 @@ function Detail({ wave, id, home }: { wave: Wave; id: string; home: string }) {
                   </div>
                 )}
                 {tool === "trace" && map.bbox
-                  ? <TraceTool map={{ ...map, bbox: map.bbox }} mapKey={`ridb-${entry.id}`} name={name} draft={draft} setDraft={setDraft} changed={changed} discard={discard} />
+                  ? <TraceTool map={{ ...map, bbox: map.bbox }} mapKey={mapKeyOf(entry.id)} name={name} draft={draft} setDraft={setDraft} changed={changed} discard={discard} />
                   : <AerialCheck map={shown} name={name} />}
               </>
             ) : <Pending state={state} onRetry={retry} />}
@@ -812,13 +813,14 @@ function Checks({ checks: raw }: { checks: QaCheck[] }) {
 
 const ROAD_SOURCE: Record<WaveEntry["sources"]["roads"], string> = {
   nps: "National Park Service GIS",
+  csp: "California State Parks GIS",
   osm: "OpenStreetMap",
   usfs: "Forest Service system roads",
   tiger: "US Census Bureau TIGER roads",
   none: "None: no source had roads here",
 };
-const SOURCE_WORD: Partial<Record<WaveEntry["sources"]["roads"], string>> = { nps: "the Park Service", osm: "OpenStreetMap", usfs: "the Forest Service", tiger: "the Census Bureau" };
-const SOURCE_SHORT: Record<Exclude<WaveEntry["sources"]["roads"], "none">, string> = { nps: "Park Service", osm: "OpenStreetMap", usfs: "Forest Service", tiger: "Census TIGER" };
+const SOURCE_WORD: Partial<Record<WaveEntry["sources"]["roads"], string>> = { nps: "the Park Service", csp: "California State Parks", osm: "OpenStreetMap", usfs: "the Forest Service", tiger: "the Census Bureau" };
+const SOURCE_SHORT: Record<Exclude<WaveEntry["sources"]["roads"], "none">, string> = { nps: "Park Service", csp: "State Parks", osm: "OpenStreetMap", usfs: "Forest Service", tiger: "Census TIGER" };
 const WATER_SOURCE: Record<WaveEntry["sources"]["water"], string> = {
   usgs: "USGS hydrography",
   osm: "OpenStreetMap (USGS didn’t answer)",

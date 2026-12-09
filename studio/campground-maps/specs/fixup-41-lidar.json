@@ -1,0 +1,202 @@
+{
+ "version": 1,
+ "about": "Fix-up 41, lidar round (owner, in chat, 2026-12-08: yes). Fixed before any result: the hidden maps of fix-up 41 held for lanes under canopy whose notes show no check over the lidar point clouds (decided before the lidar tools existed, mostly waves 1 and 2). Each is checked over the USGS 3DEP point clouds (GROUND=intensity, then relief) and traced only where a lane shows plainly and can be placed to 3 m.",
+ "selected": "2026-12-08",
+ "skipped": [
+  {
+   "id": "231896",
+   "why": "traced over the 2024 lidar in fix-up 41"
+  },
+  {
+   "id": "232194",
+   "why": "checked over the 2019 lidar in fix-up 41"
+  },
+  {
+   "id": "232567",
+   "why": "split listing (nine areas), waits on the area design"
+  },
+  {
+   "id": "232673",
+   "why": "checked over the 2016 lidar in fix-up 41 (too sparse)"
+  },
+  {
+   "id": "256367",
+   "why": "backcountry camps on one point each, waits on the dispersed design"
+  },
+  {
+   "id": "253730",
+   "why": "backcountry permit sites over 14.6 km, waits on the dispersed design"
+  },
+  {
+   "id": "233877",
+   "why": "repeated site numbers, not lanes"
+  }
+ ],
+ "maps": [
+  {
+   "id": "233425",
+   "wave": 19,
+   "state": "MO"
+  },
+  {
+   "id": "233672",
+   "wave": 19,
+   "state": "MO"
+  },
+  {
+   "id": "234287",
+   "wave": 2,
+   "state": "AZ"
+  },
+  {
+   "id": "10299335",
+   "wave": 11,
+   "state": "WY"
+  },
+  {
+   "id": "232593",
+   "wave": 1,
+   "state": "AL"
+  },
+  {
+   "id": "249979",
+   "wave": 3,
+   "state": "CA"
+  },
+  {
+   "id": "234674",
+   "wave": 24,
+   "state": ""
+  },
+  {
+   "id": "232727",
+   "wave": 1,
+   "state": "GA"
+  },
+  {
+   "id": "233420",
+   "wave": 1,
+   "state": "KY"
+  },
+  {
+   "id": "232615",
+   "wave": 1,
+   "state": "KY"
+  },
+  {
+   "id": "232541",
+   "wave": 1,
+   "state": "KY"
+  },
+  {
+   "id": "232037",
+   "wave": 1,
+   "state": "CA"
+  },
+  {
+   "id": "232702",
+   "wave": 2,
+   "state": "TN"
+  },
+  {
+   "id": "232613",
+   "wave": 2,
+   "state": "AR"
+  },
+  {
+   "id": "233472",
+   "wave": 2,
+   "state": "MN"
+  },
+  {
+   "id": "232056",
+   "wave": 1,
+   "state": "ME"
+  },
+  {
+   "id": "232138",
+   "wave": 1,
+   "state": "CA"
+  },
+  {
+   "id": "232815",
+   "wave": 1,
+   "state": "CA"
+  },
+  {
+   "id": "232782",
+   "wave": 1,
+   "state": "CA"
+  },
+  {
+   "id": "234004",
+   "wave": 1,
+   "state": "TX"
+  },
+  {
+   "id": "233467",
+   "wave": 19,
+   "state": "SD"
+  },
+  {
+   "id": "232821",
+   "wave": 2,
+   "state": "CA"
+  },
+  {
+   "id": "250032",
+   "wave": 2,
+   "state": "WA"
+  },
+  {
+   "id": "232271",
+   "wave": 2,
+   "state": "CA"
+  },
+  {
+   "id": "232669",
+   "wave": 14,
+   "state": "AL"
+  },
+  {
+   "id": "232802",
+   "wave": 2,
+   "state": "CA"
+  },
+  {
+   "id": "232513",
+   "wave": 15,
+   "state": "AL"
+  },
+  {
+   "id": "233830",
+   "wave": 2,
+   "state": "CA"
+  },
+  {
+   "id": "233911",
+   "wave": 2,
+   "state": "NC"
+  },
+  {
+   "id": "233910",
+   "wave": 2,
+   "state": "NC"
+  },
+  {
+   "id": "232088",
+   "wave": 2,
+   "state": ""
+  },
+  {
+   "id": "119140",
+   "wave": 2,
+   "state": "OR"
+  },
+  {
+   "id": "232528",
+   "wave": 15,
+   "state": "MS"
+  }
+ ]
+}

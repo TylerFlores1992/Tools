@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-10048253",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Lower Narrows Campground map (Uinta-Wasatch-Cache, 2018)",
+ "note": "No road traced: agreement credit only (r49-pic-b). Agrees with the Forest Service's map (2018, to scale): its only lane is South Willow Canyon road (the drawn road), and it draws no lane to the sites, which sit south of it in the same order (1 west, 2, then 3 nearest the road at the east). RIDB's points spread about 1.5 times wider than the map's and sit 15 to 34 m from the road where the map has 11 to 16 m. Credited, approximate. Map: https://cdn.recreation.gov/public/2020/11/04/15/45/10048253_d361da76-f4ed-4503-8dd8-ed8697f35799.pdf, read 2026-12-08."
+}

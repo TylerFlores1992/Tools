@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "wave": "r51-trace",
+ "by": "Claude (r51-trace)",
+ "on": "2026-12-09",
+ "looks": {
+  "232735": {
+   "call": "hold",
+   "note": "Improved: every lane retraced from the 2019-20 lidar intensity (within about 2 m), OpenStreetMap's loop round 36-37 removed (the lidar shows one lane). Still held: sites sit 20-55 m off the lanes on spurs that don't show plainly (9-17, 26-35, 01-07)."
+  },
+  "251616": {
+   "call": "hold",
+   "note": "Improved: frame widened 200 m east; the lane through 12-14 now on the gravel; the gravel lane east along OR 22 traced off the photo and lidar to the frame's south edge. Held: it joins OR 22 off the frame (about 300 m further per Linn County's map), and the north-edge lane past 8 and the middle loop's lower arm aren't drawn."
+  },
+  "231864": {
+   "call": "usable",
+   "note": "Stacking fixed: 023 and 029 placed by number from the Forest Service's map (approximate: on the lanes it puts them on, pads not told apart); 051 kept at RIDB's point, which is 51's place on the map. Roads unchanged (OpenStreetMap, on the photo's lanes)."
+  },
+  "232891": {
+   "call": "usable",
+   "note": "West loop traced off the photo (dirt lane on open ground, within about 3 m, 5 m by 012-016): the loop now carries 5 to 21 as the Forest Service's sketch shows. Spurs to 007-011, 013, 014 not drawn (approximate)."
+  }
+ }
+}

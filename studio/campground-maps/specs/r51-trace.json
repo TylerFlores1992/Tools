@@ -1,0 +1,122 @@
+{
+ "version": 1,
+ "by": "Claude (r51-trace)",
+ "on": "2026-12-09",
+ "ridbExport": "2026-12-07",
+ "about": "Round 51b: the remaining tracing candidates (owner approved \"keep going\", 2026-12-09; branch maps/r51-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r51-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r51-trace.json (not wired into first-look/index.ts).",
+ "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them. Rough centrelines read off 10 m grids were snapped every 3 m by a scratch helper to the centre of the lane's band on the intensity (a dark band lighter on both sides, not just the darkest strip, so tree shadows aren't taken for lanes), thinned to a point every 6 m, checked over the layer and numerically across the band (1 m profiles), and drawn by hand off the relief where the intensity is broken. Every trace was rebuilt (rebuild-aside.mjs) and checked again with aerial-grid.mjs.",
+ "counts": {
+  "looked": 4,
+  "usable": 2,
+  "hold": 2,
+  "notReached": 13
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program lidar point cloud, GA_Central_1_2019 (LAZ tiles from rockyweb.usgs.gov)",
+   "url": "https://rockyweb.usgs.gov/",
+   "read": "2026-12-08",
+   "use": "ground intensity and relief for Watsadler's lanes (public domain)"
+  },
+  {
+   "name": "Linn County (operator), Santiam Flats Campground map (Recreation.gov facility map)",
+   "url": "https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf",
+   "read": "2026-12-09",
+   "use": "layout (the lane east along OR 22, the two lanes from the lot); allowed under the agreement rule (owner, 2026-12-09, via the orchestrator)"
+  },
+  {
+   "name": "USGS 3D Elevation Program lidar point cloud, OR_WWildfires_1_A22 (EPT bucket), refetched for the widened frame",
+   "url": "s3://usgs-lidar-public/OR_WWildfires_1_A22",
+   "read": "2026-12-09",
+   "use": "ground intensity for Santiam Flats' east lane (public domain)"
+  },
+  {
+   "name": "U.S. Forest Service, Big Creek Lakes Campground map (Recreation.gov Print Facility Map)",
+   "url": "https://cdn.recreation.gov/webphotos/facilitymaps/70040_BIGL.pdf",
+   "read": "2026-12-09",
+   "use": "site numbers for 023 and 029 (placed by number, approximate); 051's position confirmed"
+  }
+ ],
+ "results": {
+  "232735": {
+   "name": "WATSADLER",
+   "was": "hold",
+   "call": "hold",
+   "rebuilt": true,
+   "traced": "Replace trace, 13 roads over the 2019-20 lidar ground (intensity; relief for the south-west lane): the park road north of y 118 m, the entrance strip by 24, the long lane north-east from the loop's head to the boat-ramp lot, the lane north past 47 to the teardrop round 48-51 (west side and top; its return isn't plain, left open), the lane past 45-46 round to the lot, the lane south-east and east below 39-41, the lane down to the big loop, the big loop (past 18-23, the south side above 9-17, the west side), and the lane from the loop's south-west corner down past 08 toward 05. Kept as OpenStreetMap draws them: the park road south-west of y 118 m, the service road north-west, the boat-ramp lot drive.",
+   "check": "Rebuilt and overlaid on the intensity; 1 m profiles across the snapped lanes put them within about 1-2 m of the band's centre. The kept park road south of y 118 m is within about 10 m (the intensity is broken under trees there: not improved).",
+   "reason": "Improved, still held: the lanes now follow the lidar, and OpenStreetMap's rectangle round 36-37 (no such loop on the lidar) and its lines 6-15 m off are gone, but the sites sit on spurs and pads 20-55 m off the lanes (distance to roads median 30 m, 9 in 10 within 55 m): 9-17 south of the loop, 26-35 south of the east lane, 01-07 on the south-west peninsula. The spurs show only as short broken strips; nothing placed or traced there. No agency map read.",
+   "look": "Improved: every lane retraced from the 2019-20 lidar intensity (within about 2 m), OpenStreetMap's loop round 36-37 removed (the lidar shows one lane). Still held: sites sit 20-55 m off the lanes on spurs that don't show plainly (9-17, 26-35, 01-07).",
+   "farFromRoads": {
+    "medianM": 30.4,
+    "p90M": 54.6
+   }
+  },
+  "251616": {
+   "name": "SANTIAM FLATS CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "rebuilt": true,
+   "traced": "Trace rewritten (5 roads) with frameGrow east 200 m: the north lane's west end moved onto the gravel through 12, 13 and 14 (lot to the west-end lane; it ran 5-7 m north of it), and a new gravel lane east from the camp host's clearing past the middle lane's end, parallel to OR 22, to where it leaves the frame's south edge about 285 m east. Round 50's north lane (east of the west-end lane), west-end lane and middle lane kept.",
+   "check": "Rebuilt (frame now 533 m wide; lidar refetched for it) and overlaid on the photo: the 12-14 lane on the gravel, the east lane on the gravel strip the photo shows from 173 to 262 m east (1 m intensity profiles agree to about 2 m), and on the intensity's band beyond.",
+   "reason": "Improved; held for the owner's look. Distance to roads median 6.5 m, 9 in 10 within 18.5 m. The east lane doesn't reach OR 22 inside the frame: it runs parallel to the highway, about 35 m south, and leaves the frame's south edge; Linn County's map has it joining OR 22 about 300 m further east (frameGrow south as well, or a bigger east grow, would be needed to draw the join). Not yet agreeing with Linn County's map: the lane from the lot along the north edge past 8 (a light strip on the photo, not placeable to 3 m) and the lower arm of the middle loop round 20, 22 and 24 aren't drawn; so agreement can't carry it yet. The join from the middle lane's end to the east lane crosses an open clearing by the camp host (bare ground, no edge).",
+   "look": "Improved: frame widened 200 m east; the lane through 12-14 now on the gravel; the gravel lane east along OR 22 traced off the photo and lidar to the frame's south edge. Held: it joins OR 22 off the frame (about 300 m further per Linn County's map), and the north-edge lane past 8 and the middle loop's lower arm aren't drawn.",
+   "map": "https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf",
+   "mapRead": "2026-12-09",
+   "farFromRoads": {
+    "medianM": 6.5,
+    "p90M": 18.5
+   }
+  },
+  "231864": {
+   "name": "BIG CREEK LAKES CAMPGROUND",
+   "was": "hold",
+   "call": "usable",
+   "rebuilt": true,
+   "traced": "Two sites moved (trace sites, sitesFrom the Forest Service's map): 023 to the top of the north loop between 024's and 022's places (inside the lane, on open ground), 029 to the west side of the lane from the north loop down to the west loop. 051 left where RIDB has it.",
+   "check": "Rebuilt and looked at over the photo (5 m grids): no stacked sites now (stacked share 0, was 13%); 023 and 029 sit on open ground by the lane the Forest Service's map puts them on; 051 sits by the east loop's restroom, as the map has 51. Distance to roads median 3.7 m, 9 in 10 within 6.7 m.",
+   "reason": "The only hold was 023, 029 and 051 sharing one point. RIDB's shared point is 51's place on the Forest Service's map (north side of the east loop by the restroom), so 051 stays; 023 and 029 were placed by number on the lanes the map puts them on. Their exact pads can't be told from the schematic map: approximate. Still flagged by the check, as before: 024's RIDB point is 259 km away (left off), and 74% of sites lie inside OpenStreetMap's campground outline.",
+   "look": "Stacking fixed: 023 and 029 placed by number from the Forest Service's map (approximate: on the lanes it puts them on, pads not told apart); 051 kept at RIDB's point, which is 51's place on the map. Roads unchanged (OpenStreetMap, on the photo's lanes).",
+   "map": "https://cdn.recreation.gov/webphotos/facilitymaps/70040_BIGL.pdf",
+   "mapRead": "2026-12-09",
+   "farFromRoads": {
+    "medianM": 3.7,
+    "p90M": 6.7
+   }
+  },
+  "232891": {
+   "name": "GOLDLEDGE CAMPGROUND",
+   "was": "hold",
+   "call": "usable",
+   "rebuilt": true,
+   "traced": "Added (APPEND) one road off the NAIP photo: the west loop's dirt lane from the north lane's west end by 006 round past 012, 015, 016 and 017 to the south lane's west end by 018.",
+   "check": "Rebuilt and overlaid on the photo (10 m grid): on the smooth tan band from 006 to 012 and from 017 to the south lane (about 2-3 m); between 012 and 016 it crosses open trampled ground and a clump of trees, placed to about 5 m.",
+   "reason": "The only hold was the undrawn west loop. Now the Forest Service's sketch and the map agree: one big west loop carrying 5 to 21, 15 to 18 down its west side, joined to the drawn east lanes. Distance to roads median 12 m, 9 in 10 within 22 m (was 16 and 60). Approximate: 007 to 011, 013 and 014 sit 10-20 m outside the loop on spurs that aren't drawn (the sketch has 13 and 14 at the loop's north end).",
+   "look": "West loop traced off the photo (dirt lane on open ground, within about 3 m, 5 m by 012-016): the loop now carries 5 to 21 as the Forest Service's sketch shows. Spurs to 007-011, 013, 014 not drawn (approximate).",
+   "farFromRoads": {
+    "medianM": 12.3,
+    "p90M": 21.6
+   }
+  }
+ },
+ "notReached": {
+  "232606": "Holiday (GA): not reached (usage). Next: LIDAR=1 relief (the point cloud is 0.6 ground points per m2).",
+  "249982": "Buckeye Flat: not reached (usage).",
+  "251438": "Parksville Lake: not reached (usage).",
+  "232849": "Clear Lake (OR): not reached (usage). LIDAR=1 relief is fine in Oregon now (r51-fixes).",
+  "267076": "Monty: not reached (usage). Next: place sites and lanes from the Forest Service's to-scale map.",
+  "119240": "Doe Point: not reached (usage; no lidar fetched).",
+  "232088": "Red Bridge: not reached (usage; control points by hand).",
+  "232749": "Winfield: not reached (usage; lidar cached from r48).",
+  "231907": "Lucerne: not reached (usage; by hand, loop by loop).",
+  "233581": "Pettit Bay (r51-pic candidate): looked over the photo at 6.5-6.9 px per m and the cached lidar intensity (OK_3County_2017, 1.28 ground points per m2, blurred): the pavement in the open is mostly pads and spurs (14, 17, 18); the lanes by 13-20, 35-46 and past A01-A04 run under the oaks' crowns and don't show to 3 m on either layer. Not traced; next: a sharper photo year or a denser lidar survey.",
+  "234114": "Boca (r51-pic candidate): looked over the photo at 10 px per m. Short dirt tracks show at the north tip (a north-south track at about x 72 from y -188 to -165, a track east past just south of 021, a strip east of 022's trees), but none plainly joins the drawn lane's end by 023 (open trampled sand between); tracing them would leave tracks joined to nothing. Not traced.",
+  "232271": "Sherwin Creek (r51-pic candidate): not reached (usage).",
+  "233596": "Priest River (r51-pic candidate): not reached (usage)."
+ },
+ "oddities": [
+  "trace-from-grid.mjs doesn't carry a trace's frameGrow: rewriting a trace (without APPEND) drops it, so it was added back to ridb-251616.json by hand after each rewrite. Worth passing through like sitesFrom.",
+  "Big Creek Lakes 024's RIDB point is 259 km from the rest (left off by the build); not fixable from the Forest Service's map without a pad to put it on."
+ ],
+ "notReachedNote": "Stopped for usage after Watsadler, Santiam Flats (added by the orchestrator), Big Creek Lakes and Goldledge, plus looks at Pettit Bay and Boca. The ~25 r50-pic maps with sites 40-400 m from any lane were not reached."
+}

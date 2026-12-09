@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-232850",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Raab Campground map linked on Recreation.gov",
+ "note": "No road traced. Agrees with the campground map linked on Recreation.gov (no agency or author named on it): two loops, with area B west and A north-east of the north loop, F on its east lane, C inside the south loop, D west of it and E east, as the map lays them out (the map's north is to the right). Area points, not single sites; the sparse lidar can't confirm and nothing contradicts. Credited, approximate. Checked side by side with the map (picture only, no text layer), 2026-12-08."
+}

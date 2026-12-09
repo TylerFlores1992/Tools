@@ -1,0 +1,145 @@
+{
+ "version": 1,
+ "map": "ridb-233153",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -123.493728,
+     43.4975103
+    ],
+    [
+     -123.4933101,
+     43.497118
+    ],
+    [
+     -123.4930232,
+     43.4968183
+    ],
+    [
+     -123.4926522,
+     43.4965025
+    ],
+    [
+     -123.4923122,
+     43.4962361
+    ],
+    [
+     -123.492003,
+     43.4959391
+    ],
+    [
+     -123.4916259,
+     43.4956422
+    ],
+    [
+     -123.4915084,
+     43.495545
+    ]
+   ],
+   "through": true
+  },
+  {
+   "coords": [
+    [
+     -123.4923987,
+     43.496956
+    ],
+    [
+     -123.4924729,
+     43.497082
+    ],
+    [
+     -123.4925224,
+     43.497181
+    ],
+    [
+     -123.4926052,
+     43.497208
+    ],
+    [
+     -123.4926955,
+     43.497181
+    ],
+    [
+     -123.4927326,
+     43.4971
+    ],
+    [
+     -123.492646,
+     43.49701
+    ],
+    [
+     -123.4923987,
+     43.496956
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -123.4923987,
+     43.496956
+    ],
+    [
+     -123.4923134,
+     43.4968417
+    ],
+    [
+     -123.4922256,
+     43.4967346
+    ],
+    [
+     -123.4921081,
+     43.4966077
+    ],
+    [
+     -123.4920204,
+     43.4965007
+    ],
+    [
+     -123.4919326,
+     43.4964161
+    ],
+    [
+     -123.491867,
+     43.4963306
+    ],
+    [
+     -123.4917928,
+     43.4962451
+    ],
+    [
+     -123.4917063,
+     43.4961461
+    ],
+    [
+     -123.4916444,
+     43.4960651
+    ],
+    [
+     -123.491595,
+     43.4959661
+    ],
+    [
+     -123.4916321,
+     43.4958402
+    ],
+    [
+     -123.4917434,
+     43.4957862
+    ],
+    [
+     -123.4918052,
+     43.4957817
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "replace": true,
+ "note": "Replace trace over the 2024 USGS 3DEP lidar point cloud (OR_Western_5_D23, QL1): the intensity shows the road as a plain dark band about 25 m north-east of where OpenStreetMap draws it (the ground relief shows its raised bed and ditch in the same place), and the campground lane as a wide dark ribbon from a small loop by C010 south-east past C009, C007, C005, C004 and C003 to the road by C001, which the relief shows as a smooth strip. Left out: the spurs to C008 and C006 (dark patches off the ribbon's south-west side, not plain enough to place), the ring the ribbon seems to make by C001 and C002 (traced as one lane to the road), and any lane to the Group Area pin 60 m north-west of the loop. The ribbon is about 10 m wide, so the drawn line is its middle to within about 3 m. The NAIP photo shows only closed canopy here."
+}

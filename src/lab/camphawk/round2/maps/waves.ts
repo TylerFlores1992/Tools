@@ -6,6 +6,7 @@ import index from "./waves.json" with { type: "json" };
 import { SAMPLE, type Sample, type SampleEntry } from "./sample";
 import { FIRST_LOOK, type FirstLook } from "./sample-review";
 import { LOOK_FILES } from "./first-look";
+import { CSP_WAVES, cspLooks, cspManifestPath, cspWaveLabel, isCspWave } from "./csp";
 
 /** A map in a wave. Why a campground is in its wave (watched on CampHawk, or most reserved) is
     never stored: the repository is public, and the watched list can point to a person. */
@@ -44,9 +45,12 @@ const SAMPLE_INFO: WaveInfo = {
 };
 
 /** Every wave, oldest first: the sample, then what build-wave.mjs has listed. */
-export const WAVES: WaveInfo[] = [SAMPLE_INFO, ...(index.waves as WaveInfo[]).filter((w) => w.wave > 0).sort((a, b) => a.wave - b.wave)];
-export const LATEST_WAVE = WAVES.at(-1)!.wave;
-export const waveLabel = (n: number) => (n === 0 ? "Sample" : `Wave ${n}`);
+const RIDB_WAVES: WaveInfo[] = [SAMPLE_INFO, ...(index.waves as WaveInfo[]).filter((w) => w.wave > 0).sort((a, b) => a.wave - b.wave)];
+/** Recreation.gov's waves, then ReserveCalifornia's (maps/csp.ts, numbered from 1001). */
+export const WAVES: WaveInfo[] = [...RIDB_WAVES, ...CSP_WAVES];
+/** The page opens on the newest Recreation.gov wave. */
+export const LATEST_WAVE = RIDB_WAVES.at(-1)!.wave;
+export const waveLabel = (n: number) => (n === 0 ? "Sample" : isCspWave(n) ? cspWaveLabel(n) : `Wave ${n}`);
 /** The wave a campground is in, if any. */
 export const waveOf = (id: string) => WAVES.find((w) => w.ids.includes(id))?.wave ?? null;
 
@@ -77,11 +81,12 @@ export async function loadWave(n: number, retry = 0): Promise<Wave> {
   if (n === 0) return SAMPLE_WAVE;
   const info = WAVES.find((w) => w.wave === n);
   if (!info) throw new Error(`no wave ${n}`);
-  const res = await fetch(`/private/camphawk/maps/waves/wave-${pad(n)}.json${retry ? `?retry=${retry}` : ""}`, retry ? { cache: "reload" } : undefined);
+  const path = isCspWave(n) ? cspManifestPath(n) : `/private/camphawk/maps/waves/wave-${pad(n)}.json`;
+  const res = await fetch(`${path}${retry ? `?retry=${retry}` : ""}`, retry ? { cache: "reload" } : undefined);
   if (!res.ok) throw new Error(`wave ${n}: HTTP ${res.status}`);
   const manifest = await res.json();
   const file = LOOK_FILES.find((f) => f.wave === n);
-  const looks = file ? { by: file.by, on: file.on, looks: file.looks } : null;
+  const looks = isCspWave(n) ? cspLooks(n) : file ? { by: file.by, on: file.on, looks: file.looks } : null;
   return { info, random: false, population: manifest.population, ...splitEntries(manifest.entries), looks };
 }
 

@@ -1,0 +1,978 @@
+{
+ "version": 1,
+ "about": "Fix-up batch 41 (owner, in chat, 2026-12-08: yes). The hidden maps to look at again, fixed before any result: every hidden map in the seven auto-cart states (FL, AZ, IL, MO, NV, VA, WY), then hidden maps elsewhere by Recreation.gov FY2025 overnight camping reservations (counts never committed), to 150. Skipped, as no public data fixes them yet: dispersed listings (waiting on the dispersed design). Each map is rebuilt in its own wave.",
+ "selected": "2026-12-08",
+ "ridbExport": "2026-12-07",
+ "skipped": [
+  {
+   "id": "251854",
+   "why": "dispersed"
+  },
+  {
+   "id": "10028875",
+   "why": "dispersed"
+  },
+  {
+   "id": "249981",
+   "why": "dispersed"
+  },
+  {
+   "id": "234130",
+   "why": "dispersed"
+  },
+  {
+   "id": "10227416",
+   "why": "dispersed"
+  }
+ ],
+ "maps": [
+  {
+   "id": "118991",
+   "wave": 27,
+   "state": "WY",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "231833",
+   "wave": 8,
+   "state": "WY",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "231884",
+   "wave": 7,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "231885",
+   "wave": 30,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "231896",
+   "wave": 2,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232192",
+   "wave": 10,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232193",
+   "wave": 2,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232194",
+   "wave": 1,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232208",
+   "wave": 31,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232209",
+   "wave": 29,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232284",
+   "wave": 3,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232285",
+   "wave": 11,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232289",
+   "wave": 9,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232325",
+   "wave": 21,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232383",
+   "wave": 29,
+   "state": "WY",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232384",
+   "wave": 17,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232489",
+   "wave": 3,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232720",
+   "wave": 21,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233139",
+   "wave": 37,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233176",
+   "wave": 18,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233222",
+   "wave": 29,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233224",
+   "wave": 31,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233233",
+   "wave": 31,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233234",
+   "wave": 31,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233308",
+   "wave": 18,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233402",
+   "wave": 26,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233425",
+   "wave": 19,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233442",
+   "wave": 17,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233515",
+   "wave": 16,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233518",
+   "wave": 19,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233538",
+   "wave": 20,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233539",
+   "wave": 2,
+   "state": "IL",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233545",
+   "wave": 15,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233571",
+   "wave": 19,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233597",
+   "wave": 2,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233613",
+   "wave": 2,
+   "state": "IL",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233616",
+   "wave": 15,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233635",
+   "wave": 19,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233651",
+   "wave": 19,
+   "state": "IL",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233672",
+   "wave": 19,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233687",
+   "wave": 14,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233780",
+   "wave": 38,
+   "state": "IL",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233928",
+   "wave": 11,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "233983",
+   "wave": 21,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234077",
+   "wave": 29,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234208",
+   "wave": 10,
+   "state": "NV",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234287",
+   "wave": 2,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234516",
+   "wave": 37,
+   "state": "FL",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234519",
+   "wave": 31,
+   "state": "WY",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234564",
+   "wave": 10,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234574",
+   "wave": 17,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234575",
+   "wave": 16,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234626",
+   "wave": 29,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234627",
+   "wave": 29,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "234717",
+   "wave": 17,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "249291",
+   "wave": 10,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "250046",
+   "wave": 8,
+   "state": "WY",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "251903",
+   "wave": 37,
+   "state": "FL",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "251908",
+   "wave": 18,
+   "state": "FL",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "259170",
+   "wave": 17,
+   "state": "VA",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "266136",
+   "wave": 11,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "272097",
+   "wave": 12,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "272246",
+   "wave": 13,
+   "state": "NV",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "274288",
+   "wave": 13,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "10064546",
+   "wave": 21,
+   "state": "MO",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "10215904",
+   "wave": 32,
+   "state": "AZ",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "10299335",
+   "wave": 11,
+   "state": "WY",
+   "why": "auto-cart state"
+  },
+  {
+   "id": "232507",
+   "wave": 2,
+   "state": "MD",
+   "why": "most reserved"
+  },
+  {
+   "id": "234039",
+   "wave": 3,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "251431",
+   "wave": 14,
+   "state": "NC",
+   "why": "most reserved"
+  },
+  {
+   "id": "232448",
+   "wave": 3,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232593",
+   "wave": 1,
+   "state": "AL",
+   "why": "most reserved"
+  },
+  {
+   "id": "249979",
+   "wave": 3,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "234674",
+   "wave": 24,
+   "state": "",
+   "why": "most reserved"
+  },
+  {
+   "id": "232607",
+   "wave": 1,
+   "state": "TX",
+   "why": "most reserved"
+  },
+  {
+   "id": "234060",
+   "wave": 3,
+   "state": "",
+   "why": "most reserved"
+  },
+  {
+   "id": "232727",
+   "wave": 1,
+   "state": "GA",
+   "why": "most reserved"
+  },
+  {
+   "id": "231980",
+   "wave": 1,
+   "state": "OR",
+   "why": "most reserved"
+  },
+  {
+   "id": "233420",
+   "wave": 1,
+   "state": "KY",
+   "why": "most reserved"
+  },
+  {
+   "id": "232615",
+   "wave": 1,
+   "state": "KY",
+   "why": "most reserved"
+  },
+  {
+   "id": "233700",
+   "wave": 1,
+   "state": "KS",
+   "why": "most reserved"
+  },
+  {
+   "id": "232541",
+   "wave": 1,
+   "state": "KY",
+   "why": "most reserved"
+  },
+  {
+   "id": "232037",
+   "wave": 1,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232567",
+   "wave": 1,
+   "state": "AR",
+   "why": "most reserved"
+  },
+  {
+   "id": "232673",
+   "wave": 1,
+   "state": "MS",
+   "why": "most reserved"
+  },
+  {
+   "id": "256367",
+   "wave": 19,
+   "state": "MI",
+   "why": "most reserved"
+  },
+  {
+   "id": "232702",
+   "wave": 2,
+   "state": "TN",
+   "why": "most reserved"
+  },
+  {
+   "id": "233408",
+   "wave": 2,
+   "state": "KY",
+   "why": "most reserved"
+  },
+  {
+   "id": "232613",
+   "wave": 2,
+   "state": "AR",
+   "why": "most reserved"
+  },
+  {
+   "id": "233472",
+   "wave": 2,
+   "state": "MN",
+   "why": "most reserved"
+  },
+  {
+   "id": "251434",
+   "wave": 1,
+   "state": "OR",
+   "why": "most reserved"
+  },
+  {
+   "id": "232553",
+   "wave": 2,
+   "state": "TX",
+   "why": "most reserved"
+  },
+  {
+   "id": "253730",
+   "wave": 14,
+   "state": "GA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233556",
+   "wave": 2,
+   "state": "KY",
+   "why": "most reserved"
+  },
+  {
+   "id": "232715",
+   "wave": 2,
+   "state": "GA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232696",
+   "wave": 14,
+   "state": "TX",
+   "why": "most reserved"
+  },
+  {
+   "id": "232056",
+   "wave": 1,
+   "state": "ME",
+   "why": "most reserved"
+  },
+  {
+   "id": "255201",
+   "wave": 3,
+   "state": "",
+   "why": "most reserved"
+  },
+  {
+   "id": "232730",
+   "wave": 14,
+   "state": "GA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232138",
+   "wave": 1,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233099",
+   "wave": 14,
+   "state": "AR",
+   "why": "most reserved"
+  },
+  {
+   "id": "232606",
+   "wave": 14,
+   "state": "GA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233671",
+   "wave": 19,
+   "state": "IA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232752",
+   "wave": 14,
+   "state": "TX",
+   "why": "most reserved"
+  },
+  {
+   "id": "232735",
+   "wave": 14,
+   "state": "GA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232781",
+   "wave": 1,
+   "state": "",
+   "why": "most reserved"
+  },
+  {
+   "id": "233703",
+   "wave": 14,
+   "state": "OK",
+   "why": "most reserved"
+  },
+  {
+   "id": "232815",
+   "wave": 1,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232782",
+   "wave": 1,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233489",
+   "wave": 3,
+   "state": "MT",
+   "why": "most reserved"
+  },
+  {
+   "id": "234156",
+   "wave": 3,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233434",
+   "wave": 14,
+   "state": "AR",
+   "why": "most reserved"
+  },
+  {
+   "id": "232595",
+   "wave": 14,
+   "state": "AL",
+   "why": "most reserved"
+  },
+  {
+   "id": "234004",
+   "wave": 1,
+   "state": "TX",
+   "why": "most reserved"
+  },
+  {
+   "id": "233877",
+   "wave": 1,
+   "state": "WA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233467",
+   "wave": 19,
+   "state": "SD",
+   "why": "most reserved"
+  },
+  {
+   "id": "232574",
+   "wave": 14,
+   "state": "MS",
+   "why": "most reserved"
+  },
+  {
+   "id": "233643",
+   "wave": 14,
+   "state": "OK",
+   "why": "most reserved"
+  },
+  {
+   "id": "232742",
+   "wave": 14,
+   "state": "GA",
+   "why": "most reserved"
+  },
+  {
+   "id": "10083831",
+   "wave": 3,
+   "state": "",
+   "why": "most reserved"
+  },
+  {
+   "id": "232821",
+   "wave": 2,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233697",
+   "wave": 19,
+   "state": "WI",
+   "why": "most reserved"
+  },
+  {
+   "id": "232103",
+   "wave": 2,
+   "state": "UT",
+   "why": "most reserved"
+  },
+  {
+   "id": "10083845",
+   "wave": 3,
+   "state": "",
+   "why": "most reserved"
+  },
+  {
+   "id": "232539",
+   "wave": 14,
+   "state": "TN",
+   "why": "most reserved"
+  },
+  {
+   "id": "250032",
+   "wave": 2,
+   "state": "WA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232699",
+   "wave": 14,
+   "state": "TX",
+   "why": "most reserved"
+  },
+  {
+   "id": "232743",
+   "wave": 14,
+   "state": "MS",
+   "why": "most reserved"
+  },
+  {
+   "id": "232271",
+   "wave": 2,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233532",
+   "wave": 3,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "234590",
+   "wave": 2,
+   "state": "GA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232637",
+   "wave": 14,
+   "state": "TX",
+   "why": "most reserved"
+  },
+  {
+   "id": "232669",
+   "wave": 14,
+   "state": "AL",
+   "why": "most reserved"
+  },
+  {
+   "id": "231990",
+   "wave": 2,
+   "state": "ME",
+   "why": "most reserved"
+  },
+  {
+   "id": "233510",
+   "wave": 19,
+   "state": "WI",
+   "why": "most reserved"
+  },
+  {
+   "id": "232213",
+   "wave": 2,
+   "state": "AK",
+   "why": "most reserved"
+  },
+  {
+   "id": "232684",
+   "wave": 15,
+   "state": "TN",
+   "why": "most reserved"
+  },
+  {
+   "id": "232677",
+   "wave": 15,
+   "state": "TN",
+   "why": "most reserved"
+  },
+  {
+   "id": "233692",
+   "wave": 3,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "234040",
+   "wave": 3,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232127",
+   "wave": 2,
+   "state": "PA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232802",
+   "wave": 2,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "232513",
+   "wave": 15,
+   "state": "AL",
+   "why": "most reserved"
+  },
+  {
+   "id": "233830",
+   "wave": 2,
+   "state": "CA",
+   "why": "most reserved"
+  },
+  {
+   "id": "233535",
+   "wave": 19,
+   "state": "MN",
+   "why": "most reserved"
+  },
+  {
+   "id": "233911",
+   "wave": 2,
+   "state": "NC",
+   "why": "most reserved"
+  },
+  {
+   "id": "233910",
+   "wave": 2,
+   "state": "NC",
+   "why": "most reserved"
+  },
+  {
+   "id": "232088",
+   "wave": 2,
+   "state": "",
+   "why": "most reserved"
+  },
+  {
+   "id": "119140",
+   "wave": 2,
+   "state": "OR",
+   "why": "most reserved"
+  },
+  {
+   "id": "232528",
+   "wave": 15,
+   "state": "MS",
+   "why": "most reserved"
+  }
+ ],
+ "reopened": [],
+ "decided": [
+  {
+   "id": "231896",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "232103",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "233425",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "249979",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "10299335",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "232244",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "232702",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "234004",
+   "decision": "approved",
+   "on": "2026-12-08"
+  },
+  {
+   "id": "232593",
+   "decision": "approved",
+   "on": "2026-12-08"
+  }
+ ]
+}

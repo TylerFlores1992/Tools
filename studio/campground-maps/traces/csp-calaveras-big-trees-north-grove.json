@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "map": "csp-calaveras-big-trees-north-grove",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -120.3082747,
+     38.2766436
+    ],
+    [
+     -120.3081261,
+     38.2765715
+    ],
+    [
+     -120.3079776,
+     38.2764814
+    ],
+    [
+     -120.307829,
+     38.2763913
+    ],
+    [
+     -120.3076919,
+     38.2763282
+    ],
+    [
+     -120.3075433,
+     38.2763192
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -120.3074633,
+     38.2763733
+    ],
+    [
+     -120.307429,
+     38.2764454
+    ],
+    [
+     -120.3073491,
+     38.2764814
+    ],
+    [
+     -120.3072691,
+     38.2764454
+    ],
+    [
+     -120.3072348,
+     38.2763733
+    ],
+    [
+     -120.3072691,
+     38.2763012
+    ],
+    [
+     -120.3073491,
+     38.2762742
+    ],
+    [
+     -120.307429,
+     38.2763012
+    ],
+    [
+     -120.3074633,
+     38.2763733
+    ],
+    [
+     -120.3075433,
+     38.2763192
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "The north group's lane and its turning ring (sites NG01-NG10), traced over the USGS 3DEP lidar intensity (2022, 6.4 ground points per m²), where the gravel shows plainly. Left out: the short spurs to each site, and any lane to NG30-NG33 (not visible)."
+}

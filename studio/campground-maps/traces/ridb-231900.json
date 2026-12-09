@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "map": "ridb-231900",
+ "traced": "2026-12-08",
+ "by": "Claude (park maps, pm-ridb)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "sites": [
+  {
+   "name": "001",
+   "at": [
+    -109.4433773,
+    40.9069275
+   ]
+  },
+  {
+   "name": "004",
+   "at": [
+    -109.4435791,
+    40.9062342
+   ]
+  },
+  {
+   "name": "005",
+   "at": [
+    -109.4437571,
+    40.9059011
+   ]
+  },
+  {
+   "name": "008",
+   "at": [
+    -109.4441131,
+    40.905649
+   ]
+  },
+  {
+   "name": "009",
+   "at": [
+    -109.444208,
+    40.9053069
+   ]
+  },
+  {
+   "name": "010",
+   "at": [
+    -109.4441131,
+    40.9048118
+   ]
+  },
+  {
+   "name": "015",
+   "at": [
+    -109.4457983,
+    40.9046677
+   ]
+  },
+  {
+   "name": "016",
+   "at": [
+    -109.445739,
+    40.9045237
+   ]
+  },
+  {
+   "name": "017",
+   "at": [
+    -109.445466,
+    40.9043256
+   ]
+  },
+  {
+   "name": "018",
+   "at": [
+    -109.4451218,
+    40.9042175
+   ]
+  }
+ ],
+ "sitesFrom": "the Forest Service's Deer Run Campground map (Recreation.gov Print Facility Map, https://cdn.recreation.gov/webphotos/facilitymaps/70085_DEEN.pdf, read 2026-12-08)",
+ "note": "Ten sites placed by their number on the Forest Service map (order along the lane and side of it), each at the end of its spur, the spurs as OpenStreetMap draws them and the photo shows them. Site 19 on the map is not in the listing."
+}

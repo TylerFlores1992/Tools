@@ -1,7 +1,13 @@
 """The ground under the trees, from USGS 3DEP lidar point clouds: for each built map, two greyscale
 PNGs covering exactly its frame, for tracing campground lanes that canopy hides on the aerial photo.
 
-    python3 -I studio/campground-maps/pointcloud/ground.py public/private/camphawk/maps/ridb-<id>.json [...] [--force]
+    python3 -I studio/campground-maps/pointcloud/ground.py public/private/camphawk/maps/ridb-<id>.json [...] [--force] [--cover=0.9]
+
+--conns=N: parallel byte ranges per rockyweb tile (default 16). rockyweb now answers 429 (a "wait"
+page) to bursts; --conns=1 or 2 with the longer backoff gets through (First Landing, 2026-12-08).
+
+--cover: the share of the frame a survey's tiles must reach to count as covering it (default 0.98,
+frame.FULL_COVER). Lower it only where the uncovered part is open water (First Landing's bay: 0.9).
 
 Writes studio/campground-maps/.cache/pointcloud/ridb-<id>/ (git-ignored):
   intensity.png  how brightly the GROUND returned the laser, stretched per map: asphalt dark, gravel
@@ -60,6 +66,7 @@ EPT = "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/"
 EPT_HOSTS = (EPT, "https://s3.us-west-2.amazonaws.com/usgs-lidar-public/", "https://usgs-lidar-public.s3.us-west-2.amazonaws.com/")
 CREDIT = "USGS 3D Elevation Program lidar point cloud (public domain)"
 MARGIN = 40.0          # metres read past the frame, so the smoothing and the TIN reach the edge
+CONNS = 16             # parallel byte ranges per rockyweb tile (--conns)
 MIN_GROUND = 1.5       # ground points per m² below which lanes stop showing
 UA = {"User-Agent": "CampHawk-studio/1 (campground site maps; ground.py)"}
 
@@ -150,7 +157,7 @@ def unit_dir(url):
     return url[:i] if i >= 0 else url.rsplit("/", 1)[0]
 
 
-def surveys(bbox):
+def surveys(bbox, full_cover=None):
     """The work units with tiles over the map, each with its tiles, coverage and density estimate."""
     tiles = tnm_tiles(bbox)
     if not tiles:
@@ -172,7 +179,7 @@ def surveys(bbox):
         if not u["end"]:  # not in USGS's index yet: its publication date stands in, and meta.json says so
             u["published"] = max(t["published"] for t in u["tiles"])
             u["end"] = u["published"]
-    return FR.rank_units(list(units.values()))
+    return FR.rank_units(list(units.values()), full_cover or FR.FULL_COVER)
 
 
 def _box_m2(b):
@@ -275,8 +282,9 @@ def read_ept(name, bbox, frame, np, laspy):
     return pts
 
 
-def download(url, path, size, conns=16):
+def download(url, path, size, conns=None):
     """A rockyweb tile in `conns` parallel byte ranges (each resumes on a dropped connection)."""
+    conns = conns or CONNS
     step = -(-size // conns)
     ranges = [(k * step, min(size - 1, k * step + step - 1)) for k in range(conns) if k * step < size]
     with open(path, "wb") as f:
@@ -285,7 +293,7 @@ def download(url, path, size, conns=16):
     def part(r):
         a, b = r
         at = a
-        for k in range(12):
+        for k in range(24):
             try:
                 req = urllib.request.Request(url, headers={**UA, "Range": f"bytes={at}-{b}"})
                 with urllib.request.urlopen(req, timeout=300) as res, open(path, "r+b") as f:
@@ -302,7 +310,7 @@ def download(url, path, size, conns=16):
                     return
             except Exception:
                 pass
-            time.sleep(3 + 3 * k)
+            time.sleep(min(120, 3 + 6 * k))  # rockyweb's 429 "wait" page clears after a minute or two
         raise RuntimeError(f"download stalled: {url} ({at - a} of {b - a + 1} bytes of one range)")
 
     with ThreadPoolExecutor(conns) as ex:
@@ -515,7 +523,7 @@ def render(p, frame, np, ndimage, Delaunay, LinearNDInterpolator):
 
 # --- One map -------------------------------------------------------------------------------------
 
-def run(path, force=False):
+def run(path, force=False, full_cover=None):
     m = json.load(open(path))
     fid = str(m.get("facilityId") or os.path.basename(path).removeprefix("ridb-").removesuffix(".json"))
     od = os.path.join(OUT, f"ridb-{fid}")
@@ -541,7 +549,8 @@ def run(path, force=False):
     t0 = time.time()
     bbox, frame = m["bbox"], m["frame"]
     log(f"ridb-{fid} {m.get('name', '')}: finding USGS point clouds")
-    units = surveys(FR.frame_box_degrees(bbox, frame, 0))
+    full_cover = full_cover or FR.FULL_COVER
+    units = surveys(FR.frame_box_degrees(bbox, frame, 0), full_cover)
     if not units:
         log(f"ridb-{fid}: no USGS point cloud here")
         return True
@@ -550,7 +559,7 @@ def run(path, force=False):
             f"covers {u['cover']:.0%}, {len(u['tiles'])} tiles")
     names = None
     tried, best = [], None
-    good = [u for u in units if u["cover"] >= FR.FULL_COVER and (FR.nominal_density(u) or 0) >= FR.GOOD_DENSITY]
+    good = [u for u in units if u["cover"] >= full_cover and (FR.nominal_density(u) or 0) >= FR.GOOD_DENSITY]
     order = units[:1] + [u for u in good if u is not units[0]][:1]  # the pick, then one fallback
     for unit in order:
         if tried:
@@ -608,6 +617,12 @@ def run(path, force=False):
 
 def main(argv):
     force = "--force" in argv
+    global CONNS
+    CONNS = next((int(a.split("=", 1)[1]) for a in argv if a.startswith("--conns=")), CONNS)
+    cover = next((float(a.split("=", 1)[1]) for a in argv if a.startswith("--cover=")), None)
+    if cover is not None and not 0.5 <= cover <= 1:
+        print("--cover must be between 0.5 and 1")
+        return 1
     files = [a for a in argv if not a.startswith("--")]
     if not files:
         print(__doc__.split("\n\n")[1])
@@ -615,7 +630,7 @@ def main(argv):
     ok = True
     for f in files:
         try:
-            ok = run(f, force) and ok
+            ok = run(f, force, cover) and ok
         except Exception as e:
             log(f"{f}: FAILED: {e}")
             ok = False

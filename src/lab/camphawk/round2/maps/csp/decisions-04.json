@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "source": "The owner, in chat, 2026-12-08, on the park-map round: approve Gold Bluffs Beach. A later file wins.",
+ "decisions": [
+  {
+   "id": "csp-gold-bluffs-beach",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Park maps (pm-state): all 24 units placed from State Parks' campground map over NAIP (approximate). Approved in chat 2026-12-08."
+  }
+ ]
+}

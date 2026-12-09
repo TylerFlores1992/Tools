@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "about": "Park maps for Recreation.gov's hidden maps, round 2 (orchestrator: keep going, same bar; 2026-12-08, branch maps/pm-ridb-2). Candidates from the 74 park maps with site numbers in the text layer, then the stacked / misplaced / single-unit holds with a fetched map; holds that are lanes under trees skipped unless lidar shows the lanes. Proposed calls only; the owner decides. Park map URLs are in specs/pm-ridb.json (found).",
+ "on": "2026-12-08",
+ "by": "Claude (park maps, pm-ridb-2)",
+ "looked": {
+  "10041495": {"name": "Sunset Bay", "call": "hold", "minutes": 6, "note": "The park map puts 9 and 10 both west of the road, 9 north of 10, but it is schematic (road drawn about 12 m east of the photo's) and the west-side pads south of 8 can't be told apart from 8's own, so neither was moved."},
+  "234643": {"name": "TEJAS PARK", "call": "hold", "minutes": 5, "note": "The park map draws no road to the sites (tent sites along the field edge), which matches the map as drawn, but it puts 11 and 12 about 75 m from RIDB's points, north by the group area and the trail, with no pad to check either on the photo."},
+  "232842": {"name": "LOCKABY", "call": "hold", "minutes": 6, "note": "The park map shows 5 to 21 as walk-in sites along a trail north of the loop, so their having no road is right. But over the 2025 lidar intensity on a 5 m grid the loop is only a faint lighter oval, not placeable to 3 m."},
+  "232677": {"name": "POOLE KNOBS", "call": "hold", "minutes": 8, "note": "The lidar relief shows the ring road's west and north sides plainly, but on its north-east side two parallel crowned bands with ditches and pads run side by side, and neither the relief nor the schematic park map (labels fit RIDB for only 13% of sites) says which is the road. Not traced."},
+  "234133": {"name": "SILVER CREEK GROUP CAMPGROUND", "call": "hold", "minutes": 2, "note": "The linked map is Silver Creek's family campground with walk-in units, not the group site."},
+  "233775": {"name": "PINES GROUP STANISLAUS", "call": "hold", "minutes": 2, "note": "A hand sketch with the group site beside the family campground road, not to scale; not enough to place one pin on a pad."},
+  "232822": {"name": "LONG MEADOW GROUP", "call": "hold", "minutes": 3, "note": "The linked map is Long Meadow's family campground (sites 1 to 6); the group site isn't marked."},
+  "232703": {"name": "SHILOH", "call": "hold", "minutes": 0, "note": "Not reached: its lidar download queued behind another worker's for the whole session."}
+ },
+ "skipped": "Of the 74 text-layer maps, about 55 are held or unsure for lanes under canopy with sparse or mottled lidar (the notes in first-look/*.json say so map by map), and 3 wait on the split-listing design (Diamond Lake, Sweetwater, Lost Lake); the park map can't place a lane there to 3 m, so they were not reopened."
+}

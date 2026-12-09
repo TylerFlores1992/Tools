@@ -19,7 +19,7 @@ import { useLidar } from "./useLidar";
 // lidar.ts, USGS 3DEP or Oregon's DOGAMI lidar, rendered here): crowned lanes light, ditches dark.
 
 
-const ROAD_WORD: Record<string, string> = { nps: "the Park Service", osm: "OpenStreetMap", usfs: "the Forest Service", tiger: "the Census Bureau" };
+const ROAD_WORD: Record<string, string> = { nps: "the Park Service", csp: "California State Parks", osm: "OpenStreetMap", usfs: "the Forest Service", tiger: "the Census Bureau" };
 
 
 export function AerialCheck({ map, name }: { map: SiteMapData; name: string }) {

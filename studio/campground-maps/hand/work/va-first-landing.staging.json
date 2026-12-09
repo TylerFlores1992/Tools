@@ -1,0 +1,3256 @@
+{
+ "key": "va-first-landing",
+ "state": "VA",
+ "name": "First Landing State Park",
+ "place": 10,
+ "status": "held: inputs staged, nothing placed (round 46, 2026-12-08)",
+ "facilities": [
+  {
+   "id": 58,
+   "loop": "A - Read Loop"
+  },
+  {
+   "id": 59,
+   "loop": "B - Collier Loop"
+  },
+  {
+   "id": 60,
+   "loop": "C - Wingfield Loop"
+  },
+  {
+   "id": 62,
+   "loop": "D - Percy Loop"
+  },
+  {
+   "id": 63,
+   "loop": "E - Gosnold Loop Group"
+  },
+  {
+   "id": 64,
+   "loop": "F - Gosnold Loop"
+  },
+  {
+   "id": 65,
+   "loop": "G - Archer Loop"
+  },
+  {
+   "id": 66,
+   "loop": "H - Kendall Loop"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Virginia State Parks' First Landing site-specific site list (PDF)",
+   "url": "https://www.dcr.virginia.gov/state-parks/document/site-spec-fl.pdf",
+   "read": "2026-12-08",
+   "use": "which sites exist, their type (202 listed; 150 is in no bookable range)"
+  },
+  {
+   "name": "Virginia State Parks' First Landing campground map (PDF, modified 2025-10-31)",
+   "url": "https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf",
+   "read": "2026-12-08",
+   "use": "numbers by loop (text layer, page 1, PDF points); an illustration, not to scale"
+  },
+  {
+   "name": "Virginia State Parks booking site (reservevaparks.com), facility list (cached)",
+   "url": "https://prod-va-rdr.recreation-management.tylerapp.com/virginiardr/rdr/fd/facilities",
+   "read": "2026-12-08 (cache)",
+   "use": "loop ranges"
+  },
+  {
+   "name": "USGS 3DEP lidar VA_HamptonRoads_1_B23 (QL1, 2024-01-17..2024-03-21), 8 LAZ tiles via rockyweb.usgs.gov",
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/VA_HamptonRoads_B23/VA_HamptonRoads_1_B23/LAZ/",
+   "read": "2026-12-08",
+   "use": "ground intensity and relief (ground.py --cover=0.9 --conns=2)"
+  },
+  {
+   "name": "OpenStreetMap contributors' campsite points (ODbL)",
+   "url": "https://api.openstreetmap.org/api/0.6/map?bbox=-76.066,36.910,-76.028,36.934",
+   "read": "2026-12-08",
+   "use": "cross-check only: 201 tourism=camp_pitch points with ref numbers"
+  }
+ ],
+ "lidar": {
+  "workunit": "VA_HamptonRoads_1_B23",
+  "source": "rockyweb",
+  "survey": {
+   "start": "2024-01-17",
+   "end": "2024-03-21"
+  },
+  "ql": "QL 1",
+  "cover": 0.941,
+  "res": 0.5,
+  "pointsPerM2": 22.57,
+  "groundPerM2": 3.77,
+  "groundSeen": 0.734,
+  "MB": 726,
+  "seconds": 4515
+ },
+ "frame": {
+  "bbox": [
+   -76.056865,
+   36.914834,
+   -76.042215,
+   36.926546
+  ],
+  "frame": {
+   "x": -652.7,
+   "y": -649.9,
+   "w": 1305.4,
+   "h": 1299.8
+  }
+ },
+ "units": [
+  {
+   "facility": 66,
+   "code": "1",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "2",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "3",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "4",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "5",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "7",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "8",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "9",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "10",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "11",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "12",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "13",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "14",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "15",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "16",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "17",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "18",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "19",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "20",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "21",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "22",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "23",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "24",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "25",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "26",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "27",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "28",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "29",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "30",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 66,
+   "code": "31",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 64,
+   "code": "32",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "33",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "34",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "35",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "36",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "37",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "38",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "39",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "40",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "41",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "42",
+   "type": "Tent"
+  },
+  {
+   "facility": 64,
+   "code": "43",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "44",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "45",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "46",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "47",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "48",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "49",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "50",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "51",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "52",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "53",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "54",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "55",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "56",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "57",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "58",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "59",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "60",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "61",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "62",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "63",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "64",
+   "type": "Tent"
+  },
+  {
+   "facility": 63,
+   "code": "65",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "66",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "67",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "68",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "69",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "70",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "71",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "72",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "73",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "74",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "75",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "76",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "77",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "78",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "79",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "80",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "81",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "82",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "83",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "84",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "85",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "86",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "87",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "88",
+   "type": "Tent"
+  },
+  {
+   "facility": 59,
+   "code": "89",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "90",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "91",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "92",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "93",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "94",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "95",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "96",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "97",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "98",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "99",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "101",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 59,
+   "code": "102",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 58,
+   "code": "103",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "104",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "105",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "106",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "107",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "108",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "109",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "110",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "111",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "112",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "113",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "114",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "115",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "116",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "117",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "118",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "119",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "120",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "121",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "122",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "123",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "124",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "125",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "126",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "127",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "128",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "129",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "130",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "131",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "132",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "133",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "134",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "135",
+   "type": "Tent"
+  },
+  {
+   "facility": 58,
+   "code": "136",
+   "type": "Tent"
+  },
+  {
+   "facility": 60,
+   "code": "137",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "138",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "139",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "140",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "141",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "142",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "143",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "144",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "145",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "146",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "147",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "148",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "149",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "151",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "152",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "153",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 60,
+   "code": "154",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "155",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "156",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "157",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "158",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "159",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "160",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "161",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "162",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "163",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "164",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 62,
+   "code": "165",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "166",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "167",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "168",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "169",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "170",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "171",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "172",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "173",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "174",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "175",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "176",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "177",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "178",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "179",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "180",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "181",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "182",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "183",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "184",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "185",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "186",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "188",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "189",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "190",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "191",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "192",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "193",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "194",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "195",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "196",
+   "type": "Tent"
+  },
+  {
+   "facility": 65,
+   "code": "197",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "198",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "199",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "200",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "201",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "202",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "203",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "204",
+   "type": "Electric & Water"
+  },
+  {
+   "facility": 65,
+   "code": "205",
+   "type": "Electric & Water"
+  }
+ ],
+ "mapLabels": {
+  "1": [
+   [
+    1080.3,
+    93.7
+   ],
+   [
+    214.6,
+    339.9
+   ]
+  ],
+  "2": [
+   [
+    1055.4,
+    110.9
+   ],
+   [
+    196.4,
+    324.9
+   ]
+  ],
+  "3": [
+   [
+    1021.6,
+    129.1
+   ]
+  ],
+  "4": [
+   [
+    853.8,
+    182.2
+   ]
+  ],
+  "5": [
+   [
+    97.8,
+    299.0
+   ]
+  ],
+  "9": [
+   [
+    50.3,
+    373.0
+   ]
+  ],
+  "10": [
+   [
+    49.1,
+    423.8
+   ]
+  ],
+  "11": [
+   [
+    82.9,
+    423.8
+   ]
+  ],
+  "12": [
+   [
+    85.7,
+    455.1
+   ]
+  ],
+  "13": [
+   [
+    105.0,
+    448.6
+   ]
+  ],
+  "14": [
+   [
+    85.7,
+    397.5
+   ]
+  ],
+  "15": [
+   [
+    104.7,
+    397.5
+   ]
+  ],
+  "17": [
+   [
+    126.2,
+    452.6
+   ]
+  ],
+  "18": [
+   [
+    128.5,
+    418.3
+   ]
+  ],
+  "19": [
+   [
+    141.9,
+    426.8
+   ]
+  ],
+  "20": [
+   [
+    144.2,
+    456.7
+   ],
+   [
+    536.2,
+    671.7
+   ]
+  ],
+  "21": [
+   [
+    156.9,
+    435.2
+   ]
+  ],
+  "23": [
+   [
+    166.2,
+    477.1
+   ]
+  ],
+  "24": [
+   [
+    195.3,
+    456.1
+   ]
+  ],
+  "25": [
+   [
+    185.4,
+    482.6
+   ]
+  ],
+  "26": [
+   [
+    219.2,
+    456.6
+   ]
+  ],
+  "27": [
+   [
+    210.9,
+    484.6
+   ]
+  ],
+  "28": [
+   [
+    232.4,
+    446.1
+   ]
+  ],
+  "30": [
+   [
+    234.3,
+    432.2
+   ],
+   [
+    531.3,
+    637.8
+   ]
+  ],
+  "31": [
+   [
+    263.3,
+    446.1
+   ]
+  ],
+  "32": [
+   [
+    488.6,
+    422.2
+   ]
+  ],
+  "33": [
+   [
+    495.3,
+    374.8
+   ]
+  ],
+  "34": [
+   [
+    506.1,
+    388.0
+   ]
+  ],
+  "35": [
+   [
+    515.7,
+    400.5
+   ]
+  ],
+  "36": [
+   [
+    541.2,
+    443.5
+   ]
+  ],
+  "37": [
+   [
+    551.1,
+    457.8
+   ]
+  ],
+  "38": [
+   [
+    570.0,
+    467.5
+   ]
+  ],
+  "39": [
+   [
+    586.2,
+    472.0
+   ]
+  ],
+  "40": [
+   [
+    611.7,
+    471.6
+   ]
+  ],
+  "41": [
+   [
+    628.1,
+    473.6
+   ]
+  ],
+  "42": [
+   [
+    644.6,
+    482.2
+   ]
+  ],
+  "43": [
+   [
+    679.1,
+    488.2
+   ]
+  ],
+  "44": [
+   [
+    678.6,
+    471.3
+   ]
+  ],
+  "45": [
+   [
+    671.9,
+    455.7
+   ]
+  ],
+  "46": [
+   [
+    699.2,
+    402.9
+   ]
+  ],
+  "47": [
+   [
+    696.9,
+    430.4
+   ]
+  ],
+  "48": [
+   [
+    710.9,
+    421.2
+   ]
+  ],
+  "49": [
+   [
+    704.0,
+    470.4
+   ]
+  ],
+  "50": [
+   [
+    528.8,
+    603.8
+   ],
+   [
+    715.7,
+    456.2
+   ]
+  ],
+  "51": [
+   [
+    726.8,
+    415.2
+   ]
+  ],
+  "52": [
+   [
+    730.9,
+    450.2
+   ]
+  ],
+  "53": [
+   [
+    743.4,
+    405.0
+   ]
+  ],
+  "54": [
+   [
+    759.7,
+    404.0
+   ]
+  ],
+  "55": [
+   [
+    747.8,
+    452.2
+   ]
+  ],
+  "56": [
+   [
+    777.1,
+    404.6
+   ]
+  ],
+  "57": [
+   [
+    793.7,
+    404.6
+   ]
+  ],
+  "58": [
+   [
+    764.1,
+    451.3
+   ]
+  ],
+  "59": [
+   [
+    778.7,
+    441.4
+   ]
+  ],
+  "60": [
+   [
+    810.1,
+    407.1
+   ]
+  ],
+  "61": [
+   [
+    778.3,
+    457.2
+   ]
+  ],
+  "62": [
+   [
+    817.1,
+    428.4
+   ]
+  ],
+  "63": [
+   [
+    815.4,
+    444.9
+   ]
+  ],
+  "64": [
+   [
+    773.9,
+    476.7
+   ]
+  ],
+  "65": [
+   [
+    813.2,
+    456.4
+   ]
+  ],
+  "66": [
+   [
+    807.6,
+    497.7
+   ]
+  ],
+  "67": [
+   [
+    836.8,
+    450.9
+   ]
+  ],
+  "68": [
+   [
+    822.9,
+    491.7
+   ]
+  ],
+  "69": [
+   [
+    872.7,
+    481.0
+   ]
+  ],
+  "70": [
+   [
+    889.1,
+    484.0
+   ]
+  ],
+  "71": [
+   [
+    906.8,
+    486.1
+   ]
+  ],
+  "72": [
+   [
+    923.7,
+    486.1
+   ]
+  ],
+  "73": [
+   [
+    926.8,
+    449.5
+   ]
+  ],
+  "74": [
+   [
+    940.1,
+    483.1
+   ]
+  ],
+  "75": [
+   [
+    993.3,
+    405.7
+   ]
+  ],
+  "76": [
+   [
+    1025.3,
+    406.9
+   ]
+  ],
+  "77": [
+   [
+    1007.4,
+    391.5
+   ]
+  ],
+  "78": [
+   [
+    1042.2,
+    393.4
+   ]
+  ],
+  "79": [
+   [
+    1060.6,
+    374.0
+   ]
+  ],
+  "80": [
+   [
+    1022.4,
+    377.2
+   ]
+  ],
+  "81": [
+   [
+    1058.0,
+    339.4
+   ]
+  ],
+  "82": [
+   [
+    1078.4,
+    352.4
+   ]
+  ],
+  "83": [
+   [
+    1065.7,
+    323.2
+   ]
+  ],
+  "84": [
+   [
+    1089.5,
+    339.0
+   ]
+  ],
+  "85": [
+   [
+    1068.9,
+    302.2
+   ]
+  ],
+  "86": [
+   [
+    1095.8,
+    320.2
+   ]
+  ],
+  "87": [
+   [
+    1059.8,
+    282.1
+   ]
+  ],
+  "88": [
+   [
+    1096.6,
+    299.2
+   ]
+  ],
+  "89": [
+   [
+    1097.8,
+    280.5
+   ]
+  ],
+  "90": [
+   [
+    1087.1,
+    270.6
+   ]
+  ],
+  "91": [
+   [
+    1067.0,
+    261.4
+   ]
+  ],
+  "92": [
+   [
+    1043.1,
+    259.4
+   ]
+  ],
+  "93": [
+   [
+    1041.2,
+    286.5
+   ]
+  ],
+  "94": [
+   [
+    1017.9,
+    295.2
+   ]
+  ],
+  "95": [
+   [
+    1023.0,
+    265.0
+   ]
+  ],
+  "96": [
+   [
+    999.3,
+    303.2
+   ]
+  ],
+  "97": [
+   [
+    973.6,
+    281.6
+   ]
+  ],
+  "98": [
+   [
+    995.0,
+    325.8
+   ]
+  ],
+  "99": [
+   [
+    948.1,
+    366.6
+   ]
+  ],
+  "101": [
+   [
+    944.5,
+    405.2
+   ]
+  ],
+  "102": [
+   [
+    971.9,
+    421.3
+   ]
+  ],
+  "103": [
+   [
+    975.6,
+    456.8
+   ]
+  ],
+  "104": [
+   [
+    1005.5,
+    435.6
+   ]
+  ],
+  "105": [
+   [
+    987.4,
+    471.9
+   ]
+  ],
+  "106": [
+   [
+    1013.3,
+    449.7
+   ]
+  ],
+  "107": [
+   [
+    1000.5,
+    482.7
+   ]
+  ],
+  "108": [
+   [
+    1027.2,
+    457.5
+   ]
+  ],
+  "109": [
+   [
+    1015.2,
+    489.2
+   ]
+  ],
+  "110": [
+   [
+    1044.7,
+    456.0
+   ]
+  ],
+  "111": [
+   [
+    1031.5,
+    491.5
+   ]
+  ],
+  "112": [
+   [
+    1048.5,
+    489.9
+   ]
+  ],
+  "113": [
+   [
+    1064.3,
+    496.3
+   ]
+  ],
+  "114": [
+   [
+    1089.2,
+    472.5
+   ]
+  ],
+  "115": [
+   [
+    1104.8,
+    479.7
+   ]
+  ],
+  "116": [
+   [
+    1082.4,
+    505.5
+   ]
+  ],
+  "117": [
+   [
+    1101.0,
+    513.7
+   ]
+  ],
+  "118": [
+   [
+    1139.8,
+    474.7
+   ]
+  ],
+  "119": [
+   [
+    1162.9,
+    498.6
+   ]
+  ],
+  "120": [
+   [
+    1170.9,
+    480.2
+   ]
+  ],
+  "121": [
+   [
+    1144.9,
+    456.3
+   ]
+  ],
+  "122": [
+   [
+    1171.3,
+    456.6
+   ]
+  ],
+  "123": [
+   [
+    1146.8,
+    442.0
+   ]
+  ],
+  "124": [
+   [
+    1173.6,
+    438.1
+   ]
+  ],
+  "125": [
+   [
+    1147.4,
+    425.2
+   ]
+  ],
+  "126": [
+   [
+    1145.8,
+    402.9
+   ]
+  ],
+  "127": [
+   [
+    1135.1,
+    388.3
+   ]
+  ],
+  "128": [
+   [
+    1113.0,
+    377.0
+   ]
+  ],
+  "129": [
+   [
+    1090.3,
+    388.8
+   ]
+  ],
+  "130": [
+   [
+    1075.1,
+    368.0
+   ]
+  ],
+  "131": [
+   [
+    1078.5,
+    404.4
+   ]
+  ],
+  "132": [
+   [
+    1057.8,
+    390.9
+   ]
+  ],
+  "133": [
+   [
+    1053.4,
+    403.9
+   ]
+  ],
+  "134": [
+   [
+    1050.1,
+    423.6
+   ]
+  ],
+  "135": [
+   [
+    1074.3,
+    437.4
+   ]
+  ],
+  "136": [
+   [
+    1047.9,
+    440.4
+   ]
+  ],
+  "137": [
+   [
+    1143.9,
+    313.2
+   ]
+  ],
+  "138": [
+   [
+    1140.0,
+    279.4
+   ]
+  ],
+  "139": [
+   [
+    1134.5,
+    241.8
+   ]
+  ],
+  "140": [
+   [
+    1128.5,
+    205.2
+   ]
+  ],
+  "141": [
+   [
+    1126.3,
+    176.8
+   ]
+  ],
+  "142": [
+   [
+    1122.1,
+    149.7
+   ]
+  ],
+  "143": [
+   [
+    1142.5,
+    111.4
+   ]
+  ],
+  "144": [
+   [
+    1113.7,
+    125.2
+   ]
+  ],
+  "145": [
+   [
+    1094.6,
+    120.9
+   ]
+  ],
+  "146": [
+   [
+    1092.8,
+    91.5
+   ]
+  ],
+  "147": [
+   [
+    1081.3,
+    130.8
+   ]
+  ],
+  "148": [
+   [
+    1049.0,
+    153.0
+   ]
+  ],
+  "149": [
+   [
+    1028.9,
+    163.6
+   ]
+  ],
+  "151": [
+   [
+    1015.2,
+    181.9
+   ]
+  ],
+  "152": [
+   [
+    996.6,
+    195.6
+   ]
+  ],
+  "153": [
+   [
+    1008.4,
+    220.6
+   ]
+  ],
+  "154": [
+   [
+    975.0,
+    234.8
+   ]
+  ],
+  "155": [
+   [
+    973.1,
+    208.3
+   ]
+  ],
+  "156": [
+   [
+    959.5,
+    155.8
+   ]
+  ],
+  "157": [
+   [
+    962.0,
+    198.4
+   ]
+  ],
+  "158": [
+   [
+    938.2,
+    148.9
+   ]
+  ],
+  "159": [
+   [
+    936.5,
+    178.2
+   ]
+  ],
+  "160": [
+   [
+    895.0,
+    188.4
+   ]
+  ],
+  "161": [
+   [
+    866.6,
+    166.0
+   ]
+  ],
+  "162": [
+   [
+    877.3,
+    197.2
+   ]
+  ],
+  "163": [
+   [
+    868.9,
+    208.3
+   ]
+  ],
+  "164": [
+   [
+    864.1,
+    232.9
+   ]
+  ],
+  "165": [
+   [
+    838.9,
+    207.8
+   ]
+  ],
+  "166": [
+   [
+    871.8,
+    251.7
+   ]
+  ],
+  "167": [
+   [
+    873.9,
+    309.8
+   ]
+  ],
+  "168": [
+   [
+    870.0,
+    344.4
+   ]
+  ],
+  "169": [
+   [
+    847.7,
+    306.4
+   ]
+  ],
+  "170": [
+   [
+    844.1,
+    280.3
+   ]
+  ],
+  "171": [
+   [
+    825.0,
+    229.9
+   ]
+  ],
+  "173": [
+   [
+    824.4,
+    264.0
+   ]
+  ],
+  "174": [
+   [
+    806.0,
+    272.5
+   ]
+  ],
+  "175": [
+   [
+    801.0,
+    242.5
+   ]
+  ],
+  "176": [
+   [
+    785.2,
+    279.8
+   ]
+  ],
+  "177": [
+   [
+    774.5,
+    251.6
+   ]
+  ],
+  "178": [
+   [
+    767.4,
+    281.4
+   ]
+  ],
+  "179": [
+   [
+    748.0,
+    262.3
+   ]
+  ],
+  "180": [
+   [
+    749.3,
+    293.2
+   ]
+  ],
+  "182": [
+   [
+    729.4,
+    298.0
+   ]
+  ],
+  "183": [
+   [
+    706.8,
+    280.4
+   ]
+  ],
+  "184": [
+   [
+    710.7,
+    304.3
+   ]
+  ],
+  "185": [
+   [
+    706.7,
+    350.1
+   ]
+  ],
+  "186": [
+   [
+    679.9,
+    337.9
+   ]
+  ],
+  "188": [
+   [
+    677.0,
+    264.4
+   ]
+  ],
+  "190": [
+   [
+    604.6,
+    273.8
+   ]
+  ],
+  "191": [
+   [
+    574.1,
+    275.4
+   ]
+  ],
+  "192": [
+   [
+    595.3,
+    301.6
+   ]
+  ],
+  "193": [
+   [
+    578.1,
+    305.1
+   ]
+  ],
+  "195": [
+   [
+    546.0,
+    281.8
+   ]
+  ],
+  "196": [
+   [
+    557.9,
+    403.5
+   ]
+  ],
+  "197": [
+   [
+    518.6,
+    296.5
+   ]
+  ],
+  "198": [
+   [
+    516.2,
+    265.0
+   ]
+  ],
+  "199": [
+   [
+    494.6,
+    291.2
+   ]
+  ],
+  "200": [
+   [
+    473.7,
+    294.4
+   ]
+  ],
+  "203": [
+   [
+    429.7,
+    295.3
+   ]
+  ],
+  "204": [
+   [
+    409.8,
+    300.7
+   ]
+  ]
+ },
+ "osmCrossCheck": {
+  "how": "per loop, an affine fit of the map's label positions onto OSM's numbered points (robust: worst 20% dropped, refit); resid = metres between where the map's label lands and OSM's point; nb = the map's two nearest labels are among OSM's four nearest points",
+  "sites": {
+   "103": {
+    "facility": 58,
+    "resid": 26.0,
+    "nb": true
+   },
+   "104": {
+    "facility": 58,
+    "resid": 38.2,
+    "nb": false
+   },
+   "105": {
+    "facility": 58,
+    "resid": 10.2,
+    "nb": true
+   },
+   "106": {
+    "facility": 58,
+    "resid": 17.6,
+    "nb": true
+   },
+   "107": {
+    "facility": 58,
+    "resid": 4.3,
+    "nb": true
+   },
+   "108": {
+    "facility": 58,
+    "resid": 8.8,
+    "nb": true
+   },
+   "109": {
+    "facility": 58,
+    "resid": 6.6,
+    "nb": true
+   },
+   "110": {
+    "facility": 58,
+    "resid": 8.2,
+    "nb": true
+   },
+   "111": {
+    "facility": 58,
+    "resid": 14.0,
+    "nb": true
+   },
+   "112": {
+    "facility": 58,
+    "resid": 16.0,
+    "nb": true
+   },
+   "113": {
+    "facility": 58,
+    "resid": 27.3,
+    "nb": true
+   },
+   "114": {
+    "facility": 58,
+    "resid": 17.3,
+    "nb": false
+   },
+   "115": {
+    "facility": 58,
+    "resid": 19.2,
+    "nb": true
+   },
+   "116": {
+    "facility": 58,
+    "resid": 39.2,
+    "nb": true
+   },
+   "117": {
+    "facility": 58,
+    "resid": 46.2,
+    "nb": true
+   },
+   "118": {
+    "facility": 58,
+    "resid": 10.2,
+    "nb": true
+   },
+   "119": {
+    "facility": 58,
+    "resid": 21.2,
+    "nb": true
+   },
+   "120": {
+    "facility": 58,
+    "resid": 11.5,
+    "nb": true
+   },
+   "121": {
+    "facility": 58,
+    "resid": 9.8,
+    "nb": true
+   },
+   "122": {
+    "facility": 58,
+    "resid": 9.8,
+    "nb": true
+   },
+   "123": {
+    "facility": 58,
+    "resid": 13.3,
+    "nb": true
+   },
+   "124": {
+    "facility": 58,
+    "resid": 15.0,
+    "nb": true
+   },
+   "125": {
+    "facility": 58,
+    "resid": 10.0,
+    "nb": true
+   },
+   "126": {
+    "facility": 58,
+    "resid": 1.9,
+    "nb": true
+   },
+   "127": {
+    "facility": 58,
+    "resid": 1.7,
+    "nb": true
+   },
+   "128": {
+    "facility": 58,
+    "resid": 3.0,
+    "nb": true
+   },
+   "129": {
+    "facility": 58,
+    "resid": 5.0,
+    "nb": true
+   },
+   "130": {
+    "facility": 58,
+    "resid": 11.9,
+    "nb": true
+   },
+   "131": {
+    "facility": 58,
+    "resid": 4.9,
+    "nb": true
+   },
+   "132": {
+    "facility": 58,
+    "resid": 21.6,
+    "nb": true
+   },
+   "133": {
+    "facility": 58,
+    "resid": 5.3,
+    "nb": true
+   },
+   "134": {
+    "facility": 58,
+    "resid": 8.1,
+    "nb": true
+   },
+   "135": {
+    "facility": 58,
+    "resid": 5.5,
+    "nb": true
+   },
+   "136": {
+    "facility": 58,
+    "resid": 0.8,
+    "nb": true
+   },
+   "66": {
+    "facility": 59,
+    "resid": 44.3,
+    "nb": true
+   },
+   "67": {
+    "facility": 59,
+    "resid": 68.8,
+    "nb": true
+   },
+   "68": {
+    "facility": 59,
+    "resid": 16.8,
+    "nb": true
+   },
+   "69": {
+    "facility": 59,
+    "resid": 7.4,
+    "nb": true
+   },
+   "70": {
+    "facility": 59,
+    "resid": 10.3,
+    "nb": true
+   },
+   "71": {
+    "facility": 59,
+    "resid": 16.7,
+    "nb": true
+   },
+   "72": {
+    "facility": 59,
+    "resid": 25.5,
+    "nb": true
+   },
+   "73": {
+    "facility": 59,
+    "resid": 18.3,
+    "nb": false
+   },
+   "74": {
+    "facility": 59,
+    "resid": 26.6,
+    "nb": true
+   },
+   "75": {
+    "facility": 59,
+    "resid": 0.8,
+    "nb": true
+   },
+   "76": {
+    "facility": 59,
+    "resid": 23.0,
+    "nb": true
+   },
+   "77": {
+    "facility": 59,
+    "resid": 11.4,
+    "nb": false
+   },
+   "78": {
+    "facility": 59,
+    "resid": 18.3,
+    "nb": true
+   },
+   "79": {
+    "facility": 59,
+    "resid": 24.1,
+    "nb": true
+   },
+   "80": {
+    "facility": 59,
+    "resid": 24.7,
+    "nb": false
+   },
+   "81": {
+    "facility": 59,
+    "resid": 3.0,
+    "nb": true
+   },
+   "82": {
+    "facility": 59,
+    "resid": 23.9,
+    "nb": true
+   },
+   "83": {
+    "facility": 59,
+    "resid": 10.2,
+    "nb": true
+   },
+   "84": {
+    "facility": 59,
+    "resid": 17.0,
+    "nb": true
+   },
+   "85": {
+    "facility": 59,
+    "resid": 22.5,
+    "nb": true
+   },
+   "86": {
+    "facility": 59,
+    "resid": 12.2,
+    "nb": true
+   },
+   "87": {
+    "facility": 59,
+    "resid": 38.9,
+    "nb": false
+   },
+   "88": {
+    "facility": 59,
+    "resid": 17.8,
+    "nb": true
+   },
+   "89": {
+    "facility": 59,
+    "resid": 20.8,
+    "nb": true
+   },
+   "90": {
+    "facility": 59,
+    "resid": 23.5,
+    "nb": true
+   },
+   "91": {
+    "facility": 59,
+    "resid": 11.3,
+    "nb": false
+   },
+   "92": {
+    "facility": 59,
+    "resid": 10.3,
+    "nb": true
+   },
+   "93": {
+    "facility": 59,
+    "resid": 5.4,
+    "nb": false
+   },
+   "94": {
+    "facility": 59,
+    "resid": 16.9,
+    "nb": true
+   },
+   "95": {
+    "facility": 59,
+    "resid": 18.1,
+    "nb": false
+   },
+   "96": {
+    "facility": 59,
+    "resid": 12.3,
+    "nb": true
+   },
+   "97": {
+    "facility": 59,
+    "resid": 4.9,
+    "nb": false
+   },
+   "98": {
+    "facility": 59,
+    "resid": 12.0,
+    "nb": false
+   },
+   "99": {
+    "facility": 59,
+    "resid": 6.0,
+    "nb": true
+   },
+   "101": {
+    "facility": 59,
+    "resid": 6.8,
+    "nb": true
+   },
+   "102": {
+    "facility": 59,
+    "resid": 7.8,
+    "nb": true
+   },
+   "137": {
+    "facility": 60,
+    "resid": 6.8,
+    "nb": true
+   },
+   "138": {
+    "facility": 60,
+    "resid": 0.5,
+    "nb": true
+   },
+   "139": {
+    "facility": 60,
+    "resid": 11.0,
+    "nb": true
+   },
+   "140": {
+    "facility": 60,
+    "resid": 18.9,
+    "nb": true
+   },
+   "141": {
+    "facility": 60,
+    "resid": 4.0,
+    "nb": true
+   },
+   "142": {
+    "facility": 60,
+    "resid": 17.8,
+    "nb": true
+   },
+   "143": {
+    "facility": 60,
+    "resid": 33.5,
+    "nb": true
+   },
+   "144": {
+    "facility": 60,
+    "resid": 6.4,
+    "nb": true
+   },
+   "145": {
+    "facility": 60,
+    "resid": 7.8,
+    "nb": true
+   },
+   "146": {
+    "facility": 60,
+    "resid": 3.0,
+    "nb": true
+   },
+   "147": {
+    "facility": 60,
+    "resid": 4.0,
+    "nb": true
+   },
+   "148": {
+    "facility": 60,
+    "resid": 5.0,
+    "nb": true
+   },
+   "149": {
+    "facility": 60,
+    "resid": 4.7,
+    "nb": true
+   },
+   "151": {
+    "facility": 60,
+    "resid": 3.6,
+    "nb": true
+   },
+   "152": {
+    "facility": 60,
+    "resid": 5.2,
+    "nb": true
+   },
+   "153": {
+    "facility": 60,
+    "resid": 23.4,
+    "nb": true
+   },
+   "154": {
+    "facility": 60,
+    "resid": 3.6,
+    "nb": true
+   },
+   "155": {
+    "facility": 62,
+    "resid": 27.7,
+    "nb": true
+   },
+   "156": {
+    "facility": 62,
+    "resid": 1.1,
+    "nb": true
+   },
+   "157": {
+    "facility": 62,
+    "resid": 2.1,
+    "nb": true
+   },
+   "158": {
+    "facility": 62,
+    "resid": 3.1,
+    "nb": true
+   },
+   "159": {
+    "facility": 62,
+    "resid": 5.2,
+    "nb": true
+   },
+   "160": {
+    "facility": 62,
+    "resid": 4.9,
+    "nb": true
+   },
+   "161": {
+    "facility": 62,
+    "resid": 25.8,
+    "nb": true
+   },
+   "162": {
+    "facility": 62,
+    "resid": 5.7,
+    "nb": true
+   },
+   "163": {
+    "facility": 62,
+    "resid": 1.7,
+    "nb": true
+   },
+   "164": {
+    "facility": 62,
+    "resid": 3.1,
+    "nb": true
+   },
+   "165": {
+    "facility": 62,
+    "resid": 6.8,
+    "nb": true
+   },
+   "46": {
+    "facility": 63,
+    "resid": 15.6,
+    "nb": true
+   },
+   "47": {
+    "facility": 63,
+    "resid": 7.3,
+    "nb": true
+   },
+   "48": {
+    "facility": 63,
+    "resid": 5.9,
+    "nb": true
+   },
+   "49": {
+    "facility": 63,
+    "resid": 16.3,
+    "nb": true
+   },
+   "51": {
+    "facility": 63,
+    "resid": 3.2,
+    "nb": true
+   },
+   "52": {
+    "facility": 63,
+    "resid": 7.2,
+    "nb": true
+   },
+   "53": {
+    "facility": 63,
+    "resid": 3.8,
+    "nb": true
+   },
+   "54": {
+    "facility": 63,
+    "resid": 3.2,
+    "nb": true
+   },
+   "55": {
+    "facility": 63,
+    "resid": 6.4,
+    "nb": true
+   },
+   "56": {
+    "facility": 63,
+    "resid": 4.4,
+    "nb": true
+   },
+   "57": {
+    "facility": 63,
+    "resid": 3.2,
+    "nb": true
+   },
+   "58": {
+    "facility": 63,
+    "resid": 7.4,
+    "nb": true
+   },
+   "59": {
+    "facility": 63,
+    "resid": 7.8,
+    "nb": true
+   },
+   "60": {
+    "facility": 63,
+    "resid": 3.5,
+    "nb": true
+   },
+   "61": {
+    "facility": 63,
+    "resid": 7.0,
+    "nb": true
+   },
+   "62": {
+    "facility": 63,
+    "resid": 6.6,
+    "nb": true
+   },
+   "63": {
+    "facility": 63,
+    "resid": 9.8,
+    "nb": true
+   },
+   "64": {
+    "facility": 63,
+    "resid": 17.2,
+    "nb": false
+   },
+   "65": {
+    "facility": 63,
+    "resid": 11.1,
+    "nb": true
+   },
+   "44": {
+    "facility": 63,
+    "missing": " no osm"
+   },
+   "45": {
+    "facility": 63,
+    "missing": " no osm"
+   },
+   "50": {
+    "facility": 63,
+    "missing": ""
+   },
+   "32": {
+    "facility": 64,
+    "resid": 17.7,
+    "nb": true
+   },
+   "33": {
+    "facility": 64,
+    "resid": 4.7,
+    "nb": true
+   },
+   "34": {
+    "facility": 64,
+    "resid": 5.7,
+    "nb": true
+   },
+   "35": {
+    "facility": 64,
+    "resid": 13.4,
+    "nb": true
+   },
+   "36": {
+    "facility": 64,
+    "resid": 1.8,
+    "nb": true
+   },
+   "37": {
+    "facility": 64,
+    "resid": 1.6,
+    "nb": true
+   },
+   "38": {
+    "facility": 64,
+    "resid": 0.6,
+    "nb": true
+   },
+   "39": {
+    "facility": 64,
+    "resid": 0.7,
+    "nb": true
+   },
+   "40": {
+    "facility": 64,
+    "resid": 3.8,
+    "nb": true
+   },
+   "41": {
+    "facility": 64,
+    "resid": 1.7,
+    "nb": true
+   },
+   "42": {
+    "facility": 64,
+    "resid": 3.1,
+    "nb": true
+   },
+   "43": {
+    "facility": 64,
+    "resid": 13.8,
+    "nb": true
+   },
+   "166": {
+    "facility": 65,
+    "resid": 16.5,
+    "nb": true
+   },
+   "167": {
+    "facility": 65,
+    "resid": 3.6,
+    "nb": true
+   },
+   "168": {
+    "facility": 65,
+    "resid": 3.6,
+    "nb": true
+   },
+   "169": {
+    "facility": 65,
+    "resid": 7.4,
+    "nb": true
+   },
+   "170": {
+    "facility": 65,
+    "resid": 13.6,
+    "nb": true
+   },
+   "171": {
+    "facility": 65,
+    "resid": 22.1,
+    "nb": false
+   },
+   "173": {
+    "facility": 65,
+    "resid": 10.6,
+    "nb": true
+   },
+   "174": {
+    "facility": 65,
+    "resid": 3.7,
+    "nb": true
+   },
+   "175": {
+    "facility": 65,
+    "resid": 10.5,
+    "nb": false
+   },
+   "176": {
+    "facility": 65,
+    "resid": 8.0,
+    "nb": true
+   },
+   "177": {
+    "facility": 65,
+    "resid": 6.1,
+    "nb": false
+   },
+   "178": {
+    "facility": 65,
+    "resid": 5.6,
+    "nb": true
+   },
+   "179": {
+    "facility": 65,
+    "resid": 7.9,
+    "nb": true
+   },
+   "180": {
+    "facility": 65,
+    "resid": 10.6,
+    "nb": false
+   },
+   "182": {
+    "facility": 65,
+    "resid": 13.5,
+    "nb": true
+   },
+   "183": {
+    "facility": 65,
+    "resid": 5.7,
+    "nb": true
+   },
+   "184": {
+    "facility": 65,
+    "resid": 17.0,
+    "nb": true
+   },
+   "186": {
+    "facility": 65,
+    "resid": 9.8,
+    "nb": true
+   },
+   "188": {
+    "facility": 65,
+    "resid": 3.1,
+    "nb": true
+   },
+   "190": {
+    "facility": 65,
+    "resid": 12.3,
+    "nb": true
+   },
+   "191": {
+    "facility": 65,
+    "resid": 29.0,
+    "nb": true
+   },
+   "192": {
+    "facility": 65,
+    "resid": 16.6,
+    "nb": true
+   },
+   "193": {
+    "facility": 65,
+    "resid": 11.6,
+    "nb": true
+   },
+   "195": {
+    "facility": 65,
+    "resid": 2.8,
+    "nb": true
+   },
+   "196": {
+    "facility": 65,
+    "resid": 41.2,
+    "nb": false
+   },
+   "197": {
+    "facility": 65,
+    "resid": 8.3,
+    "nb": true
+   },
+   "198": {
+    "facility": 65,
+    "resid": 14.1,
+    "nb": true
+   },
+   "199": {
+    "facility": 65,
+    "resid": 5.8,
+    "nb": true
+   },
+   "200": {
+    "facility": 65,
+    "resid": 2.2,
+    "nb": true
+   },
+   "203": {
+    "facility": 65,
+    "resid": 3.3,
+    "nb": true
+   },
+   "204": {
+    "facility": 65,
+    "resid": 9.1,
+    "nb": true
+   },
+   "172": {
+    "facility": 65,
+    "missing": "no map label"
+   },
+   "181": {
+    "facility": 65,
+    "missing": "no map label"
+   },
+   "185": {
+    "facility": 65,
+    "missing": " no osm"
+   },
+   "189": {
+    "facility": 65,
+    "missing": "no map label"
+   },
+   "194": {
+    "facility": 65,
+    "missing": "no map label"
+   },
+   "201": {
+    "facility": 65,
+    "missing": "no map label"
+   },
+   "202": {
+    "facility": 65,
+    "missing": "no map label"
+   },
+   "205": {
+    "facility": 65,
+    "missing": "no map label"
+   },
+   "3": {
+    "facility": 66,
+    "resid": 8.8,
+    "nb": false
+   },
+   "4": {
+    "facility": 66,
+    "resid": 12.9,
+    "nb": false
+   },
+   "5": {
+    "facility": 66,
+    "resid": 185.3,
+    "nb": false
+   },
+   "9": {
+    "facility": 66,
+    "resid": 25.5,
+    "nb": true
+   },
+   "10": {
+    "facility": 66,
+    "resid": 38.2,
+    "nb": true
+   },
+   "11": {
+    "facility": 66,
+    "resid": 35.0,
+    "nb": true
+   },
+   "12": {
+    "facility": 66,
+    "resid": 59.9,
+    "nb": true
+   },
+   "13": {
+    "facility": 66,
+    "resid": 42.3,
+    "nb": true
+   },
+   "14": {
+    "facility": 66,
+    "resid": 15.2,
+    "nb": true
+   },
+   "15": {
+    "facility": 66,
+    "resid": 18.8,
+    "nb": true
+   },
+   "17": {
+    "facility": 66,
+    "resid": 25.4,
+    "nb": true
+   },
+   "18": {
+    "facility": 66,
+    "resid": 12.5,
+    "nb": true
+   },
+   "19": {
+    "facility": 66,
+    "resid": 18.9,
+    "nb": true
+   },
+   "21": {
+    "facility": 66,
+    "resid": 21.4,
+    "nb": true
+   },
+   "23": {
+    "facility": 66,
+    "resid": 23.6,
+    "nb": true
+   },
+   "24": {
+    "facility": 66,
+    "resid": 23.0,
+    "nb": true
+   },
+   "25": {
+    "facility": 66,
+    "resid": 7.2,
+    "nb": true
+   },
+   "26": {
+    "facility": 66,
+    "resid": 34.1,
+    "nb": true
+   },
+   "27": {
+    "facility": 66,
+    "resid": 15.6,
+    "nb": true
+   },
+   "28": {
+    "facility": 66,
+    "resid": 63.4,
+    "nb": false
+   },
+   "31": {
+    "facility": 66,
+    "resid": 99.8,
+    "nb": true
+   },
+   "1": {
+    "facility": 66,
+    "missing": ""
+   },
+   "2": {
+    "facility": 66,
+    "missing": ""
+   },
+   "7": {
+    "facility": 66,
+    "missing": "no map label"
+   },
+   "8": {
+    "facility": 66,
+    "missing": "no map label"
+   },
+   "16": {
+    "facility": 66,
+    "missing": "no map label"
+   },
+   "20": {
+    "facility": 66,
+    "missing": ""
+   },
+   "22": {
+    "facility": 66,
+    "missing": "no map label"
+   },
+   "29": {
+    "facility": 66,
+    "missing": "no map label"
+   },
+   "30": {
+    "facility": 66,
+    "missing": ""
+   }
+  }
+ }
+}

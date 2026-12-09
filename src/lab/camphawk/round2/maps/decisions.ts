@@ -43,13 +43,14 @@ import wave37 from "./decisions/wave-37.json" with { type: "json" };
 import wave38 from "./decisions/wave-38.json" with { type: "json" };
 import wave39 from "./decisions/wave-39.json" with { type: "json" };
 import wave40 from "./decisions/wave-40.json" with { type: "json" };
+import wave41 from "./decisions/wave-41.json" with { type: "json" };
 
 export type Decision = "approved" | "roads" | "hidden";
 export const DECISIONS: Decision[] = ["approved", "roads", "hidden"];
 export type DecisionRecord = { id: string; decision: Decision; by: string; on: string; note: string };
 export type DecisionFile = { version: 1; wave: number; source: string; decisions: DecisionRecord[] };
 
-export const DECISION_FILES = [wave00 as DecisionFile, wave01 as DecisionFile, wave02 as DecisionFile, wave03 as DecisionFile, wave04 as DecisionFile, wave05 as DecisionFile, wave06 as DecisionFile, wave07 as DecisionFile, wave08 as DecisionFile, wave09 as DecisionFile, wave10 as DecisionFile, wave11 as DecisionFile, wave12 as DecisionFile, wave13 as DecisionFile, wave14 as DecisionFile, wave15 as DecisionFile, wave16 as DecisionFile, wave17 as DecisionFile, wave18 as DecisionFile, wave19 as DecisionFile, wave20 as DecisionFile, wave21 as DecisionFile, wave22 as DecisionFile, wave23 as DecisionFile, wave24 as DecisionFile, wave25 as DecisionFile, wave26 as DecisionFile, wave27 as DecisionFile, wave28 as DecisionFile, wave29 as DecisionFile, wave30 as DecisionFile, wave31 as DecisionFile, wave32 as DecisionFile, wave33 as DecisionFile, wave34 as DecisionFile, wave35 as DecisionFile, wave36 as DecisionFile, wave37 as DecisionFile, wave38 as DecisionFile, wave39 as DecisionFile, wave40 as DecisionFile];
+export const DECISION_FILES = [wave00 as DecisionFile, wave01 as DecisionFile, wave02 as DecisionFile, wave03 as DecisionFile, wave04 as DecisionFile, wave05 as DecisionFile, wave06 as DecisionFile, wave07 as DecisionFile, wave08 as DecisionFile, wave09 as DecisionFile, wave10 as DecisionFile, wave11 as DecisionFile, wave12 as DecisionFile, wave13 as DecisionFile, wave14 as DecisionFile, wave15 as DecisionFile, wave16 as DecisionFile, wave17 as DecisionFile, wave18 as DecisionFile, wave19 as DecisionFile, wave20 as DecisionFile, wave21 as DecisionFile, wave22 as DecisionFile, wave23 as DecisionFile, wave24 as DecisionFile, wave25 as DecisionFile, wave26 as DecisionFile, wave27 as DecisionFile, wave28 as DecisionFile, wave29 as DecisionFile, wave30 as DecisionFile, wave31 as DecisionFile, wave32 as DecisionFile, wave33 as DecisionFile, wave34 as DecisionFile, wave35 as DecisionFile, wave36 as DecisionFile, wave37 as DecisionFile, wave38 as DecisionFile, wave39 as DecisionFile, wave40 as DecisionFile, wave41 as DecisionFile];
 
 /**
  * A decisions file numbered past the built waves, recording a catch-up call on maps of earlier

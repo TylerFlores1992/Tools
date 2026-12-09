@@ -1,0 +1,105 @@
+{
+ "version": 1,
+ "state": "NV",
+ "by": "usd-3 (state-parks worker 3)",
+ "on": "2026-12-08",
+ "how": "Every map over the NAIP photo (aerial-grid.mjs), whole frame; frames over about 1 km zoomed where the sites cluster. Calls: good, usable, unsure, hold.",
+ "looks": {
+  "usd-nv-beaver-dam": {
+   "call": "usable",
+   "note": "Zoomed on campgrounds A and B (20 m grid): sites beside the drawn lanes under the junipers; A 01 sits 250 m up the road, and the four OHV sites are 2.3 km south-east at the frame's corner."
+  },
+  "usd-nv-berlin-ichthyosaur": {
+   "call": "usable",
+   "note": "Sites on pads round the drawn loop; 05-07 sit on pads about 20 m east of it by a track that is not drawn."
+  },
+  "usd-nv-big-bend-of-the-colorado": {
+   "call": "good",
+   "note": "Loop 1's sites on the pads inside and along the drawn loops; the primitive sites 1-8 along the outer road."
+  },
+  "usd-nv-cathedral-gorge": {
+   "call": "good",
+   "note": "Every site on its spur off the drawn loops; the tent sites and group areas by the north lanes."
+  },
+  "usd-nv-cave-lake": {
+   "call": "good",
+   "note": "Zoomed on both camps (10 m grid): Elk Flat and Lake View sit on their drawn loops and spurs, 2 km apart (two areas)."
+  },
+  "usd-nv-dayton": {
+   "call": "usable",
+   "note": "Sites under the trees round a gravel loop OpenStreetMap lacks: traced over NAIP and checked after the rebuild (on the gravel; the loop's north end under the trees by 01-04 left out)."
+  },
+  "usd-nv-echo-canyon": {
+   "call": "good",
+   "note": "The North and RV camps, 1 km apart, each sit on their drawn loop."
+  },
+  "usd-nv-fort-churchill-samuel-buckland": {
+   "call": "usable",
+   "note": "Sites on clearings under the cottonwoods; the drawn loop runs between the rows, only roughly on the lanes that show."
+  },
+  "usd-nv-fort-churchill-scout-camp": {
+   "call": "usable",
+   "note": "One group site inside its drawn loop by the river: a single-unit map."
+  },
+  "usd-nv-kershaw-ryan": {
+   "call": "good",
+   "note": "Loop 1 and the primitive sites sit on the pads round the drawn loop."
+  },
+  "usd-nv-lahontan-9th-street": {
+   "call": "good",
+   "note": "The five sites sit by the drawn lot and loop above the river."
+  },
+  "usd-nv-lahontan-developed-7": {
+   "call": "usable",
+   "note": "Sites on the pads round the drawn loops by the beach; three have no point; the equestrian group site is up the track north."
+  },
+  "usd-nv-lahontan-river-camp": {
+   "call": "usable",
+   "note": "Sites on clearings in the willows by the river; the drawn loop's north arm runs through trees, the south one about 8 m off the gravel road."
+  },
+  "usd-nv-rye-patch": {
+   "call": "usable",
+   "note": "Upper campground along its drawn lane; zoomed on Lower (10 m grid): sites on the pads, but its paved loops under the cottonwoods were not drawn. They show plainly: trace them with the review page's tool."
+  },
+  "usd-nv-south-fork": {
+   "call": "usable",
+   "note": "Zoomed on both camps: Southwest Shores' sites sit along the drawn shore lane; East Campground's inner sites ring the drawn loop, but its west row (11-20) sits by a track that is not drawn. Two areas 2 km apart across the water."
+  },
+  "usd-nv-spooner-lake-campgrounds": {
+   "call": "hold",
+   "note": "Two backcountry camps 1.8 km apart in the forest, reached on trails: not a campground map (one of the three has no point)."
+  },
+  "usd-nv-spooner-lake-spooner-lake-cabins": {
+   "call": "hold",
+   "note": "Two backcountry cabins 1.4 km apart in the forest, no road to either: not a campground map."
+  },
+  "usd-nv-spring-valley": {
+   "call": "usable",
+   "note": "Zoomed on Horsethief Gulch (20 m grid): its loops' sites sit on the pads along the drawn lanes; Ranch Camp is 2.4 km north-east at the frame's corner (two areas)."
+  },
+  "usd-nv-valley-of-fire": {
+   "call": "usable",
+   "note": "Arch Rock and Atlatl Rock sit on their drawn loops and the group sites on their lane 1 km south-east; Atlatl Rock 20-22 (tent only) sit 100-150 m south of the loop on open ground with no pad showing: check. Names now carry the loop (Arch Rock 05)."
+  },
+  "usd-nv-walker-river-big-horn-campground-at-the-elbow": {
+   "call": "usable",
+   "note": "Primitive river sites along the drawn tracks, in two groups 900 m apart."
+  },
+  "usd-nv-walker-river-quail-run": {
+   "call": "usable",
+   "note": "Quail Run and River Bend sit on their drawn loops; the cabins are 1.3 km south-east by the river road."
+  },
+  "usd-nv-ward-charcoal-ovens": {
+   "call": "good",
+   "note": "Every site on its pad round the drawn loop under the junipers."
+  },
+  "usd-nv-washoe-lake": {
+   "call": "good",
+   "note": "Unchanged on the rebuild; the usd-1 pilot's look stands: both loops' sites on the pads along the drawn loops."
+  },
+  "usd-nv-wild-horse": {
+   "call": "good",
+   "note": "TIGER's roads follow both loops within a few metres; sites on their pads; the two cabins by the lot."
+  }
+ }
+}

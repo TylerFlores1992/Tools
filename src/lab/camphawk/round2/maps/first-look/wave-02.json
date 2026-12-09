@@ -33,8 +33,8 @@
    "note": "The loops follow the visible roads along the reservoir, and the sites sit on pads beside them."
   },
   "231896": {
-   "call": "hold",
-   "note": "Only the east loop (001 to 016) is drawn. The west two thirds of the campground (0017 to 0043) have no road at all, and under the pines no lane shows clearly enough to trace."
+   "call": "usable",
+   "note": "Fix-up 41 (2026-12-08): every lane traced over the 2024 lidar intensity (5.1 ground points per m²), where the gravel lanes show as plain bands under the pines; a replace trace, since OpenStreetMap's two paths round the east loop ran 5 to 15 m inside its lanes. Checked over the intensity after the rebuild: the traced lanes sit on the bands within about 3 m. The west loop (0017 to 0043) and the east loop (001 to 0016) now line their lanes; the short spurs to single pads and the highway past the campground aren't drawn."
   },
   "231975": {
    "call": "usable",
@@ -73,8 +73,8 @@
    "note": "Unchanged. Zoomed on a 5 m grid, the lane along the row 045 to 062 is under full fall canopy and doesn't show, so nothing was traced; the sites sit among the trees west of the drawn loop. The drawn road up to the north loop runs about 5 to 8 m east of the visible pavement between 049 and 046 (the TIGER line), close enough to read but not exact."
   },
   "232103": {
-   "call": "hold",
-   "note": "A canyon campground strung along 1.6 km. The lane the sites line (002 to 038 in the west, 058 to 093 in the east) isn't drawn for most of its length; only the highway, the group area and one spur are. A winter photo, so the lane may show on a later one."
+   "call": "usable",
+   "note": "Fix-up 41 (2026-12-08): rebuilt, and OpenStreetMap now draws the canyon lane the sites line (002 to 038 in the west, 040 to 093 in the east). The photo is a winter one under snow, so it was checked over the 2020 lidar intensity (7.4 ground points per m²): the west lanes and loop sit on the dark asphalt bands, and most east lanes do too. The long south loop past 049 doesn't show plainly."
   },
   "232127": {
    "call": "hold",
@@ -242,7 +242,7 @@
   },
   "234287": {
    "call": "hold",
-   "note": "No campground road is drawn, only the highway and a track beside it. Zoomed at 5 m, the sites sit around two open clearings north of the highway, and the lanes to the north sites (13 to 19) don't show under the trees, so nothing was traced."
+   "note": "Lidar round (2026-12-08): over the 2023 lidar (4.0 ground points per m²) the campground shows only as faint, broken rings in a dirt clearing north of the highway, with no lane that can be placed to 3 m. Not traced; still no campground road drawn."
   },
   "234557": {
    "call": "hold",
@@ -314,7 +314,7 @@
   },
   "232553": {
    "call": "hold",
-   "note": "Can't be drawn as built: RIDB places site E18 2,300 km away (in southern California), so the frame takes in half the country. The other 100 sites are in one place; dropping that one point would fix it, a build rule not yet written."
+   "note": "Fix-up 41 (2026-12-08): rebuilt, and the stray-point rule now leaves E18 off (2,420 km away), so the map frames the campground. Still held: the D and E sites (D01 to E20, 40 of 101) sit inside the big drawn ring under forest with no inner lanes drawn, and no lane shows through the canopy."
   },
   "232580": {
    "call": "usable",
@@ -334,7 +334,7 @@
   },
   "232702": {
    "call": "hold",
-   "note": "The drawn loop runs through the middle of the woods; most sites (01 to 15, 25 to 59) sit 20 to 60 m from it along lanes that show only faintly under the winter canopy."
+   "note": "Lidar round (2026-12-08): the 2022 lidar (13 ground points per m²) shows the drawn loop on the main road band, and every site at the end of a plain pull-in lane off it (01 to 15, 25 to 59), none drawn. A good candidate for tracing the spurs; not traced in this round. Still held."
   },
   "232715": {
    "call": "hold",
@@ -354,7 +354,7 @@
   },
   "233472": {
    "call": "hold",
-   "note": "No campground road is drawn at all, only the highway. The lanes between the sites show in places through the trees but not well enough to trace whole."
+   "note": "Lidar round (2026-12-08): the 2022 lidar intensity (3.7 ground points per m²) shows the whole lane grid plainly, none drawn. Too dense to read off a grid reliably; a candidate for the review page's tracing tool over the lidar. Still held."
   },
   "233496": {
    "call": "hold",

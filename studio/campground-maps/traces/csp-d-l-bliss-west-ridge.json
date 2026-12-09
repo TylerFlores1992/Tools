@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "map": "csp-d-l-bliss-west-ridge",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -120.1050256,
+     38.9906035
+    ],
+    [
+     -120.104991,
+     38.9905476
+    ],
+    [
+     -120.1049448,
+     38.9904846
+    ],
+    [
+     -120.1048987,
+     38.9904216
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Added the paved lane south from the loop past 122 and 123, traced over the NAIP photo and the 2022 USGS 3DEP lidar intensity (4.4 ground points per m2), where both show it. Left out: the faint track toward 120, which doesn't show plainly enough to place; 120 sits about 10 m off the loop."
+}

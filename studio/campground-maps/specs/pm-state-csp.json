@@ -1,0 +1,5 @@
+{"drawn": {"wave": 4, "provider": "reservecalifornia", "planned": "2026-12-08", "export": "RC public lists (search/grid) read 2026-12-08; sites placed from California State Parks' own campground map PDFs (parks.ca.gov) over USDA NAIP and USGS 3DEP lidar",
+  "order": "ReserveCalifornia areas with no State Parks campsite point (specs/csp-areas.json noPoints), built from the park's own campground map (owner, 2026-12-08: 'Use the park maps for all missing maps'). Tried largest first among areas whose park publishes a campground map; a map goes in only where its numbers can be put on the photo's pads with confidence. Group camps (1-3 units) not attempted."},
+ "picked": [
+  {"key": "gold-bluffs-beach", "name": "Prairie Creek Redwoods: Gold Bluffs Beach Campground", "park": "Prairie Creek Redwoods SP Gold Bluffs Beach Camp", "unit": 104, "campgrounds": [], "facilities": [{"id": 632, "loop": "Gold Bluffs Beach Campground (sites 1-26)"}], "sitesFromParkMap": true}
+ ]}

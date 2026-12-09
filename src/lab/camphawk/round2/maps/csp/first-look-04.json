@@ -1,0 +1,3 @@
+{"version": 1, "wave": 4, "by": "the pm-state session (park maps for the state parks' missing maps)", "on": "2026-12-08", "looks": {
+ "csp-gold-bluffs-beach": {"call": "usable", "note": "No State Parks points: all 24 sites placed by number from California State Parks' Gold Bluffs Beach Campground map, which is near to scale (an affine at 6 control points on the loop: residuals 1-3 m, held-out 2-9 m). Over NAIP each pin sits at a pull-out or camp clearing beside the one-way loop, which OpenStreetMap draws on the photo's lane. Positions labelled approximate. 2 and 4 aren't sold on ReserveCalifornia; HB1 is hike-and-bike."}
+}}

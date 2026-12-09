@@ -1,14 +1,58 @@
 {
  "version": 1,
  "map": "ridb-234549",
- "traced": "2026-10-09",
- "by": "Claude (fix fix-05)",
- "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "traced": "2026-12-08",
+ "by": "Claude (fix fix-05); Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain); USGS 3D Elevation Program lidar point cloud (public domain)",
  "roads": [
   {
    "coords": [
     [
-     -120.9776776,
+     -120.9777299,
+     39.5135754
+    ],
+    [
+     -120.9777241,
+     39.5134222
+    ],
+    [
+     -120.9777241,
+     39.513242
+    ],
+    [
+     -120.9777125,
+     39.5130618
+    ],
+    [
+     -120.9777008,
+     39.5128816
+    ],
+    [
+     -120.9776834,
+     39.5127194
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -120.9777241,
+     39.5133681
+    ],
+    [
+     -120.9775962,
+     39.5133591
+    ],
+    [
+     -120.9774449,
+     39.5133411
+    ]
+   ]
+  },
+  {
+   "coords": [
+    [
+     -120.9777241,
      39.5132961
     ],
     [
@@ -36,7 +80,7 @@
   {
    "coords": [
     [
-     -120.9776892,
+     -120.977716,
      39.5131068
     ],
     [
@@ -48,8 +92,71 @@
      39.5131339
     ]
    ]
+  },
+  {
+   "coords": [
+    [
+     -120.9793769,
+     39.513707
+    ],
+    [
+     -120.9792001,
+     39.5136745
+    ],
+    [
+     -120.9789489,
+     39.5136349
+    ],
+    [
+     -120.9787,
+     39.5136087
+    ],
+    [
+     -120.9784034,
+     39.5135925
+    ],
+    [
+     -120.9781103,
+     39.5135826
+    ],
+    [
+     -120.9777113,
+     39.5135754
+    ],
+    [
+     -120.977438,
+     39.513579
+    ],
+    [
+     -120.977139,
+     39.513597
+    ],
+    [
+     -120.9767389,
+     39.5136295
+    ],
+    [
+     -120.9764598,
+     39.5136484
+    ],
+    [
+     -120.9761573,
+     39.5136637
+    ],
+    [
+     -120.975727,
+     39.5136718
+    ],
+    [
+     -120.9756991,
+     39.5136718
+    ]
+   ],
+   "through": true,
+   "name": "CA 49"
   }
  ],
  "points": [],
- "note": "Traced from the photo: the dirt lane west from the middle lane past 001 to 002 and 003, and the lane west to 004. Left out: anything to 005 to 010 east of the middle lane, where the oaks hide any way in."
+ "replace": true,
+ "note": "Fix-up 43: the middle lane redrawn on the band the 2021 lidar intensity (4.9 ground points per m²) shows under the oaks, straight south from CA 49 (the Forest Service line ran up to 5 m east of it and cut the corner at the highway), with the short lane east toward 010 and 005 that the intensity also shows. October's photo-traced lanes west to 002/003 and 004 are kept, now starting from the redrawn lane. CA 49 is OpenStreetMap's, kept as drawn. Left out: anything to 006 to 009, east under the oaks, where neither layer shows a lane (007 sits more than 40 m from any road)."
 }

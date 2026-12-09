@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "wave": 41,
+ "source": "The owner, in chat, 2026-12-08: approve the 9 maps of wave 41 (campgrounds no earlier wave had built: Upper Pines, Log Cabin Resort, five Yellowstone campgrounds, Conklin Park, Ross).",
+ "decisions": [
+  {
+   "id": "232447",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look good)."
+  },
+  {
+   "id": "10391744",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look usable)."
+  },
+  {
+   "id": "10399482",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look good)."
+  },
+  {
+   "id": "10399775",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look good)."
+  },
+  {
+   "id": "10400226",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look good)."
+  },
+  {
+   "id": "10400505",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look good)."
+  },
+  {
+   "id": "10400828",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look good)."
+  },
+  {
+   "id": "10192027",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look usable)."
+  },
+  {
+   "id": "10192142",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Approved in chat 2026-12-08 (first look usable)."
+  }
+ ]
+}

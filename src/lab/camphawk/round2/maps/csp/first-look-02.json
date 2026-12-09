@@ -1,0 +1,260 @@
+{
+ "version": 1,
+ "wave": 2,
+ "by": "the session that built ReserveCalifornia wave 2 (worker 2)",
+ "on": "2026-12-08",
+ "looks": {
+  "csp-refugio-refugio": {
+   "call": "good",
+   "note": "Every lane drawn, both sides of the creek; sites sit on the pads along them."
+  },
+  "csp-el-capitan-middle-section-anza-group": {
+   "call": "hold",
+   "note": "TIGER lanes: several are off the visible ones (the diagonal past 47-53 crosses scrub, the lane down past 55-60 sits about 10 m west of the real one), and the lane past 84-87 is not drawn. Lanes show plainly: a replace trace would fix it."
+  },
+  "csp-caswell-memorial": {
+   "call": "usable",
+   "note": "Under valley oaks: the loops agree with the road showing in the gaps and sites sit on clearings beside them; a short lane by S14-S15 and the spurs to S33-S36 aren't drawn. 3 sites have no point."
+  },
+  "csp-castle-crags": {
+   "call": "usable",
+   "note": "Traced over the 2019 lidar intensity (6.5 ground points per m²): the east loop's outer lane and cross lane and the south group's ring, replacing OpenStreetMap's coarse versions; checked after the rebuild (within about 3 m). Every site now flanks a drawn lane. (First look over NAIP: unsure.)"
+  },
+  "csp-sunset-pines-hollow-and-dunes": {
+   "call": "usable",
+   "note": "Pines Hollow and Dunes loops drawn and the sites sit along them under the cypresses. Sites HB1-HB6 sit 400 m south on their own lane, which stretches the frame to 720 m (worth a person's look: hike-and-bike units?)."
+  },
+  "csp-bolsa-chica": {
+   "call": "good",
+   "note": "The parking-lot campground along the beach: the aisle is drawn and the points sit at the heads of the RV pads either side of it."
+  },
+  "csp-malibu-creek": {
+   "call": "good",
+   "note": "The campground loop and its spurs drawn; sites sit on the pads along them among the oaks."
+  },
+  "csp-salton-sea-mecca-beach": {
+   "call": "good",
+   "note": "One long lane drawn down the middle and the sites sit on the pull-ins either side of it."
+  },
+  "csp-emerald-bay-lower-eagle-point": {
+   "call": "usable",
+   "note": "The lanes follow the visible ones through the pines and sites sit on the pads beside them; the west lane past 59-63 is drawn about 10 m east of the visible road, and 41-43 sit between lanes with no spur drawn."
+  },
+  "csp-mcarthur-burney-falls-memorial-rim": {
+   "call": "usable",
+   "note": "Under pines: the loop agrees with the road where it shows, sites on the pads along it; 42-44 and 5-8 sit 15-25 m off on lanes that aren't drawn."
+  },
+  "csp-standish-hickey-hickey": {
+   "call": "unsure",
+   "note": "Looked at over the 2018 lidar intensity (1.9 ground points per m²): only the diagonal lane by 78-83 shows (on OpenStreetMap's line); the rest is noise. Not traced. (First look over NAIP: unsure.)"
+  },
+  "csp-bothe-napa-valley": {
+   "call": "usable",
+   "note": "Ritchey Creek's lane runs under oak and bay canopy and the sites flank it within about 10 m, as far as the gaps show. Two groups 800 m apart in one frame: the Valley Yurts and the campground both number 1-7 (told apart only by loop and kind; a camper's \"site 3\" needs the loop). 9 units no point."
+  },
+  "csp-cuyamaca-rancho-green-valley": {
+   "call": "usable",
+   "note": "The loops follow the visible lanes among the oaks and most sites sit on pads beside them; the short lanes south to G037-G043 and round G076-G079 show on the photo but aren't drawn."
+  },
+  "csp-point-mugu-sycamore": {
+   "call": "good",
+   "note": "The canyon lanes are drawn and the sites sit on the clearings along them under the sycamores."
+  },
+  "csp-red-rock-canyon": {
+   "call": "usable",
+   "note": "Ricardo Campground: the lane along the cliffs is drawn and the sites sit beside it at the cliff foot, 900 m end to end; at this size the short spurs to each site can't be judged."
+  },
+  "csp-calaveras-big-trees-oak-hollow": {
+   "call": "usable",
+   "note": "Checked over the 2022 lidar intensity (5.1 ground points per m²): OpenStreetMap's loops sit on the lanes it shows and every site flanks one; only the short spurs aren't drawn. (First look over NAIP: unsure.)"
+  },
+  "csp-calaveras-big-trees-north-grove": {
+   "call": "usable",
+   "note": "The north group's lane and turning ring traced over the 2022 lidar intensity (6.4 ground points per m²), checked after the rebuild (within about 3 m); the other lanes sit on the ones the lidar shows. NG30-NG33 still have no lane drawn (none visible). (First look over NAIP: hold.)"
+  },
+  "csp-d-l-bliss-upper-pine": {
+   "call": "usable",
+   "note": "The lanes show between the pines and are drawn close to them; sites sit on pads along them. A few short spurs (39, 83-86, 88) aren't drawn."
+  },
+  "csp-portola-redwoods-portola": {
+   "call": "unsure",
+   "note": "The best lidar here is the 2023 survey at 1.4 ground points per m² (under the 1.5 where lanes show); not traced. (First look over NAIP: unsure.)"
+  },
+  "csp-san-clemente-tent-east-section": {
+   "call": "usable",
+   "note": "Tent East's loops are drawn and its sites sit along them. The Tent Group Camp's two points (01, 02) sit 230 m north at the top of the RV campground, which stretches the frame; worth a person's check that that is the group camp."
+  },
+  "csp-donner-memorial-creek-50-107": {
+   "call": "usable",
+   "note": "Traced over the 2022 lidar intensity (5.9 ground points per m²): the northeast loop (TIGER drew a polygon through the trees) and the lane past 68, which no source had; checked after the rebuild (within about 3-4 m). Every lane the lidar shows is now drawn and the sites flank them. (First look over NAIP: hold.)"
+  },
+  "csp-millerton-lake-meadows-loop": {
+   "call": "good",
+   "note": "Every lane and most site spurs are in OpenStreetMap; the sites sit on the pads at the ends of them."
+  },
+  "csp-half-moon-bay": {
+   "call": "usable",
+   "note": "Francis Beach: the big loop is drawn and the sites sit on the pull-in pads off it. The inner lane down the middle (sites 1-11, 20-35 back onto it) and the lane past 47-50 aren't drawn; 36-38 are walk-in tent spots in the dunes."
+  },
+  "csp-millerton-lake-fort-miller-and-dumna-strands-loops": {
+   "call": "good",
+   "note": "Both loops and the Dumna Strands spurs are in OpenStreetMap down to each site's spur; sites sit at their ends."
+  },
+  "csp-donner-memorial-ridge": {
+   "call": "usable",
+   "note": "The loops are drawn close to the lanes showing between the pines and most sites sit on pads beside them; the lane to 3-4 and the spur past 33-38 aren't drawn, and several sites sit 15-20 m off on short spurs."
+  },
+  "csp-hendy-woods-wildcat": {
+   "call": "unsure",
+   "note": "Lidar fetched (2018, 3.8 ground points per m², the same survey as Azalea, whose intensity is noise under the redwoods); not traced. (First look over NAIP: unsure.)"
+  },
+  "csp-mt-san-jacinto-stone-creek": {
+   "call": "good",
+   "note": "The loop and the middle lane follow the visible dirt lanes and the sites sit on the clearings beside them. (Mt. San Jacinto had no points in October; it has them now.)"
+  },
+  "csp-sugarloaf-ridge": {
+   "call": "usable",
+   "note": "The lane round the meadow is drawn and the sites sit along the tree edge beside it; 29-30 and 47-50 sit 10-20 m off on short spurs that aren't drawn."
+  },
+  "csp-san-luis-reservoir": {
+   "call": "good",
+   "note": "Basalt: both loops drawn on the paved lanes and the sites sit on the pull-ins beside them."
+  },
+  "csp-lake-perris-quail-loop-2": {
+   "call": "usable",
+   "note": "Quail Loop (45-88): the loop and cross lane are drawn and the sites sit on the pads off its spurs; the outer lane past 60-67 on the west shows but isn't drawn, nor are the short spurs."
+  },
+  "csp-montana-de-oro-islay-creek": {
+   "call": "good",
+   "note": "The lane up the canyon and both end loops drawn; sites sit on the pads along them."
+  },
+  "csp-lake-perris-quail-loop": {
+   "call": "usable",
+   "note": "Quail Loop (1-44): the main loop and the west lane are drawn and sites sit on the pads off them; the inner ring past 30-33 shows only as its two cross lanes, and the lane past 23-26 isn't drawn."
+  },
+  "csp-van-damme-upper-loop": {
+   "call": "usable",
+   "note": "The loop round the meadow is drawn on the visible lane and sites sit at its edge; the south part (31-38) runs under canopy where the lane can't be seen, and 32-33 sit 15 m off it."
+  },
+  "csp-donner-memorial-splitrock": {
+   "call": "usable",
+   "note": "The loops follow the lanes visible between the pines and the sites sit on pads by them; the middle lane past 132-141 and the spur to 147-150 show in part but aren't drawn."
+  },
+  "csp-gaviota": {
+   "call": "usable",
+   "note": "The inner loop is drawn and the sites sit on the pads round it; the outer lane past 22-30 on the east and south shows but isn't drawn."
+  },
+  "csp-mackerricher-west-pinewood": {
+   "call": "usable",
+   "note": "The west lane shows and is drawn on it, with sites on the pads beside it; the east side (63-76) is under canopy, where 72, 75-76 and 104-105 sit 15-20 m off the drawn lane."
+  },
+  "csp-el-capitan-upper-section-portola-group": {
+   "call": "usable",
+   "note": "TIGER's loop and middle lane sit on the visible lanes within a few metres and sites flank them; the outer lane west past 96-99 and 106-108 isn't drawn, and 124-132 sit in the day-use lot to the west with its aisle undrawn."
+  },
+  "csp-lake-oroville-lime-saddle": {
+   "call": "hold",
+   "note": "Sites sit on the pads, but several drawn lanes cut across the ground (the north loop drawn as a diagonal through LS37-LS40, the cross lane from LS17 to the east loop, the east loop's north arm 15 m inside the real one) and the inner loop past LS19-LS23 is missing. The paved lanes show plainly: a replace trace would fix it."
+  },
+  "csp-crystal-cove-2": {
+   "call": "usable",
+   "note": "Beach Cottages: each point sits on a cottage roof along the beach and the drawn lanes (State Parks' own) follow the cottage road; 10 cottages have no State Parks point (27 of 37 placed). Roads are a service lane, not campground loops, which is right here."
+  },
+  "csp-folsom-lake-beals-point": {
+   "call": "usable",
+   "note": "The loops follow the visible lanes among the oaks and the sites sit beside them; spurs to BP11, BP29, BP35-37 and BP47-49 aren't drawn."
+  },
+  "csp-hendy-woods-azalea": {
+   "call": "hold",
+   "note": "Looked at over the 2018 lidar (4.0 ground points per m²): the intensity is noise under the redwoods and the relief shows the lanes only faintly, not enough to trace. Still held. (First look over NAIP: hold.)"
+  },
+  "csp-salt-point-woodside-upper-loop": {
+   "call": "good",
+   "note": "The loop follows the paved lane showing through the pines and the sites sit on the pads off it. (The 0% outline check is OSM's outline elsewhere, not the map.)"
+  },
+  "csp-salt-point-woodside-lower-loop": {
+   "call": "usable",
+   "note": "The loop follows the lane through the pines and most sites sit on pads off it; W32-W33 sit 25 m west on a lane that shows but isn't drawn, and the spur to W46/W48 isn't either."
+  },
+  "csp-sunset-south": {
+   "call": "good",
+   "note": "The loops are drawn on the paved lanes and the sites sit on the pull-in pads off them."
+  },
+  "csp-point-mugu-thornhill-broome": {
+   "call": "good",
+   "note": "One row of beach pads along the sand lane below the highway; the lane is drawn and every site sits on it with the parked RVs."
+  },
+  "csp-clear-lake-upper-bay-view": {
+   "call": "usable",
+   "note": "Checked over the 2023 lidar intensity (12 ground points per m²): OpenStreetMap's loops sit on the lanes it shows and every site flanks one; only the top link between the two loops (by 142) is drawn about 10 m south of the lane. Spurs not drawn. (First look over NAIP: unsure.)"
+  },
+  "csp-mackerricher-east-pinewood": {
+   "call": "usable",
+   "note": "The loops follow the lanes that show through the pines and most sites sit on pads by them; 21-22, 29, 31, 33 and 36-37 sit 15-20 m off on spurs that aren't drawn."
+  },
+  "csp-richardson-grove-madrone": {
+   "call": "unsure",
+   "note": "The only lidar here is the 2018 survey at 0.7 ground points per m²: too sparse for lanes. Not traced. (First look over NAIP: unsure.)"
+  },
+  "csp-mcarthur-burney-falls-memorial-pioneer": {
+   "call": "usable",
+   "note": "Under pines: the lanes agree with what shows and the sites sit on the pads along them; the spurs to 83, 86, 105-106 and 108 aren't drawn."
+  },
+  "csp-sue-meg-agate": {
+   "call": "usable",
+   "note": "The loops follow the lanes through the spruce and the sites sit on the pads off them; the short spurs (96, 113, 117) aren't drawn. 1 site no point."
+  },
+  "csp-millerton-lake-rocky-point-and-mono-loops": {
+   "call": "good",
+   "note": "Both loops and their spurs are in OpenStreetMap on the paved lanes; the sites sit on the pads at their ends."
+  },
+  "csp-lake-oroville-bidwell-canyon": {
+   "call": "usable",
+   "note": "The loops sit on the paved lanes and the sites on pads beside them; the east loop is drawn 5-8 m inside the lane, and the spurs west to BP68-74 and south to BP40-43 show but aren't drawn."
+  },
+  "csp-lake-oroville-bidwell-canyon-2": {
+   "call": "usable",
+   "note": "The loops sit on the paved lanes within a few metres and the sites sit on pull-in pads off them; the pull-in spurs aren't drawn."
+  },
+  "csp-richardson-grove-huckleberry": {
+   "call": "hold",
+   "note": "The only lidar here is the 2018 survey at 0.9 ground points per m²: too sparse for lanes. Still held. (First look over NAIP: hold.)"
+  },
+  "csp-china-camp": {
+   "call": "hold",
+   "note": "Back Ranch Meadows is a walk-in camp: the sites sit on clearings along footpaths, and the drawn lines (State Parks' own routes) are trails, partly off the visible paths. Not a drive-in map; footpaths aren't drawn as roads. Needs a design call for walk-in camps."
+  },
+  "csp-emerald-bay-upper-eagle-point": {
+   "call": "usable",
+   "note": "The road up the hill is drawn on the visible lane and sites sit on pads beside it; the drawn line between 13 and 18 cuts a corner the road doesn't, by up to 15 m, and 5 sites have no point."
+  },
+  "csp-mackerricher-surfwood": {
+   "call": "usable",
+   "note": "The lanes are drawn on the visible ones and the sites sit on the pads off them; the spurs to 109-110, 125-127, 131-134 and 142 show but aren't drawn."
+  },
+  "csp-mt-san-jacinto-idyllwild": {
+   "call": "hold",
+   "note": "OpenStreetMap's lanes are crude straight lines that cut across the ground (the diagonal through ID25-ID27, the west lane past ID19-ID22, the east edge 10-20 m off the visible lane), and ID02-ID06, ID11-ID14 sit off any drawn lane. Lanes show between the pines: a replace trace would fix it."
+  },
+  "csp-samuel-p-taylor-orchard-hill-loop": {
+   "call": "hold",
+   "note": "The only lidar here is the 2010 survey at 0.5 ground points per m²: too sparse for lanes. Still held. (First look over NAIP: hold.)"
+  },
+  "csp-standish-hickey-rock-creek": {
+   "call": "unsure",
+   "note": "The best lidar here is the 2018 survey at 1.7 ground points per m²; not looked at closely, not traced. (First look over NAIP: unsure.)"
+  },
+  "csp-malakoff-diggins": {
+   "call": "usable",
+   "note": "Checked over the 2021 lidar intensity (4.5 ground points per m²): TIGER's lane through Chute Hill sits on the lane it shows and the sites flank it; the side lanes to CH10-CH12, CH17-CH19 and CH24-CH26 show faintly but aren't drawn. (First look over NAIP: unsure.)"
+  },
+  "csp-palomar-mountain": {
+   "call": "usable",
+   "note": "Doane Valley: the lanes are drawn close to the visible ones and the sites sit on clearings beside them; 7 of 27 units have no point (sites 1-12 mostly unplaced), and site 3 sits 25 m off any lane."
+  },
+  "csp-grizzly-creek-redwoods": {
+   "call": "hold",
+   "note": "The only lidar here is the 2018 survey at 1.0 ground points per m²: too sparse for lanes. Still held. (First look over NAIP: hold.)"
+  }
+ }
+}

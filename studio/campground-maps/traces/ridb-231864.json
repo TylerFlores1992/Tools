@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "map": "ridb-231864",
+ "traced": "2026-12-09",
+ "by": "Claude (r51-trace)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "sites": [
+  {
+   "name": "023",
+   "at": [
+    -106.6175197,
+    40.9356399
+   ]
+  },
+  {
+   "name": "029",
+   "at": [
+    -106.619467,
+    40.9337128
+   ]
+  }
+ ],
+ "sitesFrom": "U.S. Forest Service, Big Creek Lakes Campground map (Recreation.gov Print Facility Map), https://cdn.recreation.gov/webphotos/facilitymaps/70040_BIGL.pdf, read 2026-12-09",
+ "note": "023 and 029 shared one point with 051 (RIDB). Placed by number from the Forest Service's (schematic) map: 023 at the top of the north loop between 024 and 022, on the inside of the lane; 029 on the lane from the north loop down to the west loop (30-41), on its west side. Both rest on the picture map alone (no pad on the photo can be told to be theirs): approximate. 051 kept where RIDB has it: it already sits at the north side of the east loop by the restroom, where the Forest Service's map puts 51."
+}

@@ -1,0 +1,34 @@
+{
+ "version": 1,
+ "source": "The owner, in chat, 2026-12-08, on round 45: approve McConnell and Lime Saddle; keep the approval on the improved Henry Coe and D.L. Bliss West Ridge. A later file wins.",
+ "decisions": [
+  {
+   "id": "csp-mcconnell",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: traced over the lidar/photo, now usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-lake-oroville-lime-saddle",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: traced over the lidar/photo, now usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-henry-w-coe",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  },
+  {
+   "id": "csp-d-l-bliss-west-ridge",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "Round 45: roads improved after approval; the owner kept the approval for the improved map (in chat, 2026-12-08: \"Use improved maps\")."
+  }
+ ]
+}

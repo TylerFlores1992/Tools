@@ -1,0 +1,9 @@
+{ "frameMap": "made with: georef.mjs frame -111.4815 33.4560 330 <out.json>", "model": "affine", "picture": "https://arizona-content.usedirect.com/images/Arizona/Facilities/64.jpg", "unitPx": "picture px = 2 x unit px + 40 (read off loops 10, 14, 50, 58, 65)",
+  "points": [
+    { "name": "entrance road x campground road (west)", "px": [350, 397], "m": [-205, 90] },
+    { "name": "north loop joins the campground road", "px": [820, 300], "m": [54, 61] },
+    { "name": "east ramada road leaves the ring road", "px": [968, 398], "m": [139, 111] },
+    { "name": "restroom and showers (east)", "px": [875, 362], "m": [65, 86] },
+    { "name": "southeast lot", "px": [955, 622], "m": [132, 259] },
+    { "name": "southwest junction by the restroom", "px": [480, 548], "m": [-165, 222] } ],
+  "checks": [ { "name": "top of the north loop", "px": [530, 80], "m": [-66, -71] } ] }

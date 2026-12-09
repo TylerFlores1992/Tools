@@ -1,0 +1,334 @@
+{
+ "version": 1,
+ "about": "Round 48b, agency-map agreement sweep (owner approved, 2026-12-08; branch maps/r48-agree). The hidden RIDB maps whose park map was fetched in pm-ridb (specs/pm-ridb.json), Cataloochee and Schoolhouse first, then those held for lanes under trees (text-layer park maps first, so parkmap_fit.py can lay the map over the photo and lidar). A map is proposed usable only when its roads and every site agree with the agency's own campground map: same lanes and loops, each site on the lane the agency map puts it on, in the same order. Where the agency map and the lidar or photo together placed a missing or wrong road, it was traced. Proposed calls only; the owner decides.",
+ "ridbExport": "2026-12-07",
+ "on": "2026-12-08",
+ "by": "Claude (r48-agree)",
+ "credit": "A map called usable on agreement carries a trace with agreesWith, so its credits say 'Lanes and site order checked against <the agency's map> (approximate)' (build.mjs agreementCredit).",
+ "manifests": "Maps rebuilt here were rebuilt with rebuild-aside.mjs: the committed waves/wave-NN.json manifests are untouched; the refreshed entries are in r48-agree-manifest-entries.json next to this file.",
+ "results": {
+  "233284": {
+   "name": "CATALOOCHEE CAMPGROUND",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Park Service's campground map: the drawn outer loop (1 to 19) and narrow inner loop (20 to 27) are the park map's lanes, and every site sits on the lane, on the side and in the order the park map gives (27 labels fit at a 4.6 m median; 1 to 7 up to 22 m east of their labels, order kept). Full canopy; 2017 lidar (6.7 pts/m2) shows no lane plainly and nothing contradicts. Credited, approximate.",
+   "map": "https://www.nps.gov/grsm/planyourvisit/upload/Cataloochee_Campground_Map-2.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10040047": {
+   "name": "Schoolhouse Campground (CA)",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked over photo and 2022 lidar, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the drawn north lane runs north of 37, 34, 33 and 31, where the forest's map puts the lane south of them; the inner lanes past 36/38, 52/53 and 27/28 to 55 aren't drawn. The 2022 lidar (3.05 pts/m2) is too mottled to place them, and the photo shows them only in pieces.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/22/58/10040047_fc7b4f82-2df6-4a28-9317-9226635467e8.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10132176": {
+   "name": "Ivan Oakes Campground",
+   "was": "unsure",
+   "call": "usable",
+   "action": "traced (replace) from the agency map and lidar",
+   "reason": "Every campground lane retraced: the Corps of Engineers' map is to scale (its 24 labels fit RIDB's points at a 0.5 m median), its lanes were taken off it and checked over the Oregon DOGAMI lidar relief, where the outer loop's ditches, both cross lanes and the south loop show as bands; checked after the rebuild. Every site now sits on the lane the Corps map puts it on, in its order. Spurs not drawn. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2021/05/05/21/33/10132176_a3481861-3136-40f5-be4c-27940937347d.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234548": {
+   "name": "INDIAN VALLEY",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map: west loop, middle lane and south loop as drawn, and every site on the lane, side and order the map gives (1 to 7 round the west loop, 8 and 9 west and 15 and 16 east of the middle lane, 10 to 14 round the south loop). Under canopy; nothing contradicts. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/21/50/234548_f578b851-d242-4deb-9155-784eb372786e.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251470": {
+   "name": "WHISPERING FALLS CAMPGROUND",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: one loop from the north-west, 2 to 10 on its west and south sides and 12 to 16 on its north side, same order. The drawn south side sits about 10 m south of the map's, within its schematic error; the lidar covers only the south edge and nothing contradicts. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2025/06/12/22/23/251470_9a00690b-493e-4db5-89ff-13a1b0ca0bfc.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232863": {
+   "name": "JOE GRAHAM HORSE CAMPGROUND",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked over photo and DOGAMI relief, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: the teardrop loop with 1 to 10 round its outside and 11 to 14 along the west road, same order. The map brings the road in from the north-west, the drawn line from due north; neither shows on the photo or the sparse relief. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71649_JOE1.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251471": {
+   "name": "EAGLE ROCK CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, not traced yet",
+   "reason": "Disagrees with the Forest Service's map (near to scale, 4.4 m median): the map's south lane past 26, 25 and 27 to 28 runs 15 to 25 m south of the drawn west loop, and the turnarounds at 25/26 and 18 and the lane from 29 to the entrance aren't drawn. 26 sits 25 m from any drawn road.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/124140_F140.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232838": {
+   "name": "LOST CREEK",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the drawn loop runs south toward the creek, while the map's loop runs east past 9, 10 and 11 to 7 and 8, north of where it is drawn. The relief shows neither plainly.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71621_LSTC.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251438": {
+   "name": "PARKSVILLE LAKE RV CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "Disagrees with the Forest Service's map: the map has a north lane past P9 and P7 (two pull-through islands) on to P10 to P12 and P6, outside the drawn ring; only the inner ring is drawn, so 07, 09 to 12 sit 15 to 30 m north of any drawn road. The lidar is sparse (2 points per m2) and the photo shows the north lane only faintly.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/127440_G440.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "250046": {
+   "name": "LEIGH CREEK CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map's east lane runs south from the north turn-off past 9 to 7 and 8, but isn't drawn, so 7 and 8 sit nearest the west lane instead; RIDB's 11 sits about 25 m north of the map's 11, off any lane. Sparse lidar; the photo doesn't show the east lane.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/LeighCreek-250046.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232321": {
+   "name": "WHITE CLOUD",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "Mostly agrees with the Forest Service's map (the main lane, the west lower lane past 36 to 41, the south loop past 6 to 16), but the map's branch lane south-west from the main lane past 45, 46, 43, 44 and 42 isn't drawn, and the long pull-in spurs to 20 to 34 aren't either, so those sites sit 20 to 40 m off the drawn lanes. Trace candidate: the branch shows in pieces on the photo.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/17/59/232321_a17dd36d-fc37-4740-b8f7-6650c0a7c2b9.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233294": {
+   "name": "HOUSE ROCK CAMPGROUND",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map: the river lane past 8 to 14 to the turnaround by 15 to 17 and the branch to 2 to 7 are the drawn lanes, every site on the lane, side and order the map gives. Under canopy; the 2008 lidar is too sparse to check and nothing contradicts. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/72304_HRCG.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234543": {
+   "name": "RAMSHORN",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "The lower loop (1 to 10) agrees with the Forest Service's map (labels within about 4 m), but the map puts the upper loop (11 to 16) just north of it, while RIDB's points and the drawn upper loop sit 60 to 80 m north-east in the trees. Contradicting sites hold it until one of the two is confirmed on the ground.",
+   "map": "https://cdn.recreation.gov/public/2024/12/03/18/54/234543_270359e4-ee27-4a4c-9499-608432134752.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251583": {
+   "name": "YUKWAH CAMPGROUND",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: one loop from the host site, 13 to 19 on the north side, 9 to 12 east, 1 to 8 south, 11, 15 and 17 inside, same lanes, sides and order. The drawn south side runs 10 to 20 m south of the map's, within its schematic error; sparse lidar, nothing contradicts. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/130290_K290.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233295": {
+   "name": "Trout Creek Campground - Willamette (OR)",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: the road in from Highway 20 to one long loop, 1 to 7 on the west, 8 to 20 on the south, 21 to 24 on the east, same lanes and order (RIDB's 22 to 24 sit just east of the east lane, the map's just west of it). Sparse lidar, nothing contradicts. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/72305_TCCG.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232854": {
+   "name": "KINGFISHER",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's (schematic) map: one loop from Road 70 at its north-west corner, 19 to 24 on the north side, 14 to 18 at the east end, 1 to 13 on the south side toward the river, same lanes, sides and order. Under canopy; nothing contradicts. Credited, approximate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71639_KIN1.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234083": {
+   "name": "CARP RIVER CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map brings the road in from FR-3445 to the north past 1 and 2, where the drawn road comes in from the east; RIDB's 001 and 002 sit 80 m east of the map's 1 and 2, by the highway. The south loop and 3 to 20 otherwise agree.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74095_CARP.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251452": {
+   "name": "North Arm Campground (Timothy Lake, OR)",
+   "was": "unsure",
+   "call": "usable",
+   "action": "checked, agreement trace (no road)",
+   "reason": "Agrees with the Forest Service's map closely: the loop from the kiosk, 1 to 4 down its east side to the boat launch, 9 to 16 up its west side, 17 to 19 at the top, and the shore track past 5 to 8, same lanes and order. Closed canopy; nothing contradicts. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2026/11/25/19/16/251452_113323de-d044-4e59-8af0-38cb8a197142.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232261": {
+   "name": "HAMPSHIRE ROCKS",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Contradicts the Forest Service's map: fitted on the east loop, the map puts 2 to 5, 30 and 31 by the host site, but RIDB's points for them sit 60 to 110 m further west, beyond the map's west end; the east loop (10 to 21) otherwise agrees. Contradicting sites hold it.",
+   "map": "https://cdn.recreation.gov/public/2024/12/04/15/51/232261_2214c811-79ce-474e-a010-54bcfef678ea.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "234080": {
+   "name": "BREVOORT LAKE CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map has a web of lanes on the east point (an outer ring past 20 to 41, inner lanes past 13 to 19 and 42 to 48) and a chain of lanes on the west loops, where the drawn map has two coarse rings; the outer rows (X20 to X34, 023 to 033) sit on lanes that aren't drawn. Full canopy.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74092_BREV.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251364": {
+   "name": "HORSESHOE BEND CAMPGROUND (OR)",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Contradicts the Forest Service's map: on the west lane RIDB's 005 to 016 run 30 to 60 m north of the map's numbers (RIDB's 008 to 011 sit north of the map's north loop, where the drawn loop is stretched 50 m north to reach them), and the drawn north loop is not the map's. The south loop (17 to 25) and 1 to 4 agree.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/125040_I040.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "233301": {
+   "name": "BREITENBUSH CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Contradicts the Forest Service's map: the west lane and 1 to 14 agree, but the map's east loop (15 to 29) sits just east of the junction, while RIDB's points for 16 to 27 and the drawn east loop spread 50 to 120 m further east toward Short Creek.",
+   "map": "https://cdn.recreation.gov/public/2025/06/12/22/18/233301_b7116707-51e7-47d4-93c6-f86190ad050a.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251548": {
+   "name": "THIELSEN VIEW CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map's A and B loops are two long rings with a lane down the middle between them, which the drawn lines don't follow (they cut across the rings); on loop C, RIDB's 10 to 16 sit 30 to 60 m north of the map's C10 to C16, with the drawn loop stretched north to reach them.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/123941_D941.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232318": {
+   "name": "CAMP SEVEN LAKE CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map has inner lanes the drawn map lacks (the lane past 14, 15 and 17 between the two north rows, the small loop past 18 to 20, the lane past 23 to 26), so those sites sit nearest a different drawn lane than the map's; the outer lanes and the south loop (1 to 12, 27 to 31) roughly agree.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/70643_CAMS.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232894": {
+   "name": "PACKARD CREEK",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map's north loop (30 to 33) is a small ring by the fee station, but RIDB's 30 to 33 and the drawn north lanes sit 40 to 120 m further north and east; the drawn middle lanes don't follow the map's lanes past 1 to 12. The east point (21 to 28) roughly agrees.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71697_PACK.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251570": {
+   "name": "RUJADA CAMPGROUND",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, no usable comparison",
+   "reason": "The linked map's numbers that fitted are forest road numbers on a district inset, not site labels, so there is no campground plan to compare; the previous hold (lanes under the firs, broken lidar) stands.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/130190_F190.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "10207636": {
+   "name": "Look Rock Campground",
+   "was": "unsure",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Partly contradicts the Park Service's map: 1 to 36 sit along the map's east lane in its order, but the map strings 37 to 70 along the north-west arc beside the Look Rock road, while RIDB's points for 41 to 69 sit 50 to 80 m inside it, round a drawn ring that isn't on the map.",
+   "map": "https://www.nps.gov/grsm/planyourvisit/upload/Look_Rock_Campground_Map-2.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "249982": {
+   "name": "BUCKEYE FLAT CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, not traced",
+   "reason": "Disagrees with the Park Service's map: the map's one-way lane runs west along the north past 2 to 12 (about 10 m north of the drawn ring) and back south-east past 13 to 19 to the south loop by 20 to 27; the drawn ring cuts through the middle, so 6 to 12 sit on the wrong side of it. The map is near to scale (labels fit at 5.5 m), but under the oaks neither the photo nor the lidar shows the lane to confirm a retrace.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/72462_C462.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "232562": {
+   "name": "CRICKET CREEK",
+   "was": "hold",
+   "call": "usable",
+   "action": "traced from the agency map and lidar intensity",
+   "reason": "The lanes north of the road traced: the outer loop past 6 to 22 and down the east side by 1 to 5, the inner loop past 23 to 32 and the short lane between them, taken off the Corps of Engineers' map (36 labels fit at 8.5 m) and checked over the 2025 USGS lidar intensity (5.4 points per m2), where each is a crisp dark asphalt band; after the rebuild the lines sit within about 3 m of the bands. Every site now on the lane the Corps map puts it on, in order. Credited, approximate.",
+   "map": "https://cdn.recreation.gov/public/2019/12/13/14/48/232562_24335e52-3c12-44e3-8942-3b3fc21033b9.pdf",
+   "mapRead": "2026-12-08"
+  },
+  "251938": {
+   "name": "THUNDER ROCK CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "action": "checked, nothing traced",
+   "reason": "Disagrees with the Forest Service's map: the map's long loop has a north lane past T11 to T16 and a south lane past T25 to T38; only one line is drawn down the middle (plus the traced west turnaround), so the north row sits on a lane that isn't drawn. The 2015 lidar is too faint to trace it.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/ThunderRock-251938.pdf",
+   "mapRead": "2026-12-08"
+  }
+ },
+ "notReached": {
+  "textLayer": [
+   "10039887",
+   "10040022",
+   "10041495",
+   "10377584",
+   "231833",
+   "231980",
+   "232567",
+   "232596",
+   "232613",
+   "232677",
+   "232699",
+   "232703",
+   "232713",
+   "232715",
+   "232747",
+   "232749",
+   "232774",
+   "232840",
+   "232842",
+   "232843",
+   "232847",
+   "232851",
+   "232870",
+   "232872",
+   "233210",
+   "233343",
+   "233420",
+   "233444",
+   "233703",
+   "233769",
+   "233814",
+   "234156",
+   "234535",
+   "234537",
+   "234541",
+   "234542",
+   "234549",
+   "234643",
+   "234674",
+   "251434"
+  ],
+  "pictureOnly": 249,
+  "note": "Not looked at this round (usage budget). The text-layer ones have overlays made (parkmap_fit.py --grid); most are held for reasons agreement can't settle (sites with no lane at all, split listings, walk-ins, stacked points). The picture-only park maps need a side-by-side look (no labels to fit)."
+ },
+ "traceCandidates": {
+  "251471": "Eagle Rock: park map near to scale; 2024 USGS lidar intensity (cached) shows dark lane bands; the south lane past 25 to 28 needs placing.",
+  "232321": "White Cloud: the branch lane past 42 to 46 shows in pieces on the photo.",
+  "249982": "Buckeye Flat: park map near to scale (5.5 m) puts the north lane 10 m north of the drawn ring; no lidar intensity fetched yet.",
+  "251438": "Parksville Lake: north lane past P9/P7 to P10-P12; try USGS point-cloud intensity."
+ },
+ "method": "parkmap_fit.py lays the park map over the photo (and lidar). Where the park map is to scale, its lanes were taken off the page (the lane colour masked, skeletonized and carried into map metres through the label fit) and checked over the lidar before tracing: Ivan Oakes over the Oregon DOGAMI relief, Cricket Creek over the 2025 USGS point-cloud intensity."
+}

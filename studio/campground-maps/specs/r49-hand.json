@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "about": "Round 49d: finishing traces and hand jobs (owner approved, 2026-12-08; branch maps/r49-hand). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r49-hand-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r49-hand.json.",
+ "ridbExport": "2026-12-07",
+ "on": "2026-12-08",
+ "by": "Claude (r49-hand)",
+ "sources": [
+  {
+   "name": "U.S. Forest Service, South Fork Campground map (Recreation.gov Print Facility Map)",
+   "url": "https://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf",
+   "read": "2026-12-08",
+   "use": "positions of tent sites 10-14 across the trail bridge (schematic; placed by number, approximate)"
+  },
+  {
+   "name": "U.S. Army Corps of Engineers (Savannah District), Hawe Creek Campground map (Recreation.gov Print Facility Map)",
+   "url": "https://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf",
+   "read": "2026-12-08",
+   "use": "checked whether 26 and 27 are walk-ins (they aren't)"
+  },
+  {
+   "name": "California State Parks' San Onofre Bluffs Campground map (2010, rev. 2024; page 2)",
+   "url": "https://www.parks.ca.gov/pages/647/files/SanOnofreBluffs_CampMap_100625_FINAL.pdf",
+   "read": "2026-12-08",
+   "use": "number ranges between restrooms, in order along the road (read; not placed yet)"
+  }
+ ],
+ "maps": {
+  "231833": {
+   "name": "SOUTH FORK (WYOMING)",
+   "was": "hold",
+   "call": "usable",
+   "action": "tent sites 010-014 moved by number (owner: yes, 2026-12-08)",
+   "how": "A similarity fit of the Forest Service's map to RIDB's 002-009 (which agree with it) and to the trail bridge, which shows on the NAIP photo south of the turnaround (residuals 3-15 m: the map is schematic). 010-014 put where the fit puts the map's tent pads, 013 moved 12 m south so it sits across the creek rather than in it. RIDB lists all five as WALK TO.",
+   "check": "Rebuilt and overlaid on the photo: the five sites now sit across the creek from the turnaround, south-east of the bridge, in the agency map's order (10 and 11 west of the stairs, 13 east, 12 and 14 at the far end); the photo can't confirm pads under the canopy, so positions are approximate (about 15 m). Sites 002-009 and the roads are unchanged.",
+   "note": "Walk-in tent sites across the bridge, reached by stairs and footpaths (written in the trace note; the credits name the Forest Service's map as the source of the five positions). The footpaths aren't drawn: no source has them and the canopy hides them. The distance check stays at review (median 19 m, 9 in 10 within 73 m), as it should for walk-ins.",
+   "minutes": 25
+  },
+  "232749": {
+   "name": "WINFIELD",
+   "was": "hold",
+   "call": "hold",
+   "traced": "4 roads appended to the r48 trace over the cached 2025 lidar (GA_HurricaneHelene_3_D25; ground relief and intensity): the road between the points, the lane round the north side of 061-063, the north spur past 056-058 to 059-060, and the bed from the main road to the spur's foot.",
+   "how": "The causeway road was followed step by step on the centre of its bed (a session helper scoring dark intensity and smooth relief across the lane every 4 m), then checked by profiles across the bed every 25 m; the lane and the spur were read off profiles across them at 10-20 m spacing. The first hand reading off 10 m grids put the causeway road 10-15 m off its bed, so it was not used.",
+   "check": "Rebuilt and overlaid on the relief: the causeway road on the crowned bed between its ditches the whole way (within about 2-3 m); the lane and the spur on their bands.",
+   "note": "Improved but still held: sites more than 40 m from a road fell from 69 to 50 of 79. Not drawn: on the west point the far-west lanes by 069-076 (an open mown flat with no bed), 064-068, the loop by 052-055 and the spur to 054, and 077-080 (beds too faint to place within 3 m); on the east point the island ring by 037-040 and the lanes to 009-047. The east point's lanes (009-033) and 052-055 are the next session's (the relief is cached).",
+   "farOver40m": {
+    "before": 69,
+    "after": 50
+   },
+   "minutes": 75
+  },
+  "232596": {
+   "name": "HAWE CREEK",
+   "was": "hold",
+   "call": "hold",
+   "action": "park map checked; nothing changed",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf",
+   "mapRead": "2026-12-08",
+   "note": "26 and 27 are not walk-ins: the Corps' map draws both as drive-in sites with 30-amp hookups (RIDB: STANDARD ELECTRIC), 26 at the west end of a lane that leaves the east point's road by 34 and runs west past 25, and 27 on a short spur off that lane. That lane isn't drawn: the 2025 relief shows a broad smooth strip where it should be, but profiles across it don't agree on a bed within 3 m (its north edge and the smooth run disagree by about 7 m), so it wasn't traced. Stays held for 26 and 27 (55 and 83 m from a road).",
+   "minutes": 15
+  },
+  "usd-il-giant-city": {
+   "name": "Giant City State Park (family campground)",
+   "was": "approved (usable); r48 lanes proposed as improved",
+   "call": "improved",
+   "traced": "The campground road retraced (2 roads: Beaver Lane to the 034-047 ladder as the through road, named as TIGER names it; then on past the split by 048, down the 068-085 loop's west side to the tent area) over the cached 2025 lidar intensity (IL_22County_5_D25, QL1, 17 ground points per m2). The trace now replaces the roads: the other 44 Census TIGER lines are kept exactly as drawn (kept: tiger), so the roads credit still names the Census Bureau.",
+   "how": "Followed the dark asphalt band step by step (a session helper re-centring on the darkest run across the lane every 3 m; confidence 0.8-1.0 the whole way), the north part read off profiles across the band every 10 m (its east side runs into the 034-047 lanes, where the helper strayed). Nine lane ends that met TIGER's line were moved onto the retraced road (0.5-3.4 m; one 7.3 m, at the 048 split).",
+   "check": "Rebuilt; the road sampled across its band at 4 rows and overlaid on the intensity: on the band's centre (TIGER's line ran along its west edge for most of the way and crossed it near Beaver Lane); the lanes now end on the road instead of crossing the pavement to TIGER's line.",
+   "note": "An approved map changed, so it goes back to the owner as improved. The 068-085 loop's east side (r48's lane) is unchanged; the tent area (T-01 to T-14) still has no lanes; the other areas are outside the lidar frame and unchanged.",
+   "minutes": 40
+  },
+  "csp-san-onofre-bluffs": {
+   "name": "San Onofre Bluffs Campground (San Onofre SB; RC areas 674-682, 149 units + 2 group)",
+   "was": "no map (no State Parks point)",
+   "call": "not built (not reached)",
+   "parkMapOrder": "North (entrance) to south along Old Highway 101's bluff side, as the map lists them: restroom #1, #2, Trail 1, #3, Trail 2, #4, sites 1-23 (RV), #5, G1 (group), parking, Trail 3 North, sites 24-34 (RV), #6, 35-45 (RV), #7, Trail 3 South, 46-66 (tent), #8, G2 (group), #9, 67-93 (tent), #10, 94-104 (RV), Trail 4, #11, 105-119 (RV), #12, 120-124 (RV), #13, Trail 5, 125-145 (RV), #14, 146-163 (RV), #15, 164-175 (RV), #16, Trail 6, South Day-Use Area. Not to scale ('Campground is 3.5 miles long'); sanitation stations at Trail 1 and Trail 3 North.",
+   "note": "Looked at only: the map's text layer has no site numbers (the strip is drawn), so the ranges above were read off a 220 dpi render. On the NAIP overview the campground starts just south-east of the San Onofre power plant and runs about 5.6 km south-east along the old highway (well outside RC's area points, which sit by Camp Pendleton's beach camp, about 1 km north-west). Building it means finding restrooms #1-#16 on the photo (or OpenStreetMap's toilets, which would need crediting) and spreading each range's numbers between its two restrooms: positions good to the restroom spacing at best, so it would be called unsure until a person checks the stalls. Not reached this round (estimate 2 hours).",
+   "minutes": 15
+  },
+  "231907": {
+   "name": "LUCERNE CAMPGROUND",
+   "was": "hold",
+   "call": "hold (not reached)",
+   "traced": "nothing",
+   "note": "Not reached this round: Winfield, Giant City and the South Fork and Hawe Creek checks took the time. The job is unchanged from r48: a replace of six dense pull-through webs read by hand off NAIP 5 m grids, loop by loop. The session helpers written this round (scratchpad: lane tracking on lidar intensity/relief) don't apply: Lucerne has no lidar cached and r48 found the photo's colour gives no clean lanes."
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+  "drawn": {
+    "wave": 41,
+    "count": 9,
+    "export": "RIDB full export, 2026-12-07",
+    "kind": "mixed",
+    "osm": "api",
+    "order": "Every campground in the population (RIDB 2026-12-07) that no wave had built: new on Recreation.gov since the 2026-10-07 export (Yellowstone's concessioner campgrounds, moving to Recreation.gov for 2027) plus Upper Pines, the lab's first hand-built map, never in a wave. Multi-site first, most-reserved first (Recreation.gov FY2025 overnight camping reservations).",
+    "planned": "2026-12-08"
+  },
+  "population": {
+    "campgrounds": 3209,
+    "singleUnit": {
+      "campgrounds": 1016
+    },
+    "multiSite": {
+      "campgrounds": 2193
+    }
+  },
+  "picked": [
+    {
+      "id": "232447",
+      "name": "Upper Pines Campground",
+      "agency": "National Park Service",
+      "state": "CA",
+      "recArea": "Yosemite National Park",
+      "overnightSites": 236,
+      "placed": 236
+    },
+    {
+      "id": "10391744",
+      "name": "Log Cabin Resort Campground",
+      "agency": "National Park Service",
+      "state": "WA",
+      "recArea": "Olympic National Park",
+      "overnightSites": 38,
+      "placed": 38
+    },
+    {
+      "id": "10399482",
+      "name": "Madison Campground",
+      "agency": "National Park Service",
+      "state": "WY",
+      "recArea": "Yellowstone National Park",
+      "overnightSites": 290,
+      "placed": 276
+    },
+    {
+      "id": "10399775",
+      "name": "Bridge Bay Campground",
+      "agency": "National Park Service",
+      "state": "",
+      "recArea": "Yellowstone National Park",
+      "overnightSites": 436,
+      "placed": 431
+    },
+    {
+      "id": "10400226",
+      "name": "Canyon Campground",
+      "agency": "National Park Service",
+      "state": "",
+      "recArea": "Yellowstone National Park",
+      "overnightSites": 278,
+      "placed": 273
+    },
+    {
+      "id": "10400505",
+      "name": "Fishing Bridge Recreational Vehicle Park",
+      "agency": "National Park Service",
+      "state": "WY",
+      "recArea": "Yellowstone National Park",
+      "overnightSites": 310,
+      "placed": 310
+    },
+    {
+      "id": "10400828",
+      "name": "Grant Village Campground",
+      "agency": "National Park Service",
+      "state": "",
+      "recArea": "Yellowstone National Park",
+      "overnightSites": 438,
+      "placed": 432
+    },
+    {
+      "id": "10192027",
+      "name": "Conklin Park Family Campground (CA) Plumas NF",
+      "agency": "Forest Service",
+      "state": "",
+      "recArea": "Plumas National Forest",
+      "overnightSites": 1,
+      "placed": 1
+    },
+    {
+      "id": "10192142",
+      "name": "Ross Campground",
+      "agency": "Forest Service",
+      "state": "",
+      "recArea": "Plumas National Forest",
+      "overnightSites": 1,
+      "placed": 1
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "map": "ridb-usd-nv-dayton",
+ "traced": "2026-12-08",
+ "by": "usd-3 (state-parks worker 3)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [
+  {
+   "coords": [
+    [
+     -119.5863595,
+     39.2482459
+    ],
+    [
+     -119.5866839,
+     39.2482279
+    ],
+    [
+     -119.5869735,
+     39.2481919
+    ],
+    [
+     -119.5871241,
+     39.2481378
+    ],
+    [
+     -119.58724,
+     39.2480118
+    ],
+    [
+     -119.587379,
+     39.2478947
+    ],
+    [
+     -119.5876107,
+     39.2477956
+    ],
+    [
+     -119.5877265,
+     39.2478316
+    ],
+    [
+     -119.5877845,
+     39.2479127
+    ],
+    [
+     -119.5878076,
+     39.2480568
+    ],
+    [
+     -119.5877961,
+     39.2482189
+    ],
+    [
+     -119.5877381,
+     39.248318
+    ],
+    [
+     -119.587657,
+     39.248426
+    ]
+   ]
+  }
+ ],
+ "points": [],
+ "note": "Traced over NAIP: the campground loop from the park road past 05-10. Its north end under the trees by 01-04 doesn't show and was left out."
+}

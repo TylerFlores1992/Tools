@@ -30,6 +30,7 @@ import { splitAreas } from "../../src/lab/camphawk/round2/maps/areas.ts";
 import { pickRoadSource, roadFit } from "./roads.mjs";
 import { applySiteMoves, readTrace } from "./trace.mjs";
 import { poiKind } from "./pois.mjs";
+import { creditFields } from "./credits.mjs";
 
 const NPS = "https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets";
 const USFS_ROADS = "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RoadBasic_01/MapServer/0";
@@ -128,10 +129,11 @@ const segmentsOf = (features, xy) => features.flatMap((f) => lines(f.geometry).f
     OpenStreetMap boxes in one pass first (osm.mjs prefetchOsm). Null when no site has a point. */
 export function frameBoxOf(ridb, facilityId) {
   // Sites a person moved count where they were moved to (trace.mjs), as in buildRidbMap().
-  const sites = withoutStrays(applySiteMoves((ridb.sites.get(facilityId) ?? []).filter(bookable).map((r) => ({ name: r.CampsiteName.trim(), lat: Number(r.CampsiteLatitude) || 0, lon: Number(r.CampsiteLongitude) || 0 })), readTrace(`ridb-${facilityId}`, null)?.sites));
+  const early = readTrace(`ridb-${facilityId}`, null);
+  const sites = withoutStrays(applySiteMoves((ridb.sites.get(facilityId) ?? []).filter(bookable).map((r) => ({ name: r.CampsiteName.trim(), lat: Number(r.CampsiteLatitude) || 0, lon: Number(r.CampsiteLongitude) || 0 })), early?.sites));
   const placed = sites.filter((s) => s.lat && s.lon);
   if (!placed.length) return null;
-  const { frame, bboxArr } = makeGeo(placed.map((s) => [s.lon, s.lat]), padFor(placed.length));
+  const { frame, bboxArr } = makeGeo(placed.map((s) => [s.lon, s.lat]), padFor(placed.length), early?.frameGrow);
   return { bboxArr, huge: Math.max(frame.w, frame.h) > MAX_FRAME_M };
 }
 
@@ -145,6 +147,18 @@ export function tracedOver(photo = "") {
   const points = /point cloud/i.test(photo);
   const photos = /NAIP|Forest Service|USDA|photo/i.test(photo.replace(/lidar[^;]*/gi, "")) || !who;
   return [photos && "aerial photos", who && `${points ? "lidar" : "lidar elevation"} (${who})`].filter(Boolean).join(" and ");
+}
+
+/** The sources whose lines a replace trace kept as they were (each road's `kept`, trace.mjs), in order of
+    first use: a replace trace that keeps OpenStreetMap's lanes where they fit must still credit it. */
+export function keptSources(trace) {
+  return [...new Set((trace?.roads ?? []).map((r) => r.kept).filter(Boolean))];
+}
+
+/** The credit for a map whose roads and sites were checked against the agency's own campground map
+    (a trace's `agreesWith`; owner, 2026-12-08): names that map and says approximate. "" without one. */
+export function agreementCredit(trace) {
+  return trace?.agreesWith ? `Lanes and site order checked against ${trace.agreesWith.replace(/[.\s]+$/, "")} (approximate).` : "";
 }
 
 /** The outlines as the map keeps them: one path of every ring, and each ring's OpenStreetMap
@@ -163,12 +177,14 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
   // framed: a stray point's frame would be kilometres wide.
   // A point kilometres from every other site is left off (withoutStrays), after any move: a person
   // may have moved it back.
-  const sites = withoutStrays(applySiteMoves(rows.map((r) => ({ ridbId: r.CampsiteID, name: r.CampsiteName.trim(), type: r.CampsiteType, accessible: r.CampsiteAccessible === "true", lat: Number(r.CampsiteLatitude) || 0, lon: Number(r.CampsiteLongitude) || 0 })), readTrace(`ridb-${facilityId}`, null)?.sites));
+  const early = readTrace(`ridb-${facilityId}`, null);
+  const sites = withoutStrays(applySiteMoves(rows.map((r) => ({ ridbId: r.CampsiteID, name: r.CampsiteName.trim(), type: r.CampsiteType, accessible: r.CampsiteAccessible === "true", lat: Number(r.CampsiteLatitude) || 0, lon: Number(r.CampsiteLongitude) || 0 })), early?.sites));
   const moved = sites.filter((s) => s.movedFrom !== undefined).length;
   const placed = sites.filter((s) => s.lat && s.lon);
   if (!placed.length) throw new Error(`facility ${facilityId} has no site points`);
 
-  const geo = makeGeo(placed.map((s) => [s.lon, s.lat]), padFor(placed.length));
+  // A trace may widen the frame past the sites (trace.mjs frameGrow), here and in frameBoxOf alike.
+  const geo = makeGeo(placed.map((s) => [s.lon, s.lat]), padFor(placed.length), early?.frameGrow);
   const { xy, frame, bbox, bboxArr, inFrame, pathOf, labelFor, spaced } = geo;
   const huge = Math.max(frame.w, frame.h) > MAX_FRAME_M;
   const none = [];
@@ -317,20 +333,23 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
     qa = checkDispersed(qa, view.groups);
   }
 
-  // The credit line names each layer's source, so a reader can tell what came from where.
+  // The full credit text names each layer's source, so a reviewer can tell what came from where.
+  // It is kept as `provenance`; a camper sees only the license lines (credits.mjs).
   // What the traces were drawn over (the trace's `photo`): aerial photos, lidar relief, or both.
   const over = tracedOver(trace?.photo);
   const SRC = { nps: "National Park Service", osm: "OpenStreetMap", usfs: "Forest Service", tiger: "US Census Bureau (TIGER)", usgs: "USGS", traced: `CampHawk, traced from ${over}` };
   const poiSrc = [...new Set(pois.map((p) => p.src))];
-  const roadCredit = replaced ? SRC.traced
+  const keptFrom = keptSources(trace);
+  const roadCredit = replaced ? [SRC.traced, ...keptFrom.map((k) => SRC[k])].join(", and ")
     : [roadSource !== "none" && SRC[roadSource], traced.length && (roadSource === "none" ? SRC.traced : `campground roads CampHawk traced from ${over}`)].filter(Boolean).join(", and ");
   const credit = [
-    `Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0)${moved ? `; ${moved === 1 ? "one" : moved} moved by CampHawk to where aerial photos show ${moved === 1 ? "it" : "them"}` : ""}.`,
+    `Drawn by CampHawk. Sites: Recreation.gov (RIDB, CC BY 4.0)${moved ? `; ${moved === 1 ? "one" : moved} ${trace?.sitesFrom ? `placed by CampHawk by number from ${trace.sitesFrom.replace(/[.\s]+$/, "")}, checked over ${over} (approximate)` : `moved by CampHawk to where aerial photos show ${moved === 1 ? "it" : "them"}`}` : ""}.`,
     roadCredit && `Roads: ${roadCredit}.`,
+    agreementCredit(trace),
     poiSrc.length && `Restrooms and water: ${poiSrc.map((k) => SRC[k]).join(" and ")}.`,
     (waterParts.length || flowlines.length) && `Lakes and rivers: ${SRC[waterSource]}.`,
   ].filter(Boolean);
-  const usedOsm = (roadSource === "osm" && !replaced) || poiSrc.includes("osm") || (waterSource === "osm" && (waterParts.length || flowlines.length)) || (roadSource !== "nps" && (trails.length || lots.length || buildings.length));
+  const usedOsm = (roadSource === "osm" && !replaced) || keptFrom.includes("osm") || poiSrc.includes("osm") || (waterSource === "osm" && (waterParts.length || flowlines.length)) || (roadSource !== "nps" && (trails.length || lots.length || buildings.length));
   if (usedOsm) credit.push("Map data © OpenStreetMap contributors.");
   credit.push("Positions are approximate. Check the booking site before you go.");
   const credits = credit.join(" ");
@@ -353,7 +372,7 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
       ...(osmFrom ? { osmFrom: osmFrom.from === "extract" ? { from: "extract", regions: osmFrom.regions, asOf: osmFrom.asOf } : { from: "api", on: new Date().toISOString().slice(0, 10) } } : {}),
       traced: { roads: traced.length, points: tracedPoints.length, ...(replaced ? { replace: true } : {}), ...(trace ? { by: trace.by ?? "", on: trace.traced ?? "", note: trace.note ?? "" } : {}) },
     },
-    credits,
+    ...creditFields(credits, { osm: usedOsm }),
     frame,
     /** The frame in degrees [west, south, east, north], to ask for the aerial photo under it. */
     bbox: bboxArr.map((v) => Math.round(v * 1e6) / 1e6),

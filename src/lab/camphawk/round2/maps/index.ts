@@ -35,16 +35,17 @@ export type MapSite = {
 export type MapRoad = { name: string; cls: string; oneWay: string; traced?: boolean; d: string };
 /** A restroom, water tap and the like. `traced`: placed by a person from the aerial photo. */
 export type MapPoi = { name: string; type: string; at: [number, number]; traced?: boolean };
-export type RoadSourceKey = "nps" | "osm" | "usfs" | "tiger" | "none";
+export type RoadSourceKey = "nps" | "csp" | "osm" | "usfs" | "tiger" | "none";
 export type SiteMapData = {
   facilityId: string;
   source: { ridbExport: string; built: string };
-  /** The map's credit line; Recreation.gov maps use the built-in one. */
+  /** What a camper sees as credit: only the license lines (OSM ODbL, RIDB CC BY 4.0), or none
+      (owner, 2026-12-08; studio/campground-maps/credits.mjs). */
   credits?: string;
-  /** Set when a source hasn't approved this use yet: the map is never deployed. */
-  pending?: string;
+  /** The full source text, for review and traceability; never shown. */
+  provenance?: string;
   /** What the build left off on purpose, for a person to check. */
-  review?: { duplicateNumbers: string[]; notInStateParksData: string[] };
+  review?: { duplicateNumbers: string[]; notInStateParksData: string[]; notDrawnKinds?: string[] };
   frame: { x: number; y: number; w: number; h: number };
   /** The frame in degrees [west, south, east, north] (maps built since 2026-10-07). */
   bbox?: [number, number, number, number];
@@ -92,11 +93,11 @@ const MAPS: Record<string, SiteMapData> = {
 
 export const mapFor = (campgroundId: string): SiteMapData | null => MAPS[campgroundId] ?? null;
 
-/** Maps built from data still awaiting its owner's permission (California State Parks). They are
-    written to public/lab-local/ (git-ignored), so they load on a local run and are absent from
-    every deploy, where the page shows "not drawn yet". */
-export const LOCAL_MAPS: Record<string, string> = {
-  "jedediah-smith": "/lab-local/csp-jedediah-smith.json",
+/** Lab campground id → its ReserveCalifornia map, built from California State Parks' campsite points
+    (studio/campground-maps/build-csp.mjs; the owner allowed State Parks' data on 2026-12-08). Served
+    from public/private/camphawk/maps/ to a signed-in lab visitor, so it is fetched, not bundled. */
+export const FETCHED_MAPS: Record<string, string> = {
+  "jedediah-smith": "/private/camphawk/maps/csp-jedediah-smith.json",
 };
 
 /** "STANDARD NONELECTRIC" → "standard nonelectric"; RV stays an initialism. Reads after a comma. */

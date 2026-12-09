@@ -82,7 +82,7 @@
   },
   "234674": {
    "call": "hold",
-   "note": "Loops A, B and C and the D parking loop follow the visible pavement, but D04 to D99 west of the D loop are walk-in tent sites under full canopy, 40 to 160 m from the loop with footpaths only; 63 of 178 sites, about a third, are more than 40 m from any drawn road."
+   "note": "Lidar round (2026-12-08): not traced. D04 to D99 are walk-in tent sites, reached by footpaths, which the rules never draw as roads, so the lidar can't change the call. Still held."
   },
   "234714": {
    "call": "usable",

@@ -19,7 +19,10 @@
 
 import { toSegments } from "./qa.mjs";
 
-export const ROAD_ORDER = ["nps", "osm", "usfs", "tiger"];
+// California State Parks' own roads ("csp") come right after the Park Service's: the land's own
+// agency first. Only a ReserveCalifornia map (build-csp.mjs) offers them; a Recreation.gov map's
+// pick is unchanged (2026-12-08).
+export const ROAD_ORDER = ["nps", "csp", "osm", "usfs", "tiger"];
 export const MARGIN = { minM: 5, share: 0.25 };
 
 const r1 = (v) => Math.round(v * 10) / 10;

@@ -1,8 +1,8 @@
 {
  "version": 1,
  "map": "ridb-232335",
- "traced": "2026-10-08",
- "by": "Claude (rollout west-d)",
+ "traced": "2026-12-08",
+ "by": "Claude (rollout west-d); Claude (fix-up 43, batch 6)",
  "photo": "USDA NAIP via USGS The National Map (public domain)",
  "roads": [
   {
@@ -32,8 +32,28 @@
      43.53627
     ]
    ]
+  },
+  {
+   "coords": [
+    [
+     -115.2950573,
+     43.537431
+    ],
+    [
+     -115.2948964,
+     43.537431
+    ],
+    [
+     -115.2947356,
+     43.537404
+    ],
+    [
+     -115.2946118,
+     43.537359
+    ]
+   ]
   }
  ],
  "points": [],
- "note": "The gravel lane from the drawn road south toward Site 002, traced from the photo as far as it shows. Its last 25 m to 002 go under the trees and are left out, as are the lane west from 002 out of the frame and the open gravel round the group building (001)."
+ "note": "The gravel lane from the drawn road south toward Site 002, traced from the photo as far as it shows. Its last 25 m to 002 go under the trees and are left out, as is the lane west from 002 out of the frame. Fix-up 43: the open gravel drive from the drawn road east to the north corner of the group building (001), traced down the middle of the open ground the photo shows; the gravel round the building and the paths east of it are left out."
 }

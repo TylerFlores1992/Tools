@@ -309,7 +309,7 @@ export function TraceTool({ map, mapKey, name, draft, setDraft, changed, discard
 
   const vertex = 6 * perPx; // a 6px square at any zoom
   const placed = map.sites.filter((s): s is typeof s & { at: [number, number] } => s.at !== null);
-  const sourceWord = { nps: "the Park Service", osm: "OpenStreetMap", usfs: "the Forest Service", tiger: "the Census Bureau", none: "" }[map.sources?.roads ?? "none"];
+  const sourceWord = { nps: "the Park Service", csp: "California State Parks", osm: "OpenStreetMap", usfs: "the Forest Service", tiger: "the Census Bureau", none: "" }[map.sources?.roads ?? "none"];
   // A road's number sits above its start, kept inside the frame so it's never cut off.
   const labelAt = (c: XY) => {
     const x = Math.min(97, Math.max(3, ((c[0] - f.x) / f.w) * 100)), y = Math.min(100, Math.max(6, ((c[1] - f.y) / f.h) * 100));

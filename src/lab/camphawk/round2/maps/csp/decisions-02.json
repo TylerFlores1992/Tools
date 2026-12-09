@@ -1,0 +1,728 @@
+{
+ "version": 1,
+ "wave": 2,
+ "source": "The owner, in chat, 2026-12-08: approve every good or usable map of ReserveCalifornia waves 2 and 3 (walk-in camps included), and the wave-1 maps the wave-2 worker fixed.",
+ "decisions": [
+  {
+   "id": "csp-refugio-refugio",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-caswell-memorial",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-castle-crags",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-sunset-pines-hollow-and-dunes",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-bolsa-chica",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-malibu-creek",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-salton-sea-mecca-beach",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-emerald-bay-lower-eagle-point",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mcarthur-burney-falls-memorial-rim",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-bothe-napa-valley",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-cuyamaca-rancho-green-valley",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-point-mugu-sycamore",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-red-rock-canyon",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-calaveras-big-trees-oak-hollow",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-calaveras-big-trees-north-grove",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-d-l-bliss-upper-pine",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-san-clemente-tent-east-section",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-donner-memorial-creek-50-107",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-millerton-lake-meadows-loop",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-half-moon-bay",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-millerton-lake-fort-miller-and-dumna-strands-loops",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-donner-memorial-ridge",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mt-san-jacinto-stone-creek",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-sugarloaf-ridge",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-san-luis-reservoir",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-lake-perris-quail-loop-2",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-montana-de-oro-islay-creek",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-lake-perris-quail-loop",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-van-damme-upper-loop",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-donner-memorial-splitrock",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-gaviota",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mackerricher-west-pinewood",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-el-capitan-upper-section-portola-group",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-crystal-cove-2",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-folsom-lake-beals-point",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-salt-point-woodside-upper-loop",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-salt-point-woodside-lower-loop",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-sunset-south",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-point-mugu-thornhill-broome",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-clear-lake-upper-bay-view",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mackerricher-east-pinewood",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mcarthur-burney-falls-memorial-pioneer",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-sue-meg-agate",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-millerton-lake-rocky-point-and-mono-loops",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-lake-oroville-bidwell-canyon",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-lake-oroville-bidwell-canyon-2",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-emerald-bay-upper-eagle-point",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mackerricher-surfwood",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-malakoff-diggins",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-palomar-mountain",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-russian-gulch",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-salt-point-gerstle-cove",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-d-l-bliss-lower-pine",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-sonoma-coast-wright-s-beach",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-anza-borrego-desert-borrego-palm-canyon-2",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-anza-borrego-desert-tamarisk-grove",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-chino-hills",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-el-capitan-lower-section",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-clear-lake-cole-creek",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-salton-sea-new",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-san-clemente-tent-west-section",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-tahoe",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mcarthur-burney-falls-mem",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-samuel-p-taylor-creekside-loop",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-indian-grinding-rock",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-clear-lake-lower-bay-view",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-d-l-bliss-east-ridge",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mcarthur-burney-falls-memorial-lottery-campsites",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-colonel-allensworth",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-colusa-sacramento-river",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-henry-w-coe",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-sue-meg-penn-creek",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-morro-bay-morro-lottery",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-brannan-island-walk-in",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-d-l-bliss-west-ridge",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-van-damme-lower-loop",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-westport-union-landing",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-folsom-lake-beals-point-2",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-cuyamaca-rancho-green-valley-horse",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-van-damme-little-river-spur",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-anza-borrego-desert-vern-whitaker-horse",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-limekiln-redwood",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-brannan-island-olympic",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-fremont-peak-valley-view",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mount-tamalpais",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-limekiln-ocean",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-fremont-peak-oak-point",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-brannan-island-sacramento-group-camping",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-lake-perris-group",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-clear-lake",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-millerton-lake-valley-oak-loop",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-providence-mountains",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-prairie-creek-redwoods-meadow-cabin-colony",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look good; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-angel-island",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-refugio-group-camping",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-silverwood-lake-group-camping",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-morro-bay-group",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-mcarthur-burney-falls-memorial-lottery-mini-group",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable; approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-silverwood-lake-old-mesa",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable (re-looked after a trace in wave 2); approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-sugar-pine-point",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable (re-looked after a trace in wave 2); approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-brannan-island-cottonwood",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable (re-looked after a trace in wave 2); approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-lake-oroville-loafer-creek",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable (re-looked after a trace in wave 2); approved in chat 2026-12-08."
+  },
+  {
+   "id": "csp-plumas-eureka",
+   "decision": "approved",
+   "by": "Owner",
+   "on": "2026-12-08",
+   "note": "First look usable (re-looked after a trace in wave 2); approved in chat 2026-12-08."
+  }
+ ]
+}

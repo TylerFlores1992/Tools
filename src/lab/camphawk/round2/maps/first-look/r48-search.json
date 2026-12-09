@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "wave": "r48-search",
+ "by": "Claude (agency websites, r48-search)",
+ "on": "2026-12-08",
+ "looks": {
+  "10130532": {
+   "call": "usable",
+   "note": "Was held because a third of the sites sit more than 40 m from a drawn road. The Corps' own park map (Canyon Lake, North Park) draws the same two lanes, the long loop and the south teardrop, and puts 01 to 07 on the open east shore and 11 to 14 on the south point with no lane to them, and 15 to 20 inside the loop away from either side: the map agrees with it site for site (all 19 numbers within 10 m of RIDB's points after a similarity fit, median 2.4 m). Nothing traced; the lanes it draws are the ones the photo shows. Positions approximate; credit the Corps' map."
+  },
+  "10083831": {
+   "call": "usable",
+   "note": "Was unsure only because the dirt lanes on granite sand can't be checked to 3 m over the photo or lidar. The Park Service's own campground map (Porcupine Flat, 2023) has the same lanes and loops as the drawn Park Service roads: the main lane from the entrance past 1 to 4, 29 to 34, the 35/35A/36/37 spur, 28, 38, 27 and 26; the second lane past 5 to 13, 21, 14 to 16 and the 17 to 20 loop, joined by 22 to 24; 39 to 44 with the 41 to 43 spur; the 45A/45B loop past 46 and 47; and the 48 to 55 lane with its end loop. Each site sits on the lane the map puts it on, in the same order (checked zoomed on a 10 m grid through the middle, where the main lane and the 37 spur also show as gravel on the photo). Under the agency-map rule: usable, positions approximate; credit the Park Service's map."
+  },
+  "10083845": {
+   "call": "hold",
+   "note": "The Park Service's map shows 1 to 3 as walk-in tent sites off any lane (agrees) but puts 4, 5 and 6 along a spur running east from the main road with 6 at its end, while RIDB's 005 and 006 sit 10 to 15 m off the main road south-east of 004; and it puts 21 to 23 on a small loop by the pay station that isn't drawn. The map is schematic (no scale; the main road's bends don't match the photo), so it can't place the spur or the loop, and the 4 to 6 order contradicts the drawn points. Still held."
+  },
+  "232448": {
+   "call": "hold",
+   "note": "The Park Service's map draws many more lanes than the map has: the B lanes past 1 to 28, the inner lanes of the C loop past 25 to 95, and the A section's lanes past 1 to 50, none of which are drawn, and the photo and lidar don't show them under the trees and on bare granite. Agreement would mean tracing about twenty lanes from a schematic picture with no scale, which can't put them to 3 m or on the right side of each site. Still held."
+  },
+  "232676": {
+   "call": "usable",
+   "note": "Was held only for the equestrian sites P35 to P44, packed in two staggered rows about 8 m apart along the north-west edge of the gravel lot, where the photo shows a strip of pads but not each pad. The Corps' own park map draws the stalls the same way: two staggered rows by the equestrian stall symbol, 36, 38, 40 and 42 in the outer (north-west) row and 35, 37, 39, 41 and 43 in the inner row, in the same order as RIDB's points (evens west, odds east, numbers rising north-east). Its labels are too big and offset (about 20 m) to place pads, so positions stay approximate. P44 isn't on the Corps' map; RIDB puts it at the north end of the outer row, which continues the pattern. P01 to P34 already sat on the pads along the shore roads. Under the agency-map rule: usable, positions approximate; credit the Corps' map."
+  },
+  "232709": {
+   "call": "hold",
+   "note": "The Corps' map answers part of the hold: E01 to E10 are stalls on the equestrian lot at the end of a short road, so standing on an open lot is right, and 44 to 49 are tent sites. But its insets draw lanes the map lacks, under canopy: a road north to the group site 24-28 and the lane past 44 to 49, and neither shows on the photo to trace. Tracing them from the insets (schematic, no scale) is the next step; not done this round. Still held."
+  },
+  "234628": {
+   "call": "hold",
+   "note": "Hidden by the owner (lanes can't be seen on the photo). The Corps' inset shows Hippy Point's 24 to 34 along one lane down the point, but the photo shows an open, mown point with no lane in it and the inset is too small and schematic to place one; the primitive sites 1, 2, 4 and 7 elsewhere in the park sit on their own. Nothing to agree against; still hidden."
+  },
+  "232752": {
+   "call": "usable",
+   "note": "Replace trace, every road. The west ring round 001 to 013 and its return lane past 004 to 007 traced off the photo on a 5 m grid with the Corps' map laid over it (they agree), in place of OpenStreetMap's bubble over the field to the south; the park road from the entrance to the boat ramp moved 3 to 6 m onto its pavement; the diagonal road past 046 to 048 moved onto its pavement. Checked after the rebuild by measuring the paved band's centre across the photo at 20 points: within about 2 to 3 m (one reading by 001 to 002 disturbed by parked trailers). The middle loop (014 to 041) is under canopy: its loop and middle lane are OpenStreetMap's lines, which agree with the Corps' map (same loop, one-way lane down the east side, middle lane with 033 to 035 on its south side), so that part rests on the agency-map rule. The east loop, the lane past 051 to 056 and the 063/064 loop are kept as drawn (on the pavement). Sites to drawn roads: median 13.9 m to 14.3 m, 9 in 10 within 39.8 m to 28.6 m. Left out: the pull-in spurs, the dirt lane to the beach by 049 and 050, and the footpaths to the tent sites 042 to 050 (dashed on the Corps' map). Note: the credits now say the roads were traced from aerial photos, though the middle and east lanes keep OpenStreetMap's geometry (OpenStreetMap stays credited for the restrooms)."
+  },
+  "232553": {
+   "call": "hold",
+   "note": "The Corps' map does draw the missing inner lanes: a D lane branching north from the main road past D-19 to D-1, and an E lane past E-1 to E-21, each site on its own spur. Laid over the photo, the D sites and E10 to E20 sit by the lanes it draws (and faint gravel streaks under the trees run the same way), but RIDB's E01 to E09 sit 30 to 60 m east of where the Corps' map puts E-1 to E-9 along the E lane, out in the woods towards the nature trail. That contradicts the agency map, so the lanes can't be added under the agency-map rule until those nine points are moved by number (the map is schematic, so moving them would be approximate). Still held."
+  },
+  "232547": {
+   "call": "hold",
+   "note": "The canopy part now has an answer: the drawn east loop matches the Corps' map (one loop from the park road with 29 to 35 along its north side, 22 to 28 round the east end and 17 to 21 along the south, in that order), so under the agency-map rule it may stand as drawn, labelled approximate. What still holds it is the north-west loops past 36 to 57, which show plainly on the photo and are drawn 5 to 15 m off the gravel: a replace trace of those from the photo, keeping the east loop as drawn, would likely make it usable (about 30 minutes; not done this round)."
+  },
+  "232150": {
+   "call": "usable",
+   "note": "Was unsure because the 2012 lidar is too sparse to tell lanes from paths under the pines. The Forest Service's own map of the loop has the same three loops and connections as the drawn roads: the north loop (from the south road, 79 to 100), the south-west loop (109 to 124) and the small loop (101 to 106) on its stem, all joined by the road along the south. Every site sits on the side of the lane the map puts it: inside the north loop 79, 81, 83, 84, 90, 91, 98 and 100, outside it 80, 82, 85 to 89 on the east and north and 92 to 97 and 99 on the west; inside the south-west loop 115, 117, 119 and 123, outside 113, 114, 116, 118, 120 to 122 on the west and 110 to 112 on the east; inside the small loop 101 and 106, outside 102 to 105, 107 and 108. 109 has no point in RIDB and isn't drawn. Under the agency-map rule: usable, positions approximate; credit the Forest Service's map."
+  },
+  "232151": {
+   "call": "unsure",
+   "note": "The Forest Service page links only the recreation area's road map: it shows the Norway Beach Loop's lanes in outline but no site numbers, so it can't say which side of which lane each site is on, and the agency-map rule needs that. A per-loop map like Chippewa Loop's (sites 79 to 124) would settle it; none is linked on the page (2026-12-08). Still unsure."
+  },
+  "119240": {
+   "call": "hold",
+   "note": "The Forest Service's map has the same two loops off the entry road, puts 7 to 14 outside the west loop, 3, 6 and 15 to 17 inside it, 22 to 25 round the east loop and 26 to 30 as tent sites south of it, all as drawn. But it runs the west loop's north side south of 1, 2, 4 and 5 (between them and 3), while the drawn loop's north side runs 20 to 30 m further north, so 01, 02, 04 and 05 sit inside it: a contradiction, so still held. Re-tracing that side from the Forest Service's map (under canopy, so approximate) is the next step."
+  },
+  "239417": {
+   "call": "hold",
+   "note": "Was held because no lane shows on the lidar east to 21 to 28. The Forest Service's diagram does draw one: from the junction by 6 east past 21 and 22 to a rectangular loop with 23 to 25 on its north side and 26 on its east, and a spur south from it to 27 and 28 (the loop past 1 to 20 agrees with the drawn one). The diagram has no scale, and the only feature the lidar shows there is a narrow raised grade running north-west to south-east past 25 to 28, which may be that spur or an old railroad grade; placing the lane and the rectangle from the diagram alone would be a guess at where they lie. Still held; the diagram confirms the lane exists."
+  },
+  "232088": {
+   "call": "hold",
+   "note": "The Forest Service's map shows why the drawn loops miss the sites: its three loops (1 to 16, 17 to 39, 40 to 65) run close along the shore side with the sites on their spurs, not through the middle of the woods where the drawn loops run. The map has a scale bar and every site number, so it could be fitted to RIDB's points by number and the loops traced from it under canopy (agency-map rule), but the labels are in the picture and need control points read by hand; not done this round. Still held."
+  }
+ }
+}

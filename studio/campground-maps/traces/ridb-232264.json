@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "map": "ridb-232264",
+ "traced": "2026-12-08",
+ "by": "Claude (CampHawk session)",
+ "photo": "USDA NAIP via USGS The National Map (public domain)",
+ "roads": [],
+ "points": [],
+ "agreesWith": "the Forest Service's Tunnel Mills Group Campground plan (Tahoe National Forest)",
+ "note": "No road traced. Agrees with the Forest Service's plan: one gravel lane in from the Texas Hill Road gate, parallel to the road, with group site 1 at its north end and group site 2 at its south end, both on the lane's west side, as drawn. Under pines the lidar shows no lane plainly and no other lane that contradicts it. Credited, approximate. Checked side by side with the map (picture only, no text layer), 2026-12-08."
+}

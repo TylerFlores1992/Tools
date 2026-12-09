@@ -1,8 +1,8 @@
 {
  "version": 1,
  "map": "ridb-231833",
- "traced": "2026-10-09",
- "by": "Claude (fix fix-05)",
+ "traced": "2026-12-08",
+ "by": "Claude (fix fix-05); Claude (r49-hand)",
  "photo": "USDA NAIP via USGS The National Map (public domain)",
  "roads": [
   {
@@ -179,6 +179,44 @@
   }
  ],
  "points": [],
- "replace": true,
- "note": "Replaces OpenStreetMap's road: the turnaround loop is retraced on the visible gravel (OpenStreetMap's ran 5 to 8 m outside it on both sides), the road in is kept where it follows the photo, and the gravel road past the lot by 002 and the spurs to 008 and 002 are traced. Left out: the dirt track south to 010 to 014, which shows only by 014."
+ "sites": [
+  {
+   "name": "010",
+   "at": [
+    -106.9457371,
+    44.277921
+   ]
+  },
+  {
+   "name": "011",
+   "at": [
+    -106.9456119,
+    44.277858
+   ]
+  },
+  {
+   "name": "013",
+   "at": [
+    -106.9449607,
+    44.277966
+   ]
+  },
+  {
+   "name": "012",
+   "at": [
+    -106.9450233,
+    44.277741
+   ]
+  },
+  {
+   "name": "014",
+   "at": [
+    -106.9444597,
+    44.277822
+   ]
+  }
+ ],
+ "sitesFrom": "the Forest Service's South Fork Campground map (Recreation.gov Print Facility Map, https://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf, read 2026-12-08)",
+ "note": "Replaces OpenStreetMap's road: the turnaround loop is retraced on the visible gravel (OpenStreetMap's ran 5 to 8 m outside it on both sides), the road in is kept where it follows the photo, and the gravel road past the lot by 002 and the spurs to 008 and 002 are traced. Left out: the dirt track south to 010 to 014, which shows only by 014. Tent sites 010-014 moved by number to where the Forest Service's map puts them (owner: yes, 2026-12-08): across the South Fork on the trail bridge (the bridge shows on the photo south of the turnaround, about x 57, y -36), reached on foot by the stairs and hardened footpaths, not by car. The map is schematic (a similarity fit at sites 002-009 and the bridge leaves 3-15 m residuals), so their positions are approximate to about 15 m; 013 was set 12 m south of the fit so it sits across the creek, not in it. The footpaths aren't drawn (no source has them and the canopy hides them).",
+ "replace": true
 }

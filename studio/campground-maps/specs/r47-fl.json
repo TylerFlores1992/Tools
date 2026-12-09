@@ -1,0 +1,111 @@
+{
+ "version": 1,
+ "round": "47a",
+ "date": "2026-12-08",
+ "about": "Round 47a: First Landing (VA) drawn from OpenStreetMap numbered campsite points, each checked against Virginia DCR's campground map numbering and the lanes in the USGS 3DEP lidar (owner approved, \"Sure\", 2026-12-08). Build: node studio/campground-maps/build-usd.mjs studio/campground-maps/specs/r47-fl.json (route hand reads hand/va-first-landing.json). Results below.",
+ "night": "2027-01-07",
+ "campgrounds": [
+  {
+   "key": "va-first-landing",
+   "state": "VA",
+   "route": "hand",
+   "name": "First Landing State Park",
+   "place": 10,
+   "facilities": [
+    {
+     "id": 58,
+     "loop": "A - Read Loop"
+    },
+    {
+     "id": 59,
+     "loop": "B - Collier Loop"
+    },
+    {
+     "id": 60,
+     "loop": "C - Wingfield Loop"
+    },
+    {
+     "id": 62,
+     "loop": "D - Percy Loop"
+    },
+    {
+     "id": 63,
+     "loop": "E - Gosnold Loop Group"
+    },
+    {
+     "id": 64,
+     "loop": "F - Gosnold Loop"
+    },
+    {
+     "id": 65,
+     "loop": "G - Archer Loop"
+    },
+    {
+     "id": 66,
+     "loop": "H - Kendall Loop"
+    }
+   ],
+   "result": {
+    "placed": 153,
+    "of": 201,
+    "share": 0.761,
+    "minutes": 150,
+    "byLoop": {
+     "A Read": "28/34",
+     "B Collier": "22/36",
+     "C Wingfield": "15/17",
+     "D Percy": "8/11",
+     "E Gosnold group": "18/22",
+     "F Gosnold": "10/12",
+     "G Archer": "33/39",
+     "H Kendall": "19/30"
+    },
+    "firstLook": "usable",
+    "note": "Positions are OpenStreetMap's numbered points (ODbL, credited), not pads (under the pines neither photo nor lidar shows pads), so the map is labelled approximate and isn't called good. Every kept point passed two checks fixed before results: Virginia's map puts that number nearest it (2 of 3 fits, one unambiguously) and it is within 20 m of a lane the lidar relief shows. Checked loop by loop over the lidar relief and the NAIP photo: kept points sit beside the lanes, and where the photo shows a clearing (Percy, Archer's dune side, Kendall 2, 3, 9, 16, 28) the point is on it. 76.1% placed, over the ~70% bar. Collier is weakest (22/36): the map draws its east side differently from OSM (76, 78, 79 on the other side of the lane), so 76-89 mostly left out. QA review: only the 48 unplaced sites.",
+    "roads": "OpenStreetMap's lanes. Every campground lane checked over the lidar relief (a smooth band; all 11 lanes carrying sites show) and the NAIP photo; no lane the lidar or photo shows was missing, so no trace was added. (An automatic smoothness share was tried and found too strict for gravel lanes under trees; not used.)",
+    "mapLabels": "14 numbers not in the PDF text layer read by eye off a 300 dpi render (3, 4, 7, 8, 16, 22, 29, 172, 181, 189, 194, 201, 202, 205); the text layer's 3 and 4 were other numbers. Worksheet: hand/work/r47-fl/.",
+    "r46Flagged": {
+     "104": "placed",
+     "114": "left out: Virginia's map puts 114 nearer OpenStreetMap's 113 than its 114 (numbering doesn't resolve)",
+     "116": "placed",
+     "117": "left out: Virginia's map puts 117 nearer OpenStreetMap's 113, 116 than its 117 (numbering doesn't resolve)",
+     "67": "left out: Virginia's map puts 67 nearer OpenStreetMap's 168 than its 67 (numbering doesn't resolve)",
+     "73": "left out: OpenStreetMap's point is 21.9 m from the nearest lane the lidar shows (over 20 m)",
+     "77": "placed",
+     "80": "left out: Virginia's map puts 80 nearer OpenStreetMap's 77 than its 80 (numbering doesn't resolve)",
+     "87": "left out: Virginia's map puts 87 nearer OpenStreetMap's 93 than its 87 (numbering doesn't resolve)",
+     "91": "placed",
+     "93": "placed",
+     "95": "placed",
+     "97": "placed",
+     "98": "left out: Virginia's map puts 98 nearer OpenStreetMap's 96 than its 98 (numbering doesn't resolve)",
+     "143": "left out: Virginia's map puts 143 32 m or more from OpenStreetMap's 143 (numbering doesn't resolve)",
+     "155": "left out: Virginia's map puts 155 nearer OpenStreetMap's 157 than its 155 (numbering doesn't resolve)",
+     "161": "left out: Virginia's map puts 161 nearer OpenStreetMap's 162 than its 161 (numbering doesn't resolve)",
+     "64": "placed",
+     "171": "left out: Virginia's map puts 171 about as near a neighbouring OpenStreetMap point as its 171 (too close to call) (numbering doesn't resolve)",
+     "175": "placed",
+     "177": "placed",
+     "180": "placed",
+     "191": "left out: Virginia's map puts 191 nearer OpenStreetMap's 193 than its 191 (numbering doesn't resolve)",
+     "196": "left out: Virginia's map puts 196 nearer OpenStreetMap's 195, 38 than its 196 (numbering doesn't resolve)",
+     "3": "placed",
+     "4": "left out: Virginia's map puts 4 nearer OpenStreetMap's 3, 5 than its 4 (numbering doesn't resolve)",
+     "5": "left out: Virginia's map puts 5 nearer OpenStreetMap's 7, 8 than its 5 (numbering doesn't resolve)",
+     "28": "placed",
+     "31": "placed"
+    },
+    "unresolved": "48 left out with reasons in hand/va-first-landing.json (left): 3 OSM lacks (44, 45, 185); 4 over 20 m from a lane (1, 14, 73, 173); site 10, west of the lidar, with no lane or pad on NAIP; 40 where the map's numbering doesn't resolve onto OSM's points.",
+    "needsOwner": "Review (usable, approximate). Whether 150 (in Virginia's list but no bookable range) matters: not drawn."
+   }
+  }
+ ],
+ "sources": [
+  "Virginia State Parks' First Landing site-specific site list (PDF) \u2014 https://www.dcr.virginia.gov/state-parks/document/site-spec-fl.pdf (read 2026-12-08)",
+  "Virginia State Parks' First Landing campground map (PDF, modified 2025-10-31) \u2014 https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf (read 2026-12-08)",
+  "Virginia State Parks booking site (reservevaparks.com), facility list (cached) \u2014 https://prod-va-rdr.recreation-management.tylerapp.com/virginiardr/rdr/fd/facilities (read 2026-12-08 (cache))",
+  "USGS 3DEP lidar VA_HamptonRoads_1_B23 (QL1, 2024-01-17..2024-03-21), 8 LAZ tiles via rockyweb.usgs.gov \u2014 https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/VA_HamptonRoads_B23/VA_HamptonRoads_1_B23/LAZ/ (read 2026-12-08)",
+  "OpenStreetMap contributors' campsite points (ODbL) \u2014 https://api.openstreetmap.org/api/0.6/map?bbox=-76.066,36.910,-76.028,36.934 (read 2026-12-08)",
+  "USDA NAIP via USGS The National Map (public domain) \u2014 https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer (read 2026-12-08)"
+ ]
+}

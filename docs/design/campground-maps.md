@@ -107,6 +107,52 @@ GoingToCamp, ReserveAmerica, TNSC and the other UseDirect states are untested. E
 same check: does the API carry per-site coordinates, what do the terms say, and is there
 open GIS? About an hour per provider.
 
+## State and federal sources allowed (owner, 2026-12-08)
+The owner, in chat, 2026-12-08: *"The state and federal sites are public and tax payer funded. I
+have verbal approval from each. Let's build anything we can't build on our own using the state or
+federal sites."*
+- **What it allows:** California State Parks' campsite layer (`CampsiteSpur`), the other states'
+  GIS layers, the state booking sites' campground map pictures and their unit positions, and
+  federal agencies' published campground maps.
+- **What it is:** the owner's report of verbal approvals. No written terms are on file (checked
+  2026-12-08: no state's reply in the owner's Gmail or Yahoo; California's Public Records Act
+  answer of 2026-10-16 only set a ~60-day date). If a state later asks for different terms, its
+  maps come down.
+- **How:** record each source's URL and date here and in the map's `provenance`; positions read
+  off a map picture are labelled approximate until checked over the photo.
+- **No credits on maps (owner, in chat, 2026-12-08: "Remove credits on all maps. They don't need
+  them."):** a camper sees only license conditions, pending the owner's answer on those too:
+  "© OpenStreetMap contributors" (ODbL) where any OSM layer is used, "Sites: Recreation.gov (CC BY
+  4.0)" where the site points are RIDB's. The full source text the builders wrote is kept as
+  `provenance` (not shown, not exported). Code: `studio/campground-maps/credits.mjs` (one constant
+  per line); `no-credits.mjs` applied it to every built map without a rebuild (3,611 files,
+  2026-12-08). State Parks' GIS terms ask that its data be "attributed to CSP" (below): the owner
+  said yes (in chat, 2026-12-09, "Yes to all"), so a third kept line, "Data: California State
+  Parks" (`CSP_LINE`), shows on every map that uses its data (all 166 csp-* maps, detected from
+  `provenance` naming California State Parks); `no-credits.mjs` now re-derives `credits` from
+  `provenance` on maps already split, and applied it to those 166 (round 51c).
+- **The caveat is not a credit:** "Positions are approximate. Check the booking site before you
+  go." is shown by the lab's SiteMap (and AreaMaps) itself, on every map, after any kept lines;
+  it is in `provenance`, never in `credits`. camphawk.app's SiteMap must show it too (export note
+  in `docs/design/camphawk-handoff.md`, M0).
+
+### Park maps for every map (owner, 2026-12-08)
+The owner, in chat, 2026-12-08, after round 46: *"Use the park maps for all missing maps. Use park
+maps to improve existing ones. It is approved."*
+- **Missing maps:** any campground not drawn or kept hidden may be built from its park's own
+  published campground map (state or federal), placed by site number and checked over the photo
+  and lidar. The usable bar still decides what is offered for approval.
+- **Existing maps:** a park map may correct site numbers, loop names, missing sites and roads on
+  a drawn map; a changed approved map goes back to the owner as "improved".
+- **OpenStreetMap:** allowed for First Landing (VA) only (owner, "Sure", 2026-12-08): its numbered
+  campsite points (ODbL: its license line stays), checked against Virginia's map and the lidar lanes, labelled
+  approximate. Any other use of OpenStreetMap is still the owner's call.
+- **Agreement with the agency's map counts (owner, "Yes", 2026-12-08):** where the photo or lidar
+  can't confirm a lane or pad to 3 m (canopy), a map may be called usable when its roads and sites
+  agree with the agency's own published campground map: same lanes and loops, every site on the
+  lane the agency map puts it on, in the same order. Labelled approximate; the agency map is named in `provenance`. Sites that
+  contradict the agency map, stacked sites, or a road the photo shows somewhere else still hold it.
+
 ## ReserveCalifornia: the State Parks campsite layer (2026-10-07, afternoon)
 
 ### What it is
@@ -130,9 +176,9 @@ open GIS? About an hour per provider.
     - A GIS database is a public record, not exempt software (*Sierra Club*, 2013).
   - **Not legal advice.**
   - **Answer due:** by about 2026-10-17 for the records request; the permission email has no deadline.
-- **Until State Parks approves, its data stays out of this public repository and every deploy.**
-  `build-csp.mjs` writes to `public/lab-local/` (git-ignored). Deployed, the page shows the
-  not-drawn state.
+- ~~Until State Parks approves, its data stays out of this public repository and every deploy.~~
+  **Lifted 2026-12-08** (the owner allowed state and federal data; see "ReserveCalifornia wave 1"
+  below). No written reply from State Parks is on file.
 
 ### How accurate it is (measured)
 - **Against real roads:** at 11 campgrounds, State Parks' points sit a median 0.8-9.5 m from the
@@ -184,6 +230,81 @@ off-road-vehicle "units" are left out, since they are not campsites.
 twice) and so is 57 (no point), and the 5 hike-in pads are left off by design. Cabins J24, J26,
 J30 and J105 sit on their real spots. Restrooms, water and the dump station come from
 OpenStreetMap.
+
+## ReserveCalifornia wave 1 (2026-12-08, branch `maps/csp-1`)
+
+### Sources (URL, date read) and credit
+- **California State Parks, campsite points:** `CampsiteSpur`, ArcGIS item
+  `f0374d8702f14ad5962023c7a502da65`,
+  `https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/InternalCampsiteSpur/FeatureServer/0`;
+  11,554 points, last edit 2026-12-04, read 2026-12-08.
+- **California State Parks, roads:** `RecreationalRoutes` (`ParkRoutes_OuterSpatial`, same account;
+  last edit 2022-09-12), read 2026-12-08: a pick-by-fit candidate (service, day-use, campground and
+  parking-lot roads only). It won 1 of the 40 maps; OpenStreetMap 34, TIGER 3, Park Service 2.
+  (`Park_Roads_for_Public` has 21 features and the buildings layer 12: not used.)
+- **ReserveCalifornia's public lists:** `fd/places` (299 parks), `fd/facilities` (514 areas) and
+  `search/grid` per area at `https://california-rdr.prod.cali.rd12.recreation-management.tylerapp.com/rdr/`,
+  read 2026-12-08, one request at a time with a 1.2 s pause. Facts used: unit numbers, kinds and
+  areas. CampHawk's catalog (campsite-finder production) was not read.
+- **Credit wording:** State Parks' GIS terms (`https://www.parks.ca.gov/?page_id=29682`, read
+  2026-12-08): materials "must be attributed to CSP"; "DPR is also known as California State Parks
+  ('CSP')". The maps' `provenance` says "Sites: California State Parks; site numbers and loops:
+  ReserveCalifornia", then each layer's own source; since 2026-12-08 that is not shown (no credits
+  on maps), pending the owner's answer on this term. The same terms say materials "may not be sold
+  or altered" and ask approval for commercial use; the owner's verbal approval (above) is what
+  this rests on.
+
+### Specs for every RC area (`csp-specs.mjs`, measured 2026-12-08)
+Rules fixed before any map was built, written in the script's header. Two found while building
+wave 1 and added (said here because they changed the grouping): two RC units on one State Parks
+point are both left off (San Onofre's Bluff "B002" and San Mateo's "SM02" both reached "2"), and an
+area's campground must have a point within 1 km of RC's own point for the area, else exact numbers
+only within 3 km (Folsom's Peninsula, whose RC point is 5 km off; Moro, whose RC point is by the
+Lower Moro primitive camp). Hike-and-bike units aren't drawn; cottages and yurts match only roofed
+units (Crystal Cove's cottages matched Moro's campsites before).
+
+| | maps | RC areas | drawable units | matched |
+|---|---|---|---|---|
+| All read | 165 | 395 (87 skipped: day use, only hike-in/boat-in, no units) | 8,448 | 6,827 (81%) |
+| Automatic (90%+ matched) | 151 | | 6,554 | 6,522 |
+| Review (50-90%) | 13 | | 384 | 304 |
+| Manual (under 50%) | 1 | | 6 | 1 |
+| No State Parks points | | 92 | 1,504 | |
+
+The October one-off said 87% of 7,921; this count is stricter (the guards above) and over a
+different area list (RC's public one, not CampHawk's catalog). No points: Oceano Dunes (499
+off-road units), Humboldt Redwoods' camps, Big Basin, Mount Diablo, San Onofre's Bluff camp, Gold
+Bluffs Beach, Medeiros.
+
+### The wave (`specs/csp-1.json`; manifest `public/private/camphawk/maps/waves/csp-01.json`)
+- **Order, fixed before building:** every map of the campgrounds named as most watched
+  (Carpinteria's three, Jedediah Smith, Doheny, San Elijo, Moro at Crystal Cove, Pfeiffer Big Sur,
+  Leo Carrillo: 10 maps), then the 30 largest by RC units. Watch counts aren't in this repository,
+  so past the named ten it is size, not demand.
+- **Automatic check:** 23 ready, 17 review, 0 not drawn. **RC units matched to a State Parks
+  point: 3,598 of 3,654 (98.5%)**; 28 maps at 100%, the rest: Pfeiffer Big Sur 152/153, San Elijo
+  144/145, Jedediah Smith 75/77, Carpinteria Santa Cruz 38/42 and Anacapa 22/25, Lake Perris Deer
+  226/227, Cuyamaca 70/80, Borrego Palm Canyon 73/79, Morro Strand 54/73, Elk Prairie 57/61,
+  Sue-meg 57/58, Plumas-Eureka 54/58 (per map with its 95% interval in `csp-1.json`).
+- **First look over NAIP, every map** (`maps/csp/first-look-01.json`): **11 good, 21 usable, 8
+  hold.** Good: Leo Carrillo, Carpinteria Santa Rosa/San Miguel, Crystal Cove (Moro), Lake Perris
+  Deer and Coyote, Hearst San Simeon Creek and Washburn, New Brighton, Morro Bay, Bodega Dunes,
+  Pismo Oceano. Hold, all for roads no source has (the points sit on pads): Silverwood Lake,
+  Sugar Pine Point, Brannan Island (Willow), Lake Oroville Loafer Creek, San Clemente, Mill Creek
+  southern loop, Sue-meg, Plumas-Eureka. Five of the eight are under canopy (lidar next).
+- **Traced:** San Clemente's north lane (checked over NAIP after the rebuild, within about 5 m);
+  its middle lanes show only in part between parked RVs and are left for a person.
+- **Not checked:** not on a phone; the first look was at about 0.4-0.6 m a pixel overall, zoomed
+  only at Carpinteria and San Clemente; canopy maps weren't checked over lidar.
+
+### Placing sites from RC's map pictures (trial): blocked
+`csp-georef.mjs` is written (similarity fit from 4+ control points, leave-one-out error at each,
+an affine beside it; `--trace` writes the sites as a trace with `sitesFrom`, credited as
+approximate). It wasn't run: **RC's map pictures don't load.** `cali-content.usedirect.com`
+answers 404 for every facility picture and unit icon, including the URLs RC's own grid returns
+(`FacilityImageVBT`), with browser headers and a referer (2026-12-08); RC's enterprise settings
+name no other image host. Candidates when it works: San Onofre Bluff Camp (open bluff, 3 areas),
+Gold Bluffs Beach, Mount Diablo's Juniper.
 
 ## How long all of Recreation.gov and ReserveCalifornia would take (estimate, 2026-10-07)
 
@@ -1091,3 +1212,510 @@ first-come maps and given a first look as first-come maps by a separate reader (
 | **Total** | **3,211** | | |
 
 Of the hidden, 27 are now shown as areas and wait on the owner again (above).
+
+## Fix-up 41 and waves 41-42 (2026-12-08, owner: yes to a ~160-map wave and to trying hand-placed sites)
+
+**Selection, fixed before any result** (`studio/campground-maps/specs/fixup-41.json`): every
+hidden map in the seven auto-cart states (FL, AZ, IL, MO, NV, VA, WY: 68), then hidden maps
+elsewhere by Recreation.gov FY2025 overnight reservations, to 150. Five dispersed listings
+skipped (waiting on the dispersed design); no Alaska or Hawaii map without a photo came up.
+
+**Wave 41: the 9 campgrounds no wave had built** (RIDB 2026-12-07; the population is 3,209):
+Yellowstone's five concessioner campgrounds (Madison, Bridge Bay, Canyon, Fishing Bridge, Grant
+Village; new on Recreation.gov for 2027), Log Cabin Resort, two Plumas first-come camps, and
+Upper Pines (the lab's first hand-built map, never in a wave). Check: 4 ready, 5 review (5 to
+14 sites with no point; one first-come with no outline). First look over NAIP, the Yellowstone
+frames zoomed on a 20 m grid: **6 good, 3 usable.**
+
+**Fix-up 41: the 150 rebuilt** with the RIDB export and OpenStreetMap extracts of 2026-12-07.
+No verdict changed from the rebuild alone (4 site counts moved; Wheatland Park lists 41 sites,
+not 61). The first looks of October still hold for almost all of them: they were already worked
+over by trace-a/b, the lidar passes and the pin moves. What changed:
+- **Christopher Creek (231896, AZ): usable.** A replace trace of both loops over the 2024 lidar
+  intensity (5.1 ground points per m²), checked over it after the rebuild (within about 3 m).
+- **Spruces (232103, UT): usable.** OpenStreetMap now draws the canyon lane; checked over the
+  2020 lidar intensity because the photo is a winter one under snow.
+- Both were hidden by the owner in wave 2, so they're `reopened` in `fixup-41.json` and wait on
+  the owner (a test holds each reopened map to being owner-hidden and now good or usable).
+- Looked at again and still held: Clear Springs (stray point now left off; D and E rows under
+  forest), Hume Lake (west group on open ground with no lanes), Piney Grove (2016 lidar too sparse:
+  1.66 points per m²), Cave Spring (a third of the sites roadless over the 2019 lidar), Wheatland
+  Park and Highland Ridge.
+- **Where the rest of the yield is:** 40 of the 150 are canopy maps from waves 1 and 2 that were
+  decided before the lidar tools existed and were never checked over the point clouds
+  (`GROUND=intensity`). Christopher Creek was one; the others are the next fix-up's list.
+
+**Wave 42 and hand-placed sites (part 3).** The four watched campgrounds with no map:
+- Willow Creek Horse Camp (8 of 9 sites with a point) and Kelty Meadow (7 of 15) are only under
+  the population's 90% rule, so they were built as RIDB gives them (wave 42). Both held: Willow
+  Creek's sites sit off the visible pull-outs; Kelty Meadow's seven points sit at a storage yard
+  about 11 km from its own listed point.
+- Gull Lake (10039845) has no site points at all, and Smith Springs (233106) is a day-use group
+  shelter, not a campsite.
+- **No site was hand-placed.** The pipeline can place one honestly (a trace's `sites` entry with
+  `movedFrom: null`, "Positions are approximate" in the credits), but the photo shows pads, not
+  numbers, so which pad is which site would be a guess. It needs a source for the numbers: the
+  agency's own campground map (a federal work; the owner's call whether to read numbers from it),
+  or a whole-campground map with no site pins.
+
+### Site numbers from the agencies' own maps (owner, 2026-12-08: yes)
+The owner allowed reading site numbers from an agency's own published campground map (a federal
+work), placing a site only where the map's number matches a pad the photo or lidar shows,
+crediting the map and labelling positions approximate. Checked 2026-12-08:
+- **Kelty Meadow (232880):** the facility map RIDB links ("Print Facility Map",
+  `https://cdn.recreation.gov/webphotos/facilitymaps/71668_KELT.pdf`, last modified 2019-02-19) is
+  a hand-drawn sketch of sites 1 to 9 (6 and 9 marked double), the host and two toilets along
+  Kelty Creek, north to the lower right; no author or agency is named on it. **Nothing placed:**
+  RIDB lists two overlapping sets, tent sites 2-7, 9 and 11 (no points) and standard sites 004,
+  006, 009, 010, 2-3, 7-8 and 11-12, whose points sit at a storage yard about 11 km from the
+  campground. The sketch has no 10, 11, 2-3, 7-8 or 11-12, and a trace can move a listed site but
+  not drop one, so placing the tent sites would leave a map with pins 11 km apart and numbers
+  that don't match the sketch's. It needs RIDB's listing sorted out first.
+- **Gull Lake (10039845):** no agency site map found. RIDB links none; the Inyo National Forest's
+  campground page (`https://www.fs.usda.gov/r05/inyo/recreation/gull-lake-campground`) and its maps
+  and guides (`https://www.fs.usda.gov/r05/inyo/maps-guides`: motor vehicle use maps and area
+  camping guides, no June Lake campground plan) have no plan with site numbers. Nothing placed.
+
+### Fix-up 41, lidar round (2026-12-08, owner: yes)
+Selection, fixed before any result (`specs/fixup-41-lidar.json`): 33 canopy-held maps whose notes
+show no check over the lidar point clouds; 7 skipped (3 done in fix-up 41, 4 whose problem isn't lanes).
+Checked so far over USGS 3DEP point clouds (`GROUND=intensity`, then relief): 16.
+- **Traced and now usable (4), reopened for the owner:** Berry Bend (233425, the C area, 2023
+  lidar, 5.4 points/m²), Potwisha (249979, ring and middle lanes, 2022, 5.9), Campbell Creek
+  (10299335, the lane past all six sites, 2021, 1.6 but unbroken) and, earlier, Christopher Creek.
+  Each checked over the intensity after the rebuild (within about 3 m).
+- **Lanes show plainly but not traced this round (6):** Seven Points, Kendall and Canal (pull-in
+  spurs, straightforward), Cross Lake, Gunter Hill's east web and Twin Lakes (SC) (dense webs,
+  better with the review page's tracing tool over the lidar), and Wheatland Park's north herringbone.
+- **Nothing to place (6):** Manzanita, Rancheria, Dogwood (outside the survey), Hardin Ridge,
+  Wheeler Gorge; Seawall's D sites are walk-ins (footpaths aren't drawn).
+- **Not reached:** two downloads failed at USGS (Baileys Point 233420, John F Kennedy 232613;
+  retry), and the rest weren't downloaded yet: 233420, 232613, 234004, 233467, 232821, 250032, 232271, 232669, 232802, 232513, 233830, 233911, 233910, 232088, 119140, 232528.
+
+## The other auto-cart states' state parks: usd-1 pilot (2026-12-08)
+FL, AZ, IL, MO, NV, VA and WY book on UseDirect portals, the same API family as
+ReserveCalifornia. Pilot: two campgrounds a state, picked before any result from the brief's
+examples (no CampHawk database read). Spec and per-campground results:
+`studio/campground-maps/specs/usd-1.json`. Tools: `usd.mjs` (the portals' read-only facility and
+unit lists, cached), `build-usd.mjs` (a portal's units into `buildRidbMap`, so roads by fit,
+traces and the automatic check are the Recreation.gov ones; output
+`public/private/camphawk/maps/usd-<key>.json`), `georef.mjs` (picture → ground fit with
+residuals and held-out errors). Tested in `scripts/campground-maps-usd.test.mts`; the
+stacked-point and park-point guards were mutation-tested (a guard that survived its mutant was
+redundant and removed).
+
+**Sources, per state (read 2026-12-08; owner's rule of 2026-12-08: state data allowed, credited):**
+
+| State | Portal (unit list) | Per-unit coordinates | Best source |
+|---|---|---|---|
+| FL | `floridardr.usedirect.com/Floridardr/rdr` (reserve.floridastateparks.org) | yes | the portal's own unit coordinates |
+| IL | `il-rdr.recreation-management.tylerapp.com/IllinoisRDR/rdr` (recreation.exploremoreil.com) | yes | the portal |
+| MO | `msprdr.usedirect.com/MSPRDR/rdr` (icampmo1.usedirect.com) | yes (and pixel positions) | the portal |
+| NV | `nevadardr.usedirect.com/nevadardr/rdr` (reservenevada.com) | yes | the portal |
+| WY | `wyordr.usedirect.com/wyomingrdr/rdr` (reserve.wyoming.gov) | yes | the portal |
+| AZ | `azrdr.usedirect.com/azrdr/rdr` (azstateparks.com) | no: 0.0, like RC; pixel positions on `arizona-content.usedirect.com/images/Arizona/Facilities/<id>.jpg` | the picture, but measured too loose (below) |
+| VA | `prod-va-rdr.recreation-management.tylerapp.com/virginiardr/rdr` (reservevaparks.com) | unknown: `/search/grid` answered 403 to the session container (the facility list answered); not worked around | none from here |
+
+- **Coverage:** beyond the pilots, 3 random campground facilities a state (seed 7): every one in
+  FL, IL, MO, NV and WY carried its own unit coordinates; AZ none.
+- **Open GIS:** ArcGIS Online searches found no state campsite layer for AZ or VA (only park
+  outlines). Not searched further for the five states whose portal already places every unit.
+- **Terms:** the portals' terms pages are app-rendered and weren't read; the owner's verbal
+  approval covers state sites (section above). Credits name the state and its booking site
+  ("Sites: Missouri State Parks (icampmo1.usedirect.com)").
+- **OSM pitch coverage** is thin: of the 10 built maps, Bahia Honda (56), Starved Rock (133) and
+  Valley of Fire (23) have numbered pitches; the others none. Overpass didn't answer from the
+  container, so AZ and VA weren't counted.
+
+**Measured position error (independent of the portal: OSM pitches with the same number):**
+Bahia Honda 54 matches, median 2.9 m, p90 6.4 m; Starved Rock 118, median 9.8 m, p90 26.9 m;
+Valley of Fire 23, median 8.4 m (its p90 is a numbering clash, below). Elsewhere: distance to the
+picked roads, median 8-16 m (sites sit on spurs beside the lanes), and the first look.
+
+**First look over NAIP (10 built, 2 a state for FL/IL/MO/NV/WY):** good: Johnson's Shut-Ins,
+Bennett Spring, Washoe Lake; good sites but work left: Anastasia (one lane under canopy missing
+in OSM), Starved Rock (no lanes in OSM; TIGER's are crude: trace), Bahia Honda (TIGER roads;
+repeated numbers), Valley of Fire (repeated numbers); plausible, not zoomed: Pere Marquette,
+Sinks Canyon, Curt Gowdy (8 areas). No map put a site visibly in the wrong place.
+- **Repeated numbers:** Valley of Fire's two campgrounds both sell 01-29, Bahia Honda's loops
+  repeat 001, 002, 005, 006. The maps carry each site's `loop`, but a camper's "find site 12"
+  needs a loop-aware name: a design call before these go to review.
+- **A stamped point:** one Valley of Fire 01 carries the park's own point exactly; the build
+  leaves a unit on the park's point unplaced. (A facility's point can be its first unit's:
+  Starved Rock East's is site 059's, so only the park point counts.)
+
+**Arizona, the picture route (Lost Dutchman Main, facility 64):** units' picture position =
+2 × pixel + 40 (read off five loop circles). Six control points (road junctions, the shower
+building, a lot) against NAIP, affine fit: residuals 7-23 m, **held-out median 35.5 m (max 57.3),
+an independent check point 55 m.** The picture is schematic (like RC's at Elk Prairie), so a
+fitted picture can't place sites; Catalina wasn't attempted. What could: each number from the
+picture snapped by hand to the pad the photo shows (the federal-map method above), roughly 30-60
+minutes a campground and labelled approximate. Owner's call.
+
+**Minutes per campground (this session):** a portal-route build takes seconds (cached grids,
+OSM from the API); a whole-frame first look 3-5 minutes, a zoomed one 10; tracing missing lanes
+15-30 more where OSM has none. AZ by hand: 30-60.
+
+**Scale (estimate, from the portals' facility lists of 2026-12-08):** web-bookable parks / facilities:
+FL 140 / 173, IL 70 / 283, MO 47 / 165, NV 25 / 85, WY 11 / 103 (portal route: ~290 parks,
+facilities include shelters and day use), AZ 20 / 62 (by hand), VA 39 / 196 (blocked). At ~10
+minutes a park plus tracing where OSM has no lanes (3 of 10 pilots), the five portal states are
+roughly 60-80 hours of first looks and traces; the builds themselves are minutes. Not scaled up.
+
+### usd-3: Missouri, Nevada and Wyoming, every overnight campground (2026-12-08, owner: yes)
+**Sources (read 2026-12-08):** each portal's facility list (`<rdr>/fd/places`, `/fd/facilities`)
+and each facility's unit list (`<rdr>/search/grid`, night 2027-01-07, in-season or not): Missouri
+State Parks `https://msprdr.usedirect.com/MSPRDR/rdr` (icampmo1.usedirect.com), Nevada State Parks
+`https://nevadardr.usedirect.com/nevadardr/rdr` (reservenevada.com), Wyoming State Parks
+`https://wyordr.usedirect.com/wyomingrdr/rdr` (reserve.wyoming.gov). 230 grids read one at a time,
+1.5 s apart, all cached; no 403 or 429. Every map credits the state and its booking site; roads,
+water and the rest as a Recreation.gov map (OSM credited where used). Photo: NAIP.
+
+**What was built** (`usd-plan.mjs` → `specs/usd-3.json`; `build-usd.mjs`; manifests
+`public/private/camphawk/maps/waves/usd-{mo,nv,wy}.json`; first looks
+`src/lab/camphawk/round2/maps/usd/first-look-{mo,nv,wy}.json`): every web-bookable facility not
+flagged day use / wedding / rental (FacilityBehaviourType 2-4) and not named shelter, pavilion,
+picnic, ramada, parking, backcountry or dispersed; one map a park, or a map a cluster of areas
+(nearest sites within 1.5 km, the map's sites within 3 km) where a park spreads wider. Facilities
+with no unit or no unit with its own point were left out (listed in the spec's `notBuilt`).
+Loop-aware names (owner): a number two loops sell shows as "Arch Rock 05" (`number` keeps "05").
+
+| State | Maps | Units | Automatic check | First look: good / usable / unsure / hold |
+|---|---|---|---|---|
+| MO | 44 | 3,607 | 31 ready, 13 review | 29 / 10 / 3 / 2 |
+| NV | 24 | 674 | 9 ready, 15 review | 9 / 13 / 0 / 2 |
+| WY | 26 | 1,514 | 8 ready, 18 review | 9 / 13 / 1 / 3 |
+
+- **No map put a site visibly in the wrong place** except St. Francois's sites 200-338 (MO), which
+  sit on an open field with no pad or lane on the photo (likely newer than it): split onto a map of
+  their own and held, so the rest of the park's map stands.
+- **Held:** Boysen's Sandy Hills and Freier Beach/Sand Mesa (dispersed shoreline, not campgrounds),
+  Keyhole's Coulter Bay (CB01-CB17 on open grass), Spooner Lake's backcountry camps and cabins, Lake of
+  the Ozarks' outpost cabins (in woods, uncheckable), St. Francois 200s.
+- **Traced over NAIP and checked after the rebuild (3):** Buffalo Bill North Fork (herringbone
+  lane, cabin loop), Glendo Elkhorn (shore track), Dayton (campground loop). One trace (Boysen
+  Cottonwood Bay) was taken back: over the photo it crossed open sand.
+- **Still to trace (lanes show):** Glendo Reno Cove's Red Hills / Soldier Rock / Custer Cove tracks,
+  Glendo Bennett Hill (TIGER web), Rye Patch Lower, South Fork East's west row, Seminoe's south tracks.
+- **Canopy, a lidar look would settle:** Battle of Athens, St. Joe equestrian, Trail of Tears'
+  Lake Boutin, Roaring River, Graham Cave, Watkins Mill (MO).
+- **Minutes:** builds about 1 s a map (cached grids, OSM from the API); first looks 2-4 minutes a
+  map, 10 where zoomed; ~94 maps in one session.
+
+## Arizona and Virginia by hand: usd-hand (2026-12-08, owner approved)
+Arizona's portal gives every unit 0.0 and Virginia's unit list answers 403 from here (not worked
+around), so each site is placed by hand over NAIP. A site is placed only where the photo shows a
+pad and the state's own park map says unambiguously which number it is. Positions are labelled
+approximate in the credits ("numbers from Arizona State Parks' … map, placed by hand by CampHawk
+over USDA aerial photos (approximate)"). A map under about 70% placed stays held. Spec and results:
+`studio/campground-maps/specs/usd-hand.json`. Placements, one committed file per campground, each
+site checkable: `studio/campground-maps/hand/<key>.json`. Method and tools: `hand/README.md`. Build:
+`build-usd.mjs` route `hand`, tested in `scripts/campground-maps-usd.test.mts` (the guard that stops
+on a placed number no unit carries was mutation-tested).
+
+**What made it fast:** Arizona's park maps are PDFs whose site numbers sit in the text layer, so
+each label's exact position is read, not guessed. Where the map is drawn to scale, a chamfer fit
+of its grey roads onto the photo's pavement carries every label to its pad. Each pin is then
+checked over the photo, and a wrong pad is moved by hand.
+
+**Sources (read 2026-12-08):**
+- Arizona State Parks' Lost Dutchman State Park map (2024):
+  `https://arizona-content.usedirect.com/storage/20241107094817lodu_park-map.pdf`
+- Arizona State Parks' Catalina State Park map (2026):
+  `https://arizona-content.usedirect.com/storage/20260807073250cata_parkmap_2026.pdf`
+- Arizona State Parks' Dead Horse Ranch State Park map (spring 2024):
+  `https://arizona-content.usedirect.com/storage/DEHO_ParkMap_Spring_2024.pdf`
+- Arizona State Parks' Kartchner Caverns map (2024): `https://arizona-content.usedirect.com/storage/20241107101706kaca_park-map.pdf`
+- Arizona State Parks' Picacho Peak map (2024): `https://arizona-content.usedirect.com/storage/20240129091436park-map-pipe-2024.pdf`
+- Arizona State Parks' Homolovi map (August 2023): `https://arizona-content.usedirect.com/storage/HORU_Park%20Map_8-2023.pdf`
+- Tried, not usable: Patagonia Lake (`…/20241107090533pala_park-map.pdf`), Lake Havasu (`…/20261014134940parkmap-laha.pdf`).
+- Virginia: First Landing site-specific list `https://www.dcr.virginia.gov/state-parks/document/site-spec-fl.pdf` and
+  campground map `https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf`.
+- Which units exist and their type: the portal's unit list (`azrdr.usedirect.com/azrdr/rdr/search/grid`).
+
+**Results (minutes include the first look):**
+
+| Campground | Placed | Fit of the map's roads to the photo | Call | Minutes |
+|---|---|---|---|---|
+| Lost Dutchman | 126 of 126 | 63% of road pixels within 2 m (one affine) | good; 3 pins moved by hand | 75 (incl. building the tools) |
+| Catalina | 123 of 153 (80%) | 89% within 2 m | good; Ringtail's 30 overflow stalls (one unmarked dirt lot) unplaced | 25 |
+| Dead Horse Ranch | 34 of 121 (28%) | schematic insets, 10-30 m off per loop | hold | 40 |
+| Kartchner Caverns | 58 of 58 | 78% within 2 m | hold: sites good, OSM has no lanes (trace) | 25 |
+| Picacho Peak | 57 of 77 (74%) | schematic; per-loop fits 2-10 m at control points | unsure (order-matched) | 45 |
+| Homolovi | 49 of 49 | 90% within 2 m | good | 25 |
+| Patagonia Lake | 0 of 103 | schematic, 5-21 m | not built | 30 |
+| Lake Havasu | 0 of 45 | schematic | not built | 20 |
+
+- **Dead Horse Ranch is held.** Its insets are schematic. Cooper's Hawk's single diagonal spine
+  doesn't match the photo's inner oval. Quail's spur count and spacing don't match. Red-Tailed
+  Hawk's west spine has 7 spurs a side on the inset and 6 on the photo. Placed: Blackhawk (read off
+  the photo by hand), and Red-Tailed Hawk's east spine plus 74.
+- **Kartchner Caverns** has all 58 sites on their pads, but OpenStreetMap has none of its lanes (the check
+  holds it: sites a median 102 m from the drawn roads). Its lanes are crisp asphalt on the photo, ready to trace.
+- **Picacho Peak** is order-matched: its inset is schematic, so I fitted each loop on its own and read
+  each site off the photo by its order around the ring. I left out 20 numbers where the order was
+  ambiguous. First look "unsure": a person should confirm before review.
+- **Could not be placed from the state's map:** Patagonia Lake (schematic, gravel pads under oak) and
+  Lake Havasu (Windsor Beach inset doesn't match the photo's layout). Buckskin Mountain was started
+  but its campground wasn't located on the photo with confidence.
+- **Virginia, First Landing (started, nothing placed):** the unit list comes from Virginia's own
+  site-specific PDF (202 sites) and the facility list's loop ranges, with no workaround for the 403.
+  Its campground map is an illustrated cartoon, and the campground is under pine canopy and dune
+  scrub, so it needs the lidar point cloud and site-by-site reading (estimate 1.5-2 hours).
+- **Measured rate:** a map drawn to scale takes 20-30 minutes (Catalina, Kartchner, Homolovi). A
+  schematic one takes 40+ minutes and often can't reach 70%. Of 9 Arizona maps tried, 4 were to scale.
+
+## First Landing from OpenStreetMap: round 47a (2026-12-08, branch `maps/r47-fl`)
+
+Owner approved ("Sure"). 153 of 201 placed (76%), first look **usable** (positions approximate); full
+results, per-loop counts and every r46-flagged site in `studio/campground-maps/specs/r47-fl.json`,
+worksheet in `studio/campground-maps/hand/work/r47-fl/`.
+- **Rule (fixed before results):** keep an OSM numbered point only when Virginia's map agrees on its
+  number (its label, carried through a fit, lands nearest that point within 25 m in 2 of 3 fits, one
+  unambiguously) and it is within 20 m of a lane the lidar relief shows. 40 numbers didn't resolve,
+  4 were too far from a lane, 3 OSM lacks, 1 (site 10) is west of the lidar with nothing on NAIP.
+- **Roads:** OSM's lanes; each checked over the lidar relief and NAIP, none missing, no trace.
+- **Sources:** OpenStreetMap contributors (ODbL), `https://api.openstreetmap.org/api/0.6/map?bbox=-76.066,36.910,-76.028,36.934`,
+  read 2026-12-08; Virginia DCR's First Landing campground map, `https://www.dcr.virginia.gov/state-parks/document/fl-campground-map.pdf`
+  (modified 2025-10-31), read 2026-12-08 (14 labels read by eye off the render); USGS 3DEP lidar
+  VA_HamptonRoads_1_B23 (2024) via rockyweb, read 2026-12-08; USDA NAIP (The National Map), 2026-12-08.
+
+## Park maps for Recreation.gov's hidden maps: pm-ridb pilot (2026-12-08, owner approved)
+Pool: the 959 RIDB campgrounds recorded hidden. Results, per id, in `studio/campground-maps/specs/pm-ridb.json`;
+first looks in `src/lab/camphawk/round2/maps/first-look/pm-ridb.json` (not yet wired into `first-look/index.ts`).
+- **Found:** 376 of 959 (39%) have a map linked in the RIDB export (mostly "Print Facility Map" on
+  `cdn.recreation.gov`); 331 fetched as a PDF or picture (one at a time, fixed 2.5 s pause, 2026-12-08); USACE
+  district pages answered 403; some links are lake or river maps, not campground plans (Westwater, Fort Peck).
+  74 have site numbers in the PDF's text layer for half or more of the sites (`parkmap_fit.py`). Agency pages
+  for the 583 with no RIDB link were not searched.
+- **What the park maps agree with:** of those 74, RIDB's points sit within 15 m of the fitted label for a median
+  of about 60% of sites; the maps are mostly schematic (5-10 m median residual), so they give numbers and
+  topology, not positions to 3 m.
+- **Pilot (12 looked at):** 3 now proposed usable or good, 8 still held, 1 not a campground map: 25%, about
+  11 minutes a look (Gunter Hill 40 with the tooling). Under the 40% bar set before the pilot, so the pool
+  was not worked further. Most holds are lanes under canopy, which a schematic park map can't place.
+  - **Gunter Hill (232593): usable.** Park map's topology, every lane traced off the 2021 lidar intensity.
+    Map: USACE Mobile District, `https://cdn.recreation.gov/webphotos/facilitymaps/71187_GUNT.pdf` (read 2026-12-08).
+  - **Deer Run (231900): good.** Ten stray sites placed by number at their spur ends. Map: Forest Service,
+    `https://cdn.recreation.gov/webphotos/facilitymaps/70085_DEEN.pdf` (read 2026-12-08); credited on the map,
+    positions approximate. The PDF's Google aerial was not used.
+  - **North Rim (232489): usable, unchanged.** The park map shows the drawn ring is the lane between the outer and
+    inner rows. Map: NPS, `https://cdn.recreation.gov/public/2023/12/14/22/56/232489_8e4ca9b5-5979-4ee7-92ad-d80f0853b79e.pdf`.
+- **Tooling:** `sitesFrom` in a trace (credits), `APPEND=1` for trace-from-grid, `parkmap_fit.py` (README).
+
+## Park maps for the state parks' missing maps: pm-state (2026-12-08, owner approved)
+Results, sources (URL, date read) and every area tried: `studio/campground-maps/specs/pm-state.json`.
+- **California, no State Parks point:** an area is built by `build-csp.mjs` from a trace whose `sites`
+  place every unit, with `sitesFrom` and `sitesMap` (`trace-from-grid.mjs` writes them from a blank
+  frame). Credits: "site positions read off <the park's map> and placed by hand by CampHawk over
+  USDA aerial photos (approximate)" (`cspSitesCredit`, tested, mutation-checked). ReserveCalifornia
+  wave 4 (`specs/pm-state-csp.json`, `csp/first-look-04.json`).
+- **Placed: Gold Bluffs Beach** (24 of 24; the park's map is near to scale, affine at 6 control points,
+  held-out 2-9 m; first look usable). 25 minutes.
+- **Looked at, not placed:** Loafer Creek 1-43 (schematic inset; lidar shows a web of lanes that
+  doesn't match it), Castle Crags Riverside and Calaveras North Grove 60-74 (schematic; order
+  ambiguous), Albee Creek (redwoods; 2.3 ground points/m², no pads), Mount Diablo, Westport-Union
+  Landing, San Luis and Salton Sea (no campground plan published). **San Onofre Bluffs (151 units) is the
+  best next one:** a schematic strip of number ranges between numbered restrooms, and NAIP shows the
+  sites as painted stalls along one road; a linear order-match would take about 2 hours (unsure until
+  checked). Most of California's no-point areas are group camps or under canopy with schematic maps:
+  the yield from park maps alone is low.
+- **Illinois:** Shabbona Lake and World Shooting Complex usable on a zoomed look; Sam Dale Lake still
+  unsure. **Giant City:** 2025 lidar fetched for the family campground (17 points/m², lanes crisp,
+  cached); not traced (a dense web, best with the review page's tool); the DNR's map has no campground plan.
+
+## Agency-map agreement sweep: round 48b (2026-12-08, branch `maps/r48-agree`, owner approved)
+Results per id (call, one-line reason, map URL, date read): `studio/campground-maps/specs/r48-agree.json`;
+first looks in `src/lab/camphawk/round2/maps/first-look/r48-agree.json` (not wired into `first-look/index.ts`).
+Pool: the hidden RIDB maps whose park map pm-ridb fetched; Cataloochee and Schoolhouse first, then the
+text-layer park maps (so `parkmap_fit.py --grid` lays the map over the photo), "unsure" before "hold".
+- **Looked at: 30. Proposed usable: 11 (37%); held: 19.** Usable on agreement alone (no road traced):
+  Cataloochee (233284), Indian Valley (234548), Whispering Falls (251470), Joe Graham (232863), House Rock
+  (233294), Yukwah (251583), Trout Creek (233295), Kingfisher (232854), North Arm (251452). Traced: Ivan Oakes
+  (10132176, every lane replaced off the Corps of Engineers' to-scale map, checked over the DOGAMI relief) and
+  Cricket Creek (232562, the lanes north of the road, off the Corps map, checked over the 2025 USGS point-cloud
+  intensity, within about 3 m).
+- **Why the holds hold:** a drawn road where the agency map has none or elsewhere (Schoolhouse's north lane,
+  Lost Creek, Buckeye Flat), lanes the agency map has that aren't drawn (Parksville, White Cloud, Camp Seven,
+  Thunder Rock, Brevoort, Thielsen View), or RIDB points that contradict the map's numbers by 30 to 120 m
+  (Ramshorn, Hampshire Rocks, Horseshoe Bend, Breitenbush, Packard Creek, Look Rock, Carp River).
+- **Credit:** a map called usable on agreement carries a trace with `agreesWith` (trace.mjs; tested and
+  mutation-checked), so its credits add "Lanes and site order checked against <the agency's map> (approximate)"
+  (`build.mjs agreementCredit`). Map URLs and dates are in the spec, not on the camper's map.
+- **Schematic maps:** several agreements are with schematic Forest Service maps; offsets of 10 to 20 m between a
+  drawn lane and the map's were accepted where every site keeps its lane, side and order (said per map).
+- **Rebuilds** went through `rebuild-aside.mjs`, which leaves the committed wave manifests alone; the refreshed
+  entries are in `specs/r48-agree-manifest-entries.json` for the orchestrator to merge.
+- **Not reached:** 40 text-layer maps (overlays made) and 249 picture-only park maps; trace candidates listed in the spec.
+
+## Agency websites for the hidden maps with no linked park map: r48-search (2026-12-08, owner approved)
+Pool: the 583 hidden RIDB maps with no park map linked in RIDB (`specs/pm-ridb.json`). Results per id, every
+page tried with its answer, and the maps worked: `studio/campground-maps/specs/r48-search.json`; first looks in
+`src/lab/camphawk/round2/maps/first-look/r48-search.json` (not yet wired into `first-look/index.ts`).
+- **How it searched (no search engines):** Forest Service pages matched by name in each forest's own sitemap
+  (`https://www.fs.usda.gov/<region>/<forest>/sitemap.xml`, 83 forests, read 2026-12-08); Park Service pages from each
+  park's campgrounds, camping and maps pages and the campground's own page; the Corps' Fort Worth District lake map
+  pages (`https://www.swf-wc.usace.army.mil/<lake>/Information/Maps.shtml`); Reclamation and Fish and Wildlife Service
+  pages by hand. One request at a time, a fixed 2.5 s between requests to a host.
+- **Blocked:** `usace.army.mil` and its district sites and `blm.gov` answered 403 on the first request (2026-12-08), so
+  those hosts were stopped: most of the pool's 83 Corps and 21 BLM maps could not be searched.
+- **Found: 29 of 583 (5%, 95% interval 3.5 to 7.1%)**, 28 of the 333 family campgrounds (8%), 1 of 76 group sites,
+  none of the 174 cabins and lookouts (their pages show photos, not plans). By agency: Corps 14 of 83 (all 14 of the
+  Fort Worth District lakes' campgrounds; the other 68 unsearchable), Forest Service 9 of 423 (a page was found for 378;
+  most new-style forest pages carry photos and a forest-wide map link, rarely a campground plan), Park Service 6 of 47,
+  Reclamation 0 of 4 (lake-wide maps only), Fish and Wildlife Service 0 of 4, BLM 0 of 21 (blocked). Of the 29, 6 are
+  not workable as they stand (two split listings, a dispersed listing, two with walk-ins by footpath, one with its
+  points on the wrong ground) and 2 are old Forest Service PDFs not opened.
+- **Worked (15 looked at, best candidates first; about 10 minutes a look, Yegua Creek 45): 5 proposed usable, 9 still
+  held, 1 unsure (33%).** Every call is proposed; the owner decides.
+  - **Usable unchanged, the agency map agreeing with the drawn map (agency-map rule, positions approximate):**
+    North Park (10130532; USACE `https://www.swf-wc.usace.army.mil/canyon/maps/CN_NORTH_PARK.pdf`: all 19 numbers fit
+    RIDB's points, median 2.4 m; the shore sites have no lane on either), Porcupine Flat (10083831; NPS
+    `https://www.nps.gov/yose/planyourvisit/images/yose_porcupine-map-2023.jpg`), Plowman Creek (232676; USACE
+    `https://www.swf-wc.usace.army.mil/whitney/maps/plowman26.pdf`: the equestrian stalls in the same two rows and order;
+    P44 isn't on the Corps' map) and Chippewa Loop (232150; Forest Service
+    `https://www.fs.usda.gov/sites/nfs/files/r09/chippewa/image/ChippewaLoop_NWB.jpg`: every site on the same side of
+    the same loop). All read 2026-12-08.
+  - **Yegua Creek (232752): usable after a replace trace.** The west ring and the park road traced off the photo with the
+    Corps' map (`https://www.swf-wc.usace.army.mil/somerville/maps/SO%20YEGUA%20CREEK%20PARK.pdf`, near to scale:
+    70 of 77 numbers within 12 m) laid over it; the canopy middle loop agrees with the Corps' map. Checked after the
+    rebuild by measuring the pavement's centre at 20 points (within about 2 to 3 m).
+  - **Still held:** Tamarack Flat (4 to 6 contradict the Park Service's map), Tuolumne Meadows (about twenty lanes on the
+    Park Service's map aren't drawn), Clear Springs (E01 to E09 30 to 60 m off the Corps' map), Doe Point (01, 02, 04,
+    05 inside the drawn loop, outside it on the Forest Service's map), Cedron Creek (east loop agrees; the north-west
+    loops need a replace trace off the photo), Red Bridge (the Forest Service's to-scale map shows the loops along the
+    shore; needs control points read by hand), Big Rock (the diagram confirms a lane east to 21 to 28 but can't place
+    it), Reynolds Creek and Murrell Park. **Unsure:** Norway Beach (only a road map without site numbers).
+- **Next, by yield:** Cedron Creek (replace the north-west loops off the photo), Doe Point and Red Bridge (lanes from
+  the Forest Service's maps under canopy), Rocky Point, San Augustine, Ebenezer and Rayburn (Corps' maps with a text
+  layer; canopy lanes and some points that disagree), and Reynolds Creek's group-site and tent lanes.
+- **Credits:** the four maps called usable unchanged keep their credits (the agency map was a check, not a source);
+  Yegua Creek's replace trace makes the credits say "Roads: CampHawk, traced from aerial photos", though its middle and
+  east lanes keep OpenStreetMap's lines (OpenStreetMap stays credited). The trace format can't credit a map used only
+  as a check (`sitesFrom` needs moved sites): a gap for the owner or the next session.
+- **Part 2 (branch `maps/r48-agree-2`; `specs/r48-agree-2.json`, first looks `first-look/r48-agree-2.json`):**
+  11 more looked at, 2 proposed usable on agreement (Fiddle Creek 234542, Roaring River 232847), 9 held
+  (lanes the agency map has that aren't drawn, or RIDB points 40 to 150 m from the map's numbers). A retrace of
+  Roaring River onto the agency map's ring was tried and undone: the photo shows the gravel where the loop
+  was already drawn. Credit fixes: North Park, Porcupine Flat, Plowman Creek and Chippewa Loop now name the
+  agency map (`agreesWith`); Yegua Creek's replace trace marks the roads it kept from OpenStreetMap
+  (`kept: "osm"` on a road, trace.mjs; `keptSources` in build.mjs), so its roads credit names both.
+  Not reached: 29 text-layer maps and the 249 picture-only park maps.
+
+## Agency-map agreement, round 49a: text-layer maps and Fort Worth District (2026-12-08, branch `maps/r49-text`, owner approved)
+Results per id (call, reason, map URL, date read): `studio/campground-maps/specs/r49-text.json`; first looks in
+`src/lab/camphawk/round2/maps/first-look/r49-text.json` (not wired into `first-look/index.ts`); refreshed manifest
+entries in `specs/r49-text-manifest-entries.json`.
+- **Looked at: 41. Proposed usable: 3 (7%); held: 38.** Usable on agreement (agreement trace, no road changed):
+  Clackamas Lake (232870) and Little Crater Lake (232872), both Forest Service maps, schematic
+  (`http://cdn.recreation.gov/webphotos/facilitymaps/71656_CLA1.pdf`, `.../71658_LIT1.pdf`), and Packsaddle (234535,
+  near to scale, `https://cdn.recreation.gov/public/2024/12/03/17/44/234535_1d52e4f9-ef81-4c47-844a-f602c122594b.pdf`).
+  All read 2026-12-08. Clackamas and Little Crater were first-look usable and held at the owner's final check for
+  sites 20 to 40 m off the lanes; the agency maps put them on spurs off those lanes, same side and order.
+- **The 29 text-layer maps:** 3 usable; 7 held for reasons outside agreement (split listings, walk-ins, stacked
+  sites); the rest for lanes the agency map has that aren't drawn, or RIDB points 25 to 300 m from the map's numbers.
+- **r48-search's candidates and the Fort Worth District maps (Corps, `https://www.swf-wc.usace.army.mil/<lake>/maps/…`,
+  read 2026-12-08):** none usable. Cedron Creek's north-west lanes and Rayburn's lane show only in pieces between oaks
+  and pines or as dirt among dirt; Steamboat Falls' ring doesn't show under the firs; Rocky Point and San Augustine
+  have herringbone webs not drawn; Ebenezer's tent sites contradict the map. No road was traced this round.
+- **Trace candidates** (listed in the spec): Poole Knobs first (ring shows plainly on the lidar relief), then John F
+  Kennedy, Rayburn, Cedron Creek (add-only: north lane and the spur to 45), Eagle Rock, Rattin, Rocky Rest.
+
+## Finishing traces and hand jobs: round 49d (2026-12-08, branch `maps/r49-hand`, owner approved)
+Results per id: `studio/campground-maps/specs/r49-hand.json`; first looks `src/lab/camphawk/round2/maps/first-look/r49-hand.json`
+(not wired into `first-look/index.ts`); refreshed manifest entries `specs/r49-hand-manifest-entries.json` (rebuild-aside).
+- **South Fork (231833): proposed usable.** Tent sites 010-014 moved by number (owner: yes) to where the Forest Service's
+  map (`https://cdn.recreation.gov/webphotos/facilitymaps/SouthFork-231833.pdf`, read 2026-12-08) puts them, across the
+  trail bridge (it shows on the photo); walk-ins by footpath (RIDB: WALK TO), approximate to about 15 m (schematic map).
+- **Winfield (232749): held, improved.** The road between the points along the causeway's bed, the lane north of 061-063
+  and the north spur, from the cached 2025 lidar; sites over 40 m from a road 69 → 50 of 79. A first reading off 10 m grids
+  put the causeway road 10-15 m off its bed: lanes on these relief grids are now checked by profiles across them.
+- **Hawe Creek (232596): held.** The Corps' map (`https://cdn.recreation.gov/webphotos/facilitymaps/71195_HAWE.pdf`, read
+  2026-12-08) shows 26 and 27 are drive-in sites (30-amp) on a lane west from the east road, not walk-ins; that lane can't be
+  placed within 3 m on the relief.
+- **Giant City (usd-il-giant-city): improved (approved map changed).** The campground road retraced on the centre of its
+  pavement in the 2025 lidar intensity (TIGER's ran along its edge, 4-9 m off); a replace trace keeping every other TIGER
+  line as drawn (`kept: "tiger"`), lane ends moved onto the new road.
+- **San Onofre Bluffs (CA): not built.** The park map (`https://www.parks.ca.gov/pages/647/files/SanOnofreBluffs_CampMap_100625_FINAL.pdf`,
+  read 2026-12-08) read: number ranges between restrooms #1-#16 in order (in the spec). Placing them is the next step.
+- **Lucerne (231907): not reached.**
+
+## Agency-map agreement, round 50a: the picture maps not reached (2026-12-08, branch `maps/r50-pic`, owner approved "keep going")
+Results per id (call, one-line reason, map URL, date read 2026-12-08): `studio/campground-maps/specs/r50-pic.json`;
+first looks in `src/lab/camphawk/round2/maps/first-look/r50-pic.json` (not wired into `first-look/index.ts`); refreshed manifest
+entries in `specs/r50-pic-manifest-entries.json` (rebuild-aside.mjs, private manifest copies). Pool: the 108 ids r49-pic-a and
+r49-pic-b left not reached, multi-site holds first. Same method and rule as r49-pic; every park map is the agency's own, linked in
+the RIDB export (`cdn.recreation.gov`).
+- **Looked at: 34. Proposed usable: 12 (35%); held: 22.** Usable on agreement alone (no road traced, no site moved; roads and
+  points checked unchanged after each rebuild): Fall River (267073), Little Lava Lake (233215), Crab Flats (232386), Blackberry
+  (233964), Crystal Springs group sites (251008, NPS), Quinn Meadow (233788), Reservoir (267077), Goose Meadows (232755),
+  Onegume (231998), Friendship (234151), Lower Piedra (10165435), Split Mountain group (234751, NPS).
+- **Why the holds hold:** lanes on the agency map that aren't drawn, with sites on them (11: Clear Lake OR, Blue Bluff, Stony Fork,
+  Queen Lily, Mill Creek, Spring Cove, Fashoda, Pine Point, Oak, College, Summit Lake South); drawn lanes or sites that contradict the
+  map (5: Kit Carson, Moon Lake, Sutton loop C, Tower Rock, Fish Creek); a map that can't settle it (6: no site numbers, unlettered
+  group sites, or a whole-lake overview).
+- **Accepted offsets:** sites 20 to 32 m off a drawn lane where the agency map puts them on short spurs off that lane, on the same
+  side and in the same order (said per map); r49 accepted 15 to 20 m.
+- **Not reached: 74** (22 single units; most multi-site ones have sites 40 to 400 m from any drawn lane, which need traces first).
+  Next candidates by distance are listed in the spec.
+
+## Tracing candidates: round 50b (2026-12-08, branch `maps/r50-trace`, owner approved "keep going")
+Results per id: `studio/campground-maps/specs/r50-trace.json`; first looks `src/lab/camphawk/round2/maps/first-look/r50-trace.json`
+(not wired into `first-look/index.ts`); refreshed manifest entries `specs/r50-trace-manifest-entries.json` (rebuild-aside).
+- **Method:** lanes traced over the USGS 3DEP point-cloud ground (`pointcloud/ground.py`; intensity shows paved and gravel lanes
+  as dark bands under canopy), a rough centreline snapped every 3-4 m to the band's centre, then checked over the layer at 4-6 px
+  per m and again after the rebuild. Agency maps for layout only.
+- **Poole Knobs (232677): proposed usable.** The ring, the inner lane to the group shelter circle and the park road, from the 2018
+  intensity (TN_Middle_B2_2018, EPT), within about 3 m; agrees with the Corps of Engineers' map
+  (`http://cdn.recreation.gov/webphotos/facilitymaps/71362_POOK.pdf`, read 2026-12-08). Roads median 19 m from sites (9 in 10 within 34 m).
+- **Camp Sherman (233198): held, improved.** Replace trace from the 2011 intensity (OR_DESCHUTES_OLC_2009_2011): the lane past
+  006-010 was 7-12 m off; FR 14 kept as the Forest Service draws it. 012-014 sit 40-60 m from the only south loop the lidar shows
+  (Forest Service map `https://cdn.recreation.gov/public/2020/04/15/16/29/233198_16cc72ed-a6de-4d8c-b699-76c845aa6950.pdf`, read 2026-12-08).
+- **Santiam Flats (251616): held, improved.** Three lanes from the 2022 intensity (OR_WWildfires_1_A22), checked over the photo:
+  27 sites that had no road now sit by one (median 7 m). Held: the west end by 12-14 runs 5-7 m off the photo's gravel, and the
+  lanes leave the frame's east edge (a trace can't widen the frame). Linn County's map (operator, not counted):
+  `https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf`, read 2026-12-08.
+- **Cedron Creek (232547): held, improved.** The north gravel lane east of 36 traced off the photo (Corps map
+  `https://www.swf-wc.usace.army.mil/whitney/maps/cedron26.pdf`, read 2026-12-08); the spur to 45 is dirt among dirt.
+- **Checked, not traced:** Whispering Pines (spurs don't show on the 2013 lidar), White Cloud (branch and spurs only mottle on the
+  2022 lidar), Hume Lake (dirt roads show but not their joins), South Umpqua Falls (no point cloud). Not reached: the other 11.
+- **Found:** Oregon DOGAMI's DTM answers in feet; `lidar.ts` treats it as metres, so `LIDAR=1` relief in Oregon is ~3.3 times too
+  contrasty and saturates (scaling by 0.3048 fixes it). Not fixed here.
+
+## Agency-map agreement, round 51a: the last picture park maps (2026-12-09, branch `maps/r51-pic`, owner approved "keep going")
+Results per id (call, one-line reason, map URL; maps fetched by pm-ridb 2026-12-08, looked at 2026-12-09):
+`studio/campground-maps/specs/r51-pic.json`; first looks `src/lab/camphawk/round2/maps/first-look/r51-pic.json` (not wired into
+`first-look/index.ts`); `specs/r51-pic-manifest-entries.json` is empty (nothing rebuilt). Pool: r50-pic's 74 not-reached ids, its next
+candidates first. Same rule as r50-pic, with the owner's 20-32 m spur offset (2026-12-09). Every park map is the agency's own, linked in
+the RIDB export (`cdn.recreation.gov`).
+- **Pool finished. Looked at: 28. Proposed usable: 0; held: 28. Skipped on a distance check: 46** (sites beyond 40 m from any drawn
+  lane, or no road drawn, measured from the map file; agreement alone can't make those usable).
+- **Why the holds hold:** lanes on the agency map that aren't drawn, with sites on them (11, e.g. Lake Sherwood's Meadow Creek end,
+  Boca's north tip, Goldledge's west loop, Hyatt Lake's C Loop); drawn lanes that contradict the map (3: Manzanita Lake's loops sit
+  between the rows, Dogwood's 71 to 76 on the wrong side, Canyon Point's paired lanes); walk-ins whose paths aren't drawn (Robinson
+  Creek South); lanes the photo shows plainly that aren't drawn (3); maps that can't settle it (10: overviews, or single group sites and
+  cabins the map doesn't mark).
+- **What's left in the picture-map pool is tracing work**, not side-by-sides. Best trace candidates (in the spec): Goldledge, Pettit
+  Bay, Boca, Sherwin Creek, Priest River.
+
+## Tracing candidates: round 51b (2026-12-09, branch `maps/r51-trace`, owner approved "keep going")
+
+Results: `studio/campground-maps/specs/r51-trace.json`; first looks `first-look/r51-trace.json`; refreshed manifest
+entries `specs/r51-trace-manifest-entries.json` (rebuild-aside). Proposed calls only; the owner decides.
+
+- **Looked 4: usable 2, hold 2.** Usable: Big Creek Lakes 231864 (023 and 029 placed by number off the shared point,
+  approximate; 051 kept, RIDB's point is 51's place on the map), Goldledge 232891 (west loop traced off the photo; agrees
+  with the Forest Service's sketch). Held, improved: Watsadler 232735 (replace trace, every lane off the 2019-20 lidar
+  intensity; sites still 20-55 m off on spurs that don't show), Santiam Flats 251616 (`frameGrow` east 200 m; the gravel
+  lane east along OR 22 to the frame's south edge, the 12-14 lane moved onto the gravel; it joins OR 22 off the frame).
+- **Method:** rough centrelines snapped every 3 m to the centre of the lane's band on the lidar intensity (a dark band
+  lighter on both sides, so tree shadows aren't taken), checked with 1 m profiles across it. Reading positions off a
+  rendered grid by eye was off by up to 10 px more than once; the profiles caught it.
+- **Not traced:** Pettit Bay (lanes under oak crowns; blurred 1.28 pts/m² lidar), Boca (north-tip tracks don't join the
+  drawn lane). Not reached (usage): Holiday, Buckeye Flat, Parksville, Clear Lake, Monty, Doe Point, Red Bridge, Winfield,
+  Lucerne, Sherwin Creek, Priest River, and the ~25 r50-pic maps with far sites.
+- **Sources (read 2026-12-08/09):** USGS 3DEP lidar GA_Central_1_2019 (rockyweb) and OR_WWildfires_1_A22 (EPT bucket,
+  refetched for the widened frame); Forest Service, Big Creek Lakes map,
+  https://cdn.recreation.gov/webphotos/facilitymaps/70040_BIGL.pdf; Linn County, Santiam Flats map,
+  https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf; NAIP via USGS.
+- **Oddity:** `trace-from-grid.mjs` drops a trace's `frameGrow` on a rewrite (added back by hand).

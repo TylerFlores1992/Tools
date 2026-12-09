@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "wave": "usd-hand",
+ "by": "the session that placed usd-hand",
+ "on": "2026-12-08",
+ "looks": {
+  "usd-az-lost-dutchman": {
+   "call": "good",
+   "note": "All 126 sites sit on the pads and spur ends the photo shows. The pins came from the park map's own labels, and every one was checked: 42, 115 and 117 were moved by hand. Tent sites 1-15 are faint gravel spurs. Roads from OpenStreetMap draw a loop through the 1-15 area where the photo shows branching spurs."
+  },
+  "usd-az-catalina": {
+   "call": "good",
+   "note": "A and B: all 123 sites sit at the ends of their spurs on the photo. Ringtail Loop's 30 overflow stalls are left unplaced: it is one unmarked dirt lot."
+  },
+  "usd-az-dead-horse-ranch": {
+   "call": "hold",
+   "note": "34 of 121 placed. Blackhawk and the east spine of Red-Tailed Hawk sit on their spurs. Cooper's Hawk, Quail and Red-Tailed Hawk's west spine can't be matched from the schematic insets."
+  },
+  "usd-az-kartchner-caverns": {
+   "call": "hold",
+   "note": "All 58 sites sit on their spur ends on the photo (43 moved by hand). But OpenStreetMap has none of the campground's lanes (sites a median 102 m from the drawn roads), so the lanes need tracing before review. They are crisp asphalt, plain on the photo."
+  },
+  "usd-az-picacho-peak": {
+   "call": "unsure",
+   "note": "57 of 77 placed. Each pin is at the end of a pad on the photo, numbered by its order around the ring against a schematic inset. The order was clear on A and on most of C. On B and C's north end, a person should confirm several (B18, B19, C14, C16) against the inset before review."
+  },
+  "usd-az-homolovi": {
+   "call": "good",
+   "note": "All 49 sites sit at the ends of their spurs on the photo. OpenStreetMap's loops follow the asphalt."
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "wave": "r50-trace",
+ "by": "Claude (r50-trace)",
+ "on": "2026-12-08",
+ "looks": {
+  "232677": {
+   "call": "usable",
+   "note": "Traced from the 2018 lidar ground intensity (paved lanes plain under the canopy): the ring, the inner lane to the group shelter circle and the park road, all within about 3 m. Sites sit along them in the Corps of Engineers' map's order; pads and pull-throughs aren't drawn (approximate). OpenStreetMap's three numbered pitches disagree with RIDB by 25-90 m; RIDB agrees with the Corps' map."
+  },
+  "233198": {
+   "call": "hold",
+   "note": "Improved: the lane past 006-010, the north teardrop and the small south loop retraced from the 2011 lidar intensity (the old line ran 7-12 m east of the lane). Still held: 012-014 sit 40-60 m south of the small loop round 011, with no lane on the lidar; the Forest Service's schematic map puts them round a bigger south loop that doesn't show."
+  },
+  "232547": {
+   "call": "hold",
+   "note": "Improved: the north gravel lane east of 36 to the park road traced off the photo (it shows plainly). Still held: the spur to 45 and the loop west to 50 (bare dirt, no edge to 3 m) and the middle loop's diagonal, about 8 m off, aren't fixed."
+  },
+  "251616": {
+   "call": "hold",
+   "note": "Improved: the north lane, the west-end lane and the middle lane traced from the 2022 lidar intensity and checked over the photo; 27 sites that had no road now sit by one. Held for a look: the north lane's west end by 12-14 runs 5-7 m north of the gravel the photo shows, and both lanes run off the east edge toward OR 22."
+  }
+ }
+}

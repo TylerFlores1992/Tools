@@ -6,10 +6,12 @@
 //
 //   { "version": 1, "map": "ridb-274721", "traced": "2026-10-07", "by": "…",
 //     "photo": "USDA NAIP via USGS The National Map (public domain)",   (aerial.ts's credit for the map)
-//     "roads":  [{ "coords": [[lon, lat], …], "through": true?, "name": "…"? }],
+//     "roads":  [{ "coords": [[lon, lat], …], "through": true?, "name": "…"?, "kept": "osm"? }],
 //     "points": [{ "type": "Restroom" | "Water", "at": [lon, lat] }],
 //     "sites":  [{ "name": "A09", "at": [lon, lat] }]?,
-//     "replace": true?, "note": "…" }
+//     "replace": true?, "note": "…",
+//     "sitesFrom": "…"?,   (the agency's own campground map the moved sites' numbers were read from)
+//     "agreesWith": "…"? }  (the agency's own campground map the roads and sites were checked against)
 //
 // Coordinates are degrees (WGS84), so a trace survives a rebuild that moves the frame. The photo
 // is public domain; tracing from it is our own work, with nothing to license.
@@ -23,12 +25,31 @@
 // cabin whose pin sits on the lake 60 m from the cabin, or a stray point kilometres from its loop.
 // The build moves it before framing the map, keeps where the listing had it (`movedFrom`), and
 // the check sends the map to a person, as for any trace.
+//
+// `sitesFrom` names the agency's own published campground map (title, agency, URL, date read) when
+// the moved sites were placed by their numbers on it and checked over the photo or lidar (owner,
+// 2026-12-08: park maps allowed). The credits then say so and call those positions approximate.
+//
+// `agreesWith` names the agency's own published campground map (title, agency, URL, date read) that
+// the map's roads and sites were compared with and agree with: same lanes and loops, every site on
+// the lane the agency map puts it on, in the same order (owner, 2026-12-08: under canopy that may
+// make a map usable, labelled approximate and credited). The credits then name that map.
+//
+// `frameGrow` ({ "north"?, "south"?, "east"?, "west"? }, metres, each up to FRAME_GROW_MAX_M) widens
+// the map's frame on those sides past what its sites give it, for a lane or loop the photo shows
+// beyond the outermost site (Santiam Flats needs ~200 m east; round 51c). Both builders honour it
+// (geo.mjs makeGeo's `grow`); the traced roads are then checked against the widened frame.
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 export const TRACE_VERSION = 1;
 export const POINT_TYPES = ["Restroom", "Water"];
+/** The road sources a replace trace may keep a line from as drawn (`kept` on a road; build.mjs SRC keys). */
+export const KEPT_SOURCES = ["osm", "nps", "usfs", "tiger"];
 export const TRACES = join(import.meta.dirname, "traces");
+/** The sides `frameGrow` may widen, and the most it may add to one (a lane, not another campground). */
+export const GROW_SIDES = ["north", "south", "east", "west"];
+export const FRAME_GROW_MAX_M = 1000;
 
 /** How far past the map's frame a traced point may sit, as a share of the frame's size: a lane
     may run a little off the edge to meet the road it joins, but not to another campground. */
@@ -60,6 +81,8 @@ export function traceProblems(trace, mapKey, bbox) {
     else if (!r.coords.every(near)) out.push(`road ${i + 1} runs far outside the map`);
     if (r?.through !== undefined && typeof r.through !== "boolean") out.push(`road ${i + 1}: through must be true or false`);
     if (r?.name !== undefined && (typeof r.name !== "string" || r.name.length > 80)) out.push(`road ${i + 1}: name must be text, up to 80 characters`);
+    // A road a replace trace kept as its source drew it (not traced): the credits then name that source too.
+    if (r?.kept !== undefined && !KEPT_SOURCES.includes(r.kept)) out.push(`road ${i + 1}: kept must be one of ${KEPT_SOURCES.join(", ")}`);
   });
   trace.points.forEach((p, i) => {
     if (!POINT_TYPES.includes(p?.type)) out.push(`point ${i + 1} must be one of ${POINT_TYPES.join(", ")}`);
@@ -74,7 +97,21 @@ export function traceProblems(trace, mapKey, bbox) {
     if (!isPair(m?.at)) out.push(`site ${i + 1} isn't at [lon, lat]`);
     else if (!near(m.at)) out.push(`site ${i + 1} is far outside the map`);
   });
+  if (trace.sitesFrom !== undefined) {
+    if (typeof trace.sitesFrom !== "string" || !trace.sitesFrom.trim() || trace.sitesFrom.length > 300) out.push("sitesFrom must name the map the numbers came from, in up to 300 characters");
+    else if (!trace.sites?.length) out.push("sitesFrom needs sites placed from that map");
+  }
+  if (trace.agreesWith !== undefined && (typeof trace.agreesWith !== "string" || !trace.agreesWith.trim() || trace.agreesWith.length > 300))
+    out.push("agreesWith must name the agency map the roads and sites were checked against, in up to 300 characters");
   if (trace.replace === true && !trace.roads.length) out.push("a trace that replaces the roads needs at least one road");
+  if (trace.frameGrow !== undefined) {
+    const g = trace.frameGrow;
+    if (!g || typeof g !== "object" || Array.isArray(g) || !Object.keys(g).length) out.push(`frameGrow must be { ${GROW_SIDES.join("?, ")}? } in metres`);
+    else for (const [k, v] of Object.entries(g)) {
+      if (!GROW_SIDES.includes(k)) out.push(`frameGrow: ${JSON.stringify(k)} isn't a side (${GROW_SIDES.join(", ")})`);
+      else if (typeof v !== "number" || !Number.isFinite(v) || v <= 0 || v > FRAME_GROW_MAX_M) out.push(`frameGrow.${k} must be metres, more than 0 and at most ${FRAME_GROW_MAX_M}`);
+    }
+  }
   return out;
 }
 
