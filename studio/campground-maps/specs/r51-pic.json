@@ -1,0 +1,526 @@
+{
+ "version": 1,
+ "about": "Round 51a: agency-map agreement over the picture-only park maps r50-pic did not reach (owner approved \"keep going\", 2026-12-09; branch maps/r51-pic). Pool: r50-pic's 74 not-reached ids, its next candidates first (232009 232892 233596 234756 251365 250031 234114 233102 232891), then the rest, single-unit group sites and cabins last. Same method and rule as r49/r50-pic: each park map (rendered from its PDF, linked in the RIDB export, fetched once by pm-ridb) laid side by side with the drawn map over the photo; a map is proposed usable only when its roads and every site agree with the agency's own campground map (same lanes and loops, each site on the lane the map puts it on, on its side and in its order), labelled approximate. Owner accepted (2026-12-09) sites 20-32 m off a drawn lane where the agency map puts them on short spurs on the same side and in order. Proposed calls only; the owner decides.",
+ "ridbExport": "RIDB full export 2026-12-07 (CC BY 4.0)",
+ "on": "2026-12-09",
+ "by": "Claude (agency-map agreement, r51-pic)",
+ "method": "Park map page rendered with pdftoppm (the PDFs pm-ridb fetched 2026-12-08); drawn map over NAIP (aerial-grid.mjs); site-to-drawn-road distances measured from the map file. Maps whose sites sit beyond 40 m from any drawn lane were skipped on that measurement alone (call skip). No map was proposed usable, so no agreement trace was written, nothing was rebuilt, no road was traced and no site moved this round.",
+ "provenance": "Every park map is the agency's own, linked from the RIDB export (cdn.recreation.gov), read 2026-12-08 (fetched by pm-ridb) and looked at 2026-12-09; URL per result. Maps carry no credits but the license lines (credits.mjs); the agreement line is in each map's provenance.",
+ "counts": {
+  "pool": 74,
+  "looked": 28,
+  "usable": 0,
+  "held": 28,
+  "skippedQuickly": 46,
+  "notReached": 0
+ },
+ "results": {
+  "232009": {
+   "name": "LAKE SHERWOOD",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map shows Meadow Creek's north end as several short loops and spurs that aren't drawn; 079 and 088 to 097 sit 40 to 90 m from any drawn lane, and the drawn north-east ring runs outside where the map puts 077 to 086.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/70224_LAWV.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "233596": {
+   "name": "PRIEST RIVER",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Corps of Engineers' map shows an outer loop with a diagonal cross lane; only the southern part is drawn, so the north side (by 004 to 011) and the west side (by 012 to 014) are missing, with 008, 010 and 011 32 to 40 m from any drawn lane.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73358_PRIE.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "232892": {
+   "name": "Indian Creek Campground (WA)",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map has no site numbers, and it shows a lane across the middle of the loop (with a second lane north-east of it) that isn't drawn; 009 to 018 sit 20 to 84 m from any drawn lane, where that cross lane would carry them.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71688_IND3.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "251365": {
+   "name": "FALLS CREEK CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map shows a web of short lanes by 002 to 008 and 011 to 014 that isn't drawn, and 023 to 031 are walk-in sites across Falls Creek from the walk-in parking (33 to 52 m from any lane, reached by footpath, which isn't drawn).",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/124990_H990.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234756": {
+   "name": "CHERRY VALLEY",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map is a hand sketch: one big loop with spurs. The drawn lanes cover only part of it; 002, 004, 006 to 010, 018 and 042 to 045 sit 25 to 61 m from any drawn lane, where the sketch has lanes (the south and west sides of its loop) that aren't drawn.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/110533_D533.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "233102": {
+   "name": "ROBINSON CREEK SOUTH",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map makes 010 to 016 walk-in tent sites on footpaths off the south loop; those paths aren't drawn and the sites sit 33 to 73 m from any lane, so a camper can't tell how to reach them. The rest of the loops agree in outline.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/RobinsonCreek-232090-233102.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234114": {
+   "name": "BOCA CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map (concession prospectus) runs the main lane on past 23 to 17, 18, 20, 21 and 22 at the north tip; the drawn lane stops at 023, so 020 to 022 sit 80 to 115 m from it (a dirt track shows on the photo there: a trace candidate). The rest agrees: the lane past 1 to 3, 12, 26, 13, 25, 14 to 16, 24, 23 and the branch east past 4 to 6 and 11 to 7.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74128_BOCA.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "250031": {
+   "name": "Hyatt Lake Recreation Area",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The BLM's map puts 29 to 45 on C Loop, a lane on the lake side of the park road that isn't drawn (they sit 30 to 73 m from the drawn road), and the Osprey Kitchen group site off the same lane; A and B loops (01 to 28) agree in outline. The listing also mixes three areas with repeated numbers (A/B/C loops and the equestrian camp).",
+   "map": "https://cdn.recreation.gov/public/2021/10/04/20/59/250031_70a97a9c-603b-43bf-92a6-bc70eb7fffbf.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "232891": {
+   "name": "GOLDLEDGE CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's sketch has a big west loop carrying 5 to 21 (14 and 13 at its north end, 15 to 18 down its west side); only the east part is drawn, so 007 to 016 sit 41 to 81 m from any drawn lane. The open ground shows the loop as dirt on the photo: a good trace candidate.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71679_GOED.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234039": {
+   "name": "MANZANITA LAKE",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Park Service's map has four long loops (A to D), each with sites along both sides of its lane; the drawn loops sit between the rows instead, so 120 of 170 sites are 16 to 34 m off them, and A20 to A29, B20 to B33, C20 to C26 and D13 to D21 lie outside every drawn lane, where the photo shows the loops' outer lanes (by B27 to B33, for one) that aren't drawn.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/74045_MANL.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "233489": {
+   "name": "Downstream (MT)",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The only agency map linked is the Corps of Engineers' Fort Peck vicinity map (an overview with one star for Kiwanis Park and Downstream Campground; the lake map link answers 403), so it can't settle lanes or site order. Every site is now within 27 m of a drawn lane, but the earlier first look's concern (loops drawn as smooth rings over dirt lanes that fade in the grass) stands without a campground plan.",
+   "map": "https://cdn.recreation.gov/public/2020/03/27/13/11/233489_c792db92-41fd-4bc9-be41-0e4778be36c8.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "233198": {
+   "name": "CAMP SHERMAN CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map puts 11 to 15 around a south loop larger than the drawn one, with 12 at its west end, 13 at its south tip and 14 and 15 on its east side; the drawn loop is small and around 011 only, so 012 to 014 sit 33 to 52 m off it (r50-trace found no bigger loop on the 2011 lidar). The north loop, the lane past 5 to 10 and the link east to Road 1419-900 agree.",
+   "map": "https://cdn.recreation.gov/public/2020/04/15/16/29/233198_16cc72ed-a6de-4d8c-b699-76c845aa6950.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "232037": {
+   "name": "DOGWOOD",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map runs the lane from 70 south between 71, 72, 75 (west) and 73, 74, 76 (east); the drawn lane passes east of all six, so 073, 074 and 076 are on the wrong side and 071 and 072 sit 57 to 59 m off it. 064 sits 120 m south of the 63 to 66 loop the map puts it on, and 001, 030 and 053 have no point.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/70258_DOGW.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "232193": {
+   "name": "CANYON POINT",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map draws each arm as paired lanes (a web of one-ways with sites between them) and a small inner loop by 46 to 50; the drawn map has one lane per arm, so 89 of 102 sites are 16 to 73 m off it (007, 047, 051, 075, 085 and the small group site over 40 m).",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/70467_CANY.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "233581": {
+   "name": "PETTIT BAY",
+   "call": "hold",
+   "action": "over the photo, nothing changed",
+   "reason": "Held on the photo before the agency map was needed: paved lanes show plainly in the open but aren't drawn (the lane past A01 to A04, the lanes by 13 to 20 and 35 to 46 in the south loop), so A02 to A04, 02, 17, 18 and 42 sit 41 to 66 m from any drawn lane. A good trace candidate (open lawn, crisp pavement).",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73337_PETT.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "232663": {
+   "name": "OUTLET AREA",
+   "call": "hold",
+   "action": "over the photo, nothing changed",
+   "reason": "The drawn south lane stops by 07, but 33 to 38 run on east along the river 36 to 89 m beyond its end, and 13 to 17 lie 34 to 59 m south-west of the drawn road by the dam; lanes to both groups aren't drawn (under canopy: the east one shows only in gaps).",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/71330_OUTL.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "232271": {
+   "name": "SHERWIN CREEK",
+   "call": "hold",
+   "action": "over the photo, nothing changed",
+   "reason": "008 to 013 sit 70 to 121 m out in the sagebrush west of any drawn lane and 001 to 007 30 to 57 m from it; their lanes (dirt tracks that show faintly on the photo) aren't drawn, so agreement can't make it usable.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/70567_SHEC.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234554": {
+   "name": "COULTER GROUP CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map (Chilao, Coulter Group Camp) puts the group camp on a short spur off the road midway between Manzanita Loop and Little Pines Loop, by a parking area, which fits the pin beside the paved patch 30 m east of the drawn road; but the photo also shows a loop 140 m south with a shelter and a round paved area that the schematic doesn't rule out, and the spur isn't drawn. Can't settle it to the bar.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75444_CLTR.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234216": {
+   "name": "HARD ROCK CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map shows the whole group site as a big closed loop north of a hooked entrance lane off Forest Road 19; the drawn lane is only the hook (open at its north-west end under canopy), so the loop the map shows isn't drawn.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75064_HROC.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "233933": {
+   "name": "QUAKING ASPEN CABIN",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's sketch labels the guard station cabin by the group camp area at the campground entrance off the highway, but among the old camp's scattered buildings by the pin it can't say which one is the cabin; position unconfirmed.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/73867_QUAC.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234466": {
+   "name": "TIMBERLANE CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The only map linked is a forest overview (land ownership and roads), with no campground plan: it can't place the group site.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75344_TICA.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234632": {
+   "name": "SWAN LAKE KITCHEN",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's hand-drawn Swan Lake recreation-area map labels the kitchen among the lakeshore features, but at that scale it can't place it against the drawn road; the pin sits in unbroken forest with no shelter on the photo.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75544_SWLK.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "251615": {
+   "name": "BRIDAL VEIL GROUP AREA AND PICNIC GROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map puts the group site inside the park road's loop east of the day-use area; the pin is 25 m east of the drawn hairpin on forest floor with no pad or shelter on the photo or lidar, so it can't be confirmed on the map's spot.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/130240_K240.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234732": {
+   "name": "LIMBERLOST CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map shows Limberlost's family loop (a big loop with a smaller one on its west side, sites 1 to 12) between Lost Creek and the highway, roughly the drawn pair of loops, but marks no group site, so it can't place the one unit.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/108986_B985.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234760": {
+   "name": "JIM CREEK GROUP CAMPGROUND",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map shows the group camp as a loop round an open camp area with its parking, past the toilet and day use from the gate; the drawn spur ends east of the pin with no loop, so the map's lane isn't drawn.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/110537_B537.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234780": {
+   "name": "LOST PRAIRIE GROUP SITE",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map shows Lost Prairie's family sites 1 to 10 on the loop off FSR 2000066 but marks no group site, so it can't place the one unit at the end of the drawn spur.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/112389_V389.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234781": {
+   "name": "FERNVIEW GROUP SITE",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's map shows Fernview's family sites 1 to 11 along FSR 2000223 but marks no group site, so it can't place the one unit.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/112390_C390.pdf",
+   "mapRead": "2026-12-09"
+  },
+  "234224": {
+   "name": "POSO GUARD STATION CABIN",
+   "call": "hold",
+   "action": "side by side, nothing changed",
+   "reason": "The Forest Service's sketch shows the cabin by Old Stage Road near the guard station, which fits the pin (a roof on a levelled pad, 34 m from the road), but the listing's own point is 490 m north-east and the sketch is too rough to rule that spot out.",
+   "map": "http://cdn.recreation.gov/webphotos/facilitymaps/75073_POSO.pdf",
+   "mapRead": "2026-12-09"
+  }
+ },
+ "skipped": {
+  "232606": {
+   "name": "Holiday (Georgia)",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 51 of 130 sites sit 41 to 102 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "233464": {
+   "name": "COOKSON BEND",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 29 of 129 sites sit 41 to 79 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "233467": {
+   "name": "COTTONWOOD (NE)",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 15 of 76 sites sit 47 to 84 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232513": {
+   "name": "AMITY",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 12 of 75 sites sit 42 to 114 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232781": {
+   "name": "HUME LAKE",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 14 of 68 sites sit 41 to 83 m from any drawn lane and 5 have no point, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232295": {
+   "name": "HEART BAR CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 17 of 66 sites sit 41 to 74 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "251580": {
+   "name": "CULTUS LAKE CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 13 of 53 sites sit 42 to 81 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232735": {
+   "name": "WATSADLER",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 25 of 49 sites sit 42 to 122 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "233830": {
+   "name": "OLD SHADY REST CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 38 of 45 sites sit 43 to 293 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232366": {
+   "name": "WOLF CREEK CALIFORNIA",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 18 of 44 sites sit 42 to 189 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "234590": {
+   "name": "MORGANTON POINT",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 14 of 41 sites sit 42 to 396 m from any drawn lane and 1 have no point, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232803": {
+   "name": "JACKASS MEADOW",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 19 of 35 sites sit 94 to 222 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "233342": {
+   "name": "PETERSON BRIDGE",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 9 of 31 sites sit 47 to 71 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "234794": {
+   "name": "GORE CREEK CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 9 of 25 sites sit 43 to 83 m from any drawn lane and 1 have no point, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232864": {
+   "name": "Beaver Campground",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 12 of 24 sites sit 43 to 97 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "10110742": {
+   "name": "Sundew Campground (CA)",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 5 of 21 sites sit 47 to 71 m from any drawn lane and 1 have no point, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "10008944": {
+   "name": "Greenville Campground",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 15 of 19 sites sit 44 to 126 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "267553": {
+   "name": "COW MEADOW CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 14 of 18 sites sit 50 to 124 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "234116": {
+   "name": "BOCA SPRING",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 6 of 17 sites sit 42 to 55 m from any drawn lane and 1 have no point, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "233850": {
+   "name": "WILLIAMS NARROWS",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 7 of 16 sites sit 43 to 73 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "233949": {
+   "name": "PANHANDLE",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 8 of 12 sites sit 54 to 97 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "234167": {
+   "name": "LOST LAKE CABINS",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 7 of 11 sites sit 46 to 119 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "234208": {
+   "name": "TIMBER CREEK CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 6 of 8 sites sit 44 to 104 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232823": {
+   "name": "HOLEY MEADOW",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 4 of 9 sites sit 218 to 435 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "10040012": {
+   "name": "Hornswoggle Group Campground",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 4 of 6 sites sit 50 to 90 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "274471": {
+   "name": "Valley View Group Campground",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 4 of 5 sites sit 43 to 84 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232879": {
+   "name": "TEXAS FLATS",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 3 of 4 sites sit 68 to 160 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232053": {
+   "name": "GREEN CREEK GROUP",
+   "why": "distance check only (map not opened)",
+   "reason": "No road is drawn at all (the map has two group sites and no lanes), so there is nothing for an agency map to agree with; it needs its access road traced first."
+  },
+  "233176": {
+   "name": "ELIZABETH FURNACE GROUP CAMP",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 1 of 2 sites sit 59 to 59 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "233916": {
+   "name": "CANAL CREEK",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 1 of 2 sites sit 58 to 58 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "234524": {
+   "name": "JUNIPER LAKE GROUP",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 1 of 2 sites sit 53 to 53 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "231905": {
+   "name": "ARCH DAM CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 1 of 3 sites sit 57 to 57 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "233775": {
+   "name": "PINES GROUP STANISLAUS",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 146 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "233804": {
+   "name": "PONDEROSA GROUP - LAKE ISABEL",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 116 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "233805": {
+   "name": "SPRUCE GROUP - LAKE ISABEL",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 154 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "233820": {
+   "name": "CLARK CREEK ORGANIZATION CAMP",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 225 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "233990": {
+   "name": "GATEWOOD GROUP",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 203 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "234133": {
+   "name": "SILVER CREEK GROUP CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 414 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "234218": {
+   "name": "RED DIAMOND CAMPGROUND",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 46 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "234235": {
+   "name": "MCKEEVER CABIN",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 155 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "234383": {
+   "name": "MCGUIRE MTN. LOOKOUT RENTAL",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 501 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "234519": {
+   "name": "COTTONWOOD GROUP CAMPSITE",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 41 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "234743": {
+   "name": "WASH CREEK HORSE CAMP",
+   "why": "distance check only (map not opened)",
+   "reason": "The one unit sits 43 m from the nearest drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; it needs its lane traced or the unit placed, not a side-by-side."
+  },
+  "266137": {
+   "name": "WYETH CAMPGROUND - DESCHUTES",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 2 of 5 sites sit 45 to 49 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "232048": {
+   "name": "GATES GROUP",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 1 of 3 sites sit 47 to 47 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  },
+  "234289": {
+   "name": "CONTORTA POINT GROUP CAMP",
+   "why": "distance check only (map not opened)",
+   "reason": "Measured from the map file: 1 of 2 sites sit 42 to 42 m from any drawn lane, beyond the 20 to 32 m spur offset accepted on agreement; their lanes need tracing (or the sites placing) before a side-by-side can make it usable."
+  }
+ },
+ "notReached": [],
+ "rebuilt": [],
+ "heldReasons": {
+  "lanes on the agency map not drawn (sites on them)": [
+   "232009",
+   "233596",
+   "232892",
+   "251365",
+   "234756",
+   "234114",
+   "250031",
+   "232891",
+   "233198",
+   "234216",
+   "234760"
+  ],
+  "drawn lanes or sites contradict the agency map": [
+   "234039",
+   "232037",
+   "232193"
+  ],
+  "walk-in sites whose footpaths aren't drawn": [
+   "233102"
+  ],
+  "lanes the photo shows aren't drawn (held before the agency map was needed)": [
+   "233581",
+   "232663",
+   "232271"
+  ],
+  "agency map can't settle it (overview only, no group site marked, or too rough to place one unit)": [
+   "233489",
+   "234554",
+   "233933",
+   "234466",
+   "234632",
+   "251615",
+   "234732",
+   "234780",
+   "234781",
+   "234224"
+  ]
+ },
+ "skippedNote": "46 ids were skipped quickly on a distance check from the map file (map not opened): each has sites beyond 40 m from any drawn lane (for multi-site maps, from 1 to 51 sites each), or no road drawn, past the 20 to 32 m spur offset the owner accepted on agreement (2026-12-09). Agreement alone can't make them usable; they need lanes traced or units placed first.",
+ "notReachedNote": "Pool finished: every one of r50-pic's 74 not-reached ids was looked at (28) or skipped quickly on distance (46). None proposed usable: the picture-only park-map pool is exhausted for agreement alone.",
+ "traceCandidates": {
+  "232891": "Goldledge: the big west loop (5 to 21) shows as dirt on open ground; trace it and the map agrees.",
+  "233581": "Pettit Bay: crisp pavement on open lawn (the lane past A01 to A04, the south loop's inner lanes by 13 to 20 and 35 to 46).",
+  "234114": "Boca: the lane on past 023 to 17, 18, 20 to 22 at the north tip shows as a dirt track on the photo.",
+  "232271": "Sherwin Creek: dirt tracks to 001 to 013 west of the drawn lanes show faintly in the sagebrush.",
+  "233596": "Priest River: the outer loop's north and west sides (by 004 to 014), under pines; try lidar intensity."
+ }
+}
