@@ -1,9 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { mkdtempSync, writeFileSync } from "node:fs";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { POINT_TYPES, TRACE_VERSION, applySiteMoves, creditWith, readTrace, traceProblems } from "../studio/campground-maps/trace.mjs";
+import { FRAME_GROW_MAX_M, GROW_SIDES, POINT_TYPES, TRACES, TRACE_VERSION, applySiteMoves, creditWith, readTrace, traceProblems } from "../studio/campground-maps/trace.mjs";
+import { makeGeo } from "../studio/campground-maps/geo.mjs";
 
 const bbox: [number, number, number, number] = [-122.39, 44.58, -122.37, 44.59];
 const ok = () => ({
@@ -131,6 +132,48 @@ test("a trace file is read before the map is framed too (no bbox), and checked f
   writeFileSync(join(dir, "ridb-274721.json"), JSON.stringify({ ...ok(), sites: [{ name: "A09", at: [-120, 44.585] }] }));
   assert.equal(readTrace("ridb-274721", null, dir).sites[0].name, "A09");
   assert.throws(() => readTrace("ridb-274721", bbox, dir), /far outside the map/);
+});
+
+test("frameGrow: only named sides, metres above 0 and at most FRAME_GROW_MAX_M", () => {
+  assert.deepEqual(traceProblems({ ...ok(), frameGrow: { east: 200 } }, "ridb-274721", bbox), []);
+  assert.deepEqual(traceProblems({ ...ok(), frameGrow: { north: 50, south: 1, west: FRAME_GROW_MAX_M } }, "ridb-274721", bbox), []);
+  assert.deepEqual(GROW_SIDES, ["north", "south", "east", "west"]);
+  for (const bad of [{}, [], 200, null, { up: 10 }, { east: 0 }, { east: -5 }, { east: "200" }, { east: FRAME_GROW_MAX_M + 1 }, { east: Number.NaN }])
+    assert.match(traceProblems({ ...ok(), frameGrow: bad }, "ridb-274721", bbox).join("; "), /frameGrow/, JSON.stringify(bad));
+});
+
+test("makeGeo's grow widens the frame on the named sides only, in metres", () => {
+  const pts: [number, number][] = [[-122.385, 44.585], [-122.38, 44.587]];
+  const base = makeGeo(pts), wide = makeGeo(pts, undefined, { east: 200, north: 30 });
+  assert.equal(wide.frame.x, base.frame.x, "west edge unchanged");
+  assert.equal(wide.frame.w, Math.round((base.frame.w + 200) * 10) / 10);
+  assert.equal(wide.frame.y, Math.round((base.frame.y - 30) * 10) / 10, "north is the top edge (smallest y)");
+  assert.equal(wide.frame.h, Math.round((base.frame.h + 30) * 10) / 10);
+  // In degrees: east moves out by about 200 m, south and west stay put.
+  const mLon = 111412.84 * Math.cos((44.586 * Math.PI) / 180);
+  assert.ok(Math.abs((wide.bboxArr[2] - base.bboxArr[2]) * mLon - 200) < 1);
+  assert.ok(Math.abs(wide.bboxArr[0] - base.bboxArr[0]) < 1e-7 && Math.abs(wide.bboxArr[1] - base.bboxArr[1]) < 1e-7);
+  assert.ok(wide.bboxArr[3] > base.bboxArr[3]);
+  assert.deepEqual(makeGeo(pts, undefined, undefined).frame, base.frame);
+});
+
+test("the RIDB builder frames a map with its trace's frameGrow (frameBoxOf, as buildRidbMap)", async () => {
+  const { frameBoxOf } = await import("../studio/campground-maps/build.mjs");
+  // A facility id no real map has, its trace written to the real traces folder for the call only.
+  const id = `zz-test-frame-grow-${process.pid}`;
+  const row = (name: string, lon: number, lat: number) => ({ CampsiteName: name, CampsiteType: "STANDARD NONELECTRIC", TypeOfUse: "Overnight", CampsiteLatitude: String(lat), CampsiteLongitude: String(lon) });
+  const ridb = { sites: new Map([[id, [row("1", -122.385, 44.585), row("2", -122.38, 44.587)]]]), facilities: new Map() };
+  const before = frameBoxOf(ridb, id)!.bboxArr;
+  const file = join(TRACES, `ridb-${id}.json`);
+  writeFileSync(file, JSON.stringify({ ...ok(), map: `ridb-${id}`, frameGrow: { east: 200 } }));
+  try {
+    const after = frameBoxOf(ridb, id)!.bboxArr;
+    const mLon = 111412.84 * Math.cos((44.586 * Math.PI) / 180);
+    assert.ok(Math.abs((after[2] - before[2]) * mLon - 200) < 1, `east moved ${(after[2] - before[2]) * mLon} m`);
+    assert.equal(after[0], before[0]);
+  } finally {
+    rmSync(file);
+  }
 });
 
 test("a trace rewritten by another tracer, or again by the same one, keeps every earlier credit", () => {

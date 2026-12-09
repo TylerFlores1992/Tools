@@ -123,6 +123,9 @@ The whole procedure (when to trace, when to replace, naming, checking over the p
   parts: `python3 -I studio/campground-maps/test_parkmap_fit.py`. Results: `specs/pm-ridb.json`.
 - **`agreesWith`** in a trace names the agency's campground map a map's roads and sites agree with
   (owner, 2026-12-08); the credits then add "Lanes and site order checked against … (approximate)".
+- **`frameGrow`** in a trace (`{ "east": 200 }`, metres, sides north/south/east/west, each up to
+  1,000) widens the map's frame past its sites, for a lane the photo shows beyond the outermost
+  site; both builders honour it (round 51c). Rebuild the map after adding it.
 - **`rebuild-aside.mjs <ridb-dir> <copy-dir> <id…>`** rebuilds maps after a trace without touching the
   committed `waves/wave-NN.json` manifests (it writes their refreshed copies to `<copy-dir>`).
 - **The build stops on a bad file** (another map's, a road far outside the frame, an unknown point

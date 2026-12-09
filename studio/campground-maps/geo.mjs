@@ -12,8 +12,10 @@ export const rings = (g) => g.type === "Polygon" ? g.coordinates : g.type === "M
 /**
  * A projection and frame fitted to a campground's site points ([lon, lat] pairs), with `pad`
  * metres of context around the outermost sites, plus every helper that depends on the frame.
+ * `grow` ({ north?, south?, east?, west? } metres, a trace's `frameGrow`) widens the frame on those
+ * sides only, for a lane or loop the sites alone leave outside it (Santiam Flats, round 51c).
  */
-export function makeGeo(points, pad = 55) {
+export function makeGeo(points, pad = 55, grow = {}) {
   const lats = points.map((p) => p[1]), lons = points.map((p) => p[0]);
   const lat0 = (Math.min(...lats) + Math.max(...lats)) / 2;
   const lon0 = (Math.min(...lons) + Math.max(...lons)) / 2;
@@ -24,7 +26,9 @@ export function makeGeo(points, pad = 55) {
   const xy = ([lon, lat]) => [r1((lon - lon0) * mLon), r1(-(lat - lat0) * mLat)];
 
   const xs = points.map((p) => xy(p)[0]), ys = points.map((p) => xy(p)[1]);
-  const frame = { x: r1(Math.min(...xs) - pad), y: r1(Math.min(...ys) - pad), w: r1(Math.max(...xs) - Math.min(...xs) + 2 * pad), h: r1(Math.max(...ys) - Math.min(...ys) + 2 * pad) };
+  // y grows southward (north is up), so north widens the top edge, the frame's smallest y.
+  const { north = 0, south = 0, east = 0, west = 0 } = grow ?? {};
+  const frame = { x: r1(Math.min(...xs) - pad - west), y: r1(Math.min(...ys) - pad - north), w: r1(Math.max(...xs) - Math.min(...xs) + 2 * pad + west + east), h: r1(Math.max(...ys) - Math.min(...ys) + 2 * pad + north + south) };
   // The frame back in degrees, to ask map services for what's inside it.
   const deg = (x, y) => [lon0 + x / mLon, lat0 - y / mLat];
   const [w, s] = deg(frame.x, frame.y + frame.h), [e, n] = deg(frame.x + frame.w, frame.y);

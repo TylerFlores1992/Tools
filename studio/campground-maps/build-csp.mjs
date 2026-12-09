@@ -68,8 +68,9 @@ export async function cspSites(spec) {
     const ft = (v) => (Number(v) > 0 ? Number(v) : undefined);
     return { name: u.code, loop: u.loop, type: f ? typeOf(p.SITE_TYPE) : typeOf(u.name.split("#")[0].replace(/\(.*?\)/g, "")), lon: f ? f.geometry.coordinates[0] : 0, lat: f ? f.geometry.coordinates[1] : 0, spurFt: ft(p.PARKING_LENGTH_FT), spurWidthFt: ft(p.PARKING_WIDTH_FT), edited: p.last_edited_date ?? null };
   });
-  const sites = applySiteMoves(listed, readTrace(`csp-${spec.key}`, null)?.sites);
-  return { units, points, match: m, sites };
+  const early = readTrace(`csp-${spec.key}`, null);
+  const sites = applySiteMoves(listed, early?.sites);
+  return { units, points, match: m, sites, frameGrow: early?.frameGrow };
 }
 
 /** The share of RC's drawable units matched to a State Parks point, with its 95% interval. */
@@ -103,18 +104,19 @@ const segmentsOf = (features, xy) => features.flatMap((f) => lines(f.geometry).f
 
 /** The frame's box in degrees, for cutting the OpenStreetMap extract first. */
 export async function cspBox(spec) {
-  const { sites } = await cspSites(spec);
+  const { sites, frameGrow } = await cspSites(spec);
   const placed = sites.filter((s) => s.lat && s.lon);
-  return placed.length ? makeGeo(placed.map((s) => [s.lon, s.lat])).bboxArr : null;
+  return placed.length ? makeGeo(placed.map((s) => [s.lon, s.lat]), undefined, frameGrow).bboxArr : null;
 }
 
 /** Build one map. Returns { map, qa }; throws if a source fails (never a silent gap). */
 export async function buildCspMap(spec, meta = {}) {
-  const { match, sites } = await cspSites(spec);
+  const { match, sites, frameGrow } = await cspSites(spec);
   const placed = sites.filter((s) => s.lat && s.lon);
   if (!placed.length) throw new Error("no RC unit matched a State Parks point");
   const moved = sites.filter((s) => s.movedFrom !== undefined).length;
-  const geo = makeGeo(placed.map((s) => [s.lon, s.lat]));
+  // A trace may widen the frame past the sites (trace.mjs frameGrow), as in cspBox.
+  const geo = makeGeo(placed.map((s) => [s.lon, s.lat]), undefined, frameGrow);
   const { xy, frame, bbox, bboxArr, inFrame, pathOf, labelFor, spaced } = geo;
 
   const [npsRoads, npsPois, npsBuildings, npsLots, npsTrails, cspRoads, usfsRoads, tigerRoads] = await Promise.all([

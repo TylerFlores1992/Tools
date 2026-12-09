@@ -34,6 +34,11 @@
 // the map's roads and sites were compared with and agree with: same lanes and loops, every site on
 // the lane the agency map puts it on, in the same order (owner, 2026-12-08: under canopy that may
 // make a map usable, labelled approximate and credited). The credits then name that map.
+//
+// `frameGrow` ({ "north"?, "south"?, "east"?, "west"? }, metres, each up to FRAME_GROW_MAX_M) widens
+// the map's frame on those sides past what its sites give it, for a lane or loop the photo shows
+// beyond the outermost site (Santiam Flats needs ~200 m east; round 51c). Both builders honour it
+// (geo.mjs makeGeo's `grow`); the traced roads are then checked against the widened frame.
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -42,6 +47,9 @@ export const POINT_TYPES = ["Restroom", "Water"];
 /** The road sources a replace trace may keep a line from as drawn (`kept` on a road; build.mjs SRC keys). */
 export const KEPT_SOURCES = ["osm", "nps", "usfs", "tiger"];
 export const TRACES = join(import.meta.dirname, "traces");
+/** The sides `frameGrow` may widen, and the most it may add to one (a lane, not another campground). */
+export const GROW_SIDES = ["north", "south", "east", "west"];
+export const FRAME_GROW_MAX_M = 1000;
 
 /** How far past the map's frame a traced point may sit, as a share of the frame's size: a lane
     may run a little off the edge to meet the road it joins, but not to another campground. */
@@ -96,6 +104,14 @@ export function traceProblems(trace, mapKey, bbox) {
   if (trace.agreesWith !== undefined && (typeof trace.agreesWith !== "string" || !trace.agreesWith.trim() || trace.agreesWith.length > 300))
     out.push("agreesWith must name the agency map the roads and sites were checked against, in up to 300 characters");
   if (trace.replace === true && !trace.roads.length) out.push("a trace that replaces the roads needs at least one road");
+  if (trace.frameGrow !== undefined) {
+    const g = trace.frameGrow;
+    if (!g || typeof g !== "object" || Array.isArray(g) || !Object.keys(g).length) out.push(`frameGrow must be { ${GROW_SIDES.join("?, ")}? } in metres`);
+    else for (const [k, v] of Object.entries(g)) {
+      if (!GROW_SIDES.includes(k)) out.push(`frameGrow: ${JSON.stringify(k)} isn't a side (${GROW_SIDES.join(", ")})`);
+      else if (typeof v !== "number" || !Number.isFinite(v) || v <= 0 || v > FRAME_GROW_MAX_M) out.push(`frameGrow.${k} must be metres, more than 0 and at most ${FRAME_GROW_MAX_M}`);
+    }
+  }
   return out;
 }
 
