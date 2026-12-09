@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "wave": "r51-trace",
+ "by": "Claude (r51-trace)",
+ "on": "2026-12-09",
+ "looks": {
+  "232735": {
+   "call": "hold",
+   "note": "Improved: every lane retraced from the 2019-20 lidar intensity (within about 2 m), OpenStreetMap's loop round 36-37 removed (the lidar shows one lane). Still held: sites sit 20-55 m off the lanes on spurs that don't show plainly (9-17, 26-35, 01-07)."
+  }
+ }
+}

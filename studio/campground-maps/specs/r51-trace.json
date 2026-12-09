@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "by": "Claude (r51-trace)",
+ "on": "2026-12-09",
+ "ridbExport": "2026-12-07",
+ "about": "Round 51b: the remaining tracing candidates (owner approved \"keep going\", 2026-12-09; branch maps/r51-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r51-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r51-trace.json (not wired into first-look/index.ts).",
+ "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them. Rough centrelines read off 10 m grids were snapped every 3 m by a scratch helper to the centre of the lane's band on the intensity (a dark band lighter on both sides, not just the darkest strip, so tree shadows aren't taken for lanes), thinned to a point every 6 m, checked over the layer and numerically across the band (1 m profiles), and drawn by hand off the relief where the intensity is broken. Every trace was rebuilt (rebuild-aside.mjs) and checked again with aerial-grid.mjs.",
+ "counts": {
+  "looked": 1,
+  "usable": 0,
+  "hold": 1,
+  "notReached": 10
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program lidar point cloud, GA_Central_1_2019 (LAZ tiles from rockyweb.usgs.gov)",
+   "url": "https://rockyweb.usgs.gov/",
+   "read": "2026-12-08",
+   "use": "ground intensity and relief for Watsadler's lanes (public domain)"
+  }
+ ],
+ "results": {
+  "232735": {
+   "name": "WATSADLER",
+   "was": "hold",
+   "call": "hold",
+   "rebuilt": true,
+   "traced": "Replace trace, 13 roads over the 2019-20 lidar ground (intensity; relief for the south-west lane): the park road north of y 118 m, the entrance strip by 24, the long lane north-east from the loop's head to the boat-ramp lot, the lane north past 47 to the teardrop round 48-51 (west side and top; its return isn't plain, left open), the lane past 45-46 round to the lot, the lane south-east and east below 39-41, the lane down to the big loop, the big loop (past 18-23, the south side above 9-17, the west side), and the lane from the loop's south-west corner down past 08 toward 05. Kept as OpenStreetMap draws them: the park road south-west of y 118 m, the service road north-west, the boat-ramp lot drive.",
+   "check": "Rebuilt and overlaid on the intensity; 1 m profiles across the snapped lanes put them within about 1-2 m of the band's centre. The kept park road south of y 118 m is within about 10 m (the intensity is broken under trees there: not improved).",
+   "reason": "Improved, still held: the lanes now follow the lidar, and OpenStreetMap's rectangle round 36-37 (no such loop on the lidar) and its lines 6-15 m off are gone, but the sites sit on spurs and pads 20-55 m off the lanes (distance to roads median 30 m, 9 in 10 within 55 m): 9-17 south of the loop, 26-35 south of the east lane, 01-07 on the south-west peninsula. The spurs show only as short broken strips; nothing placed or traced there. No agency map read.",
+   "look": "Improved: every lane retraced from the 2019-20 lidar intensity (within about 2 m), OpenStreetMap's loop round 36-37 removed (the lidar shows one lane). Still held: sites sit 20-55 m off the lanes on spurs that don't show plainly (9-17, 26-35, 01-07).",
+   "farFromRoads": {
+    "medianM": 30.4,
+    "p90M": 54.6
+   }
+  }
+ },
+ "notReached": {
+  "232606": "Holiday (GA): not reached.",
+  "249982": "Buckeye Flat: not reached.",
+  "251438": "Parksville Lake: not reached.",
+  "232849": "Clear Lake (OR): not reached.",
+  "231864": "Big Creek Lakes: not reached.",
+  "267076": "Monty: not reached.",
+  "119240": "Doe Point: not reached.",
+  "232088": "Red Bridge: not reached.",
+  "232749": "Winfield: not reached.",
+  "231907": "Lucerne: not reached."
+ },
+ "oddities": []
+}
