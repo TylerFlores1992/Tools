@@ -12,7 +12,7 @@ export async function lidarPng(bbox, mPerPx = 0.6) {
     let dem = null;
     for (let i = 0; i < 4 && !dem; i++) {
       const res = await fetch(lidarUrl(bbox, size, src), { signal: AbortSignal.timeout(90000) }).catch(() => null);
-      if (res?.ok) dem = decodeBip(await res.arrayBuffer(), size.width, size.height);
+      if (res?.ok) dem = decodeBip(await res.arrayBuffer(), size.width, size.height, src);
     }
     if (!dem || mostlyMissing(dem)) continue;
     const grey = lidarRelief(dem, size.width, size.height, metresPerPx(bbox, size));
