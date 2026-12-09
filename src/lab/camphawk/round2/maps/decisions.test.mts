@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { DECISION_FILES, RECORDED, decisionProblems, decisionsFileFor, suggestedDecision, type DecisionFile } from "./decisions.ts";
+import { CATCH_UP, DECISION_FILES, RECORDED, decisionProblems, decisionsFileFor, suggestedDecision, type DecisionFile } from "./decisions.ts";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { SAMPLE } from "./sample.ts";
@@ -39,7 +39,27 @@ test("a delegated decision in the owner's waves only approves a map that was rea
 });
 
 test("every recorded decision is for a map in its wave and is well formed", () => {
-  for (const f of DECISION_FILES) assert.deepEqual(decisionProblems(f, idsOf(f.wave)), [], `wave ${f.wave}`);
+  for (const f of DECISION_FILES) {
+    const ids = CATCH_UP[f.wave] ? new Set(CATCH_UP[f.wave].flatMap((w) => [...idsOf(w)])) : idsOf(f.wave);
+    assert.deepEqual(decisionProblems(f, ids), [], `wave ${f.wave}`);
+  }
+});
+
+test("wave 40 (owner, in chat, 2026-12-07) approves exactly the wave 1-2 maps that were ready, looked good or usable, and had no other decision", () => {
+  const w40 = ofWave(40);
+  const elsewhere = new Set(DECISION_FILES.filter((f) => f.wave !== 40).flatMap((f) => f.decisions.map((d) => d.id)));
+  const expected = ([[1, first01], [2, first02]] as const).flatMap(([wave, first]) => {
+    const looks = first.looks as Record<string, { call: string }>;
+    return manifest(wave).filter((e) => e.verdict === "ready" && ["good", "usable"].includes(looks[e.id]?.call) && !elsewhere.has(e.id)).map((e) => e.id);
+  });
+  assert.equal(expected.length, 74);
+  assert.deepEqual(w40.map((d) => d.id).sort(), expected.sort());
+  for (const d of w40) {
+    assert.equal(d.decision, "approved", d.id);
+    assert.match(d.by, /^Owner \(in chat, 2026-12-07\)$/, d.id);
+  }
+  // Silver Lake, Convict Lake, Twin Lakes, Oh Ridge, Lake Mary, New Shady Rest: the Inyo maps that went missing.
+  for (const id of ["234330", "234311", "234329", "232269", "233404", "233860"]) assert.ok(w40.some((d) => d.id === id), id);
 });
 
 test("wave 0 decides every held sample map and nothing else (owner, 2026-10-08)", () => {

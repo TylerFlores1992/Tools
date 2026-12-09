@@ -1,0 +1,525 @@
+{
+ "version": 1,
+ "wave": 40,
+ "source": "The owner, in chat, 2026-12-07: re-approved the 74 wave 1-2 maps that were ready with a good or usable first look but never written down (first approved in chat 2026-10-13; that file was never committed). Same 74 as the live export 20261013T220839Z.",
+ "decisions": [
+  {
+   "id": "10086109",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "251351",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "10220612",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "10305353",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "10305438",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "10305470",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "231854",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "231860",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "231868",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "231880",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "231978",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "231993",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "231995",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232017",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232173",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232254",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232269",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232279",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233116",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233235",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233860",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233965",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234180",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234290",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234311",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234329",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234330",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234762",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "256933",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232433",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232449",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232450",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232459",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232461",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232508",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "272300",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232545",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232608",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232683",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232741",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233098",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233683",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 1: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234076",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "10286344",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "231861",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232013",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232069",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232073",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232077",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232095",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232168",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232190",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232230",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232249",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232259",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232278",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232282",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232286",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232300",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232387",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232395",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232396",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232785",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232866",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232867",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233384",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233404",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look usable, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233957",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "232473",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234015",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "234685",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "272245",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233642",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  },
+  {
+   "id": "233688",
+   "decision": "approved",
+   "by": "Owner (in chat, 2026-12-07)",
+   "on": "2026-12-07",
+   "note": "Wave 2: check ready, first look good, never written down. Owner approved in chat 2026-10-13 and re-approved 2026-12-07."
+  }
+ ]
+}

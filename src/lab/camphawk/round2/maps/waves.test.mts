@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { LATEST_WAVE, LOOK_LEVEL, SAMPLE_WAVE, WAVES, needsDecision, splitEntries, waveLabel, waveOf } from "./waves.ts";
 import { LOOK_FILES } from "./first-look/index.ts";
-import { DECISION_FILES, decisionProblems } from "./decisions.ts";
+import { CATCH_UP, DECISION_FILES, decisionProblems } from "./decisions.ts";
 import { CSP_BASE, CSP_LOOK_FILES, CSP_WAVES, isCspWave, mapPath } from "./csp.ts";
 
 const PUBLIC = join(import.meta.dirname, "../../../../../public/private/camphawk/maps");
@@ -52,8 +52,11 @@ test("every first-look file is for a built wave, its maps, with a known call and
   assert.equal(new Set(LOOK_FILES.map((f) => f.wave)).size, LOOK_FILES.length);
 });
 
-test("every decisions file decides only maps of its own wave", () => {
-  for (const f of DECISION_FILES) assert.deepEqual(decisionProblems(f, manifestIds(f.wave)), [], `wave ${f.wave}`);
+test("every decisions file decides only maps of its own wave (a catch-up file: of the waves it names)", () => {
+  for (const f of DECISION_FILES) {
+    const ids = CATCH_UP[f.wave] ? new Set(CATCH_UP[f.wave].flatMap((w) => [...manifestIds(w)])) : manifestIds(f.wave);
+    assert.deepEqual(decisionProblems(f, ids), [], `wave ${f.wave}`);
+  }
 });
 
 test("a map needs a decision when the check held it, or the first look held it or couldn't tell", () => {

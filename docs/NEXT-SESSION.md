@@ -57,6 +57,22 @@
   Goldledge 232891 (r51-trace). Tracing left: Holiday, Buckeye Flat, Parksville, Clear Lake, Monty, Doe Point, Red Bridge,
   Winfield, Lucerne, Sherwin Creek, Priest River, Santiam Flats (needs a south grow), Watsadler spurs, r51-pic `skipped`.
 
+## Campground maps: wave 40 recorded; next-wave plan waits on the owner (2026-12-07, #156)
+- **Wave 40 (#156):** the 74 wave 1-2 maps the owner approved on 10-13 (ready, good/usable first
+  look, never written down) are in `maps/decisions/wave-40.json`, re-approved in chat 12-07. The
+  recorded approvals plus these give exactly the 2,179 maps the live export `20261013T220839Z` ships.
+- **The maps pipeline is on `main`** (the live export was built from `ffcead0`, on main).
+  `wip/maps-trace-b` is 123 commits behind main and records ~630 fewer approvals: **never export
+  from it.** Its 6 tracing commits are unmerged and need their own look.
+- **Next wave (P4 item 22), counted against the RIDB export of 2026-12-07:** RIDB-mappable
+  federal campgrounds are all built but 9 (none in FL, AZ, IL, MO, NV, VA; 2 in WY). The 4
+  watched campgrounds with no map (Kelty Meadow, Smith Springs, Gull Lake 10039845, Willow
+  Creek Horse Camp) aren't in the population: their sites have no coordinates in RIDB. 1,001 maps are
+  hidden, 68 of them in the 7 auto-cart states. The auto-cart states are UseDirect state-park
+  portals: no maps, and their site data is the state's (like RC's), (since built: owner's verbal approval 12-08, section above).
+- **Sandbox network (12-07):** only `ridb.recreation.gov` answers; NAIP, Census, FS, NPS, OSM,
+  Geofabrik and Overpass are refused. Building any wave needs Network access back on Full.
+
 ## Money: pay stubs read reliably and tick the right work days (2026-11-17, #152, #153, #154)
 Three owner reports in one day, all on Income. Details in `docs/MONEY.md#income`.
 - **Uploads "didn't go through" (#152).** Three phone photos never reached the server: no rows, no
