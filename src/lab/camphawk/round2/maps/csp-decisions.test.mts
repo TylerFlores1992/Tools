@@ -115,3 +115,8 @@ test("round 49 (owner, in chat, 2026-12-08): 29 maps approved (agreement, pictur
   for (const id of ids) assert.deepEqual([RIDB_RECORDED[id]?.decision, RIDB_RECORDED[id]?.by, RIDB_RECORDED[id]?.on], ["approved", "Owner", "2026-12-08"], id);
   assert.equal(finalCalls(usdDecisions, usdDecisions02, usdDecisions03, usdDecisions04, usdDecisions05, usdDecisions06)["usd-il-giant-city"], "approved");
 });
+
+test("round 50 (owner, in chat, 2026-12-09): 12 picture-map agreements and Poole Knobs approved", () => {
+  const ids = "267073 233215 232386 233964 251008 233788 267077 232755 231998 234151 10165435 234751 232677".split(" ");
+  for (const id of ids) assert.deepEqual([RIDB_RECORDED[id]?.decision, RIDB_RECORDED[id]?.by, RIDB_RECORDED[id]?.on], ["approved", "Owner", "2026-12-09"], id);
+});
