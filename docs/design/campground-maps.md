@@ -1697,3 +1697,25 @@ the RIDB export (`cdn.recreation.gov`).
   cabins the map doesn't mark).
 - **What's left in the picture-map pool is tracing work**, not side-by-sides. Best trace candidates (in the spec): Goldledge, Pettit
   Bay, Boca, Sherwin Creek, Priest River.
+
+## Tracing candidates: round 51b (2026-12-09, branch `maps/r51-trace`, owner approved "keep going")
+
+Results: `studio/campground-maps/specs/r51-trace.json`; first looks `first-look/r51-trace.json`; refreshed manifest
+entries `specs/r51-trace-manifest-entries.json` (rebuild-aside). Proposed calls only; the owner decides.
+
+- **Looked 4: usable 2, hold 2.** Usable: Big Creek Lakes 231864 (023 and 029 placed by number off the shared point,
+  approximate; 051 kept, RIDB's point is 51's place on the map), Goldledge 232891 (west loop traced off the photo; agrees
+  with the Forest Service's sketch). Held, improved: Watsadler 232735 (replace trace, every lane off the 2019-20 lidar
+  intensity; sites still 20-55 m off on spurs that don't show), Santiam Flats 251616 (`frameGrow` east 200 m; the gravel
+  lane east along OR 22 to the frame's south edge, the 12-14 lane moved onto the gravel; it joins OR 22 off the frame).
+- **Method:** rough centrelines snapped every 3 m to the centre of the lane's band on the lidar intensity (a dark band
+  lighter on both sides, so tree shadows aren't taken), checked with 1 m profiles across it. Reading positions off a
+  rendered grid by eye was off by up to 10 px more than once; the profiles caught it.
+- **Not traced:** Pettit Bay (lanes under oak crowns; blurred 1.28 pts/m² lidar), Boca (north-tip tracks don't join the
+  drawn lane). Not reached (usage): Holiday, Buckeye Flat, Parksville, Clear Lake, Monty, Doe Point, Red Bridge, Winfield,
+  Lucerne, Sherwin Creek, Priest River, and the ~25 r50-pic maps with far sites.
+- **Sources (read 2026-12-08/09):** USGS 3DEP lidar GA_Central_1_2019 (rockyweb) and OR_WWildfires_1_A22 (EPT bucket,
+  refetched for the widened frame); Forest Service, Big Creek Lakes map,
+  https://cdn.recreation.gov/webphotos/facilitymaps/70040_BIGL.pdf; Linn County, Santiam Flats map,
+  https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf; NAIP via USGS.
+- **Oddity:** `trace-from-grid.mjs` drops a trace's `frameGrow` on a rewrite (added back by hand).

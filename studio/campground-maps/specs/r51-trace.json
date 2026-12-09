@@ -9,7 +9,7 @@
   "looked": 4,
   "usable": 2,
   "hold": 2,
-  "notReached": 9
+  "notReached": 13
  },
  "sources": [
   {
@@ -100,15 +100,23 @@
   }
  },
  "notReached": {
-  "232606": "Holiday (GA): not reached.",
-  "249982": "Buckeye Flat: not reached.",
-  "251438": "Parksville Lake: not reached.",
-  "232849": "Clear Lake (OR): not reached.",
-  "267076": "Monty: not reached.",
-  "119240": "Doe Point: not reached.",
-  "232088": "Red Bridge: not reached.",
-  "232749": "Winfield: not reached.",
-  "231907": "Lucerne: not reached."
+  "232606": "Holiday (GA): not reached (usage). Next: LIDAR=1 relief (the point cloud is 0.6 ground points per m2).",
+  "249982": "Buckeye Flat: not reached (usage).",
+  "251438": "Parksville Lake: not reached (usage).",
+  "232849": "Clear Lake (OR): not reached (usage). LIDAR=1 relief is fine in Oregon now (r51-fixes).",
+  "267076": "Monty: not reached (usage). Next: place sites and lanes from the Forest Service's to-scale map.",
+  "119240": "Doe Point: not reached (usage; no lidar fetched).",
+  "232088": "Red Bridge: not reached (usage; control points by hand).",
+  "232749": "Winfield: not reached (usage; lidar cached from r48).",
+  "231907": "Lucerne: not reached (usage; by hand, loop by loop).",
+  "233581": "Pettit Bay (r51-pic candidate): looked over the photo at 6.5-6.9 px per m and the cached lidar intensity (OK_3County_2017, 1.28 ground points per m2, blurred): the pavement in the open is mostly pads and spurs (14, 17, 18); the lanes by 13-20, 35-46 and past A01-A04 run under the oaks' crowns and don't show to 3 m on either layer. Not traced; next: a sharper photo year or a denser lidar survey.",
+  "234114": "Boca (r51-pic candidate): looked over the photo at 10 px per m. Short dirt tracks show at the north tip (a north-south track at about x 72 from y -188 to -165, a track east past just south of 021, a strip east of 022's trees), but none plainly joins the drawn lane's end by 023 (open trampled sand between); tracing them would leave tracks joined to nothing. Not traced.",
+  "232271": "Sherwin Creek (r51-pic candidate): not reached (usage).",
+  "233596": "Priest River (r51-pic candidate): not reached (usage)."
  },
- "oddities": []
+ "oddities": [
+  "trace-from-grid.mjs doesn't carry a trace's frameGrow: rewriting a trace (without APPEND) drops it, so it was added back to ridb-251616.json by hand after each rewrite. Worth passing through like sitesFrom.",
+  "Big Creek Lakes 024's RIDB point is 259 km from the rest (left off by the build); not fixable from the Forest Service's map without a pad to put it on."
+ ],
+ "notReachedNote": "Stopped for usage after Watsadler, Santiam Flats (added by the orchestrator), Big Creek Lakes and Goldledge, plus looks at Pettit Bay and Boca. The ~25 r50-pic maps with sites 40-400 m from any lane were not reached."
 }
