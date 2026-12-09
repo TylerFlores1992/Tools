@@ -51,6 +51,11 @@
   20-32 m off on agency-drawn spurs, a looser reading than r49's 15-20 m; r50-trace Poole Knobs 232677). Improved, held:
   Camp Sherman, Santiam Flats (frame can't widen: builder change), Cedron Creek. Bug: lidar.ts treats Oregon DOGAMI feet
   as metres (relief 3.3x too contrasty). Not reached: 74 picture maps (spec `notReachedNote`), 11 trace candidates.
+- Round 50 approved (13). Round 51 merged: CSP line back on 166 maps; "Positions are approximate" caveat on every lab map
+  (camphawk.app must add its own at export: camphawk-handoff.md); Oregon lidar feet fixed; trace `frameGrow`. Picture-map
+  checks are exhausted (r51-pic: 28 held, 46 need tracing first). **Waiting on the owner:** Big Creek Lakes 231864 and
+  Goldledge 232891 (r51-trace). Tracing left: Holiday, Buckeye Flat, Parksville, Clear Lake, Monty, Doe Point, Red Bridge,
+  Winfield, Lucerne, Sherwin Creek, Priest River, Santiam Flats (needs a south grow), Watsadler spurs, r51-pic `skipped`.
 
 ## Money: pay stubs read reliably and tick the right work days (2026-11-17, #152, #153, #154)
 Three owner reports in one day, all on Income. Details in `docs/MONEY.md#income`.

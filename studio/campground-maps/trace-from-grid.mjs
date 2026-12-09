@@ -52,11 +52,15 @@ const out = {
   ...(t.sources ? { sources: t.sources } : {}),
   // The agency's campground map the roads and sites were checked against (trace.mjs agreesWith).
   ...(t.agreesWith ? { agreesWith: t.agreesWith } : {}),
+  // A widened frame (trace.mjs frameGrow) the builders honour.
+  ...(t.frameGrow ? { frameGrow: t.frameGrow } : {}),
   note: t.note ?? "",
 };
 // APPEND=1 keeps the earlier trace whole and adds this spec to it: its roads, points and site moves
 // (a site moved again takes the new place), both photo credits and both notes. Without it the spec
 // replaces the earlier trace, as it always has.
+// The frame a trace widened stays widened when the trace is written again (it is the map's, not this spec's).
+if (before?.frameGrow && !out.frameGrow) out.frameGrow = before.frameGrow;
 if (process.env.APPEND && before) {
   out.roads = [...before.roads, ...out.roads];
   out.points = [...before.points, ...out.points];
