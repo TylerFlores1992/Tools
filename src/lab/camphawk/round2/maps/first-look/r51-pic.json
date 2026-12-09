@@ -1,0 +1,120 @@
+{
+ "version": 1,
+ "wave": "r51-pic",
+ "by": "Claude (agency-map agreement, r51-pic)",
+ "on": "2026-12-09",
+ "looks": {
+  "232009": {
+   "call": "hold",
+   "note": "The Forest Service's map shows Meadow Creek's north end as several short loops and spurs that aren't drawn; 079 and 088 to 097 sit 40 to 90 m from any drawn lane, and the drawn north-east ring runs outside where the map puts 077 to 086."
+  },
+  "233596": {
+   "call": "hold",
+   "note": "The Corps of Engineers' map shows an outer loop with a diagonal cross lane; only the southern part is drawn, so the north side (by 004 to 011) and the west side (by 012 to 014) are missing, with 008, 010 and 011 32 to 40 m from any drawn lane."
+  },
+  "232892": {
+   "call": "hold",
+   "note": "The Forest Service's map has no site numbers, and it shows a lane across the middle of the loop (with a second lane north-east of it) that isn't drawn; 009 to 018 sit 20 to 84 m from any drawn lane, where that cross lane would carry them."
+  },
+  "251365": {
+   "call": "hold",
+   "note": "The Forest Service's map shows a web of short lanes by 002 to 008 and 011 to 014 that isn't drawn, and 023 to 031 are walk-in sites across Falls Creek from the walk-in parking (33 to 52 m from any lane, reached by footpath, which isn't drawn)."
+  },
+  "234756": {
+   "call": "hold",
+   "note": "The Forest Service's map is a hand sketch: one big loop with spurs. The drawn lanes cover only part of it; 002, 004, 006 to 010, 018 and 042 to 045 sit 25 to 61 m from any drawn lane, where the sketch has lanes (the south and west sides of its loop) that aren't drawn."
+  },
+  "233102": {
+   "call": "hold",
+   "note": "The Forest Service's map makes 010 to 016 walk-in tent sites on footpaths off the south loop; those paths aren't drawn and the sites sit 33 to 73 m from any lane, so a camper can't tell how to reach them. The rest of the loops agree in outline."
+  },
+  "234114": {
+   "call": "hold",
+   "note": "The Forest Service's map (concession prospectus) runs the main lane on past 23 to 17, 18, 20, 21 and 22 at the north tip; the drawn lane stops at 023, so 020 to 022 sit 80 to 115 m from it (a dirt track shows on the photo there: a trace candidate). The rest agrees: the lane past 1 to 3, 12, 26, 13, 25, 14 to 16, 24, 23 and the branch east past 4 to 6 and 11 to 7."
+  },
+  "250031": {
+   "call": "hold",
+   "note": "The BLM's map puts 29 to 45 on C Loop, a lane on the lake side of the park road that isn't drawn (they sit 30 to 73 m from the drawn road), and the Osprey Kitchen group site off the same lane; A and B loops (01 to 28) agree in outline. The listing also mixes three areas with repeated numbers (A/B/C loops and the equestrian camp)."
+  },
+  "232891": {
+   "call": "hold",
+   "note": "The Forest Service's sketch has a big west loop carrying 5 to 21 (14 and 13 at its north end, 15 to 18 down its west side); only the east part is drawn, so 007 to 016 sit 41 to 81 m from any drawn lane. The open ground shows the loop as dirt on the photo: a good trace candidate."
+  },
+  "234039": {
+   "call": "hold",
+   "note": "The Park Service's map has four long loops (A to D), each with sites along both sides of its lane; the drawn loops sit between the rows instead, so 120 of 170 sites are 16 to 34 m off them, and A20 to A29, B20 to B33, C20 to C26 and D13 to D21 lie outside every drawn lane, where the photo shows the loops' outer lanes (by B27 to B33, for one) that aren't drawn."
+  },
+  "233489": {
+   "call": "hold",
+   "note": "The only agency map linked is the Corps of Engineers' Fort Peck vicinity map (an overview with one star for Kiwanis Park and Downstream Campground; the lake map link answers 403), so it can't settle lanes or site order. Every site is now within 27 m of a drawn lane, but the earlier first look's concern (loops drawn as smooth rings over dirt lanes that fade in the grass) stands without a campground plan."
+  },
+  "233198": {
+   "call": "hold",
+   "note": "The Forest Service's map puts 11 to 15 around a south loop larger than the drawn one, with 12 at its west end, 13 at its south tip and 14 and 15 on its east side; the drawn loop is small and around 011 only, so 012 to 014 sit 33 to 52 m off it (r50-trace found no bigger loop on the 2011 lidar). The north loop, the lane past 5 to 10 and the link east to Road 1419-900 agree."
+  },
+  "232037": {
+   "call": "hold",
+   "note": "The Forest Service's map runs the lane from 70 south between 71, 72, 75 (west) and 73, 74, 76 (east); the drawn lane passes east of all six, so 073, 074 and 076 are on the wrong side and 071 and 072 sit 57 to 59 m off it. 064 sits 120 m south of the 63 to 66 loop the map puts it on, and 001, 030 and 053 have no point."
+  },
+  "232193": {
+   "call": "hold",
+   "note": "The Forest Service's map draws each arm as paired lanes (a web of one-ways with sites between them) and a small inner loop by 46 to 50; the drawn map has one lane per arm, so 89 of 102 sites are 16 to 73 m off it (007, 047, 051, 075, 085 and the small group site over 40 m)."
+  },
+  "233581": {
+   "call": "hold",
+   "note": "Held on the photo before the agency map was needed: paved lanes show plainly in the open but aren't drawn (the lane past A01 to A04, the lanes by 13 to 20 and 35 to 46 in the south loop), so A02 to A04, 02, 17, 18 and 42 sit 41 to 66 m from any drawn lane. A good trace candidate (open lawn, crisp pavement)."
+  },
+  "232663": {
+   "call": "hold",
+   "note": "The drawn south lane stops by 07, but 33 to 38 run on east along the river 36 to 89 m beyond its end, and 13 to 17 lie 34 to 59 m south-west of the drawn road by the dam; lanes to both groups aren't drawn (under canopy: the east one shows only in gaps)."
+  },
+  "232271": {
+   "call": "hold",
+   "note": "008 to 013 sit 70 to 121 m out in the sagebrush west of any drawn lane and 001 to 007 30 to 57 m from it; their lanes (dirt tracks that show faintly on the photo) aren't drawn, so agreement can't make it usable."
+  },
+  "234554": {
+   "call": "hold",
+   "note": "The Forest Service's map (Chilao, Coulter Group Camp) puts the group camp on a short spur off the road midway between Manzanita Loop and Little Pines Loop, by a parking area, which fits the pin beside the paved patch 30 m east of the drawn road; but the photo also shows a loop 140 m south with a shelter and a round paved area that the schematic doesn't rule out, and the spur isn't drawn. Can't settle it to the bar."
+  },
+  "234216": {
+   "call": "hold",
+   "note": "The Forest Service's map shows the whole group site as a big closed loop north of a hooked entrance lane off Forest Road 19; the drawn lane is only the hook (open at its north-west end under canopy), so the loop the map shows isn't drawn."
+  },
+  "233933": {
+   "call": "hold",
+   "note": "The Forest Service's sketch labels the guard station cabin by the group camp area at the campground entrance off the highway, but among the old camp's scattered buildings by the pin it can't say which one is the cabin; position unconfirmed."
+  },
+  "234466": {
+   "call": "hold",
+   "note": "The only map linked is a forest overview (land ownership and roads), with no campground plan: it can't place the group site."
+  },
+  "234632": {
+   "call": "hold",
+   "note": "The Forest Service's hand-drawn Swan Lake recreation-area map labels the kitchen among the lakeshore features, but at that scale it can't place it against the drawn road; the pin sits in unbroken forest with no shelter on the photo."
+  },
+  "251615": {
+   "call": "hold",
+   "note": "The Forest Service's map puts the group site inside the park road's loop east of the day-use area; the pin is 25 m east of the drawn hairpin on forest floor with no pad or shelter on the photo or lidar, so it can't be confirmed on the map's spot."
+  },
+  "234732": {
+   "call": "hold",
+   "note": "The Forest Service's map shows Limberlost's family loop (a big loop with a smaller one on its west side, sites 1 to 12) between Lost Creek and the highway, roughly the drawn pair of loops, but marks no group site, so it can't place the one unit."
+  },
+  "234760": {
+   "call": "hold",
+   "note": "The Forest Service's map shows the group camp as a loop round an open camp area with its parking, past the toilet and day use from the gate; the drawn spur ends east of the pin with no loop, so the map's lane isn't drawn."
+  },
+  "234780": {
+   "call": "hold",
+   "note": "The Forest Service's map shows Lost Prairie's family sites 1 to 10 on the loop off FSR 2000066 but marks no group site, so it can't place the one unit at the end of the drawn spur."
+  },
+  "234781": {
+   "call": "hold",
+   "note": "The Forest Service's map shows Fernview's family sites 1 to 11 along FSR 2000223 but marks no group site, so it can't place the one unit."
+  },
+  "234224": {
+   "call": "hold",
+   "note": "The Forest Service's sketch shows the cabin by Old Stage Road near the guard station, which fits the pin (a roof on a levelled pad, 34 m from the road), but the listing's own point is 490 m north-east and the sketch is too rough to rule that spot out."
+  }
+ }
+}

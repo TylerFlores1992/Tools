@@ -1674,3 +1674,19 @@ Results per id: `studio/campground-maps/specs/r50-trace.json`; first looks `src/
   2022 lidar), Hume Lake (dirt roads show but not their joins), South Umpqua Falls (no point cloud). Not reached: the other 11.
 - **Found:** Oregon DOGAMI's DTM answers in feet; `lidar.ts` treats it as metres, so `LIDAR=1` relief in Oregon is ~3.3 times too
   contrasty and saturates (scaling by 0.3048 fixes it). Not fixed here.
+
+## Agency-map agreement, round 51a: the last picture park maps (2026-12-09, branch `maps/r51-pic`, owner approved "keep going")
+Results per id (call, one-line reason, map URL; maps fetched by pm-ridb 2026-12-08, looked at 2026-12-09):
+`studio/campground-maps/specs/r51-pic.json`; first looks `src/lab/camphawk/round2/maps/first-look/r51-pic.json` (not wired into
+`first-look/index.ts`); `specs/r51-pic-manifest-entries.json` is empty (nothing rebuilt). Pool: r50-pic's 74 not-reached ids, its next
+candidates first. Same rule as r50-pic, with the owner's 20-32 m spur offset (2026-12-09). Every park map is the agency's own, linked in
+the RIDB export (`cdn.recreation.gov`).
+- **Pool finished. Looked at: 28. Proposed usable: 0; held: 28. Skipped on a distance check: 46** (sites beyond 40 m from any drawn
+  lane, or no road drawn, measured from the map file; agreement alone can't make those usable).
+- **Why the holds hold:** lanes on the agency map that aren't drawn, with sites on them (11, e.g. Lake Sherwood's Meadow Creek end,
+  Boca's north tip, Goldledge's west loop, Hyatt Lake's C Loop); drawn lanes that contradict the map (3: Manzanita Lake's loops sit
+  between the rows, Dogwood's 71 to 76 on the wrong side, Canyon Point's paired lanes); walk-ins whose paths aren't drawn (Robinson
+  Creek South); lanes the photo shows plainly that aren't drawn (3); maps that can't settle it (10: overviews, or single group sites and
+  cabins the map doesn't mark).
+- **What's left in the picture-map pool is tracing work**, not side-by-sides. Best trace candidates (in the spec): Goldledge, Pettit
+  Bay, Boca, Sherwin Creek, Priest River.
