@@ -15,6 +15,10 @@
   "231864": {
    "call": "usable",
    "note": "Stacking fixed: 023 and 029 placed by number from the Forest Service's map (approximate: on the lanes it puts them on, pads not told apart); 051 kept at RIDB's point, which is 51's place on the map. Roads unchanged (OpenStreetMap, on the photo's lanes)."
+  },
+  "232891": {
+   "call": "usable",
+   "note": "West loop traced off the photo (dirt lane on open ground, within about 3 m, 5 m by 012-016): the loop now carries 5 to 21 as the Forest Service's sketch shows. Spurs to 007-011, 013, 014 not drawn (approximate)."
   }
  }
 }

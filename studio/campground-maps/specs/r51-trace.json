@@ -6,8 +6,8 @@
  "about": "Round 51b: the remaining tracing candidates (owner approved \"keep going\", 2026-12-09; branch maps/r51-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r51-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r51-trace.json (not wired into first-look/index.ts).",
  "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them. Rough centrelines read off 10 m grids were snapped every 3 m by a scratch helper to the centre of the lane's band on the intensity (a dark band lighter on both sides, not just the darkest strip, so tree shadows aren't taken for lanes), thinned to a point every 6 m, checked over the layer and numerically across the band (1 m profiles), and drawn by hand off the relief where the intensity is broken. Every trace was rebuilt (rebuild-aside.mjs) and checked again with aerial-grid.mjs.",
  "counts": {
-  "looked": 3,
-  "usable": 1,
+  "looked": 4,
+  "usable": 2,
   "hold": 2,
   "notReached": 9
  },
@@ -82,6 +82,20 @@
    "farFromRoads": {
     "medianM": 3.7,
     "p90M": 6.7
+   }
+  },
+  "232891": {
+   "name": "GOLDLEDGE CAMPGROUND",
+   "was": "hold",
+   "call": "usable",
+   "rebuilt": true,
+   "traced": "Added (APPEND) one road off the NAIP photo: the west loop's dirt lane from the north lane's west end by 006 round past 012, 015, 016 and 017 to the south lane's west end by 018.",
+   "check": "Rebuilt and overlaid on the photo (10 m grid): on the smooth tan band from 006 to 012 and from 017 to the south lane (about 2-3 m); between 012 and 016 it crosses open trampled ground and a clump of trees, placed to about 5 m.",
+   "reason": "The only hold was the undrawn west loop. Now the Forest Service's sketch and the map agree: one big west loop carrying 5 to 21, 15 to 18 down its west side, joined to the drawn east lanes. Distance to roads median 12 m, 9 in 10 within 22 m (was 16 and 60). Approximate: 007 to 011, 013 and 014 sit 10-20 m outside the loop on spurs that aren't drawn (the sketch has 13 and 14 at the loop's north end).",
+   "look": "West loop traced off the photo (dirt lane on open ground, within about 3 m, 5 m by 012-016): the loop now carries 5 to 21 as the Forest Service's sketch shows. Spurs to 007-011, 013, 014 not drawn (approximate).",
+   "farFromRoads": {
+    "medianM": 12.3,
+    "p90M": 21.6
    }
   }
  },

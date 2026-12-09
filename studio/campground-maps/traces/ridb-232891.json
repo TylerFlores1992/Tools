@@ -1,8 +1,8 @@
 {
  "version": 1,
  "map": "ridb-232891",
- "traced": "2026-10-09",
- "by": "Claude (fix fix-03)",
+ "traced": "2026-12-09",
+ "by": "Claude (fix fix-03); Claude (r51-trace)",
  "photo": "USDA NAIP via USGS The National Map (public domain)",
  "roads": [
   {
@@ -184,9 +184,81 @@
      35.87327
     ]
    ]
+  },
+  {
+   "coords": [
+    [
+     -118.4574544,
+     35.8743595
+    ],
+    [
+     -118.4575651,
+     35.874346
+    ],
+    [
+     -118.457687,
+     35.874328
+    ],
+    [
+     -118.4577755,
+     35.8742829
+    ],
+    [
+     -118.4578531,
+     35.8742289
+    ],
+    [
+     -118.4579084,
+     35.8741658
+    ],
+    [
+     -118.4579417,
+     35.8740937
+    ],
+    [
+     -118.4579638,
+     35.8740216
+    ],
+    [
+     -118.4579749,
+     35.8739495
+    ],
+    [
+     -118.4579859,
+     35.8738684
+    ],
+    [
+     -118.457997,
+     35.8737782
+    ],
+    [
+     -118.4579749,
+     35.8736881
+    ],
+    [
+     -118.4579306,
+     35.873598
+    ],
+    [
+     -118.4578863,
+     35.8735079
+    ],
+    [
+     -118.4578309,
+     35.8734178
+    ],
+    [
+     -118.4577755,
+     35.8733366
+    ],
+    [
+     -118.4577202,
+     35.8732736
+    ]
+   ]
   }
  ],
  "points": [],
- "replace": true,
- "note": "Replaced the Forest Service loop, which ran around the outside across open ground and rocks: traced the entry from the highway, the gravel lane past 003 to 005, the loop around 034 to 036 and the lane past 019 to 033. The west half (006 to 018) is pale open ground where no lane stands out, so nothing is traced there."
+ "note": "Replaced the Forest Service loop, which ran around the outside across open ground and rocks: traced the entry from the highway, the gravel lane past 003 to 005, the loop around 034 to 036 and the lane past 019 to 033. The west half (006 to 018) is pale open ground where no lane stands out, so nothing is traced there. Added (round 51): the west loop's dirt lane, from the north lane's west end by 006 round past 012, 015, 016 and 017 to the south lane's west end by 018, read off the NAIP photo where it shows as a smooth tan band on open ground (plain from 006 to 012 and from 017 to the south lane; between 012 and 016 it crosses open trampled ground and a clump of trees, placed to about 5 m). Left out: the spurs to 007 to 011 and 013 and 014 on the loop's outside, and the pads.",
+ "replace": true
 }

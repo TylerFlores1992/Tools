@@ -3,6 +3,317 @@
  "entries": {
   "wave-06.json": [
    {
+    "id": "232891",
+    "name": "GOLDLEDGE CAMPGROUND",
+    "agency": "Forest Service",
+    "state": "CA",
+    "recArea": "Sequoia National Forest",
+    "verdict": "review",
+    "reasons": [
+     {
+      "code": "traced",
+      "text": "3 roads traced from the aerial photo"
+     }
+    ],
+    "checks": [
+     {
+      "code": "unplaced",
+      "label": "Sites with a point",
+      "value": "36 of 36",
+      "limit": "All of them",
+      "result": "pass"
+     },
+     {
+      "code": "stacked",
+      "label": "Sites sharing a spot",
+      "value": "0%",
+      "limit": "Up to 5%; over 25% can’t be drawn",
+      "result": "pass"
+     },
+     {
+      "code": "outlier",
+      "label": "Sites far from all the others",
+      "value": "None",
+      "limit": "None over 300 m",
+      "result": "pass"
+     },
+     {
+      "code": "spread",
+      "label": "How far the sites spread",
+      "value": "202 m",
+      "limit": "Up to 1.5 km",
+      "result": "pass"
+     },
+     {
+      "code": "far-from-roads",
+      "label": "Distance to the drawn roads",
+      "value": "Median 12 m; 9 in 10 within 22 m",
+      "limit": "Median up to 30 m; 9 in 10 within 75 m",
+      "result": "pass"
+     },
+     {
+      "code": "outline",
+      "label": "Inside OpenStreetMap’s campground outline",
+      "value": "83%",
+      "limit": "At least 80%",
+      "result": "pass"
+     },
+     {
+      "code": "pitches",
+      "label": "OpenStreetMap’s numbered sites agree",
+      "value": "None mapped",
+      "limit": "Within 20 m",
+      "result": "none"
+     },
+     {
+      "code": "traced",
+      "label": "Traced from the aerial photo",
+      "value": "3 roads",
+      "limit": "A person approves anything traced",
+      "result": "review"
+     }
+    ],
+    "metrics": {
+     "sites": 36,
+     "placed": 36,
+     "unplaced": [],
+     "stackedShare": 0,
+     "distinctPoints": 36,
+     "outliers": [],
+     "spanM": 202,
+     "roads": {
+      "source": "traced",
+      "medianM": 12.3,
+      "p90M": 21.6
+     },
+     "outline": {
+      "insideShare": 0.83
+     },
+     "pitches": null,
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "sites": 0
+     }
+    },
+    "sources": {
+     "roads": "usfs",
+     "roadPick": {
+      "why": "Its roads fit the sites better: 9 in 10 within 17 m, against 23 m",
+      "fits": {
+       "nps": null,
+       "osm": {
+        "medianM": 11.2,
+        "p90M": 22.6
+       },
+       "usfs": {
+        "medianM": 7.4,
+        "p90M": 16.7
+       },
+       "tiger": {
+        "medianM": 76.9,
+        "p90M": 140.4
+       }
+      }
+     },
+     "water": "usgs",
+     "osm": false,
+     "osmFrom": {
+      "from": "extract",
+      "regions": [
+       "us-west"
+      ],
+      "asOf": "2026-12-07T01:49:04Z"
+     },
+     "traced": {
+      "roads": 3,
+      "points": 0,
+      "replace": true,
+      "by": "Claude (fix fix-03); Claude (r51-trace)",
+      "on": "2026-12-09",
+      "note": "Replaced the Forest Service loop, which ran around the outside across open ground and rocks: traced the entry from the highway, the gravel lane past 003 to 005, the loop around 034 to 036 and the lane past 019 to 033. The west half (006 to 018) is pale open ground where no lane stands out, so nothing is traced there. Added (round 51): the west loop's dirt lane, from the north lane's west end by 006 round past 012, 015, 016 and 017 to the south lane's west end by 018, read off the NAIP photo where it shows as a smooth tan band on open ground (plain from 006 to 012 and from 017 to the south lane; between 012 and 016 it crosses open trampled ground and a clump of trees, placed to about 5 m). Left out: the spurs to 007 to 011 and 013 and 014 on the loop's outside, and the pads."
+     }
+    },
+    "layers": {
+     "roads": 3,
+     "trails": 0,
+     "water": 1,
+     "buildings": 0,
+     "pois": 0
+    },
+    "thumb": {
+     "frame": {
+      "x": -149.5,
+      "y": -155.9,
+      "w": 299,
+      "h": 311.8
+     },
+     "roads": [
+      {
+       "service": true,
+       "d": "M72 -39L46 -32L21 -33L14 -38L-15 -78L-26 -84"
+      },
+      {
+       "service": true,
+       "d": "M17 -33L11 -12L19 7L27 14L50 21L78 23L94 31L99 45L98 55L89 70L71 76L59 75L47 72L20 55L-26 49L-50 36"
+      },
+      {
+       "service": true,
+       "d": "M-26 -84L-47 -81L-55 -76L-67 -63L-72 -47L-75 -20L-73 -10L-50 36"
+      }
+     ],
+     "water": [
+      "M-147 -186L-159 -154L-167 -109L-178 -43L-177 -23L-173 -1L-165 18L-130 66L-99 96L-18 140L54 167L77 168L140 186L180 186L180 162L165 137L7 96L-35 79L-77 57L-102 39L-118 26L-136 1L-143 -39L-134 -97L-111 -186Z"
+     ],
+     "dots": [
+      [
+       -3,
+       -35
+      ],
+      [
+       9,
+       -60
+      ],
+      [
+       -9,
+       -72
+      ],
+      [
+       -31,
+       -68
+      ],
+      [
+       -37,
+       -93
+      ],
+      [
+       -49,
+       -101
+      ],
+      [
+       -58,
+       -95
+      ],
+      [
+       -67,
+       -89
+      ],
+      [
+       -76,
+       -82
+      ],
+      [
+       -77,
+       -69
+      ],
+      [
+       -75,
+       -49
+      ],
+      [
+       -88,
+       -48
+      ],
+      [
+       -94,
+       -41
+      ],
+      [
+       -82,
+       -22
+      ],
+      [
+       -77,
+       -3
+      ],
+      [
+       -62,
+       20
+      ],
+      [
+       -65,
+       29
+      ],
+      [
+       -22,
+       41
+      ],
+      [
+       -9,
+       43
+      ],
+      [
+       -22,
+       57
+      ],
+      [
+       22,
+       81
+      ],
+      [
+       26,
+       70
+      ],
+      [
+       41,
+       87
+      ],
+      [
+       51,
+       81
+      ],
+      [
+       73,
+       87
+      ],
+      [
+       89,
+       101
+      ],
+      [
+       91,
+       100
+      ],
+      [
+       93,
+       97
+      ],
+      [
+       95,
+       86
+      ],
+      [
+       89,
+       59
+      ],
+      [
+       88,
+       30
+      ],
+      [
+       79,
+       38
+      ],
+      [
+       71,
+       1
+      ],
+      [
+       61,
+       7
+      ],
+      [
+       43,
+       -19
+      ],
+      [
+       4,
+       -8
+      ]
+     ]
+    }
+   },
+   {
     "id": "251616",
     "name": "SANTIAM FLATS CAMPGROUND",
     "agency": "Forest Service",
