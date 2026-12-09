@@ -6,9 +6,9 @@
  "about": "Round 51b: the remaining tracing candidates (owner approved \"keep going\", 2026-12-09; branch maps/r51-trace). Proposed calls only; the owner decides. Rebuilds went through rebuild-aside.mjs; refreshed manifest entries are in r51-trace-manifest-entries.json; first looks in src/lab/camphawk/round2/maps/first-look/r51-trace.json (not wired into first-look/index.ts).",
  "method": "Lanes traced over the USGS 3DEP lidar point cloud ground (pointcloud/ground.py intensity and relief; public domain) where the canopy hides them. Rough centrelines read off 10 m grids were snapped every 3 m by a scratch helper to the centre of the lane's band on the intensity (a dark band lighter on both sides, not just the darkest strip, so tree shadows aren't taken for lanes), thinned to a point every 6 m, checked over the layer and numerically across the band (1 m profiles), and drawn by hand off the relief where the intensity is broken. Every trace was rebuilt (rebuild-aside.mjs) and checked again with aerial-grid.mjs.",
  "counts": {
-  "looked": 1,
+  "looked": 2,
   "usable": 0,
-  "hold": 1,
+  "hold": 2,
   "notReached": 10
  },
  "sources": [
@@ -17,6 +17,18 @@
    "url": "https://rockyweb.usgs.gov/",
    "read": "2026-12-08",
    "use": "ground intensity and relief for Watsadler's lanes (public domain)"
+  },
+  {
+   "name": "Linn County (operator), Santiam Flats Campground map (Recreation.gov facility map)",
+   "url": "https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf",
+   "read": "2026-12-09",
+   "use": "layout (the lane east along OR 22, the two lanes from the lot); allowed under the agreement rule (owner, 2026-12-09, via the orchestrator)"
+  },
+  {
+   "name": "USGS 3D Elevation Program lidar point cloud, OR_WWildfires_1_A22 (EPT bucket), refetched for the widened frame",
+   "url": "s3://usgs-lidar-public/OR_WWildfires_1_A22",
+   "read": "2026-12-09",
+   "use": "ground intensity for Santiam Flats' east lane (public domain)"
   }
  ],
  "results": {
@@ -32,6 +44,22 @@
    "farFromRoads": {
     "medianM": 30.4,
     "p90M": 54.6
+   }
+  },
+  "251616": {
+   "name": "SANTIAM FLATS CAMPGROUND",
+   "was": "hold",
+   "call": "hold",
+   "rebuilt": true,
+   "traced": "Trace rewritten (5 roads) with frameGrow east 200 m: the north lane's west end moved onto the gravel through 12, 13 and 14 (lot to the west-end lane; it ran 5-7 m north of it), and a new gravel lane east from the camp host's clearing past the middle lane's end, parallel to OR 22, to where it leaves the frame's south edge about 285 m east. Round 50's north lane (east of the west-end lane), west-end lane and middle lane kept.",
+   "check": "Rebuilt (frame now 533 m wide; lidar refetched for it) and overlaid on the photo: the 12-14 lane on the gravel, the east lane on the gravel strip the photo shows from 173 to 262 m east (1 m intensity profiles agree to about 2 m), and on the intensity's band beyond.",
+   "reason": "Improved; held for the owner's look. Distance to roads median 6.5 m, 9 in 10 within 18.5 m. The east lane doesn't reach OR 22 inside the frame: it runs parallel to the highway, about 35 m south, and leaves the frame's south edge; Linn County's map has it joining OR 22 about 300 m further east (frameGrow south as well, or a bigger east grow, would be needed to draw the join). Not yet agreeing with Linn County's map: the lane from the lot along the north edge past 8 (a light strip on the photo, not placeable to 3 m) and the lower arm of the middle loop round 20, 22 and 24 aren't drawn; so agreement can't carry it yet. The join from the middle lane's end to the east lane crosses an open clearing by the camp host (bare ground, no edge).",
+   "look": "Improved: frame widened 200 m east; the lane through 12-14 now on the gravel; the gravel lane east along OR 22 traced off the photo and lidar to the frame's south edge. Held: it joins OR 22 off the frame (about 300 m further per Linn County's map), and the north-edge lane past 8 and the middle loop's lower arm aren't drawn.",
+   "map": "https://cdn.recreation.gov/public/2025/06/12/22/14/251616_bb926c36-ecec-427c-b2be-f2a1c8a2a6b5.pdf",
+   "mapRead": "2026-12-09",
+   "farFromRoads": {
+    "medianM": 6.5,
+    "p90M": 18.5
    }
   }
  },
