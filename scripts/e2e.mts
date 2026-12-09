@@ -560,11 +560,13 @@ try {
     const want = built.filter((e: { agency: string }) => e.agency === agency).length;
     await p.getByLabel("Agency").selectOption(agency);
     await p.waitForURL(/agency=Forest\+Service/);
-    await p.getByText(`${want} of ${built.length} maps match.`).waitFor();
+    // When every map in the wave is that agency's (wave 42: two Forest Service maps), the status says "All N".
+    const matchText = want === built.length ? `All ${built.length} maps.` : `${want} of ${built.length} maps match.`;
+    await p.getByText(matchText).waitFor();
     assert.equal(await p.locator("main ul li").filter({ hasText: "Forest Service" }).count(), Math.min(want, 48));
     // A reload keeps the wave and the filter.
     await p.reload();
-    await p.getByText(`${want} of ${built.length} maps match.`).waitFor();
+    await p.getByText(matchText).waitFor();
     assert.equal(await p.getByLabel("Agency").inputValue(), agency);
     await p.getByRole("button", { name: "Clear the filter" }).click();
     await p.getByText(`All ${built.length} maps.`).waitFor();
