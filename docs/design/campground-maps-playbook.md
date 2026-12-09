@@ -98,7 +98,8 @@ the design doc's "Wave 1".
   state and federal sites are public and tax payer funded. I have verbal approval from each. Let's
   build anything we can't build on our own using the state or federal sites." This replaces the
   local-only rule for California State Parks' data and the ban on booking sites' map pictures.
-  No credits on maps (owner, 2026-12-08) except license conditions (OSM ODbL, RIDB CC BY 4.0),
+  No credits on maps (owner, 2026-12-08) except license conditions (OSM ODbL, RIDB CC BY 4.0,
+  California State Parks' "attributed to CSP" on csp-* maps, owner 2026-12-09),
   pending the owner; record each source's URL and date in the design doc and the map's
   `provenance` (`credits.mjs`), and label positions read off a map picture approximate until checked over the photo. Public data first; a state's or
   agency's own data where public data can't do it.
