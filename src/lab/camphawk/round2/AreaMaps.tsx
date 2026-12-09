@@ -9,6 +9,7 @@ import { segmentsOfPath } from "./maps/trace";
 import { areaMap, outline, unplacedSites, type Area, type Split } from "./maps/areas";
 import { isFirstCome } from "./maps/first-come";
 import { FirstComeMap } from "./FirstCome";
+import { mapCaption } from "./maps/caption";
 
 // Two kinds of Recreation.gov listing that one site map can't show (wave 1, 2026-10-08):
 // - a SPLIT listing, several areas kilometres apart (Seven Points, Diamond Lake): an overview of the
@@ -313,7 +314,7 @@ export function UnitMap({ map, name, provider, layout }: { map: SiteMapData; nam
       </Fact>}
     </dl>
   );
-  const credit = <p className="mt-4 px-1 text-[13px] leading-relaxed text-ch-muted sm:px-0">{map.credits && `${map.credits} `}Roads and trails are for finding it, not directions: check the access before you go.</p>;
+  const credit = <p className="mt-4 px-1 text-[13px] leading-relaxed text-ch-muted sm:px-0">{mapCaption(map.credits, "Positions are approximate. Roads and trails are for finding it, not directions: check the access before you go.")}</p>;
   return (
     <section aria-labelledby="unit-map-h" className="mt-4 rounded-ch-card border border-ch-line bg-ch-card p-3 shadow-ch-card sm:mt-5 sm:p-6">
       <div className="px-1 sm:px-0">

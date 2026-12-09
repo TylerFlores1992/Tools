@@ -129,10 +129,11 @@ const segmentsOf = (features, xy) => features.flatMap((f) => lines(f.geometry).f
     OpenStreetMap boxes in one pass first (osm.mjs prefetchOsm). Null when no site has a point. */
 export function frameBoxOf(ridb, facilityId) {
   // Sites a person moved count where they were moved to (trace.mjs), as in buildRidbMap().
-  const sites = withoutStrays(applySiteMoves((ridb.sites.get(facilityId) ?? []).filter(bookable).map((r) => ({ name: r.CampsiteName.trim(), lat: Number(r.CampsiteLatitude) || 0, lon: Number(r.CampsiteLongitude) || 0 })), readTrace(`ridb-${facilityId}`, null)?.sites));
+  const early = readTrace(`ridb-${facilityId}`, null);
+  const sites = withoutStrays(applySiteMoves((ridb.sites.get(facilityId) ?? []).filter(bookable).map((r) => ({ name: r.CampsiteName.trim(), lat: Number(r.CampsiteLatitude) || 0, lon: Number(r.CampsiteLongitude) || 0 })), early?.sites));
   const placed = sites.filter((s) => s.lat && s.lon);
   if (!placed.length) return null;
-  const { frame, bboxArr } = makeGeo(placed.map((s) => [s.lon, s.lat]), padFor(placed.length));
+  const { frame, bboxArr } = makeGeo(placed.map((s) => [s.lon, s.lat]), padFor(placed.length), early?.frameGrow);
   return { bboxArr, huge: Math.max(frame.w, frame.h) > MAX_FRAME_M };
 }
 
@@ -176,12 +177,14 @@ export async function buildRidbMap(ridb, facilityId, meta = {}) {
   // framed: a stray point's frame would be kilometres wide.
   // A point kilometres from every other site is left off (withoutStrays), after any move: a person
   // may have moved it back.
-  const sites = withoutStrays(applySiteMoves(rows.map((r) => ({ ridbId: r.CampsiteID, name: r.CampsiteName.trim(), type: r.CampsiteType, accessible: r.CampsiteAccessible === "true", lat: Number(r.CampsiteLatitude) || 0, lon: Number(r.CampsiteLongitude) || 0 })), readTrace(`ridb-${facilityId}`, null)?.sites));
+  const early = readTrace(`ridb-${facilityId}`, null);
+  const sites = withoutStrays(applySiteMoves(rows.map((r) => ({ ridbId: r.CampsiteID, name: r.CampsiteName.trim(), type: r.CampsiteType, accessible: r.CampsiteAccessible === "true", lat: Number(r.CampsiteLatitude) || 0, lon: Number(r.CampsiteLongitude) || 0 })), early?.sites));
   const moved = sites.filter((s) => s.movedFrom !== undefined).length;
   const placed = sites.filter((s) => s.lat && s.lon);
   if (!placed.length) throw new Error(`facility ${facilityId} has no site points`);
 
-  const geo = makeGeo(placed.map((s) => [s.lon, s.lat]), padFor(placed.length));
+  // A trace may widen the frame past the sites (trace.mjs frameGrow), here and in frameBoxOf alike.
+  const geo = makeGeo(placed.map((s) => [s.lon, s.lat]), padFor(placed.length), early?.frameGrow);
   const { xy, frame, bbox, bboxArr, inFrame, pathOf, labelFor, spaced } = geo;
   const huge = Math.max(frame.w, frame.h) > MAX_FRAME_M;
   const none = [];

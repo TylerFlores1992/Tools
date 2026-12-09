@@ -10,7 +10,7 @@
 
 type Bbox = [number, number, number, number];
 
-export type LidarSource = { key: "3dep" | "dogami"; service: string; host: string; credit: string; short: string };
+export type LidarSource = { key: "3dep" | "dogami"; service: string; host: string; credit: string; short: string; /** Its elevations times this are metres (DOGAMI answers in feet). */ toMetres: number };
 
 /** The sources, by key. Both answer any origin, so the review page renders in the browser. */
 export const LIDAR_SOURCES: Record<LidarSource["key"], LidarSource> = {
@@ -21,6 +21,7 @@ export const LIDAR_SOURCES: Record<LidarSource["key"], LidarSource> = {
     /** What a trace drawn over it records as its `photo`, and the credit. */
     credit: "USGS 3D Elevation Program lidar (public domain)",
     short: "Lidar relief: USGS 3DEP (public domain)",
+    toMetres: 1,
   },
   // Oregon's own lidar fills the state where 3DEP has only a coarse 2010s model (Timothy Lake).
   // "All DOGAMI lidar data is in the public domain, please reference DOGAMI as the data source."
@@ -32,6 +33,10 @@ export const LIDAR_SOURCES: Record<LidarSource["key"], LidarSource> = {
     host: "Oregon DOGAMI’s lidar service",
     credit: "Oregon Department of Geology and Mineral Industries (DOGAMI) lidar (public domain)",
     short: "Lidar relief: Oregon DOGAMI (public domain)",
+    // In international feet: its spatial reference is EPSG 6557 (Oregon Lambert, ft) and its top
+    // value is 11,236, Mount Hood in feet (service metadata, read 2026-12-09). Read as metres, the
+    // relief was 3.3 times too contrasty (round 51c).
+    toMetres: 0.3048,
   },
 };
 /** The default source, for credits and the 3DEP-only callers. */
@@ -106,12 +111,13 @@ export function lidarUrl(bbox: Bbox, size: { width: number; height: number }, sr
 }
 
 /** The elevations (metres, row by row) from the service's bip answer: little-endian float32, then a
-    validity mask. Null when the answer is too short (an error page, not elevation). */
-export function decodeBip(buf: ArrayBuffer, width: number, height: number): Float32Array | null {
+    validity mask, in `src`'s units, converted to metres (required, so no caller can forget DOGAMI's
+    feet). Null when the answer is too short (an error page, not elevation). */
+export function decodeBip(buf: ArrayBuffer, width: number, height: number, src: Pick<LidarSource, "toMetres">): Float32Array | null {
   const n = width * height;
   if (buf.byteLength < n * 4) return null;
-  const view = new DataView(buf), out = new Float32Array(n);
-  for (let i = 0; i < n; i++) out[i] = view.getFloat32(i * 4, true);
+  const view = new DataView(buf), out = new Float32Array(n), k = src.toMetres;
+  for (let i = 0; i < n; i++) out[i] = view.getFloat32(i * 4, true) * k;
   return out;
 }
 

@@ -126,8 +126,15 @@ federal sites."*
   4.0)" where the site points are RIDB's. The full source text the builders wrote is kept as
   `provenance` (not shown, not exported). Code: `studio/campground-maps/credits.mjs` (one constant
   per line); `no-credits.mjs` applied it to every built map without a rebuild (3,611 files,
-  2026-12-08). Open question for the owner: State Parks' GIS terms ask that its data be
-  "attributed to CSP" (below), which is not shown now.
+  2026-12-08). State Parks' GIS terms ask that its data be "attributed to CSP" (below): the owner
+  said yes (in chat, 2026-12-09, "Yes to all"), so a third kept line, "Data: California State
+  Parks" (`CSP_LINE`), shows on every map that uses its data (all 166 csp-* maps, detected from
+  `provenance` naming California State Parks); `no-credits.mjs` now re-derives `credits` from
+  `provenance` on maps already split, and applied it to those 166 (round 51c).
+- **The caveat is not a credit:** "Positions are approximate. Check the booking site before you
+  go." is shown by the lab's SiteMap (and AreaMaps) itself, on every map, after any kept lines;
+  it is in `provenance`, never in `credits`. camphawk.app's SiteMap must show it too (export note
+  in `docs/design/camphawk-handoff.md`, M0).
 
 ### Park maps for every map (owner, 2026-12-08)
 The owner, in chat, 2026-12-08, after round 46: *"Use the park maps for all missing maps. Use park

@@ -33,10 +33,10 @@ test("the answer decodes as little-endian float32, row by row; a short answer is
   const buf = new ArrayBuffer(4 * 6 + 1);
   const v = new DataView(buf);
   [220.5, 219.25, 1, 2, 3, -3.4e38].forEach((x, i) => v.setFloat32(i * 4, x, true));
-  const dem = decodeBip(buf, 3, 2)!;
+  const dem = decodeBip(buf, 3, 2, LIDAR)!;
   assert.equal(dem[0], 220.5);
   assert.equal(dem[1], 219.25);
-  assert.equal(decodeBip(new ArrayBuffer(10), 3, 2), null);
+  assert.equal(decodeBip(new ArrayBuffer(10), 3, 2, LIDAR), null);
   assert.equal(mostlyMissing(dem), false);
   assert.equal(mostlyMissing(new Float32Array([-3.4e38, -3.4e38, 5])), true);
 });
@@ -64,4 +64,26 @@ test("Oregon tries its own lidar first, then 3DEP; elsewhere only 3DEP", () => {
   // And inside: Timothy Lake, the coast at Cape Blanco, Ontario by the Snake, Pendleton.
   for (const [lon, lat] of [[-121.77, 45.11], [-124.5, 42.84], [-117.0, 44.03], [-118.79, 45.67]]) assert.equal(inOregon(lon, lat), true, `${lon} ${lat}`);
   for (const s of Object.values(LIDAR_SOURCES)) assert.match(s.credit, /public domain/);
+});
+
+test("Oregon DOGAMI answers in feet: its elevations become metres, 3DEP's stay as they are", () => {
+  assert.equal(LIDAR_SOURCES["3dep"].toMetres, 1);
+  assert.equal(LIDAR_SOURCES.dogami.toMetres, 0.3048);
+  const buf = new ArrayBuffer(4 * 2);
+  const v = new DataView(buf);
+  v.setFloat32(0, 11236, true); // Mount Hood's summit, as DOGAMI's service gives it
+  v.setFloat32(4, 1000, true);
+  const ft = decodeBip(buf, 2, 1, LIDAR_SOURCES.dogami)!;
+  assert.ok(Math.abs(ft[0] - 3424.7) < 0.1, `got ${ft[0]}`);
+  assert.ok(Math.abs(ft[1] - 304.8) < 0.01);
+  assert.equal(mostlyMissing(ft), false, "Mount Hood in metres is inside the valid range");
+  assert.equal(decodeBip(buf, 2, 1, LIDAR_SOURCES["3dep"])![1], 1000);
+  // The relief is drawn from metres: a 0.2 ft crown is 0.06 m, a third of the light it would get as 0.2 m.
+  const crown = (src: typeof LIDAR) => {
+    const W = 60, b = new ArrayBuffer(4 * W * W), dv = new DataView(b);
+    for (let y = 0; y < W; y++) for (let x = 0; x < W; x++) dv.setFloat32((y * W + x) * 4, x >= 28 && x <= 31 ? 0.2 : 0, true);
+    const g = lidarRelief(decodeBip(b, W, W, src)!, W, W, [0.5, 0.5]);
+    return g[30 * W + 29] - g[30 * W + 10];
+  };
+  assert.ok(crown(LIDAR_SOURCES.dogami) < crown(LIDAR_SOURCES["3dep"]) * 0.5, `${crown(LIDAR_SOURCES.dogami)} vs ${crown(LIDAR_SOURCES["3dep"])}`);
 });
