@@ -248,6 +248,14 @@ they are.
 - **Credits:** print each map's `credits` string exactly. Every map credits "Drawn by CampHawk"
   and RIDB (CC BY 4.0); 2,731 also say "Map data © OpenStreetMap contributors". Never drop or
   shorten a credit.
+  - **Changed since (owner, 2026-12-08 and 2026-12-09):** `credits` now holds only the kept
+    license lines ("Sites: Recreation.gov (CC BY 4.0).", "Data: California State Parks.", "©
+    OpenStreetMap contributors."), and is absent on maps with none; the full text is
+    `provenance`, not exported.
+  - **The caveat moved out of `credits`.** camphawk.app's SiteMap had "Positions are
+    approximate. Check the booking site before you go." only inside `credits`; it must now show
+    that caveat itself, on every map, after the credits (as the lab's `mapCaption`,
+    `src/lab/camphawk/round2/maps/caption.ts`). The export doesn't add it to the data.
 - **Colour never alone.** Open and booked sites differ by shape and a word, not only by hue
   (`camphawk-design`, and the owner is colour-blind).
 
