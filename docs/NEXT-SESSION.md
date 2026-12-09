@@ -3,67 +3,29 @@
 *Updated at the end of every session. Read this first, then `CLAUDE.md`.*
 *Last updated: 2026-11-17 (Money: stub uploads retry and say why they failed, work days follow the show name, faster reading order; #152-#154). Earlier: 2026-11-16 (branch `menu-close-tooltip`, connector 0.9.20: a real PC worker made the CFF deck layout sheet, PDF and new file with no fixes by hand; see "Worker sheet test proven"). Before: 2026-11-15 (branch `pc-worker-sheets`, connector 0.9.15: the PC worker reaches the PC (a new scheduled task created bound to it; the old one was bound afterwards and never linked); the CFF deck layout is done: sheet, PDF `CFF-26 Deck Layout.pdf` and `CFF-26_041426_v2026_DeckLayout.vwx` beside the original; export_pdf works for real (menus closed by window message, posted clicks, typed path, early answer under the 80 s PC-link limit); notes go into viewport annotations; Rig Studio auto-retry merged into the branch. See "PC worker and printable sheets" below). Before: 2026-11-13, early (Claude's connectors were all timing out (Dropbox, Supabase, Vercel, the PC link; status page: claude.ai degraded), so Rig Studio's Files tab sat on "Reading the folder…". Branch `dropbox-no-answer`, Rig Studio v38: after 30 s with no answer it says Dropbox isn't answering and why that usually is). Before: 2026-11-12, night (#146 merged; the Claude app restarted on the PC and the supervisor is live: a real server.py change loaded at 22:47:28 with no restart, and `ping` now says when the code last loaded. Branch `reload-proof`). Before: 2026-11-12, evening (branch `truss-pass-reload` on top of #145, connector 0.9.13 + Rig Studio v37: the connector runs under a supervisor and loads new code without restarting the Claude app (needs ONE last restart on the PC to start it; files are on the PC); Plan shows the 3D-only decks and truss (it showed none of the set); the 80' truss ring is dark red as in Vectorworks; compared with Vectorworks' Top/Plan and Right Isometric, view put back to Top/Plan. Left: the 28' ring is black here, dark grey-green in Vectorworks). Before: 2026-11-12, afternoon (branch `deck-on-towers`, Rig Studio v36: stood-up truss legs read with their real height so Weakest Link's raised deck stands on its towers (bridge already on the PC, no restart; Weakest Link re-read with it); the venue's side wall and corner doorways go in the hidden building row. Offered, not started: connector modules that reload without restarting the Claude app). Before: 2026-11-12, midday (branch `weakest-link-deep`, connector 0.9.12 + Rig Studio v35: shared symbol faces, whole-symbol fallback, curved truss faces, by-class attributes, building row hidden, no extra rig boxes, read from above in turned views, menu tidied. Files on the PC; restart the Claude app (jobs/trigger changed); Weakest Link already re-read with it. Still boxes: 1 Stage extrude; type 84 parts that convert only whole). Before: 2026-11-12 (Weakest Link read out after 0.9.10 (bridge.log proves runs). Branch `weakest-link-fidelity`, connector 0.9.11 + Rig Studio v34: active/grayed layers shown, hidden-layer lights/rig in hidden rows, curved truss not boxed, plan edges in pen colours. Bridge already on the PC; a fresh read-out picks up the active-layer fix). Before: 2026-11-11, night (connector 0.9.10, branch `bridge-trace`: opening a drawing over DDE from the connector's thread left Vectorworks waiting, so no command ran from 12:40 on; now a helper process opens and exits; bridge.log; error boxes never learned (the PC had learned "improper argument" → OK, cleared). Needs the Claude app restarted on the PC, then a read-out to confirm). Before: 2026-11-11, evening (connector 0.9.9, branch `open-vwx-in-vectorworks`: drawings open as Vectorworks' registered file type (the program-path way gave "improper argument"), not Windows' .vwx setting, which had opened the blank in Chromium; files are on the PC, restart the Claude app there; untested on the PC: whether Vectorworks2026.exe given a file opens it in the running copy). Before: 2026-11-11, later (PR #137 merged; branch `one-ask-button`: the chat has one Ask button and hands big jobs to full sessions by itself, Rig Studio v32). Before: 2026-11-11, afternoon (PR #137, branch `font-mapping-prompt`, connector 0.9.7 + Rig Studio v31: Vectorworks boxes answered or passed to the phone with "Answer it this way from now on"; the chat asks for Opus 5.5 and says when the connection dropped; X and Y reference lines via the chat's `set_reference`. The connector files are already on the PC; **after merge, restart the Claude app on the PC**. Open: sheet annotations (drapes on CFF) aren't read; the converted CFF copy doesn't close by itself). Before: 2026-11-11 (connector 0.9.3: mirrored and 3D-tipped symbols placed right, deep symbols drawn, sheets as views; open: sheet annotations, the converted CFF copy doesn't close). Before: 2026-11-10 (Rig Studio read-outs look like Vectorworks: connector 0.9.0 reads pens, weights, texts, dimensions, hatches and switched-off classes; Paper view on by default; PR from `readout-fidelity`, includes #131. After merge: restart the Claude app on the PC, re-read CFF from the phone. Open: viewport overrides not read; the converted CFF copy still doesn't close by itself). Earlier 2026-11-09, later (Home PC: `/private/pc` wakes the main PC through the home server, `connectors/pc-waker/`; connector 0.5.6 reads out `VWMCP_WATCH` folders by itself when the PC is quiet; Rig Studio links to the wake page). Earlier 2026-11-09 (Vectorworks files with the PC off: connector 0.5.5 `read_out` writes `<name>.rigread.json` beside a .vwx, and Rig Studio's Files tab opens it from Dropbox as fixtures, the existing rig and outlines; Rig Studio also got pasted pictures in chat, pin/archive/delete for projects and sessions, no truss question on New project, a better head block; PR #117). Before that, 2026-11-08, evening (connector 0.5.4 updates itself from the site and reads its symbol names from `public/private/vectorworks/symbols.json`; Proxy lets the connector fetch those files with RIG_TOKEN). Before that, 2026-11-08 (Rig Studio: the pinned Claude page for every rig project, blank sketches, chat edits, full sessions through two scheduled tasks, Dropbox folders, build in Vectorworks; `docs/RIG-STUDIO.md`; sleeve, head block and tower base drawn properly; PR #113 merged). Earlier: 2026-11-07, afternoon (Rig Planner: stage template with decks, legs, skirt, rails, stairs; connector 0.4.0 builds decks and legs). Earlier: 2026-11-07 (Rig Planner at `/private/rig` + connector `build_rig`, `docs/RIG.md`). Earlier: 2026-11-06 (Morning Mail sender buttons keep your place). Earlier: 2026-11-03 (whole-site audit: every press gives feedback; see the section below). Earlier: 2026-10-30, night (Recordings: the home DVR at `/private/recordings`, through a key-locked Tailscale Funnel; `docs/RECORDINGS.md`). Earlier: 2026-10-30 (portfolio polish pass over every public page, PR #95: four independent reviews plus a real-Chrome walk-through from the home server via the QA bridge, two fix rounds, confirmed in real Chrome). Earlier: 2026-10-26, night (portfolio + résumé at `/work`, unlisted; `src/lib/work.ts`, PDF via `npm run resume`). Earlier the same day: (Learn to read code: `/private/learn`, Phase 1 lessons, spaced review, Gemini marking; `docs/LEARN.md`). Earlier: 2026-10-23 (Vectorworks: connector + live panel at `/private/vectorworks`, branch `claude/vectorworks-panel`). Earlier: 2026-10-21 (Morning Mail: Likely junk and Updates sections, stricter "a person wrote", #81; Income: phone calendar, .ics import, settings merged, #73-#80). Earlier: 2026-10-20 (Money + Mail cleanup and the work calendar, #72; Income stubs, estimates and EDD benefits, #64-#71). Earlier: 2026-10-18 (home hero redesign started, `docs/design/hero-wilderness-cyber.md`). Earlier: 2026-10-11 (the camphawk.app hand-off written, `docs/design/camphawk-handoff.md`; campground maps: every held map with a public-data fix has been through a batch; delegated waves 2,011 pass, 950 held). Earlier: 2026-10-08, night (CampHawk shirts: after polish rounds 5-10 the owner chose to print the pick as it was (round 4 no. 7), kit rebuilt from it, PR #24; owner's map decisions recorded, PR #25; network back on Full, OSM extracts from OpenStreetMap France). Earlier: 2026-10-08 (PR #22 merged and live, production smoke 29/29: campground site maps' roads picked by fit from four sources, a tracing tool on the Site maps review page, traces on 13 sample maps, 45 of 50 can go live after one look, up from 38; and `docs/design/campground-maps-playbook.md` + the `campground-maps` skill, so "complete the maps" picks the work up). Earlier the same day: the 50-campground sample and review page (PR #19, merged, production smoke 29/29), Upper Pines live in the lab, ReserveCalifornia local-only, both State Parks requests sent; CampHawk lab fix rounds 6–17, PR #18 merged.*
 
-## Campground maps: state parks LIVE (2026-12-09)
-- Tools #157 merged (d99c87a): state parks, park-map/agreement rounds 46-51, credits removed. Export
-  `20261209T060705Z-d99c87a` is live (campsite-finder #954): 2,622 maps, incl. csp 138 + usd 185 state-park maps.
-- camphawk.app shows no credit line: a "Map sources" link to /sources#maps covers the licences; the positions caveat stays.
-  Tools map files keep `credits` (license lines, shown only on the private lab pages) and `provenance`.
-- Exported with `--no-relief`: 634 relief PNGs (452 MB, 60 failed) wait on an owner decision about cost.
-- Next maps work, if wanted: tracing candidates in `specs/r51-*.json` and the section below.
-
-## Campground maps: the big push, state parks built (2026-12-07/08; merged in #157)
-- **Everything is on `maps/state-parks`** (fix-up 41-43, trace rounds 44-45, California State Parks waves 1-3,
-  FL/IL/MO/NV/WY from the booking sites, Arizona by hand), plus PR #156 (wave 40) separately. Full verify passes.
-  **Not merged, not exported:** the owner said "all at once later".
-- **Owner's approvals are recorded** (all `by: "Owner"`, 2026-12-08): wave 40 (74), wave 41 (9), the reopened owner
-  holds, fix-up 43 group A (29), trace 44 (11), California (32 + 103 + 4), state parks (167 + 3 AZ), round 45 (25),
-  Rodman withdrawn, Picacho Peak held. Tests in `decisions.test.mts` and `csp-decisions.test.mts` pin each set.
-- **Sources rule changed (owner, 2026-12-08):** state and federal agencies' own data and maps may be used (verbal
-  approval from each; no written terms on file). Design doc "State and federal sources allowed".
-- **Before the export:** campsite-finder's exporter ships only numeric RIDB ids (`notRidbIds` are never shipped), so
-  `csp-*`/`usd-*` maps need a campsite-finder change (via the shard-controller queue, owner's go). Regenerate the
-  California wave manifests (`waves/csp-0N.json`) and `waves/usd-il.json` (usd-4's 26 Illinois maps) after the
-  per-map rebuilds. `wip/maps-trace-b` is stale: never export from it.
-- **Open:** First Landing (VA) and Valley of Fire's Atlatl 20/21 drop (round 46, running at hand-off); Arizona's
-  schematic-map parks (Patagonia, Havasu, Buckskin) unplaceable; Virginia's site list 403s from a container (no
-  workaround); California's 92 areas with no State Parks points (RC picture host 404s); Illinois' 18 unsure maps;
-  harder traces left for the review page's tool (Willow Grove, Town Creek, Pettit Bay, El Capitan, Idyllwild, Seminoe).
-- **State booking sites:** always a fixed 2-3 s between requests (an Illinois read once went 93 in 6 s); FL and IL
-  answered 403 to the container after ~130 reads.
-
-
-### Park maps and agency-map agreement (2026-12-08, rounds 46-48; all merged into `maps/state-parks`)
-- Owner approved: Valley of Fire (rebuilt), First Landing (OSM points, 153/201, approximate), Gold Bluffs Beach,
-  Shabbona, World Shooting, Gunter Hill, Deer Run, North Rim. Rules added: park maps for missing/existing maps;
-  OSM for First Landing only; agency-map agreement may count as usable (design doc "Park maps for every map").
-- **Waiting on the owner (18 proposed usable):** r48-agree 233284 234548 251470 232863 233294 251583 233295 232854
-  251452 10132176 232562; r48-search 10130532 10083831 232676 232150 232752; r48-agree-2 234542 232847. Giant City
-  improved (56 lanes traced). South Fork 231833 (tent sites across the bridge?) held unless the owner says.
-- First looks pm-ridb / r48-agree / r48-agree-2 / r48-search / r48-trace (in `first-look/`) aren't in `first-look/index.ts`
-  (non-numeric waves; wire them when the review page learns these rounds). Waves 14/16/18 manifests are stale for r48-trace
-  rebuilds: regenerate at export.
-- Yields: park maps alone ~3 of 12 (schematic maps, canopy); agreement 37% then 18%; agency websites found maps for
-  29/583 (USACE/BLM hosts 403). Not reached: 29 text-layer + 249 picture-only park maps; Winfield west point (~60 min),
-  Lucerne (review-page tool), San Onofre Bluffs (~2 h, unsure), Eagle Rock/White Cloud/Buckeye Flat/Parksville traces.
-- Round 48 approvals recorded (18 + Giant City kept). **Round 49 (merged) waits on the owner:** 26 proposed usable
-  (r49-text 232870 232872 234535; r49-hand South Fork 231833 + Giant City road re-centred; r49-pic-b 13 rebuilt ids in
-  its manifest-entries file; r49-pic-a 9 ids in its file). Open questions: Gleasons Landing 233769 walk-ins; Linn County's
-  maps (Olallie 232403, Riverside 233258); unattributed Rec.gov-linked maps; Auke Village 251356 (an API-wave rebuild
-  drops its FS roads: check any API-wave rebuild before keeping it). Not reached: ~86 picture maps, trace candidates in
-  specs r49-*.json (`nextCandidates`); rebuild-aside.mjs now reads OSM via the API for AK/HI waves (untested).
-- Round 49 approved (29 + Giant City). **Credits removed** (owner, 2026-12-08; maps/no-credits merged): `credits` keeps only
-  the OSM/RIDB license lines (studio/campground-maps/credits.mjs), full text in `provenance` (not exported). Open with the
-  owner: keep those two lines? CSP's terms ask "attributed to CSP"; "Positions are approximate" caveat (camphawk.app's
-  SiteMap only showed it via credits, so campsite-finder needs it at export).
-- **Round 50 (merged) waits on the owner:** 13 proposed usable (r50-pic 12 ids in its manifest-entries file, sites up to
-  20-32 m off on agency-drawn spurs, a looser reading than r49's 15-20 m; r50-trace Poole Knobs 232677). Improved, held:
-  Camp Sherman, Santiam Flats (frame can't widen: builder change), Cedron Creek. Bug: lidar.ts treats Oregon DOGAMI feet
-  as metres (relief 3.3x too contrasty). Not reached: 74 picture maps (spec `notReachedNote`), 11 trace candidates.
-- Round 50 approved (13). Round 51 merged: CSP line back on 166 maps; "Positions are approximate" caveat on every lab map
-  (camphawk.app must add its own at export: camphawk-handoff.md); Oregon lidar feet fixed; trace `frameGrow`. Picture-map
-  checks are exhausted (r51-pic: 28 held, 46 need tracing first). **Waiting on the owner:** Big Creek Lakes 231864 and
-  Goldledge 232891 (r51-trace). Tracing left: Holiday, Buckeye Flat, Parksville, Clear Lake, Monty, Doe Point, Red Bridge,
-  Winfield, Lucerne, Sherwin Creek, Priest River, Santiam Flats (needs a south grow), Watsadler spurs, r51-pic `skipped`.
+## Campground maps: state parks LIVE; the big push done (2026-12-07 to 12-09; Tools #156, #157)
+- **Live:** export `20261209T060705Z-d99c87a` (from Tools main d99c87a; campsite-finder #954): 2,622 maps, incl.
+  California 138 (`csp-*`) and FL/IL/MO/NV/WY/AZ/VA 185 (`usd-*`). Every owner call is recorded: RIDB in
+  `decisions/wave-NN.json` (incl. wave 40, 41), state maps in `csp/decisions-0N.json` and `usd/decisions-0N.json`
+  (a later file wins); each set is pinned by `decisions.test.mts` / `csp-decisions.test.mts`. Nothing waits on the owner.
+- **Rules now (owner, 2026-12-08/09; design doc "State and federal sources allowed" and "Park maps for every map"):**
+  states' and agencies' own data and maps may be used (verbal approval from each); park maps may build missing maps and
+  fix drawn ones; a map agreeing with the agency's own map (lanes, loops, each site's lane, order) counts as usable,
+  sites up to 20-32 m off on agency-drawn spurs; county operators' maps on Recreation.gov count; OSM points only for
+  First Landing. State booking and federal sites: a fixed 2-3 s between requests.
+- **Credits:** camphawk.app shows none; a "Map sources" link to /sources#maps carries the licences (OSM ODbL, RIDB
+  CC BY 4.0, California State Parks, the state booking sites), plus the positions caveat. Tools map files keep
+  `credits` = license lines only (`studio/campground-maps/credits.mjs`; shown on the private lab pages, owner's
+  coordinator kept them) and the full sources in `provenance` (not exported).
+- **Open:** relief PNGs left out of the export (`--no-relief`: 634 files, 452 MB, 60 failed) pending an owner
+  decision on cost. First-look files for rounds pm-ridb..r51 aren't in `first-look/index.ts` (non-numeric waves).
+  Regenerate `waves/csp-0N.json`/`waves/usd-il.json` and the r48-trace waves 14/16/18 manifests at the next rebuild.
+- **If more maps are wanted:** park-map checks are exhausted; what's left is tracing (~1 usable map per 30-60 min):
+  Holiday, Buckeye Flat, Parksville, Clear Lake, Monty, Doe Point, Red Bridge, Winfield, Lucerne, Sherwin Creek,
+  Priest River, Santiam Flats (needs a south `frameGrow`), Watsadler's spurs, r51-pic `skipped` (46), San Onofre
+  Bluffs (~2 h, unsure). Specs: `studio/campground-maps/specs/pm-*`, `r4*`, `r5*`. Tools: `agreesWith`, `kept`,
+  `sitesFrom`, `frameGrow` trace fields; `rebuild-aside.mjs` (never commit waves/*.json from a rebuild; check any
+  AK/HI API-wave rebuild's roads before keeping it); `parkmap_fit.py`.
 
 ## Campground maps: wave 40 recorded; next-wave plan waits on the owner (2026-12-07, #156)
 - **Wave 40 (#156):** the 74 wave 1-2 maps the owner approved on 10-13 (ready, good/usable first

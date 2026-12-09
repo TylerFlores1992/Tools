@@ -100,7 +100,7 @@ the design doc's "Wave 1".
   local-only rule for California State Parks' data and the ban on booking sites' map pictures.
   No credits on maps (owner, 2026-12-08) except license conditions (OSM ODbL, RIDB CC BY 4.0,
   California State Parks' "attributed to CSP" on csp-* maps, owner 2026-12-09),
-  pending the owner; record each source's URL and date in the design doc and the map's
+  in the map files only (camphawk.app shows no credit line: its "Map sources" link (/sources#maps) carries the licences (owner, 2026-12-09; campsite-finder #954)); record each source's URL and date in the design doc and the map's
   `provenance` (`credits.mjs`), and label positions read off a map picture approximate until checked over the photo. Public data first; a state's or
   agency's own data where public data can't do it.
 - **`campsite-finder` (camphawk.app) is not changed from this repository.** Bringing maps into

@@ -121,8 +121,8 @@ federal sites."*
 - **How:** record each source's URL and date here and in the map's `provenance`; positions read
   off a map picture are labelled approximate until checked over the photo.
 - **No credits on maps (owner, in chat, 2026-12-08: "Remove credits on all maps. They don't need
-  them."):** a camper sees only license conditions, pending the owner's answer on those too:
-  "© OpenStreetMap contributors" (ODbL) where any OSM layer is used, "Sites: Recreation.gov (CC BY
+  them."):** map files keep only the license conditions in `credits` (shown on the private lab pages);
+  camphawk.app shows no credit line: its "Map sources" link (/sources#maps) carries the licences (owner, 2026-12-09; campsite-finder #954). The lines: "© OpenStreetMap contributors" (ODbL) where any OSM layer is used, "Sites: Recreation.gov (CC BY
   4.0)" where the site points are RIDB's. The full source text the builders wrote is kept as
   `provenance` (not shown, not exported). Code: `studio/campground-maps/credits.mjs` (one constant
   per line); `no-credits.mjs` applied it to every built map without a rebuild (3,611 files,
@@ -250,7 +250,8 @@ OpenStreetMap.
   2026-12-08): materials "must be attributed to CSP"; "DPR is also known as California State Parks
   ('CSP')". The maps' `provenance` says "Sites: California State Parks; site numbers and loops:
   ReserveCalifornia", then each layer's own source; since 2026-12-08 that is not shown (no credits
-  on maps), pending the owner's answer on this term. The same terms say materials "may not be sold
+  on maps); since 2026-12-09 every csp-* map file carries "Data: California State Parks" and
+  camphawk.app's /sources#maps page attributes CSP (owner). The same terms say materials "may not be sold
   or altered" and ask approval for commercial use; the owner's verbal approval (above) is what
   this rests on.
 
